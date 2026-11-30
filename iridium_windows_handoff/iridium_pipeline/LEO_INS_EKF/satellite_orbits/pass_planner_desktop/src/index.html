@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Iridium Pass Planner</title>
+  <meta name="description" content="SGP4 Iridium operational-satellite pass planner with spare filtering, co-located slot merge, timeline, polar sky plot, and CSV export." />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9" opacity="0.45"></circle>
+            <circle cx="12" cy="12" r="4.5" opacity="0.7"></circle>
+            <path d="M12 3v18M3 12h18"></path>
+            <circle cx="16.5" cy="7.5" r="2.2" fill="currentColor" stroke="none"></circle>
+          </svg>
+        </div>
+        <div>
+          <h1>Iridium Pass Planner</h1>
+          <div class="brand-sub">SGP4 1 s operational constellation windows · America/Chicago</div>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <button id="btn-download" class="btn btn-primary" type="button">Download CelesTrak</button>
+        <button id="btn-load-file" class="btn" type="button">Load TLE / CSV File</button>
+        <input id="file-input-fallback" type="file" accept=".tle,.txt,.csv,.json" hidden />
+        <button id="btn-bundled" class="btn" type="button">Bundled Snapshot</button>
+        <button id="btn-theme" class="btn" type="button" title="Toggle Light / Dark theme">Dark Mode</button>
+      </div>
+    </header>
+
+    <div id="status-bar" class="status-bar">
+      <span id="status-text">Ready. Click "Download CelesTrak" or "Load TLE / CSV File".</span>
+      <span id="status-source" class="mono-readout">No TLE loaded</span>
+    </div>
+    <div id="progress-track" class="progress-track">
+      <div id="progress-fill" class="progress-fill"></div>
+    </div>
+
+    <div class="workspace">
+      <aside class="sidebar">
+        <section class="panel">
+          <div class="panel-header">
+            <h2 class="panel-title">Receiver Site (WGS84)</h2>
+          </div>
+          <div class="form-grid-2">
+            <div class="field">
+              <label for="inp-lat">Latitude (°)</label>
+              <input id="inp-lat" type="number" step="any" value="44.9" />
+            </div>
+            <div class="field">
+              <label for="inp-lon">Longitude (°)</label>
+              <input id="inp-lon" type="number" step="any" value="-93.21" />
+            </div>
+          </div>
+          <div class="field">
+            <label for="inp-alt">Altitude (m)</label>
+            <input id="inp-alt" type="number" step="any" value="300" />
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-header">
+            <h2 class="panel-title">Forecast &amp; Elevation</h2>
+          </div>
+          <div class="field">
+            <label for="inp-start-mode">Start Time</label>
+            <select id="inp-start-mode">
+              <option value="now" selected>Current time (Now)</option>
+              <option value="epoch">Match TLE epoch</option>
+              <option value="custom">Custom UTC ISO</option>
+            </select>
+          </div>
+          <div id="custom-utc-wrap" class="field" style="display: none;">
+            <label for="inp-start-utc">Start UTC (ISO-8601)</label>
+            <input id="inp-start-utc" type="text" placeholder="2026-11-30T03:00:00Z" />
+          </div>
+          <div class="form-grid-3">
+            <div class="field">
+              <label for="inp-span">Span (h)</label>
+              <input id="inp-span" type="number" min="1" max="168" step="1" value="48" />
+            </div>
+            <div class="field">
+              <label for="inp-step">Step (s)</label>
+              <input id="inp-step" type="number" min="1" max="60" step="1" value="1" />
+            </div>
+            <div class="field">
+              <label for="inp-min-el">Min El (°)</label>
+              <input id="inp-min-el" type="number" min="0" max="85" step="0.5" value="15" />
+            </div>
+          </div>
+          <div class="quick-pills" aria-label="Quick minimum elevation presets">
+            <button type="button" class="btn btn-pill" data-el="5">5°</button>
+            <button type="button" class="btn btn-pill" data-el="10">10°</button>
+            <button type="button" class="btn btn-pill active" data-el="15">15°</button>
+            <button type="button" class="btn btn-pill" data-el="20">20°</button>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-header">
+            <h2 class="panel-title">Constellation Filters</h2>
+          </div>
+          <div class="form-grid-2">
+            <div class="field">
+              <label for="inp-period-center">Period (min)</label>
+              <input id="inp-period-center" type="number" step="0.01" value="100.40" />
+            </div>
+            <div class="field">
+              <label for="inp-period-tol">Tolerance (±min)</label>
+              <input id="inp-period-tol" type="number" step="0.01" value="0.10" />
+            </div>
+          </div>
+          <div class="form-grid-2">
+            <div class="field">
+              <label for="inp-coloc-km">Co-located (km)</label>
+              <input id="inp-coloc-km" type="number" min="0" step="5" value="100" />
+            </div>
+            <div class="field">
+              <label for="inp-prefer">Prefer NORAD</label>
+              <input id="inp-prefer" type="text" value="43570" />
+            </div>
+          </div>
+          <div class="field">
+            <label for="inp-exclude-norad">Manual Exclude NORADs</label>
+            <input id="inp-exclude-norad" type="text" placeholder="e.g. 41921, 43478" />
+          </div>
+          <label class="checkbox-row">
+            <input id="inp-include-spares" type="checkbox" />
+            Include parked spares (disable period filter)
+          </label>
+        </section>
+
+        <section class="panel">
+          <div class="panel-header">
+            <h2 class="panel-title">Blocked Azimuth Ranges</h2>
+          </div>
+          <div class="form-grid-2">
+            <div class="field">
+              <label for="inp-mask-start">Start Az (°)</label>
+              <input id="inp-mask-start" type="number" min="0" max="360" step="1" placeholder="45" />
+            </div>
+            <div class="field">
+              <label for="inp-mask-end">End Az (°)</label>
+              <input id="inp-mask-end" type="number" min="0" max="360" step="1" placeholder="135" />
+            </div>
+          </div>
+          <div class="quick-pills">
+            <button id="btn-add-mask" type="button" class="btn btn-sm">Add Range</button>
+            <button id="btn-east-mask" type="button" class="btn btn-sm">East 45°–135°</button>
+          </div>
+          <div id="mask-chips" class="mask-chips"></div>
+        </section>
+
+        <button id="btn-run" type="button" class="btn btn-primary" style="width: 100%; justify-content: center; padding: 10px;">
+          Recalculate 48 h Forecast
+        </button>
+      </aside>
+
+      <main class="main-col">
+        <section class="kpi-grid" aria-label="Forecast summary metrics">
+          <div class="kpi-card">
+            <div class="kpi-label">Working Slots</div>
+            <div id="kpi-working" class="kpi-value">—</div>
+            <div id="kpi-working-sub" class="kpi-sub">Active operational slots</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">3+ Sat Windows</div>
+            <div id="kpi-3plus" class="kpi-value emerald">—</div>
+            <div id="kpi-3plus-sub" class="kpi-sub">Longest: —</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">2+ Sat Windows</div>
+            <div id="kpi-2sat" class="kpi-value amber">—</div>
+            <div id="kpi-2sat-sub" class="kpi-sub">Total: —</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Filtered Out</div>
+            <div id="kpi-excluded" class="kpi-value">—</div>
+            <div id="kpi-excluded-sub" class="kpi-sub">Spares + co-located</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Element Age</div>
+            <div id="kpi-age" class="kpi-value">—</div>
+            <div id="kpi-age-sub" class="kpi-sub">Warn &gt; 3.0 days</div>
+          </div>
+        </section>
+
+        <section class="viz-grid">
+          <div class="panel">
+            <div class="panel-header">
+              <h2 class="panel-title">Visibility Timeline (America/Chicago)</h2>
+              <div class="legend-row">
+                <span class="legend-item"><span class="legend-dot" style="background: var(--sat-1);"></span>1 sat</span>
+                <span class="legend-item"><span class="legend-dot" style="background: var(--sat-2);"></span>2 sats</span>
+                <span class="legend-item"><span class="legend-dot" style="background: var(--sat-3);"></span>3+ sats</span>
+              </div>
+            </div>
+            <div class="canvas-wrap">
+              <canvas id="timeline-canvas" class="viz-canvas" height="240"></canvas>
+              <div id="timeline-tooltip" class="tooltip"></div>
+            </div>
+            <div class="scrubber-bar">
+              <button id="btn-play" type="button" class="btn btn-sm">Play</button>
+              <input id="time-scrubber" type="range" min="0" max="100" value="0" />
+              <span id="scrubber-readout" class="mono-readout">—</span>
+            </div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-header">
+              <h2 class="panel-title">Polar Sky Plot</h2>
+              <span id="sky-title-badge" class="badge badge-primary">Zenith center</span>
+            </div>
+            <div class="canvas-wrap" style="display: flex; justify-content: center;">
+              <canvas id="sky-canvas" class="viz-canvas" width="360" height="300" style="max-width: 360px;"></canvas>
+            </div>
+            <div id="sky-sat-list" class="sky-sat-list"></div>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="tabs-header">
+            <div class="tab-strip" role="tablist">
+              <button id="tab-3plus" class="tab-btn active" role="tab" type="button" data-tab="3plus">
+                3+ Sat Windows (<span id="count-3plus">0</span>)
+              </button>
+              <button id="tab-2sat" class="tab-btn" role="tab" type="button" data-tab="2sat">
+                2+ Sat Windows (<span id="count-2sat">0</span>)
+              </button>
+              <button id="tab-excluded" class="tab-btn" role="tab" type="button" data-tab="excluded">
+                Excluded (<span id="count-excluded">0</span>)
+              </button>
+            </div>
+            <div class="tab-tools">
+              <input id="table-search" class="search-input" type="search" placeholder="Filter by NORAD or name…" />
+              <button id="btn-export-csv" class="btn btn-sm" type="button">Export CSV</button>
+            </div>
+          </div>
+
+          <div id="pane-3plus" class="tab-pane">
+            <div class="table-scroll">
+              <table>
+                <thead>
+                  <tr>
+                    <th>#</th>
+                    <th>Start (America/Chicago)</th>
+                    <th>End (America/Chicago)</th>
+                    <th>Duration</th>
+                    <th>Peak</th>
+                    <th>Satellites (Max El · Az Range)</th>
+                  </tr>
+                </thead>
+                <tbody id="tbody-3plus"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div id="pane-2sat" class="tab-pane" style="display: none;">
+            <div class="table-scroll">
+              <table>
+                <thead>
+                  <tr>
+                    <th>#</th>
+                    <th>Start (America/Chicago)</th>
+                    <th>End (America/Chicago)</th>
+                    <th>Duration</th>
+                    <th>Peak</th>
+                    <th>Satellites (Max El · Az Range)</th>
+                  </tr>
+                </thead>
+                <tbody id="tbody-2sat"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div id="pane-excluded" class="tab-pane" style="display: none;">
+            <div style="display: flex; gap: 8px; margin-bottom: 10px;">
+              <button id="btn-export-spares" class="btn btn-sm" type="button">Export Spares CSV</button>
+              <button id="btn-export-coloc" class="btn btn-sm" type="button">Export Co-located CSV</button>
+            </div>
+            <h3 class="section-subhead">Co-located Merged Slots</h3>
+            <div class="table-scroll" style="max-height: 180px;">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Merged NORAD</th>
+                    <th>Name</th>
+                    <th>Kept Slot</th>
+                    <th>Separation (km)</th>
+                    <th>Reason</th>
+                  </tr>
+                </thead>
+                <tbody id="tbody-coloc"></tbody>
+              </table>
+            </div>
+            <h3 class="section-subhead">Parked Spares &amp; Manual Exclusions</h3>
+            <div class="table-scroll" style="max-height: 240px;">
+              <table>
+                <thead>
+                  <tr>
+                    <th>NORAD</th>
+                    <th>Name</th>
+                    <th>Period (min)</th>
+                    <th>Inclination (°)</th>
+                    <th>Reason</th>
+                  </tr>
+                </thead>
+                <tbody id="tbody-spares"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="./sgp4_planner.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

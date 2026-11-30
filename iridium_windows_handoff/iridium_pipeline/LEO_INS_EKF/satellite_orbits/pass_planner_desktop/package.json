@@ -1,0 +1,45 @@
+{
+  "name": "iridium-pass-planner",
+  "productName": "Iridium Pass Planner",
+  "version": "1.0.0",
+  "description": "Offline-capable SGP4 Iridium working-satellite pass & simultaneous multi-satellite window planner",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node tests/test_sgp4_planner.js",
+    "icon": "node scripts/generate_icon.js",
+    "dist:win": "node scripts/generate_icon.js && electron-builder --win portable"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.honeywellekfs.iridiumpassplanner",
+    "productName": "Iridium Pass Planner",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "src/**/*",
+      "assets/**/*"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "assets/icon.ico"
+    },
+    "portable": {
+      "artifactName": "IridiumPassPlanner.exe"
+    }
+  }
+}
