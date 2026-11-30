@@ -195,6 +195,9 @@ def invoke_cpp_planner(
     period_tol: float,
     include_spares: bool,
     stale_warn_days: float,
+    colocated_km: float = 200.0,
+    prefer_norads: list[str] | None = None,
+    exclude_norads: list[str] | None = None,
 ) -> dict[str, Any]:
     cmd = [
         str(binary),
@@ -218,6 +221,8 @@ def invoke_cpp_planner(
         repr(period_center),
         "--period-tol-min",
         repr(period_tol),
+        "--colocated-km",
+        repr(colocated_km),
         "--stale-warn-days",
         repr(stale_warn_days),
     ]
@@ -229,6 +234,15 @@ def invoke_cpp_planner(
         cmd.append("--include-spares")
     for mask in exclude_az:
         cmd += ["--exclude-az", mask]
+    if prefer_norads is not None:
+        if not prefer_norads:
+            cmd += ["--prefer-norad", ""]
+        else:
+            for nid in prefer_norads:
+                cmd += ["--prefer-norad", nid]
+    if exclude_norads:
+        for nid in exclude_norads:
+            cmd += ["--exclude-norad", nid]
 
     proc = subprocess.run(cmd, capture_output=True, text=True)
     if proc.stderr.strip():
@@ -252,7 +266,13 @@ def format_sat_detail_list(details: list[dict[str, str]]) -> str:
         el = float(d["max_elevation_deg"])
         az0 = float(d["az_start_deg"])
         az1 = float(d["az_end_deg"])
-        parts.append(f"{d['name']} ({d['norad_id']}): max {el:.1f}°, az {az0:.0f}°–{az1:.0f}°")
+        label = f"{d['name']} ({d['norad_id']})"
+        coloc = (d.get("colocated_norad_ids") or "").strip()
+        if coloc:
+            coloc_fmt = ", ".join(x.strip() for x in coloc.split(";") if x.strip())
+            if coloc_fmt:
+                label += f" [+ co-located {coloc_fmt}]"
+        parts.append(f"{label}: max {el:.1f}°, az {az0:.0f}°–{az1:.0f}°")
     return "; ".join(parts)
 
 
@@ -354,6 +374,7 @@ def enrich_and_write_passes(raw_csv: Path, out_csv: Path, tz: ZoneInfo) -> list[
                     "az_span_deg": float(r["az_span_deg"]),
                     "start_utc": r["start_utc"],
                     "end_utc_exclusive": r["end_utc_exclusive"],
+                    "colocated_norad_ids": r.get("colocated_norad_ids", ""),
                 }
             )
     fieldnames = [
@@ -369,6 +390,7 @@ def enrich_and_write_passes(raw_csv: Path, out_csv: Path, tz: ZoneInfo) -> list[
         "az_span_deg",
         "start_utc",
         "end_utc_exclusive",
+        "colocated_norad_ids",
     ]
     with out_csv.open("w", newline="", encoding="utf-8") as f:
         writer = csv.DictWriter(f, fieldnames=fieldnames)
@@ -407,6 +429,8 @@ def print_plan_report(
         if summary["excluded_azimuths"]
         else "None (full 360° sky)"
     )
+    coloc_list = summary.get("excluded_colocated", [])
+    manual_list = summary.get("excluded_manual", [])
     print("=" * 96)
     print("IRIDIUM WORKING-SATELLITE PASS PLANNER")
     print("=" * 96)
@@ -427,8 +451,10 @@ def print_plan_report(
     )
     print(
         f"Catalog:        {summary['total_catalog_objects']} total -> "
-        f"{summary['working_satellites']} working ({summary['period_center_min']:.2f} ± "
-        f"{summary['period_tolerance_min']:.2f} min), {summary['excluded_satellites']} excluded"
+        f"{summary['working_satellites']} working slots ({summary['period_center_min']:.2f} ± "
+        f"{summary['period_tolerance_min']:.2f} min), {summary['excluded_satellites']} spares excluded, "
+        f"{len(coloc_list)} co-located merged (<{summary.get('colocated_threshold_km', 200):g} km)"
+        + (f", {len(manual_list)} manually excluded" if manual_list else "")
     )
     print(
         f"Element Age:    min={summary['min_element_age_days']:.2f} d, "
@@ -458,6 +484,30 @@ def print_plan_report(
     else:
         print("  None excluded.")
     print()
+
+    # Merged co-located slots printout
+    print(f"--- MERGED CO-LOCATED SLOTS ({len(coloc_list)}) ---")
+    if coloc_list:
+        co_rows = [
+            [
+                c["norad_id"],
+                c["name"],
+                c["kept_norad_id"],
+                f"{float(c['min_sep_km']):.1f}–{float(c['max_sep_km']):.1f} km",
+                c["reason"],
+            ]
+            for c in coloc_list
+        ]
+        print_table(["Excluded NORAD", "Name", "Kept NORAD", "Separation", "Reason"], co_rows)
+    else:
+        print("  None merged.")
+    print()
+
+    if manual_list:
+        print(f"--- MANUALLY EXCLUDED NORAD IDs ({len(manual_list)}) ---")
+        m_rows = [[m["norad_id"], m["name"], m["reason"]] for m in manual_list]
+        print_table(["NORAD", "Name", "Reason"], m_rows)
+        print()
 
     # Longest 3+ satellite highlight
     print(f"--- LONGEST 3+ WORKING SATELLITE WINDOWS (TOP {min(top_longest, len(w3))} of {len(w3)}) ---")
@@ -547,6 +597,9 @@ def run_single_plan(
     include_spares: bool,
     stale_warn_days: float,
     tz_name: str,
+    colocated_km: float = 200.0,
+    prefer_norads: list[str] | None = None,
+    exclude_norads: list[str] | None = None,
 ) -> tuple[dict[str, Any], list[dict[str, str]], list[dict[str, Any]], list[dict[str, Any]], list[dict[str, Any]]]:
     tz = ZoneInfo(tz_name)
     summary = invoke_cpp_planner(
@@ -566,6 +619,9 @@ def run_single_plan(
         period_tol=period_tol,
         include_spares=include_spares,
         stale_warn_days=stale_warn_days,
+        colocated_km=colocated_km,
+        prefer_norads=prefer_norads,
+        exclude_norads=exclude_norads,
     )
     with (output_dir / "excluded_spares.csv").open(newline="", encoding="utf-8") as f:
         excluded = list(csv.DictReader(f))
@@ -664,6 +720,7 @@ def run_validation_20261129(binary: Path, output_dir: Path, tz_name: str = "Amer
         include_spares=True,
         stale_warn_days=3.0,
         tz_name=tz_name,
+        colocated_km=0.0,
     )
 
     # Map decoded_ira_review.csv -> NORAD ID using ira_seed_events.csv
@@ -716,8 +773,8 @@ def run_validation_20261129(binary: Path, output_dir: Path, tz_name: str = "Amer
     print("=" * 108)
     print(f"Site: {lat:.6f}°, {lon:.6f}°, {alt:.1f} m | TLE: tle11_29_26 | Capture ended: 22:04:30 CST")
     print(
-        f"Working satellites in catalog: {sum_full['working_satellites']}/{sum_full['total_catalog_objects']} "
-        f"(excluded {len(ex_full)} parked spares)"
+        f"Working slots in catalog: {sum_full['working_satellites']}/{sum_full['total_catalog_objects']} "
+        f"(excluded {len(ex_full)} parked spares, {sum_full.get('excluded_colocated_count', 0)} co-located merged)"
     )
     print()
 
@@ -914,6 +971,26 @@ def build_arg_parser() -> argparse.ArgumentParser:
     p.add_argument("--period-center-min", type=float, default=None, help="Operational period center min (default 100.40)")
     p.add_argument("--period-tol-min", type=float, default=None, help="Operational period tolerance min (default 0.10)")
     p.add_argument("--include-spares", action="store_true", help="Include parked spares (disable period filter)")
+    p.add_argument(
+        "--colocated-km",
+        type=float,
+        default=None,
+        help="Merge co-located pairs staying < KM apart over full span (default 200; 0 disables)",
+    )
+    p.add_argument(
+        "--prefer-norad",
+        action="append",
+        default=[],
+        metavar="ID",
+        help="Preferred representative NORAD ID for co-located slots (repeatable; default 43570)",
+    )
+    p.add_argument(
+        "--exclude-norad",
+        action="append",
+        default=[],
+        metavar="ID",
+        help="Manually exclude NORAD ID before planning (repeatable)",
+    )
     p.add_argument("--stale-warn-days", type=float, default=None, help="Warn if elements older than N days (default 3)")
     p.add_argument("--timezone", type=str, default=None, help="Display timezone (default America/Chicago)")
     p.add_argument("--output", type=Path, default=None, help="Output folder for CSVs and summary")
@@ -964,6 +1041,7 @@ def main(argv: list[str] | None = None) -> int:
     start_utc = get_str(args.start_utc, "start_utc", "now")
     period_center = get_float(args.period_center_min, "period_center_min", 100.40)
     period_tol = get_float(args.period_tol_min, "period_tolerance_min", 0.10)
+    colocated_km = get_float(args.colocated_km, "colocated_threshold_km", 200.0)
     stale_warn_days = get_float(args.stale_warn_days, "stale_warning_days", 3.0)
     top_longest = get_int(args.top_longest, "top_longest", 5)
     include_spares = args.include_spares or (ini.get("include_spares", "").lower() == "true")
@@ -972,6 +1050,19 @@ def main(argv: list[str] | None = None) -> int:
     exclude_az = list(args.exclude_az)
     if not exclude_az and ini.get("exclude_azimuth"):
         exclude_az = [s.strip() for s in ini["exclude_azimuth"].split(",") if s.strip()]
+
+    prefer_norads: list[str] | None = None
+    if args.prefer_norad:
+        prefer_norads = [s.strip() for item in args.prefer_norad for s in item.split(",") if s.strip()]
+    elif "prefer_norad" in ini:
+        prefer_norads = [s.strip() for s in ini["prefer_norad"].split(",") if s.strip()]
+
+    exclude_norads = [s.strip() for item in args.exclude_norad for s in item.split(",") if s.strip()]
+    if ini.get("exclude_norad"):
+        for s in ini["exclude_norad"].split(","):
+            s = s.strip()
+            if s and s not in exclude_norads:
+                exclude_norads.append(s)
 
     stamp = dt.datetime.now(ZoneInfo(tz_name)).strftime("%Y%m%d_%H%M%S")
     if args.output:
@@ -1014,6 +1105,9 @@ def main(argv: list[str] | None = None) -> int:
             include_spares=include_spares,
             stale_warn_days=stale_warn_days,
             tz_name=tz_name,
+            colocated_km=colocated_km,
+            prefer_norads=prefer_norads,
+            exclude_norads=exclude_norads,
         )
         sum_b, _, w3_b, w2_b, _ = run_single_plan(
             binary,
@@ -1033,6 +1127,9 @@ def main(argv: list[str] | None = None) -> int:
             include_spares=include_spares,
             stale_warn_days=stale_warn_days,
             tz_name=tz_name,
+            colocated_km=colocated_km,
+            prefer_norads=prefer_norads,
+            exclude_norads=exclude_norads,
         )
         print_plan_report(sum_a, ex_a, w3_a, w2_a, tz_name, top_longest)
         print("=" * 96)
@@ -1081,6 +1178,9 @@ def main(argv: list[str] | None = None) -> int:
         include_spares=include_spares,
         stale_warn_days=stale_warn_days,
         tz_name=tz_name,
+        colocated_km=colocated_km,
+        prefer_norads=prefer_norads,
+        exclude_norads=exclude_norads,
     )
     print_plan_report(summary, excluded, w3, w2, tz_name, top_longest)
     print(f"CSV outputs written to: {output_dir}")
@@ -1088,6 +1188,7 @@ def main(argv: list[str] | None = None) -> int:
     print(f"  - {output_dir / 'windows_2sat.csv'}")
     print(f"  - {output_dir / 'satellite_passes.csv'}")
     print(f"  - {output_dir / 'excluded_spares.csv'}")
+    print(f"  - {output_dir / 'excluded_colocated.csv'}")
     return 0
 
 

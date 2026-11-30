@@ -6,6 +6,8 @@ param(
     [string]$CompareAzMask = '',
     [double]$MinEl = -999,
     [double]$SpanHours = -1,
+    [double]$ColocatedKm = -1,
+    [string[]]$ExcludeNorad = @(),
     [switch]$Validate20261129,
     [switch]$SkipBuild
 )
@@ -28,6 +30,8 @@ if ($ExcludeAz) { $argsList += @('--exclude-az', $ExcludeAz) }
 if ($CompareAzMask) { $argsList += @('--compare-az-mask', $CompareAzMask) }
 if ($MinEl -gt -900) { $argsList += @('--min-el', $MinEl.ToString('R', [cultureinfo]::InvariantCulture)) }
 if ($SpanHours -gt 0) { $argsList += @('--span-hours', $SpanHours.ToString('R', [cultureinfo]::InvariantCulture)) }
+if ($ColocatedKm -ge 0) { $argsList += @('--colocated-km', $ColocatedKm.ToString('R', [cultureinfo]::InvariantCulture)) }
+foreach ($nid in $ExcludeNorad) { if ($nid) { $argsList += @('--exclude-norad', $nid) } }
 if ($Validate20261129) { $argsList += '--validate-20261129' }
 if ($SkipBuild) { $argsList += '--no-auto-build' }
 

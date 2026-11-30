@@ -26,6 +26,9 @@ struct Config {
     double period_tolerance_min = 0.10;
     bool include_spares = false;
     double stale_warning_days = 3.0;
+    double colocated_threshold_km = 200.0; // <= 0 disables co-located slot merge
+    std::vector<std::string> preferred_norads = {"43570"};
+    std::vector<std::string> excluded_norads;
     std::vector<AzimuthMask> excluded_azimuths;
 };
 
@@ -38,6 +41,15 @@ struct ExcludedSatellite {
     std::string reason;
 };
 
+struct ColocatedExclusion {
+    std::string norad_id;
+    std::string name;
+    std::string kept_norad_id;
+    double min_sep_km = 0.0;
+    double max_sep_km = 0.0;
+    std::string reason;
+};
+
 struct WindowSatelliteStats {
     std::string norad_id;
     std::string name;
@@ -46,6 +58,7 @@ struct WindowSatelliteStats {
     double az_end_deg = 0.0;   // Clockwise end of azimuth span [0, 360)
     double az_span_deg = 0.0;
     int visible_seconds = 0;
+    std::vector<std::string> colocated_norad_ids;
 };
 
 struct OverlapWindow {
@@ -67,6 +80,7 @@ struct SatellitePass {
     double az_start_deg = 0.0;
     double az_end_deg = 0.0;
     double az_span_deg = 0.0;
+    std::vector<std::string> colocated_norad_ids;
 };
 
 struct PlanResult {
@@ -76,8 +90,10 @@ struct PlanResult {
     double min_element_age_days = 0.0;
     bool elements_stale = false;
     std::vector<ExcludedSatellite> excluded_satellites;
-    std::vector<OverlapWindow> windows_3plus; // Contiguous spans with >= 3 working satellites
-    std::vector<OverlapWindow> windows_2sat;  // Contiguous spans with >= 2 working satellites
+    std::vector<ExcludedSatellite> excluded_manual;
+    std::vector<ColocatedExclusion> excluded_colocated;
+    std::vector<OverlapWindow> windows_3plus; // Contiguous spans with >= 3 working satellite slots
+    std::vector<OverlapWindow> windows_2sat;  // Contiguous spans with >= 2 working satellite slots
     std::vector<SatellitePass> passes;        // Individual passes above min_elevation_deg & outside az mask
 };
 

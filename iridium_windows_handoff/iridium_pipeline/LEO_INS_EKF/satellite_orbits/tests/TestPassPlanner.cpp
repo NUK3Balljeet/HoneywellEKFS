@@ -64,7 +64,9 @@ int main() {
 
         const auto res = planPasses(catalog, cfg);
         test::check(res.total_catalog_objects == catalog.elements().size(), "Catalog object count matches");
-        test::check(res.working_satellites + res.excluded_satellites.size() == res.total_catalog_objects,
+        test::check(res.working_satellites + res.excluded_satellites.size() +
+                            res.excluded_manual.size() + res.excluded_colocated.size() ==
+                        res.total_catalog_objects,
                     "Partition of working + excluded equals total");
         test::check(!res.elements_stale, "1-day old TLE should not trigger 3-day staleness warning");
 
@@ -80,6 +82,14 @@ int main() {
             test::check(excluded_ids.count(active) == 0, "Working satellite NORAD " + active + " retained");
         }
 
+        // Real co-located slot 41921 / 43570 must merge into 1 slot preferring 43570.
+        test::check(res.excluded_colocated.size() == 1, "Exactly one co-located slot merged in tle11_29_26");
+        test::check(res.excluded_colocated[0].norad_id == "41921", "41921 excluded as co-located");
+        test::check(res.excluded_colocated[0].kept_norad_id == "43570", "43570 preferred over 41921");
+        test::check(res.excluded_colocated[0].min_sep_km > 30.0 && res.excluded_colocated[0].max_sep_km < 80.0,
+                    "41921/43570 separation around ~50 km");
+        test::check(res.working_satellites == 66, "66 distinct working slots after spare + colocated filter");
+
         // Verify stale warning triggers when start_utc is > 3 days from epoch.
         Config stale_cfg = cfg;
         stale_cfg.start_utc_s = orbits::parseUtc("2026-12-05T00:00:00Z");
@@ -88,6 +98,62 @@ int main() {
         const auto stale_res = planPasses(catalog, stale_cfg);
         test::check(stale_res.elements_stale, "6-day old TLE must trigger staleness warning");
         test::check(stale_res.max_element_age_days > 3.0, "Stale max age > 3 days");
+    });
+
+    suite.run("co-located pair (~0.4 deg mean anomaly) merges into 1 slot; polar crossing does NOT merge", [] {
+        // Synthetic GP CSV:
+        //  - 20001 & 20002 share the exact same orbital plane/period, differing by 0.4 deg mean anomaly (~50 km).
+        //  - 20003 is in a perpendicular plane (RAAN +90 deg) that crosses near the pole with 20001/20002.
+        string gp = "OBJECT_NAME,NORAD_CAT_ID,EPOCH,MEAN_MOTION,ECCENTRICITY,INCLINATION,RA_OF_ASC_NODE,ARG_OF_PERICENTER,MEAN_ANOMALY,BSTAR,MEAN_MOTION_DOT,MEAN_MOTION_DDOT\n";
+        gp += "SYNTH SLOT A,20001,2026-11-29T00:00:00,14.34218,0.0002,86.4,20.0,90.0,0.0,0,0,0\n";
+        gp += "SYNTH SLOT B,20002,2026-11-29T00:00:00,14.34218,0.0002,86.4,20.0,90.0,0.4,0,0,0\n";
+        gp += "SYNTH CROSS,20003,2026-11-29T00:00:00,14.34218,0.0002,86.4,110.0,90.0,0.2,0,0,0\n";
+        istringstream iss(gp);
+        const auto catalog = orbits::OrbitCatalog::read(iss, "synthetic_colocated");
+
+        Config cfg;
+        cfg.latitude_deg = 85.0; // High latitude so both planes pass overhead simultaneously
+        cfg.longitude_deg = 0.0;
+        cfg.altitude_m = 300.0;
+        cfg.start_utc_s = orbits::parseUtc("2026-11-29T00:00:00Z");
+        cfg.span_hours = 2.0; // >1 full orbit so polar crossing separates by >10,000 km
+        cfg.step_s = 1;
+        cfg.min_elevation_deg = 10.0;
+        cfg.colocated_threshold_km = 200.0;
+        cfg.preferred_norads = {}; // No preference -> keep lower NORAD ID (20001)
+
+        const auto merged = planPasses(catalog, cfg);
+        test::check(merged.working_satellites == 2, "Co-located pair merges to 1 slot; polar-crossing sat stays separate");
+        test::check(merged.excluded_colocated.size() == 1, "Exactly 1 satellite merged");
+        test::check(merged.excluded_colocated[0].norad_id == "20002", "Higher NORAD 20002 merged when no preference");
+        test::check(merged.excluded_colocated[0].kept_norad_id == "20001", "Lower NORAD 20001 kept by default");
+        test::check(merged.excluded_colocated[0].min_sep_km > 40.0 && merged.excluded_colocated[0].max_sep_km < 60.0,
+                    "0.4 deg mean anomaly yields ~50 km separation");
+        test::check(merged.windows_3plus.empty(), "2 distinct slots cannot produce a 3+ window");
+        test::check(!merged.windows_2sat.empty(), "Merged slot + polar-crossing sat still form 2+ window");
+
+        // Now prefer 20002 explicitly and verify CSV label "+ co-located 20001"
+        cfg.preferred_norads = {"20002"};
+        const auto pref = planPasses(catalog, cfg);
+        test::check(pref.excluded_colocated.size() == 1 && pref.excluded_colocated[0].kept_norad_id == "20002",
+                    "Preference list selects 20002 over 20001");
+        const auto out = tempFolder();
+        writeOutputs(out, pref, cfg, "synthetic_colocated");
+        const auto w2_rows = csv::read((out / "windows_2sat_raw.csv").string());
+        test::check(!w2_rows.empty(), "windows_2sat_raw.csv populated");
+        test::check(w2_rows[0].at("satellites").find("SYNTH SLOT B (20002) [+ co-located 20001]") != string::npos,
+                    "Merged slot formatted with [+ co-located 20001]");
+        const auto coloc_rows = csv::read((out / "excluded_colocated.csv").string());
+        test::check(coloc_rows.size() == 1 && coloc_rows[0].at("norad_id") == "20001" &&
+                        coloc_rows[0].at("kept_norad_id") == "20002",
+                    "excluded_colocated.csv exports expected row");
+
+        // Verify manual exclude_norad removes 20003 cleanly
+        cfg.excluded_norads = {"20003"};
+        const auto manual = planPasses(catalog, cfg);
+        test::check(manual.working_satellites == 1, "Manual exclude removes 20003");
+        test::check(manual.excluded_manual.size() == 1 && manual.excluded_manual[0].norad_id == "20003",
+                    "excluded_manual records 20003");
     });
 
     suite.run("geometry matches independent temeToEcef + ecefToNed and east mask filters eastern passes", [] {
@@ -139,8 +205,12 @@ int main() {
         writeOutputs(out, unmasked, cfg, tle.string());
         const auto summary = smalljson::read((out / "plan_summary.json").string());
         test::check(summary.find("working_satellites") != nullptr, "plan_summary.json has working_satellites");
+        test::check(summary.find("excluded_colocated_count") != nullptr,
+                    "plan_summary.json has excluded_colocated_count");
         const auto excluded_rows = csv::read((out / "excluded_spares.csv").string());
         test::check(excluded_rows.size() == unmasked.excluded_satellites.size(), "excluded_spares.csv row count");
+        const auto coloc_rows = csv::read((out / "excluded_colocated.csv").string());
+        test::check(coloc_rows.size() == unmasked.excluded_colocated.size(), "excluded_colocated.csv row count");
         const auto w2_rows = csv::read((out / "windows_2sat_raw.csv").string());
         test::check(w2_rows.size() == unmasked.windows_2sat.size(), "windows_2sat_raw.csv row count");
     });

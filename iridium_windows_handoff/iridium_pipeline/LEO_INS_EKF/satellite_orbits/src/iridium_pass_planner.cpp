@@ -30,6 +30,9 @@ void printUsage() {
         << "  --period-center-min M     Operational orbital period center min (default 100.40)\n"
         << "  --period-tol-min M        Operational orbital period +/- tolerance min (default 0.10)\n"
         << "  --include-spares          Do not filter out parking-orbit spares\n"
+        << "  --colocated-km KM         Merge co-located slots staying < KM apart (default 200; 0 disables)\n"
+        << "  --prefer-norad ID         Preferred representative NORAD ID for co-located slots (repeatable; default 43570)\n"
+        << "  --exclude-norad ID        Manually exclude NORAD ID before planning (repeatable)\n"
         << "  --stale-warn-days D       Warn if element age exceeds D days (default 3)\n";
 }
 
@@ -56,6 +59,7 @@ int main(int argc, char** argv) {
     try {
         leo::passplanner::Config cfg;
         std::string tle_file, tle_dir, output_dir, start_utc_str;
+        bool custom_prefer = false;
 
         for (int i = 1; i < argc; ++i) {
             const std::string arg = argv[i];
@@ -84,6 +88,17 @@ int main(int argc, char** argv) {
             else if (arg == "--exclude-az") cfg.excluded_azimuths.push_back(leo::passplanner::parseAzimuthMask(val));
             else if (arg == "--period-center-min") cfg.period_center_min = parseDoubleArg(val, arg);
             else if (arg == "--period-tol-min") cfg.period_tolerance_min = parseDoubleArg(val, arg);
+            else if (arg == "--colocated-km") cfg.colocated_threshold_km = parseDoubleArg(val, arg);
+            else if (arg == "--prefer-norad") {
+                if (!custom_prefer) {
+                    cfg.preferred_norads.clear();
+                    custom_prefer = true;
+                }
+                if (!val.empty()) cfg.preferred_norads.push_back(val);
+            }
+            else if (arg == "--exclude-norad") {
+                if (!val.empty()) cfg.excluded_norads.push_back(val);
+            }
             else if (arg == "--stale-warn-days") cfg.stale_warning_days = parseDoubleArg(val, arg);
             else throw std::invalid_argument("Unknown option: " + arg);
         }

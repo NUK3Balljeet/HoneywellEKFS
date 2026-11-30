@@ -35,7 +35,106 @@ class PassPlannerPythonTests(unittest.TestCase):
         self.assertEqual(float(ini["min_elevation_deg"]), 15.0)
         self.assertEqual(float(ini["period_center_min"]), 100.40)
         self.assertEqual(float(ini["period_tolerance_min"]), 0.10)
+        self.assertEqual(float(ini["colocated_threshold_km"]), 200.0)
+        self.assertEqual(ini["prefer_norad"], "43570")
         self.assertEqual(ini["timezone"], "America/Chicago")
+
+    def test_colocated_slot_merge_and_polar_crossing(self) -> None:
+        gp = (
+            "OBJECT_NAME,NORAD_CAT_ID,EPOCH,MEAN_MOTION,ECCENTRICITY,INCLINATION,"
+            "RA_OF_ASC_NODE,ARG_OF_PERICENTER,MEAN_ANOMALY,BSTAR,MEAN_MOTION_DOT,MEAN_MOTION_DDOT\n"
+            "SYNTH SLOT A,20001,2026-11-29T00:00:00,14.34218,0.0002,86.4,20.0,90.0,0.0,0,0,0\n"
+            "SYNTH SLOT B,20002,2026-11-29T00:00:00,14.34218,0.0002,86.4,20.0,90.0,0.4,0,0,0\n"
+            "SYNTH CROSS,20003,2026-11-29T00:00:00,14.34218,0.0002,86.4,110.0,90.0,0.2,0,0,0\n"
+        )
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_path = Path(tmp)
+            tle_path = tmp_path / "synth.csv"
+            tle_path.write_text(gp, encoding="utf-8")
+            out_dir = tmp_path / "merged"
+
+            buf = io.StringIO()
+            with redirect_stdout(buf):
+                rc = planner.main(
+                    [
+                        "--binary",
+                        str(self.binary),
+                        "--tle-file",
+                        str(tle_path),
+                        "--lat",
+                        "85.0",
+                        "--lon",
+                        "0.0",
+                        "--alt",
+                        "300",
+                        "--start-utc",
+                        "2026-11-29T00:00:00Z",
+                        "--span-hours",
+                        "2",
+                        "--step",
+                        "1",
+                        "--min-el",
+                        "10",
+                        "--colocated-km",
+                        "200",
+                        "--prefer-norad",
+                        "20002",
+                        "--output",
+                        str(out_dir),
+                    ]
+                )
+            self.assertEqual(rc, 0)
+            text = buf.getvalue()
+            self.assertIn("SYNTH SLOT B (20002) [+ co-located 20001]", text)
+            self.assertIn("MERGED CO-LOCATED SLOTS (1)", text)
+
+            summary = json.loads((out_dir / "plan_summary.json").read_text(encoding="utf-8"))
+            self.assertEqual(summary["working_satellites"], 2)
+            self.assertEqual(summary["excluded_colocated_count"], 1)
+            self.assertEqual(summary["windows_3plus_count"], 0)
+            self.assertGreater(summary["windows_2sat_count"], 0)
+
+            with (out_dir / "excluded_colocated.csv").open(newline="", encoding="utf-8") as f:
+                coloc = list(csv.DictReader(f))
+            self.assertEqual(len(coloc), 1)
+            self.assertEqual(coloc[0]["norad_id"], "20001")
+            self.assertEqual(coloc[0]["kept_norad_id"], "20002")
+            self.assertGreater(float(coloc[0]["min_sep_km"]), 40.0)
+            self.assertLess(float(coloc[0]["max_sep_km"]), 60.0)
+
+            # Verify --exclude-norad manually removes 20003
+            out_man = tmp_path / "manual"
+            with redirect_stdout(io.StringIO()):
+                rc2 = planner.main(
+                    [
+                        "--binary",
+                        str(self.binary),
+                        "--tle-file",
+                        str(tle_path),
+                        "--lat",
+                        "85.0",
+                        "--lon",
+                        "0.0",
+                        "--alt",
+                        "300",
+                        "--start-utc",
+                        "2026-11-29T00:00:00Z",
+                        "--span-hours",
+                        "2",
+                        "--step",
+                        "1",
+                        "--min-el",
+                        "10",
+                        "--exclude-norad",
+                        "20003",
+                        "--output",
+                        str(out_man),
+                    ]
+                )
+            self.assertEqual(rc2, 0)
+            sum2 = json.loads((out_man / "plan_summary.json").read_text(encoding="utf-8"))
+            self.assertEqual(sum2["working_satellites"], 1)
+            self.assertEqual(sum2["excluded_manual_count"], 1)
 
     def test_timezone_dst_handling(self) -> None:
         tz = ZoneInfo("America/Chicago")

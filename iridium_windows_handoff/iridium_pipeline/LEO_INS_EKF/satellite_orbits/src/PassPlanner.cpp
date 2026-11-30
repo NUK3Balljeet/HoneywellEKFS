@@ -9,6 +9,9 @@
 #include <fstream>
 #include <iomanip>
 #include <limits>
+#include <map>
+#include <numeric>
+#include <set>
 #include <sstream>
 #include <stdexcept>
 
@@ -89,6 +92,11 @@ struct AzElAccumulator {
     }
 };
 
+struct WorkingSlot {
+    const orbits::OrbitElement* element = nullptr;
+    std::vector<std::string> colocated_norad_ids;
+};
+
 struct WindowTracker {
     int min_count = 3;
     bool open = false;
@@ -105,7 +113,7 @@ struct WindowTracker {
     }
 
     void close(double end_utc,
-               const std::vector<const orbits::OrbitElement*>& working,
+               const std::vector<WorkingSlot>& working,
                std::vector<OverlapWindow>& out) {
         if (!open) return;
         OverlapWindow w;
@@ -117,13 +125,14 @@ struct WindowTracker {
         for (std::size_t i = 0; i < working.size(); ++i) {
             if (!sat_stats[i].active) continue;
             WindowSatelliteStats s;
-            s.norad_id = working[i]->norad_id;
-            s.name = working[i]->name;
+            s.norad_id = working[i].element->norad_id;
+            s.name = working[i].element->name;
             s.max_elevation_deg = sat_stats[i].max_el;
             s.az_start_deg = sat_stats[i].azStart();
             s.az_end_deg = sat_stats[i].azEnd();
             s.az_span_deg = sat_stats[i].azSpan();
             s.visible_seconds = sat_stats[i].visible_seconds;
+            s.colocated_norad_ids = working[i].colocated_norad_ids;
             w.satellites.push_back(std::move(s));
         }
         out.push_back(std::move(w));
@@ -137,11 +146,30 @@ std::string formatFixed(double v, int digits) {
     return oss.str();
 }
 
+std::string joinStrings(const std::vector<std::string>& items, const std::string& sep) {
+    std::string out;
+    for (std::size_t i = 0; i < items.size(); ++i) {
+        if (i) out += sep;
+        out += items[i];
+    }
+    return out;
+}
+
+std::string formatSlotLabel(const std::string& name,
+                            const std::string& norad_id,
+                            const std::vector<std::string>& colocated) {
+    std::string label = name + " (" + norad_id + ")";
+    if (!colocated.empty()) {
+        label += " [+ co-located " + joinStrings(colocated, ", ") + "]";
+    }
+    return label;
+}
+
 std::string formatSatelliteSummary(const std::vector<WindowSatelliteStats>& sats) {
     std::ostringstream oss;
     for (std::size_t i = 0; i < sats.size(); ++i) {
         if (i) oss << "; ";
-        oss << sats[i].name << " (" << sats[i].norad_id << ")";
+        oss << formatSlotLabel(sats[i].name, sats[i].norad_id, sats[i].colocated_norad_ids);
     }
     return oss.str();
 }
@@ -150,8 +178,8 @@ std::string formatSatelliteDetails(const std::vector<WindowSatelliteStats>& sats
     std::ostringstream oss;
     for (std::size_t i = 0; i < sats.size(); ++i) {
         if (i) oss << "; ";
-        oss << sats[i].name << " (" << sats[i].norad_id << "): max_el="
-            << formatFixed(sats[i].max_elevation_deg, 1) << "deg az="
+        oss << formatSlotLabel(sats[i].name, sats[i].norad_id, sats[i].colocated_norad_ids)
+            << ": max_el=" << formatFixed(sats[i].max_elevation_deg, 1) << "deg az="
             << formatFixed(sats[i].az_start_deg, 1) << "-"
             << formatFixed(sats[i].az_end_deg, 1) << "deg";
     }
@@ -166,7 +194,8 @@ void writeWindowCsvs(const fs::path& window_csv,
     csv::write(wf, {"window_id", "start_utc", "end_utc_exclusive", "duration_s",
                     "peak_satellites", "seconds_3plus", "satellites", "satellite_details"});
     csv::write(df, {"window_id", "norad_id", "name", "max_elevation_deg",
-                    "az_start_deg", "az_end_deg", "az_span_deg", "visible_seconds"});
+                    "az_start_deg", "az_end_deg", "az_span_deg", "visible_seconds",
+                    "colocated_norad_ids"});
     for (std::size_t i = 0; i < windows.size(); ++i) {
         const auto& w = windows[i];
         const std::string wid = std::to_string(i + 1);
@@ -177,10 +206,21 @@ void writeWindowCsvs(const fs::path& window_csv,
         for (const auto& s : w.satellites) {
             csv::write(df, {wid, s.norad_id, s.name, csv::number(s.max_elevation_deg),
                             csv::number(s.az_start_deg), csv::number(s.az_end_deg),
-                            csv::number(s.az_span_deg), std::to_string(s.visible_seconds)});
+                            csv::number(s.az_span_deg), std::to_string(s.visible_seconds),
+                            joinStrings(s.colocated_norad_ids, ";")});
         }
     }
     if (!wf || !df) throw std::runtime_error("Failed writing window CSV outputs");
+}
+
+long long noradSortKey(const std::string& id) {
+    try {
+        std::size_t used = 0;
+        const long long v = std::stoll(id, &used);
+        if (used == id.size()) return v;
+    } catch (const std::exception&) {
+    }
+    return std::numeric_limits<long long>::max();
 }
 
 } // namespace
@@ -268,6 +308,9 @@ void validateConfig(const Config& c) {
     if (!std::isfinite(c.stale_warning_days) || c.stale_warning_days < 0.0) {
         throw std::invalid_argument("Invalid stale_warning_days");
     }
+    if (!std::isfinite(c.colocated_threshold_km) || c.colocated_threshold_km < 0.0) {
+        throw std::invalid_argument("colocated_threshold_km must be finite and >= 0");
+    }
 }
 
 PlanResult planPasses(const orbits::OrbitCatalog& catalog, const Config& config) {
@@ -276,16 +319,15 @@ PlanResult planPasses(const orbits::OrbitCatalog& catalog, const Config& config)
     const auto& all_elements = catalog.elements();
     result.total_catalog_objects = all_elements.size();
 
-    std::vector<const orbits::OrbitElement*> working;
-    working.reserve(all_elements.size());
+    const std::set<std::string> manual_exclude(config.excluded_norads.begin(),
+                                               config.excluded_norads.end());
 
-    double min_age = std::numeric_limits<double>::infinity();
-    double max_age = 0.0;
+    std::vector<const orbits::OrbitElement*> candidates;
+    candidates.reserve(all_elements.size());
 
     for (const auto& e : all_elements) {
         const double period_min = orbitalPeriodMinutes(e);
         const double inc_deg = inclinationDegrees(e);
-        const double age_days = std::abs(config.start_utc_s - e.epoch_utc_s) / 86400.0;
         if (!config.include_spares &&
             std::abs(period_min - config.period_center_min) > config.period_tolerance_min) {
             ExcludedSatellite ex;
@@ -303,7 +345,161 @@ PlanResult planPasses(const orbits::OrbitCatalog& catalog, const Config& config)
             result.excluded_satellites.push_back(std::move(ex));
             continue;
         }
-        working.push_back(&e);
+        if (manual_exclude.count(e.norad_id)) {
+            ExcludedSatellite ex;
+            ex.norad_id = e.norad_id;
+            ex.name = e.name;
+            ex.period_min = period_min;
+            ex.inclination_deg = inc_deg;
+            ex.epoch_utc_s = e.epoch_utc_s;
+            ex.reason = "manual_exclude_norad";
+            result.excluded_manual.push_back(std::move(ex));
+            continue;
+        }
+        candidates.push_back(&e);
+    }
+
+    orbits::FrameOptions frame;
+    frame.approximate = true;
+
+    const std::size_t total_steps =
+        static_cast<std::size_t>(std::llround((config.span_hours * 3600.0) / config.step_s));
+    const double end_utc = config.start_utc_s + static_cast<double>(total_steps) * config.step_s;
+
+    // Co-located slot merge: require ECEF separation < colocated_threshold_km
+    // across the ENTIRE forecast span (sampled at <=60s intervals, endpoints included).
+    // Brief polar crossings diverge by thousands of km across the span and are never merged.
+    std::vector<WorkingSlot> working;
+    const std::size_t n_cand = candidates.size();
+    if (n_cand > 1 && config.colocated_threshold_km > 0.0) {
+        const double span_s = end_utc - config.start_utc_s;
+        const double check_step = std::min(60.0, std::max(1.0, span_s / 10.0));
+        std::vector<double> check_times;
+        for (double t = config.start_utc_s; t < end_utc - 1e-6; t += check_step) {
+            check_times.push_back(t);
+        }
+        check_times.push_back(end_utc);
+
+        std::vector<double> min_sep(n_cand * n_cand, std::numeric_limits<double>::infinity());
+        std::vector<double> max_sep(n_cand * n_cand, 0.0);
+        std::vector<Vector3> pos(n_cand);
+
+        for (double t : check_times) {
+            const Eigen::Matrix<double, 6, 6> J = orbits::temeToEcefJacobian(t, frame);
+            const Matrix3 R = J.topLeftCorner<3, 3>();
+            for (std::size_t i = 0; i < n_cand; ++i) {
+                const auto& elem = *candidates[i];
+                const auto teme = catalog.temeMinutes(elem, (t - elem.epoch_utc_s) / 60.0);
+                pos[i] = R * teme.position_m;
+            }
+            for (std::size_t i = 0; i < n_cand; ++i) {
+                for (std::size_t j = i + 1; j < n_cand; ++j) {
+                    const double sep_km = (pos[i] - pos[j]).norm() / 1000.0;
+                    const std::size_t idx = i * n_cand + j;
+                    if (sep_km < min_sep[idx]) min_sep[idx] = sep_km;
+                    if (sep_km > max_sep[idx]) max_sep[idx] = sep_km;
+                }
+            }
+        }
+
+        std::vector<std::size_t> parent(n_cand);
+        std::iota(parent.begin(), parent.end(), 0);
+        auto findRoot = [&](std::size_t x) {
+            while (parent[x] != x) {
+                parent[x] = parent[parent[x]];
+                x = parent[x];
+            }
+            return x;
+        };
+        auto unite = [&](std::size_t a, std::size_t b) {
+            a = findRoot(a);
+            b = findRoot(b);
+            if (a != b) parent[b] = a;
+        };
+
+        for (std::size_t i = 0; i < n_cand; ++i) {
+            for (std::size_t j = i + 1; j < n_cand; ++j) {
+                const std::size_t idx = i * n_cand + j;
+                if (max_sep[idx] < config.colocated_threshold_km) {
+                    unite(i, j);
+                }
+            }
+        }
+
+        std::map<std::size_t, std::vector<std::size_t>> groups;
+        for (std::size_t i = 0; i < n_cand; ++i) {
+            groups[findRoot(i)].push_back(i);
+        }
+
+        std::map<std::string, std::size_t> pref_rank;
+        for (std::size_t i = 0; i < config.preferred_norads.size(); ++i) {
+            pref_rank.emplace(config.preferred_norads[i], i);
+        }
+
+        working.reserve(groups.size());
+        for (const auto& [root, members] : groups) {
+            (void)root;
+            // Pick representative: earliest in preferred_norads, else lowest NORAD ID.
+            std::size_t best = members.front();
+            auto better = [&](std::size_t a, std::size_t b) {
+                const auto& id_a = candidates[a]->norad_id;
+                const auto& id_b = candidates[b]->norad_id;
+                const auto it_a = pref_rank.find(id_a);
+                const auto it_b = pref_rank.find(id_b);
+                const bool pa = (it_a != pref_rank.end());
+                const bool pb = (it_b != pref_rank.end());
+                if (pa != pb) return pa;
+                if (pa && pb && it_a->second != it_b->second) return it_a->second < it_b->second;
+                const long long ka = noradSortKey(id_a), kb = noradSortKey(id_b);
+                if (ka != kb) return ka < kb;
+                return id_a < id_b;
+            };
+            for (std::size_t idx : members) {
+                if (better(idx, best)) best = idx;
+            }
+
+            WorkingSlot slot;
+            slot.element = candidates[best];
+            for (std::size_t idx : members) {
+                if (idx == best) continue;
+                const std::size_t lo = std::min(idx, best);
+                const std::size_t hi = std::max(idx, best);
+                const double pair_min = min_sep[lo * n_cand + hi];
+                const double pair_max = max_sep[lo * n_cand + hi];
+                slot.colocated_norad_ids.push_back(candidates[idx]->norad_id);
+
+                ColocatedExclusion ex;
+                ex.norad_id = candidates[idx]->norad_id;
+                ex.name = candidates[idx]->name;
+                ex.kept_norad_id = candidates[best]->norad_id;
+                ex.min_sep_km = pair_min;
+                ex.max_sep_km = pair_max;
+                std::ostringstream reason;
+                reason << std::fixed << std::setprecision(1)
+                       << "colocated_slot (sep=" << pair_min << "-" << pair_max
+                       << " km < " << config.colocated_threshold_km
+                       << " km over full span; merged into " << ex.kept_norad_id << ")";
+                ex.reason = reason.str();
+                result.excluded_colocated.push_back(std::move(ex));
+            }
+            std::sort(slot.colocated_norad_ids.begin(), slot.colocated_norad_ids.end(),
+                      [](const std::string& a, const std::string& b) {
+                          const long long ka = noradSortKey(a), kb = noradSortKey(b);
+                          return ka != kb ? ka < kb : a < b;
+                      });
+            working.push_back(std::move(slot));
+        }
+    } else {
+        working.reserve(n_cand);
+        for (const auto* e : candidates) {
+            working.push_back(WorkingSlot{e, {}});
+        }
+    }
+
+    double min_age = std::numeric_limits<double>::infinity();
+    double max_age = 0.0;
+    for (const auto& slot : working) {
+        const double age_days = std::abs(config.start_utc_s - slot.element->epoch_utc_s) / 86400.0;
         min_age = std::min(min_age, age_days);
         max_age = std::max(max_age, age_days);
     }
@@ -327,13 +523,6 @@ PlanResult planPasses(const orbits::OrbitCatalog& catalog, const Config& config)
     const Vector3 north(-std::sin(lat_rad) * std::cos(lon_rad),
                         -std::sin(lat_rad) * std::sin(lon_rad),
                         std::cos(lat_rad));
-
-    orbits::FrameOptions frame;
-    frame.approximate = true;
-
-    const std::size_t total_steps =
-        static_cast<std::size_t>(std::llround((config.span_hours * 3600.0) / config.step_s));
-    const double end_utc = config.start_utc_s + static_cast<double>(total_steps) * config.step_s;
 
     WindowTracker tracker3;
     tracker3.min_count = 3;
@@ -361,7 +550,7 @@ PlanResult planPasses(const orbits::OrbitCatalog& catalog, const Config& config)
 
         int vis_count = 0;
         for (std::size_t s = 0; s < working.size(); ++s) {
-            const auto& elem = *working[s];
+            const auto& elem = *working[s].element;
             const auto teme = catalog.temeMinutes(elem, (t - elem.epoch_utc_s) / 60.0);
             const Vector3 pos_ecef = R * teme.position_m;
             const Vector3 diff = pos_ecef - receiver;
@@ -399,6 +588,7 @@ PlanResult planPasses(const orbits::OrbitCatalog& catalog, const Config& config)
                 p.az_start_deg = pass_trackers[s].stats.azStart();
                 p.az_end_deg = pass_trackers[s].stats.azEnd();
                 p.az_span_deg = pass_trackers[s].stats.azSpan();
+                p.colocated_norad_ids = working[s].colocated_norad_ids;
                 result.passes.push_back(std::move(p));
                 pass_trackers[s].open = false;
             }
@@ -435,8 +625,8 @@ PlanResult planPasses(const orbits::OrbitCatalog& catalog, const Config& config)
     for (std::size_t s = 0; s < working.size(); ++s) {
         if (!pass_trackers[s].open) continue;
         SatellitePass p;
-        p.norad_id = working[s]->norad_id;
-        p.name = working[s]->name;
+        p.norad_id = working[s].element->norad_id;
+        p.name = working[s].element->name;
         p.start_utc_s = pass_trackers[s].start_utc;
         p.end_utc_s = end_utc;
         p.duration_s = static_cast<int>(std::llround(end_utc - pass_trackers[s].start_utc));
@@ -444,6 +634,7 @@ PlanResult planPasses(const orbits::OrbitCatalog& catalog, const Config& config)
         p.az_start_deg = pass_trackers[s].stats.azStart();
         p.az_end_deg = pass_trackers[s].stats.azEnd();
         p.az_span_deg = pass_trackers[s].stats.azSpan();
+        p.colocated_norad_ids = working[s].colocated_norad_ids;
         result.passes.push_back(std::move(p));
     }
 
@@ -472,12 +663,14 @@ void writeOutputs(const fs::path& output_dir,
         std::ofstream pf(output_dir / "satellite_passes_raw.csv");
         if (!pf) throw std::runtime_error("Cannot write satellite_passes_raw.csv");
         csv::write(pf, {"norad_id", "name", "start_utc", "end_utc_exclusive", "duration_s",
-                        "max_elevation_deg", "az_start_deg", "az_end_deg", "az_span_deg"});
+                        "max_elevation_deg", "az_start_deg", "az_end_deg", "az_span_deg",
+                        "colocated_norad_ids"});
         for (const auto& p : result.passes) {
             csv::write(pf, {p.norad_id, p.name, orbits::formatUtc(p.start_utc_s),
                             orbits::formatUtc(p.end_utc_s), std::to_string(p.duration_s),
                             csv::number(p.max_elevation_deg), csv::number(p.az_start_deg),
-                            csv::number(p.az_end_deg), csv::number(p.az_span_deg)});
+                            csv::number(p.az_end_deg), csv::number(p.az_span_deg),
+                            joinStrings(p.colocated_norad_ids, ";")});
         }
         if (!pf) throw std::runtime_error("Failed writing satellite_passes_raw.csv");
     }
@@ -491,6 +684,17 @@ void writeOutputs(const fs::path& output_dir,
                             csv::number(ex.inclination_deg), orbits::formatUtc(ex.epoch_utc_s), ex.reason});
         }
         if (!ef) throw std::runtime_error("Failed writing excluded_spares.csv");
+    }
+
+    {
+        std::ofstream cf(output_dir / "excluded_colocated.csv");
+        if (!cf) throw std::runtime_error("Cannot write excluded_colocated.csv");
+        csv::write(cf, {"norad_id", "name", "kept_norad_id", "min_sep_km", "max_sep_km", "reason"});
+        for (const auto& ex : result.excluded_colocated) {
+            csv::write(cf, {ex.norad_id, ex.name, ex.kept_norad_id,
+                            csv::number(ex.min_sep_km), csv::number(ex.max_sep_km), ex.reason});
+        }
+        if (!cf) throw std::runtime_error("Failed writing excluded_colocated.csv");
     }
 
     {
@@ -508,10 +712,13 @@ void writeOutputs(const fs::path& output_dir,
            << "  \"period_center_min\": " << config.period_center_min << ",\n"
            << "  \"period_tolerance_min\": " << config.period_tolerance_min << ",\n"
            << "  \"include_spares\": " << (config.include_spares ? "true" : "false") << ",\n"
+           << "  \"colocated_threshold_km\": " << config.colocated_threshold_km << ",\n"
            << "  \"stale_warning_days\": " << config.stale_warning_days << ",\n"
            << "  \"total_catalog_objects\": " << result.total_catalog_objects << ",\n"
            << "  \"working_satellites\": " << result.working_satellites << ",\n"
            << "  \"excluded_satellites\": " << result.excluded_satellites.size() << ",\n"
+           << "  \"excluded_manual_count\": " << result.excluded_manual.size() << ",\n"
+           << "  \"excluded_colocated_count\": " << result.excluded_colocated.size() << ",\n"
            << "  \"min_element_age_days\": " << result.min_element_age_days << ",\n"
            << "  \"max_element_age_days\": " << result.max_element_age_days << ",\n"
            << "  \"elements_stale\": " << (result.elements_stale ? "true" : "false") << ",\n"
@@ -522,6 +729,24 @@ void writeOutputs(const fs::path& output_dir,
             if (i) jf << ", ";
             jf << "{\"start_deg\": " << config.excluded_azimuths[i].start_deg
                << ", \"end_deg\": " << config.excluded_azimuths[i].end_deg << "}";
+        }
+        jf << "],\n  \"excluded_manual\": [";
+        for (std::size_t i = 0; i < result.excluded_manual.size(); ++i) {
+            if (i) jf << ", ";
+            jf << "{\"norad_id\": " << jsonEscape(result.excluded_manual[i].norad_id)
+               << ", \"name\": " << jsonEscape(result.excluded_manual[i].name)
+               << ", \"reason\": " << jsonEscape(result.excluded_manual[i].reason) << "}";
+        }
+        jf << "],\n  \"excluded_colocated\": [";
+        for (std::size_t i = 0; i < result.excluded_colocated.size(); ++i) {
+            if (i) jf << ", ";
+            const auto& ex = result.excluded_colocated[i];
+            jf << "{\"norad_id\": " << jsonEscape(ex.norad_id)
+               << ", \"name\": " << jsonEscape(ex.name)
+               << ", \"kept_norad_id\": " << jsonEscape(ex.kept_norad_id)
+               << ", \"min_sep_km\": " << ex.min_sep_km
+               << ", \"max_sep_km\": " << ex.max_sep_km
+               << ", \"reason\": " << jsonEscape(ex.reason) << "}";
         }
         jf << "]\n}\n";
         if (!jf) throw std::runtime_error("Failed writing plan_summary.json");
