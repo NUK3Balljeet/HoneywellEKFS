@@ -1,0 +1,37 @@
+{
+  "schema": "honeywell.independent-iridium-assessment/1",
+  "input_observations_sha256": "4cee0bf50324cb8ce856d6b87e65fd98ad5b117a4c53a40bcb0071f5c11f48bd",
+  "independent_extraction_script_sha256": "e9a06ab4996a53d2fa6298a77d680050a265ba4d56dd4eea74cc67e769959084",
+  "reference_used_only_after_extraction": true,
+  "reference_sha256": "1afe2e8a3d767d4a67e5a2a6774e34a18bed96019af7efad1a08a5ac0a92ae25",
+  "extracted_candidates": 1269,
+  "consistent_frequency_estimates": 394,
+  "validated_unique_protocol_packets": 41,
+  "duplicate_protocol_packets": 0,
+  "consistent_protocol_carrier_candidates": 39,
+  "consistent_protocol_id_counts": {
+    "71": 2,
+    "67": 37
+  },
+  "matched_figure_points": 43,
+  "figure_difference_rms_hz": 16.573602372611624,
+  "comparison_mean_time_offset_s": 0.0010375410579273202,
+  "blocker_counts": {
+    "not_certified_navigation_dataset": 1269,
+    "protocol_identity_not_validated": 1228,
+    "nominal_channel_not_independently_supported": 1228,
+    "missing_verified_NORAD": 1269,
+    "missing_verified_UTC": 1269,
+    "missing_calibrated_frequency_uncertainty": 1269,
+    "missing_historical_orbital_provenance": 1269,
+    "missing_shared_clock_covariance": 1269,
+    "missing_transmitter_nuisance_prior": 1269,
+    "frequency_consistency_failed": 875
+  },
+  "admitted_observations": 0,
+  "satellite_predictions": 0,
+  "fitted_frequency_correction_hz": null,
+  "fitted_lag_s": null,
+  "training_orbit_residual_rms_hz": null,
+  "withheld_orbit_residual_rms_hz": null
+}

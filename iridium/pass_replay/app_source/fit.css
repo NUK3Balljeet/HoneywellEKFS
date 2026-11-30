@@ -1,0 +1,39 @@
+/* One-screen layout for the desktop app. Active only when fit.js adds html.fit (window >= 1100x600). */
+html.fit,html.fit body{height:100%;overflow:hidden}
+html.fit .wrap{max-width:none;height:100vh;box-sizing:border-box;padding:8px 12px;gap:8px;
+  grid-template-columns:minmax(380px,.85fr) minmax(0,2.1fr) minmax(0,1.35fr);
+  grid-template-rows:auto minmax(0,1fr);
+  grid-template-areas:"head bar bar" "left main aside"}
+html.fit header{grid-area:head;align-self:center;min-width:0}
+html.fit header h1{font-size:19px;line-height:1.2}
+html.fit header p{display:none}
+html.fit .bar{grid-area:bar;position:static;padding:6px 10px}
+html.fit .layout{display:contents}
+html.fit .fit-left{grid-area:left;min-height:0;overflow:auto;display:flex;flex-direction:column;gap:8px;padding-right:2px}
+html.fit .story{grid-template-columns:auto minmax(0,1fr);padding:10px 12px;gap:4px 12px}
+html.fit .story .nav{grid-column:1/-1}
+html.fit .story .num{font-size:24px}
+html.fit .story h2{font-size:17px}
+html.fit .story p{font-size:13.5px}
+html.fit .qa{padding:10px 12px;gap:6px}
+html.fit .qa h2{font-size:17px}
+html.fit .qa .ans{font-size:13px}
+html.fit .qa table{min-width:0;font-size:12px}
+html.fit .qa th,html.fit .qa td{padding:4px 6px}
+html.fit .qa details p{font-size:12.5px}
+html.fit .notes{font-size:11.5px}
+html.fit .main{grid-area:main;min-height:0;display:grid;grid-template-rows:auto minmax(0,1.75fr) minmax(0,1fr);gap:8px}
+html.fit .stats{gap:8px}
+html.fit .stat{padding:4px 10px}
+html.fit .stat .v{font-size:15px}
+html.fit .grid{min-height:0;gap:8px;grid-template-rows:minmax(0,1fr) minmax(0,1fr)}
+html.fit .panel{min-height:0;overflow:hidden;padding:8px 10px;gap:4px}
+html.fit .panel h2{font-size:15px}
+html.fit .panel .sub{font-size:11.5px;line-height:1.35}
+html.fit .panel canvas{margin:0 auto;flex:none}
+html.fit .legend{font-size:11px;gap:2px 12px}
+html.fit .aside{grid-area:aside;position:static;min-height:0;overflow:auto;display:flex;flex-direction:column;gap:6px}
+html.fit .scene{flex:1 1 0;min-height:240px}
+html.fit #c3d{position:absolute;inset:0;width:100%;height:100%!important;margin:0}
+html.fit .clk{padding:4px 8px}
+html.fit .clk .v{font-size:13px}

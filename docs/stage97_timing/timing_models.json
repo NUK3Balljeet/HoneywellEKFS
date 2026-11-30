@@ -1,0 +1,174 @@
+{
+  "five_minute": {
+    "models": [
+      {
+        "model": "constant_shift",
+        "shift_s": 42.42042256029869,
+        "conditional_sample_rate_error_ppm": 0.0,
+        "end_curvature_s": 0.0,
+        "training_headers": 13,
+        "heldout_headers": 6,
+        "train_3D_RMS_km": 1.8108494505632513,
+        "heldout_3D_RMS_km": 1.8881616195475999,
+        "timing_and_sample_rate_independently_verified": false,
+        "actual_sample_rate_hz": null,
+        "BIC": 545.938685650087,
+        "AICc": 544.3832321120655,
+        "interpretation": "Training-only iid-Gaussian diagnostic with unknown common variance; correlated errors/bounds violate formal evidence assumptions"
+      },
+      {
+        "model": "affine_sample_clock",
+        "shift_s": 42.418810124996206,
+        "conditional_sample_rate_error_ppm": -10.210534251771552,
+        "end_curvature_s": 0.0,
+        "training_headers": 13,
+        "heldout_headers": 6,
+        "train_3D_RMS_km": 1.810839582085949,
+        "heldout_3D_RMS_km": 1.889398178207128,
+        "timing_and_sample_rate_independently_verified": false,
+        "actual_sample_rate_hz": null,
+        "BIC": 549.6018222231513,
+        "AICc": 546.6080322642254,
+        "interpretation": "Training-only iid-Gaussian diagnostic with unknown common variance; correlated errors/bounds violate formal evidence assumptions"
+      },
+      {
+        "model": "quadratic_timing_diagnostic",
+        "shift_s": 42.26833546448787,
+        "conditional_sample_rate_error_ppm": -2681.5929153911766,
+        "end_curvature_s": -0.7879472926468016,
+        "training_headers": 13,
+        "heldout_headers": 6,
+        "train_3D_RMS_km": 1.780607508388365,
+        "heldout_3D_RMS_km": 1.930872296403993,
+        "timing_and_sample_rate_independently_verified": false,
+        "actual_sample_rate_hz": null,
+        "BIC": 551.9521764689232,
+        "AICc": 547.6472058162485,
+        "interpretation": "Training-only iid-Gaussian diagnostic with unknown common variance; correlated errors/bounds violate formal evidence assumptions"
+      }
+    ],
+    "nominal_sample_rate_hz": 2400000.0,
+    "actual_sample_rate_hz": null,
+    "nominal_sample_time_reconstruction_max_error_s": 0.0,
+    "packet_absolute_UTC": false,
+    "SDR_temperature_record": null,
+    "sample_clock_scenarios": [
+      {
+        "actual_rate_error_ppm": -100,
+        "end_elapsed_time_error_s": 0.03000300030004155,
+        "maximum_nominal_IF_frequency_correction_hz": 50.297369935846326
+      },
+      {
+        "actual_rate_error_ppm": -10,
+        "end_elapsed_time_error_s": 0.0030000300002939184,
+        "maximum_nominal_IF_frequency_correction_hz": 5.029736993584632
+      },
+      {
+        "actual_rate_error_ppm": -1,
+        "end_elapsed_time_error_s": 0.000300000300001102,
+        "maximum_nominal_IF_frequency_correction_hz": 0.5029736993584633
+      },
+      {
+        "actual_rate_error_ppm": 1,
+        "end_elapsed_time_error_s": -0.0002999996999619725,
+        "maximum_nominal_IF_frequency_correction_hz": 0.5029736993584633
+      },
+      {
+        "actual_rate_error_ppm": 10,
+        "end_elapsed_time_error_s": -0.002999970000303165,
+        "maximum_nominal_IF_frequency_correction_hz": 5.029736993584632
+      },
+      {
+        "actual_rate_error_ppm": 100,
+        "end_elapsed_time_error_s": -0.02999700029994301,
+        "maximum_nominal_IF_frequency_correction_hz": 50.297369935846326
+      }
+    ]
+  },
+  "ten_minute": {
+    "models": [
+      {
+        "model": "constant_shift",
+        "shift_s": 6.231308608596312,
+        "conditional_sample_rate_error_ppm": 0.0,
+        "end_curvature_s": 0.0,
+        "training_headers": 11,
+        "heldout_headers": 6,
+        "train_3D_RMS_km": 1.8399911824865942,
+        "heldout_3D_RMS_km": 2.0170897175914515,
+        "timing_and_sample_rate_independently_verified": false,
+        "actual_sample_rate_hz": null,
+        "BIC": 463.39836189408896,
+        "AICc": 462.030886590687,
+        "interpretation": "Training-only iid-Gaussian diagnostic with unknown common variance; correlated errors/bounds violate formal evidence assumptions"
+      },
+      {
+        "model": "affine_sample_clock",
+        "shift_s": 6.377316066488968,
+        "conditional_sample_rate_error_ppm": 599.3087783105093,
+        "end_curvature_s": 0.0,
+        "training_headers": 11,
+        "heldout_headers": 6,
+        "train_3D_RMS_km": 1.6885138136204652,
+        "heldout_3D_RMS_km": 1.929971780292177,
+        "timing_and_sample_rate_independently_verified": false,
+        "actual_sample_rate_hz": null,
+        "BIC": 461.2246749692446,
+        "AICc": 458.6316598463116,
+        "interpretation": "Training-only iid-Gaussian diagnostic with unknown common variance; correlated errors/bounds violate formal evidence assumptions"
+      },
+      {
+        "model": "quadratic_timing_diagnostic",
+        "shift_s": 6.3461198990250836,
+        "conditional_sample_rate_error_ppm": 276.5457971838247,
+        "end_curvature_s": -0.19775185167081288,
+        "training_headers": 11,
+        "heldout_headers": 6,
+        "train_3D_RMS_km": 1.6863294375938112,
+        "heldout_3D_RMS_km": 1.9552439402567647,
+        "timing_and_sample_rate_independently_verified": false,
+        "actual_sample_rate_hz": null,
+        "BIC": 464.6357451772341,
+        "AICc": 460.97380869973125,
+        "interpretation": "Training-only iid-Gaussian diagnostic with unknown common variance; correlated errors/bounds violate formal evidence assumptions"
+      }
+    ],
+    "nominal_sample_rate_hz": 2400000.0,
+    "actual_sample_rate_hz": null,
+    "nominal_sample_time_reconstruction_max_error_s": 0.0,
+    "packet_absolute_UTC": false,
+    "SDR_temperature_record": null,
+    "sample_clock_scenarios": [
+      {
+        "actual_rate_error_ppm": -100,
+        "end_elapsed_time_error_s": 0.0600060006000831,
+        "maximum_nominal_IF_frequency_correction_hz": 49.413137206697456
+      },
+      {
+        "actual_rate_error_ppm": -10,
+        "end_elapsed_time_error_s": 0.006000060000587837,
+        "maximum_nominal_IF_frequency_correction_hz": 4.941313720669746
+      },
+      {
+        "actual_rate_error_ppm": -1,
+        "end_elapsed_time_error_s": 0.000600000600002204,
+        "maximum_nominal_IF_frequency_correction_hz": 0.4941313720669746
+      },
+      {
+        "actual_rate_error_ppm": 1,
+        "end_elapsed_time_error_s": -0.000599999399923945,
+        "maximum_nominal_IF_frequency_correction_hz": 0.4941313720669746
+      },
+      {
+        "actual_rate_error_ppm": 10,
+        "end_elapsed_time_error_s": -0.00599994000060633,
+        "maximum_nominal_IF_frequency_correction_hz": 4.941313720669746
+      },
+      {
+        "actual_rate_error_ppm": 100,
+        "end_elapsed_time_error_s": -0.05999400059988602,
+        "maximum_nominal_IF_frequency_correction_hz": 49.413137206697456
+      }
+    ]
+  }
+}

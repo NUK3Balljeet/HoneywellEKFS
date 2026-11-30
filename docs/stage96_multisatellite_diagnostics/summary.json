@@ -1,0 +1,9 @@
+{
+  "phase": "Post-freeze diagnostics; no alteration of blind fits",
+  "frozen_blind_sha256": "a6601018dbfb69db5ee4e2cbf2b2bec603825d85853ecee1b6752b929e24b055",
+  "catalog_associations": "PASS within supplied catalog and timing search",
+  "receiver_position_recovery": "NOT_DEMONSTRATED",
+  "calibrated_position_accuracy": null,
+  "production_admitted": 0,
+  "script_sha256": "e2fe13082fe5045b4846506dacef0b9dabe59c3c1893dd6856f7e01aa15171bf"
+}

@@ -1,0 +1,217 @@
+{
+  "assessment": "INCONCLUSIVE_FOR_INDEPENDENT_NORAD_IDENTIFICATION",
+  "coordinate_packet_origin_verified": true,
+  "screenshot_exact_CSV_generator_recovered": false,
+  "counts": {
+    "five_minute": {
+      "65": {
+        "total": 0,
+        "header_valid_spacecraft": 0,
+        "header_valid_ground": 0
+      },
+      "67": {
+        "total": 39,
+        "header_valid_spacecraft": 18,
+        "header_valid_ground": 21
+      },
+      "71": {
+        "total": 2,
+        "header_valid_spacecraft": 1,
+        "header_valid_ground": 1
+      },
+      "72": {
+        "total": 0,
+        "header_valid_spacecraft": 0,
+        "header_valid_ground": 0
+      },
+      "99": {
+        "total": 0,
+        "header_valid_spacecraft": 0,
+        "header_valid_ground": 0
+      }
+    },
+    "ten_minute": {
+      "65": {
+        "total": 15,
+        "header_valid_spacecraft": 9,
+        "header_valid_ground": 6
+      },
+      "67": {
+        "total": 0,
+        "header_valid_spacecraft": 0,
+        "header_valid_ground": 0
+      },
+      "71": {
+        "total": 0,
+        "header_valid_spacecraft": 0,
+        "header_valid_ground": 0
+      },
+      "72": {
+        "total": 9,
+        "header_valid_spacecraft": 4,
+        "header_valid_ground": 5
+      },
+      "99": {
+        "total": 7,
+        "header_valid_spacecraft": 4,
+        "header_valid_ground": 3
+      }
+    }
+  },
+  "coordinate_records": 72,
+  "beam_pairs": 33,
+  "orbit_comparison": [
+    {
+      "session": "five_minute",
+      "internal_id": 67,
+      "tested_norad_id": 43931,
+      "experiment": "receiver-free decoded spacecraft-position training fit",
+      "time_adjustment_s": 42.4349956181229,
+      "spacecraft_points": 18,
+      "training_points": 12,
+      "heldout_points": 6,
+      "training_position_RMS_km": 1.7445673180818038,
+      "heldout_position_RMS_km": 1.9070394793230865,
+      "orbit_interpolation_max_m": 0.0028438032831638303,
+      "independent_receiver_location_used": false,
+      "independent_UTC_verified": false,
+      "NORAD_mapping_independently_verified": false,
+      "interpretation": "Independent on-air coordinate agreement supports candidate orbit; time is fitted, coordinate age/orbit errors unknown; no catalog search proof."
+    },
+    {
+      "session": "five_minute",
+      "internal_id": 67,
+      "tested_norad_id": 43931,
+      "experiment": "compare available orbit at declared shared session shift",
+      "time_adjustment_s": 0.0,
+      "spacecraft_points": 18,
+      "position_RMS_km": 315.78067199679134,
+      "maximum_position_difference_km": 317.0345008270196,
+      "independent_UTC_verified": false,
+      "NORAD_mapping_independently_verified": false
+    },
+    {
+      "session": "five_minute",
+      "internal_id": 67,
+      "tested_norad_id": 43931,
+      "experiment": "compare available orbit at declared shared session shift",
+      "time_adjustment_s": 42.4349956181229,
+      "spacecraft_points": 18,
+      "position_RMS_km": 1.8003545789959585,
+      "maximum_position_difference_km": 3.0465985663544064,
+      "independent_UTC_verified": false,
+      "NORAD_mapping_independently_verified": false
+    },
+    {
+      "session": "five_minute",
+      "internal_id": 71,
+      "tested_norad_id": 43931,
+      "experiment": "compare available orbit at declared shared session shift",
+      "time_adjustment_s": 0.0,
+      "spacecraft_points": 1,
+      "position_RMS_km": 4336.92931482907,
+      "maximum_position_difference_km": 4336.92931482907,
+      "independent_UTC_verified": false,
+      "NORAD_mapping_independently_verified": false
+    },
+    {
+      "session": "five_minute",
+      "internal_id": 71,
+      "tested_norad_id": 43931,
+      "experiment": "compare available orbit at declared shared session shift",
+      "time_adjustment_s": 42.4349956181229,
+      "spacecraft_points": 1,
+      "position_RMS_km": 4035.2749884434133,
+      "maximum_position_difference_km": 4035.2749884434133,
+      "independent_UTC_verified": false,
+      "NORAD_mapping_independently_verified": false
+    },
+    {
+      "session": "ten_minute",
+      "internal_id": 65,
+      "tested_norad_id": 43931,
+      "experiment": "compare available orbit at declared shared session shift",
+      "time_adjustment_s": 0.0,
+      "spacecraft_points": 9,
+      "position_RMS_km": 14165.710356379812,
+      "maximum_position_difference_km": 14167.328069414187,
+      "independent_UTC_verified": false,
+      "NORAD_mapping_independently_verified": false
+    },
+    {
+      "session": "ten_minute",
+      "internal_id": 65,
+      "tested_norad_id": 43931,
+      "experiment": "compare available orbit at declared shared session shift",
+      "time_adjustment_s": 6.203,
+      "spacecraft_points": 9,
+      "position_RMS_km": 14172.274444043094,
+      "maximum_position_difference_km": 14173.89540994408,
+      "independent_UTC_verified": false,
+      "NORAD_mapping_independently_verified": false
+    },
+    {
+      "session": "ten_minute",
+      "internal_id": 72,
+      "tested_norad_id": 43931,
+      "experiment": "compare available orbit at declared shared session shift",
+      "time_adjustment_s": 0.0,
+      "spacecraft_points": 4,
+      "position_RMS_km": 13008.544105307024,
+      "maximum_position_difference_km": 13009.71780310456,
+      "independent_UTC_verified": false,
+      "NORAD_mapping_independently_verified": false
+    },
+    {
+      "session": "ten_minute",
+      "internal_id": 72,
+      "tested_norad_id": 43931,
+      "experiment": "compare available orbit at declared shared session shift",
+      "time_adjustment_s": 6.203,
+      "spacecraft_points": 4,
+      "position_RMS_km": 13027.715693578084,
+      "maximum_position_difference_km": 13028.885847449383,
+      "independent_UTC_verified": false,
+      "NORAD_mapping_independently_verified": false
+    },
+    {
+      "session": "ten_minute",
+      "internal_id": 99,
+      "tested_norad_id": 43931,
+      "experiment": "compare available orbit at declared shared session shift",
+      "time_adjustment_s": 0.0,
+      "spacecraft_points": 4,
+      "position_RMS_km": 13271.092326040594,
+      "maximum_position_difference_km": 13310.9371902752,
+      "independent_UTC_verified": false,
+      "NORAD_mapping_independently_verified": false
+    },
+    {
+      "session": "ten_minute",
+      "internal_id": 99,
+      "tested_norad_id": 43931,
+      "experiment": "compare available orbit at declared shared session shift",
+      "time_adjustment_s": 6.203,
+      "spacecraft_points": 4,
+      "position_RMS_km": 13284.418195307377,
+      "maximum_position_difference_km": 13324.496132212867,
+      "independent_UTC_verified": false,
+      "NORAD_mapping_independently_verified": false
+    }
+  ],
+  "NORAD_mapping_independently_verified": [],
+  "production_admitted": 0,
+  "multisatellite_blind_positioning_run": false,
+  "reason": "Only historical43931 orbit supplied; no dated independent protocol mapping for other IDs. Orbit/beam agreement remains supporting evidence.",
+  "input_sha256": {
+    "C:\\Users\\vardh\\OneDrive\\Documents\\HoneywellEKFS\\docs\\independent_iridium\\run_v2\\observations.jsonl": "4cee0bf50324cb8ce856d6b87e65fd98ad5b117a4c53a40bcb0071f5c11f48bd",
+    "C:\\Users\\vardh\\OneDrive\\Documents\\HoneywellEKFS\\docs\\stage96\\ten_minute_recovery\\observations.jsonl": "40b9875fffd7baa91eaeae5f7fa90e5669bceac084ed444c7349a63d07209456",
+    "C:\\Users\\vardh\\Downloads\\norad_43931_oct29_31_2026.txt": "f4aa2fe91736ad90e5af51ef5649115adc533aacef9422df9847fff58a540e7f",
+    "C:\\Users\\vardh\\OneDrive\\Documents\\HoneywellEKFS\\tools\\vendor\\iridium_toolkit_7938ae032e2a\\bitsparser.py": "a30e2e8a485eaa7fb27544157408db03103ea58a52b1e0decdf66974ab210a11",
+    "C:\\Users\\vardh\\OneDrive\\Documents\\HoneywellEKFS\\HoneywellPrviousYearGithubRepo\\projProp\\srcProp\\SatIDmap.py": "a662e4ede19fa0a16d3966f06a2f61d55040a059f3657edbb1212e1fc187f5dd",
+    "C:\\Users\\vardh\\AppData\\Local\\Temp\\codex-clipboard-ad70b953-f918-49a9-8541-42f457a667a9.png": "e6d350c03daedf9cb58c9039c6d9d604e3a4ca11c98a1db8ade9df8724635846",
+    "C:\\Users\\vardh\\AppData\\Local\\Temp\\codex-clipboard-d61e7398-4068-4311-9321-4d62b397c465.png": "48b177dc1e3f8e92883c6dbe8917e99cda82fafdb07d6671653a40184adf5c64"
+  },
+  "script_sha256": "207bd4618298b0a5624a08c52181f4183719e83b0192b8daef9b734d3ffa6132",
+  "all_input_hashes_preserved": true
+}

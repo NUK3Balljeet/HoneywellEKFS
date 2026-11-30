@@ -1,0 +1,16 @@
+{
+  "package_original": "C:\\Users\\vardh\\Downloads\\Honeywell_V5_Team_Package.zip",
+  "package_sha256": "ee476d7c7427d525fd3014cfa91b551e32c7ad80e03e90f7cd343880ada19e39",
+  "loose_CSV_path": "C:\\Users\\vardh\\Downloads\\HoneywellV5_20261117_005329.csv",
+  "loose_CSV_matches_archive": true,
+  "workspace_baseline_files": 1083,
+  "copied_files": {
+    "dashboard_v5_download_variant.py": "a51604f5cceca034bde4ac33210b71a98baea6f3c10eaea8724e4456cd57760a",
+    "dashboard_v5_project.py": "ad2526b1e8dd08524c40c07a11ef3de0515092dec904e4122d67609571ceac56",
+    "HoneywellV5_20261117_005329.csv": "27f8b3c23054b8a6242cc70b0fc437d3db03e052cc70ac9b23ecbb776fd292c5",
+    "Honeywell_Collector_V5.ino": "4ec26f10e5a2011e6b863a9510b2165e143ca1bfd6949355fa9174e02be7d681",
+    "Honeywell_V5_Static_Test_Report.pdf": "45874d9b6dfaf231f19d54faf206619544abe4ebe43c19c0a5f7614412c189e6",
+    "Honeywell_V5_Team_Package.zip": "ee476d7c7427d525fd3014cfa91b551e32c7ad80e03e90f7cd343880ada19e39",
+    "Honeywell_V5_Time_Series.png": "36643c9101e562aad901ebd8471472a57deb1afddf75d58ed5e755272244c224"
+  }
+}

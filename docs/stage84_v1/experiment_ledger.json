@@ -1,0 +1,178 @@
+{
+  "date": "2026-11-16",
+  "navigation_admitted": false,
+  "physical_verification": false,
+  "operator": null,
+  "asset": null,
+  "axis_mounting_evidence": null,
+  "experiments": [
+    {
+      "experiment_id": "ACC_FIT_PX",
+      "status": "NOT_RUN",
+      "actual_csv": null,
+      "sha256": null,
+      "observations": []
+    },
+    {
+      "experiment_id": "ACC_FIT_NX",
+      "status": "NOT_RUN",
+      "actual_csv": null,
+      "sha256": null,
+      "observations": []
+    },
+    {
+      "experiment_id": "ACC_FIT_PY",
+      "status": "NOT_RUN",
+      "actual_csv": null,
+      "sha256": null,
+      "observations": []
+    },
+    {
+      "experiment_id": "ACC_FIT_NY",
+      "status": "NOT_RUN",
+      "actual_csv": null,
+      "sha256": null,
+      "observations": []
+    },
+    {
+      "experiment_id": "ACC_FIT_PZ",
+      "status": "NOT_RUN",
+      "actual_csv": null,
+      "sha256": null,
+      "observations": []
+    },
+    {
+      "experiment_id": "ACC_FIT_NZ",
+      "status": "NOT_RUN",
+      "actual_csv": null,
+      "sha256": null,
+      "observations": []
+    },
+    {
+      "experiment_id": "ACC_HOLD_NZ",
+      "status": "NOT_RUN",
+      "actual_csv": null,
+      "sha256": null,
+      "observations": []
+    },
+    {
+      "experiment_id": "ACC_HOLD_PZ",
+      "status": "NOT_RUN",
+      "actual_csv": null,
+      "sha256": null,
+      "observations": []
+    },
+    {
+      "experiment_id": "ACC_HOLD_NY",
+      "status": "NOT_RUN",
+      "actual_csv": null,
+      "sha256": null,
+      "observations": []
+    },
+    {
+      "experiment_id": "ACC_HOLD_PY",
+      "status": "NOT_RUN",
+      "actual_csv": null,
+      "sha256": null,
+      "observations": []
+    },
+    {
+      "experiment_id": "ACC_HOLD_NX",
+      "status": "NOT_RUN",
+      "actual_csv": null,
+      "sha256": null,
+      "observations": []
+    },
+    {
+      "experiment_id": "ACC_HOLD_PX",
+      "status": "NOT_RUN",
+      "actual_csv": null,
+      "sha256": null,
+      "observations": []
+    },
+    {
+      "experiment_id": "ACC_HOLD_OBLIQUE_1",
+      "status": "NOT_RUN",
+      "actual_csv": null,
+      "sha256": null,
+      "observations": []
+    },
+    {
+      "experiment_id": "ACC_HOLD_OBLIQUE_2",
+      "status": "NOT_RUN",
+      "actual_csv": null,
+      "sha256": null,
+      "observations": []
+    },
+    {
+      "experiment_id": "ACC_HOLD_OBLIQUE_3",
+      "status": "NOT_RUN",
+      "actual_csv": null,
+      "sha256": null,
+      "observations": []
+    },
+    {
+      "experiment_id": "GYRO_X",
+      "status": "NOT_RUN",
+      "actual_csv": null,
+      "sha256": null,
+      "observations": []
+    },
+    {
+      "experiment_id": "GYRO_Y",
+      "status": "NOT_RUN",
+      "actual_csv": null,
+      "sha256": null,
+      "observations": []
+    },
+    {
+      "experiment_id": "GYRO_Z",
+      "status": "NOT_RUN",
+      "actual_csv": null,
+      "sha256": null,
+      "observations": []
+    },
+    {
+      "experiment_id": "MAG_TRAIN",
+      "status": "NOT_RUN",
+      "actual_csv": null,
+      "sha256": null,
+      "observations": []
+    },
+    {
+      "experiment_id": "MAG_HOLDOUT",
+      "status": "NOT_RUN",
+      "actual_csv": null,
+      "sha256": null,
+      "observations": []
+    },
+    {
+      "experiment_id": "MAG_ENV_BASE",
+      "status": "NOT_RUN",
+      "actual_csv": null,
+      "sha256": null,
+      "observations": []
+    },
+    {
+      "experiment_id": "MAG_ENV_A",
+      "status": "NOT_RUN",
+      "actual_csv": null,
+      "sha256": null,
+      "observations": []
+    },
+    {
+      "experiment_id": "MAG_ENV_RETURN",
+      "status": "NOT_RUN",
+      "actual_csv": null,
+      "sha256": null,
+      "observations": []
+    },
+    {
+      "experiment_id": "PRESSURE_REFERENCE_TEST",
+      "status": "NOT_RUN",
+      "actual_csv": null,
+      "sha256": null,
+      "observations": []
+    }
+  ]
+}

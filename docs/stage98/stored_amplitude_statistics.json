@@ -1,0 +1,20 @@
+{
+  "five_minute": {
+    "component_count": 1440000000,
+    "component_RMS_about_127_5_counts": 0.6735231126942366,
+    "fraction_at_127_or_128": 0.9002905069444445,
+    "fraction_126_through_129": 0.9989495138888889,
+    "minimum_component_code": 101,
+    "maximum_component_code": 162,
+    "interpretation": "Stored cu8 code distribution only; ADC gain vs software scaling cannot be separated without capture chain evidence"
+  },
+  "ten_minute": {
+    "component_count": 2880000000,
+    "component_RMS_about_127_5_counts": 0.6804254270715899,
+    "fraction_at_127_or_128": 0.8959717152777777,
+    "fraction_126_through_129": 0.9987719076388889,
+    "minimum_component_code": 124,
+    "maximum_component_code": 131,
+    "interpretation": "Stored cu8 code distribution only; ADC gain vs software scaling cannot be separated without capture chain evidence"
+  }
+}

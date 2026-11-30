@@ -1,0 +1,16 @@
+{
+  "acceleration.png": "ff054bb152897ede6e09e17813768967c44abf3aff450ed8f96a6c8b349d9c74",
+  "analysis.json": "6c92bb0ffabb23dae9bfdff64322edcdabb0c0d3f279f42fa015911f502d6bd9",
+  "autocorrelation.png": "3558c7c784624133a4ac2f171121bb429836335aa242544f373f258c38f365c6",
+  "calibration.png": "fb16fbc095a22c0e3e452f1d91e9397def17c505e6d12706569af8fa4a4e76e2",
+  "fused_orientation.png": "68734038c7026182e9f336e35c6df1549f2d02a6ddef136c18c2378ab190efab",
+  "gyroscope.png": "2f2f780d670e0c1b250b4a2433947c05507b34b15a6dcd4b35b227a279cb72b3",
+  "histograms.png": "9c02d5f2702aa0fa0b62affdf7e0595305b7512903ddc6646435da61bf8812a9",
+  "magnetic_field.png": "4944013ade65ba929c9d70f8630b211235ef363409e832312e36d0ab83692ce0",
+  "pressure_temperature.png": "3bf5ab762b146799375a211fb4a461d5ed149ae4fb1de4fd7111ecc43bc2bda2",
+  "psd_exploratory.png": "c80742f853217958d00452618b02a86dfbf917d8d9f528a693dbf7dbc3ff8409",
+  "reproduce.txt": "07e0cf2f9340e0736bb9aa844652bb5cfd7e37c4d80c3cb5aa929d9207d04f11",
+  "sampling.png": "f1d9e9a7c8584d112d1665e968304dc8bfea7864b4bdce33c47e6020a449975e",
+  "sensor_statistics.csv": "a752954e5697afc9b364653e1281e415cd4d65dc2ba516992ebcf1b0ce2cac19",
+  "stability.png": "91494bf98450967206a01fba64d9311730da3eb75b86517d75b08aeb2cc865fb"
+}

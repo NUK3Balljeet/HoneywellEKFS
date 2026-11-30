@@ -1,0 +1,151 @@
+{
+  "schema": "honeywell.orbit-validation.v1",
+  "inputs_outputs_code": {
+    "src\\honeywell_nav\\orbits\\__init__.py": {
+      "bytes": 79,
+      "sha256": "3501e9932a69362255bc68e30ba5c4b7193d1ac19f74b44cfb73186da97dd288"
+    },
+    "src\\honeywell_nav\\orbits\\propagation.py": {
+      "bytes": 8015,
+      "sha256": "355cb21747e17c5965d20706448c65319269d6595c2dd6e882a87ecc7aa35f6b"
+    },
+    "src\\honeywell_nav\\orbits\\time_frames.py": {
+      "bytes": 9423,
+      "sha256": "42c046cc5ca639ecd96a6ecd1eb4122d90eea84f634ee6e59b182eea5df35cd2"
+    },
+    "src\\honeywell_nav\\orbits\\tle.py": {
+      "bytes": 5364,
+      "sha256": "47b8dc84cc1982a33802756b2c9add518ec80f21bdd07eaef8294bafe2ab6c50"
+    },
+    "src\\honeywell_nav\\orbits\\validation.py": {
+      "bytes": 6227,
+      "sha256": "026a251c0a72f8e951a650ba701995a9189bb130649ef264e828c42bbfa2c19f"
+    },
+    "src\\honeywell_nav\\orbits\\visibility.py": {
+      "bytes": 1605,
+      "sha256": "5eee43db609247923ed719614a724e6481198e008077cc5efb1daa5e71276554"
+    },
+    "tests\\data\\orbits\\archive_manifest.json": {
+      "bytes": 2184,
+      "sha256": "538c72026e8b823636404302078d87363a93897b8c5eaf3785d18aecca5441a9"
+    },
+    "tests\\data\\orbits\\finals2000A.all": {
+      "bytes": 3775228,
+      "sha256": "f7c0e9e5033b92ecd2488cf20cdf015c8aa2229f3153eceafd17d862b19fc961"
+    },
+    "tests\\data\\orbits\\iridium_next.tle": {
+      "bytes": 13440,
+      "sha256": "876ec9c2982f88aff813463f3dfc212f58ec2402329932cf9400793e66731f85"
+    },
+    "tests\\data\\orbits\\Leap_Second.dat": {
+      "bytes": 1352,
+      "sha256": "6cb6f5d4b819f2e568e25db4b0b26d89dedf031fdffb18bc94d40f4e94e268d7"
+    },
+    "tests\\data\\orbits\\orbcomm.tle": {
+      "bytes": 2352,
+      "sha256": "de809127c2ed0bb3f8fcbae3755ae6d5699b737f100531804c9d189c5f86ed53"
+    },
+    "tests\\data\\orbits\\SGP4-VER.TLE": {
+      "bytes": 8616,
+      "sha256": "d246d1d9d768ace445a38a965713fa9ba52d80fd8a41a0502ff83d7acffe2881"
+    },
+    "tests\\data\\orbits\\tcppver.out": {
+      "bytes": 140862,
+      "sha256": "7a46d8cd6dfd6eb65b3c662cb1ebd97f5e5cc5a2a2f5cf7c7767b9f1d0497e7e"
+    },
+    "docs\\satellite_propagation_validation\\additional_iridium_snapshot.tle": {
+      "bytes": 13440,
+      "sha256": "5eb15e81c2318c8592728b30c7636224bc1c39c51f0c607c0c22f6858b64c9b9"
+    },
+    "docs\\satellite_propagation_validation\\additional_retrievals.json": {
+      "bytes": 1527,
+      "sha256": "96f0c6092e38e53486ed1f1c67734061c4dba20abe9ff6313ab761f3db044f3b"
+    },
+    "docs\\satellite_propagation_validation\\derived_filter_attempts.json": {
+      "bytes": 387,
+      "sha256": "117a9fe2b64d9a9a18e778e8464651909f009a2384c16546631d2b7546e12c83"
+    },
+    "docs\\satellite_propagation_validation\\derived_metadata_retrieval.json": {
+      "bytes": 480,
+      "sha256": "c8b75af2828da1194f939ef87684c323d812b499f2e0230b1fbc14e30e68d0b1"
+    },
+    "docs\\satellite_propagation_validation\\frame_epoch_diagnostics.json": {
+      "bytes": 1375,
+      "sha256": "9b147a6541cfcf1ae8bda5ba4e23afbe3f9dee7c7cfa8342e0546832d2825d3e"
+    },
+    "docs\\satellite_propagation_validation\\historical_hypotheses.json": {
+      "bytes": 29971,
+      "sha256": "0a88ae9fa5d38fce80f72ebbd870b81f25e8fab99498e9117b07c26e648d6fdb"
+    },
+    "docs\\satellite_propagation_validation\\historical_retrieval_attempts.json": {
+      "bytes": 1170,
+      "sha256": "c1061b6101871d0db5171865612455e5fe531fb3da1054841ed6b5f0d07ce917"
+    },
+    "docs\\satellite_propagation_validation\\mirror_fork_first_rows.txt": {
+      "bytes": 38915,
+      "sha256": "44df11920362706855942c853e91a28ae356f214c66e4dc89303fecc893925e1"
+    },
+    "docs\\satellite_propagation_validation\\mirror_fork_readme.txt": {
+      "bytes": 9159,
+      "sha256": "1ed3ca63b14a9e7be3c7c126ddcf6cbf2bedde537794f1664eb7483b238fb50e"
+    },
+    "docs\\satellite_propagation_validation\\november_element_disagreement.json": {
+      "bytes": 87912,
+      "sha256": "de56f54aa2aa46a08e2d4483037610b4e51e4430e32d43db48fc881547097a77"
+    },
+    "docs\\satellite_propagation_validation\\november_timing_sensitivity.json": {
+      "bytes": 2175,
+      "sha256": "267cc60dd3644b6d682f00f8800fc49adafb248482be1de2448b762d906d187e"
+    },
+    "docs\\satellite_propagation_validation\\november_validation_sensitivity.png": {
+      "bytes": 113464,
+      "sha256": "84ccb1fad4e1f99d1d5861fc7a4ffb7633ac26200eadbd4134c7b48abfaa7980"
+    },
+    "docs\\satellite_propagation_validation\\november_visibility_benchmark.json": {
+      "bytes": 2111,
+      "sha256": "f40b3fc75f765d88ca651a3fcb6c845847a71ca287df8d553ab2afffdafc5cd1"
+    },
+    "docs\\satellite_propagation_validation\\public_fork_attempts.json": {
+      "bytes": 788,
+      "sha256": "c8657fc744c77a8cb3e4b3c583e641928439bbe6051b9a1ee37012cad83a59a4"
+    },
+    "docs\\satellite_propagation_validation\\public_mirror_data_index.txt": {
+      "bytes": 20699,
+      "sha256": "3d1e83c53747798baa991332ab249d399d408ebd5965c5a1214d7b94a51b0984"
+    },
+    "docs\\satellite_propagation_validation\\public_mirror_metadata_response.txt": {
+      "bytes": 291,
+      "sha256": "b471f5d4709273d8053a20fc2cb7dab761d3eb38bc0bff6119d8034ac7e7feb3"
+    },
+    "docs\\satellite_propagation_validation\\raw_source_preservation.json": {
+      "bytes": 1344,
+      "sha256": "cf37b227e18e79a7f54c9c1365c32ff55563ee5e23ca05f0e92b85f45b9846b1"
+    },
+    "docs\\satellite_propagation_validation\\web_archive_attempts.json": {
+      "bytes": 849,
+      "sha256": "59223612ecb69d2289eba207907d08b8f7e35d695b4b1a8b7760ba63a979f87c"
+    },
+    "docs\\satellite_propagation_validation\\zip_tle_recheck.json": {
+      "bytes": 343,
+      "sha256": "cc8a92b1479228182758c507a1d8178f9a2c6a08bf6c788874593c7992ec55af"
+    },
+    "tests\\test_orbit_completion.py": {
+      "bytes": 8920,
+      "sha256": "0847a57dbf1e031e6f01c484427bea3ddd45e69e587af8fbba4f059423e5fb48"
+    },
+    "tools\\validate_satellite_propagation.py": {
+      "bytes": 9215,
+      "sha256": "7a1b6f071afcba14ad50b09ac52d6fe801bb21af7676e523c68d2fc5891d111c"
+    },
+    "SATELLITE_PROPAGATION.md": {
+      "bytes": 30294,
+      "sha256": "4d90df919839a8c277fcd7ecd5ac35833c39a39854d32620ae743e50ca2d0913"
+    },
+    "stage6_regression_tests.txt": {
+      "bytes": 25644,
+      "sha256": "6cc628845a3d6db58c3ea2cc086e8cc74a9050a430d53471a014e5d0deab53a5"
+    }
+  },
+  "historical_status": "blocked_no_contemporaneous_original_TLE",
+  "full_regression": "151 tests pass"
+}

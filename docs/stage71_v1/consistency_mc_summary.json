@@ -1,0 +1,146 @@
+{
+  "broad_imu": {
+    "n": 50,
+    "failed": 0,
+    "mean_nees15": 167.22521483515615,
+    "reference_95_mean_NEES_interval": [
+      13.520052285415172,
+      16.555705408018294
+    ],
+    "coverage": {
+      "horizontal_in_95_ellipse": {
+        "fraction": 0.96,
+        "count": 48,
+        "n": 50,
+        "exact_95_interval": [
+          0.8628623743960326,
+          0.9951185665738356
+        ]
+      },
+      "vertical_in_95_interval": {
+        "fraction": 0.98,
+        "count": 49,
+        "n": 50,
+        "exact_95_interval": [
+          0.8935304542885001,
+          0.9994937720169592
+        ]
+      }
+    },
+    "mean_Shapley_allocations": {
+      "position": 4.224350336300447,
+      "velocity": 57.617453294070664,
+      "attitude": 36.61767435956615,
+      "accelerometer_bias": 39.48831011556018,
+      "gyroscope_bias": 29.277426729658746
+    }
+  },
+  "broad_mag_baro": {
+    "n": 50,
+    "failed": 0,
+    "mean_nees15": 324.08848490296714,
+    "reference_95_mean_NEES_interval": [
+      13.520052285415172,
+      16.555705408018294
+    ],
+    "coverage": {
+      "horizontal_in_95_ellipse": {
+        "fraction": 0.94,
+        "count": 47,
+        "n": 50,
+        "exact_95_interval": [
+          0.8345180533962271,
+          0.9874514121646659
+        ]
+      },
+      "vertical_in_95_interval": {
+        "fraction": 0.96,
+        "count": 48,
+        "n": 50,
+        "exact_95_interval": [
+          0.8628623743960326,
+          0.9951185665738356
+        ]
+      }
+    },
+    "mean_Shapley_allocations": {
+      "position": 5.607940947258641,
+      "velocity": 85.45796740539896,
+      "attitude": 66.3763534654031,
+      "accelerometer_bias": 133.8155735917657,
+      "gyroscope_bias": 32.830649493140776
+    }
+  },
+  "narrow_imu_mismatch": {
+    "n": 50,
+    "failed": 0,
+    "mean_nees15": 63.79749192836741,
+    "reference_95_mean_NEES_interval": [
+      13.520052285415172,
+      16.555705408018294
+    ],
+    "coverage": {
+      "horizontal_in_95_ellipse": {
+        "fraction": 0.96,
+        "count": 48,
+        "n": 50,
+        "exact_95_interval": [
+          0.8628623743960326,
+          0.9951185665738356
+        ]
+      },
+      "vertical_in_95_interval": {
+        "fraction": 0.86,
+        "count": 43,
+        "n": 50,
+        "exact_95_interval": [
+          0.7326039975029917,
+          0.9418082996596279
+        ]
+      }
+    },
+    "mean_Shapley_allocations": {
+      "position": 3.502414280060076,
+      "velocity": 27.738018898322693,
+      "attitude": 5.818671120618543,
+      "accelerometer_bias": 20.858938538044782,
+      "gyroscope_bias": 5.879449091321323
+    }
+  },
+  "narrow_mag_baro": {
+    "n": 50,
+    "failed": 0,
+    "mean_nees15": 14.546051953170057,
+    "reference_95_mean_NEES_interval": [
+      13.520052285415172,
+      16.555705408018294
+    ],
+    "coverage": {
+      "horizontal_in_95_ellipse": {
+        "fraction": 0.96,
+        "count": 48,
+        "n": 50,
+        "exact_95_interval": [
+          0.8628623743960326,
+          0.9951185665738356
+        ]
+      },
+      "vertical_in_95_interval": {
+        "fraction": 0.98,
+        "count": 49,
+        "n": 50,
+        "exact_95_interval": [
+          0.8935304542885001,
+          0.9994937720169592
+        ]
+      }
+    },
+    "mean_Shapley_allocations": {
+      "position": 2.939863911536305,
+      "velocity": 2.8595456570935225,
+      "attitude": 2.9239217855592945,
+      "accelerometer_bias": 2.9555413793581216,
+      "gyroscope_bias": 2.8671792196228143
+    }
+  }
+}

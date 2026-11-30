@@ -1,0 +1,36 @@
+﻿238 pseudoranges, 618 Doppler points
+
+-- Pseudorange only (gives the crystal error) --
+Pseudorange                                                  +277 m N   -189 m E  |err|   335 m   1σ N  113 E  252   used 234/238  eps -0.572 ppm ±0.000
+Pseudorange + crystal drift                                  +187 m N   -375 m E  |err|   420 m   1σ N  113 E  253   used 235/238  eps -0.573 ppm ±0.000; drift +0.021 ppm/900s ±0.004
+
+-- Doppler only --
+Doppler, crystal error free                                 +1540 m N  -8135 m E  |err|  8280 m   1σ N   47 E  303   used 616/618  eps -0.501 ppm ±0.001
+   (Doppler residual robust sigma = 33 Hz, used as Doppler weight below)
+Doppler, crystal error + drift free                         +1178 m N  -2000 m E  |err|  2321 m   1σ N   27 E  227   used 616/618  eps -0.573 ppm ±0.002; drift +0.234 ppm/900s ±0.006
+Doppler, crystal error FIXED from pseudorange               +3614 m N -20332 m E  |err| 20651 m   1σ N   96 E  661   used 616/618  eps -0.572 ppm (fixed)
+Doppler, crystal error+drift FIXED from pseudorange         +3406 m N -18752 m E  |err| 19059 m   1σ N   88 E  607   used 616/618  eps -0.573 ppm (fixed)
+
+-- Joint: one crystal error shared by pseudorange timing and Doppler --
+Joint                                                       +3368 m N -10287 m E  |err| 10824 m   1σ N   93 E  433   used 850/856  eps -0.559 ppm ±0.001
+Joint + crystal drift                                       +1954 m N  -6540 m E  |err|  6826 m   1σ N   69 E  286   used 850/856  eps -0.571 ppm ±0.001; drift +0.151 ppm/900s ±0.004
+Joint + crystal drift + time-tag error                      +1376 m N  -4516 m E  |err|  4721 m   1σ N   63 E  256   used 847/856  eps -0.573 ppm ±0.001; drift +0.130 ppm/900s ±0.004; dt +0.204 s ±0.011
+python : Traceback (most recent call last):
+At line:4 char:1
++ python -P $f "C:\SYSTEMS2Navigationand Localization\iridium_reprocess ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "C:\IridiumPassReplay\analysis\joint.py", line 126, in <module>
+    fit(['E', 'N', 'b', 'eps', 'epsd', 'tx43479', 'tx43249', 'tx43480'], True, True, label='Joint + crystal drift + per-sat tx offset')
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\IridiumPassReplay\analysis\joint.py", line 99, in fit
+    cov = np.linalg.inv(J[mask].T @ J[mask]) * chi**2
+          ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vardh\AppData\Roaming\Python\Python314\site-packages\numpy\linalg\_linalg.py", line 659, in inv
+    ainv = _umath_linalg.inv(a, signature=signature)
+  File "C:\Users\vardh\AppData\Roaming\Python\Python314\site-packages\numpy\linalg\_linalg.py", line 144, in _raise_linalgerror_singular
+    raise LinAlgError("Singular matrix")
+numpy.linalg.LinAlgError: Singular matrix
+

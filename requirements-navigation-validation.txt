@@ -1,0 +1,4 @@
+# Stage 7 offline synthetic matrix and scientific plots; no hardware interfaces.
+-r requirements-covariance.txt
+-r requirements-orbits.txt
+matplotlib>=3.8,<4

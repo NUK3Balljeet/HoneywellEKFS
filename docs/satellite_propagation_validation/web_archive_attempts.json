@@ -1,0 +1,12 @@
+[
+  {
+    "url": "https://web.archive.org/cdx/search/cdx?url=celestrak.org%2FNORAD%2Felements%2Firidium-NEXT.txt&from=20261028&to=20261101&output=json&filter=statuscode%3A200&collapse=digest",
+    "attempted_utc": "2026-11-15T04:01:51.090819+00:00",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1082)>"
+  },
+  {
+    "url": "https://web.archive.org/cdx/search/cdx?url=celestrak.org%2FNORAD%2Felements%2Fgp.php%3FGROUP%3Diridium-NEXT%26FORMAT%3Dtle&from=20261028&to=20261101&output=json&filter=statuscode%3A200&collapse=digest",
+    "attempted_utc": "2026-11-15T04:01:51.327473+00:00",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1082)>"
+  }
+]

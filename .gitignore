@@ -1,15 +1,23 @@
 # ---- Raw data: stays on this PC / OneDrive, not in Git ----
 # (GitHub blocks files over 100 MB; the 24 h IMU CSV alone is 115 MB)
-data/
+/data/
+deliverables/*/data/
 *.zip
 *.7z
 *.npz
 *.bin
 *.mat
 *.log
+*.iq
 *.malformed.csv
 imu_*.csv
+# small Allan-deviation result tables are OK to keep
+!*_allan_*.csv
 Team_Export/
+HoneywellPreviousYearTeamGoogleDriveContent/
+HoneywellPrviousYearGithubRepo/
+Honeywell-2026*/
+SattliteRAWDATA/
 Previous_Team/
 
 # ---- Python ----

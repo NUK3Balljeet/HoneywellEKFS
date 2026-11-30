@@ -1,0 +1,7 @@
+session,model,uncorrected_train_RMS_hz,corrected_train_RMS_hz,uncorrected_heldout_RMS_hz,corrected_heldout_RMS_hz,correction,position_reoptimized
+five_minute,M0,8.711994375065817,8.711994375065817,15.69746352437944,15.69746352437944,identity: no independent calibration,False
+five_minute,M1,6.970804315713265,6.970804315713265,14.405263918523493,14.405263918523493,identity: no independent calibration,False
+five_minute,M2,6.929997323779927,6.929997323779927,10.39098746217357,10.39098746217357,identity: no independent calibration,False
+ten_minute,M0,14.827946190241864,14.827946190241864,68.22393166800364,68.22393166800364,identity: no independent calibration,False
+ten_minute,M1,12.429781381686203,12.429781381686203,97.16131128132416,97.16131128132416,identity: no independent calibration,False
+ten_minute,M2,6.764285825147241,6.764285825147241,21.833815273832826,21.833815273832826,identity: no independent calibration,False

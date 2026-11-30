@@ -1,0 +1,73 @@
+{
+  "schema": "honeywell.october-tle-validation/1",
+  "source": "Space-Track GP_HISTORY direct download, user-reported; retrieval UTC unspecified",
+  "input_path": "C:\\Users\\vardh\\Downloads\\norad_43931_oct29_31_2026.txt",
+  "raw_sha256": "f4aa2fe91736ad90e5af51ef5649115adc533aacef9422df9847fff58a540e7f",
+  "records": [
+    {
+      "name": "NORAD 43931",
+      "norad_id": 43931,
+      "epoch_utc": "2026-10-29T06:00:06.885216Z",
+      "element_sha256": "ae17369d1cc014c466ecab70baf95c71a77ce08a49a82562e4b8f7714e5ac7bb"
+    },
+    {
+      "name": "NORAD 43931",
+      "norad_id": 43931,
+      "epoch_utc": "2026-10-29T22:44:46.886496Z",
+      "element_sha256": "8a14d9248b95e67b1f5e2bcabda7ed144960705d3686ad096e32bc0cde91f942"
+    },
+    {
+      "name": "NORAD 43931",
+      "norad_id": 43931,
+      "epoch_utc": "2026-10-30T02:05:42.885024Z",
+      "element_sha256": "20ed72509f31cfed4a419dd0348e924a86be3103115ea1b0010f965e8a497983"
+    },
+    {
+      "name": "NORAD 43931",
+      "norad_id": 43931,
+      "epoch_utc": "2026-10-30T08:47:34.882944Z",
+      "element_sha256": "205a981b15841eb68543ca504d8c2b0d24dbfab50e07f077f495ffdcc23e1159"
+    },
+    {
+      "name": "NORAD 43931",
+      "norad_id": 43931,
+      "epoch_utc": "2026-10-30T20:30:50.879520Z",
+      "element_sha256": "27aa048c69eec495a6e3276998e93b29f09cf3eedd1fa86783b14eacd88b79ad"
+    },
+    {
+      "name": "NORAD 43931",
+      "norad_id": 43931,
+      "epoch_utc": "2026-10-30T22:11:18.862368Z",
+      "element_sha256": "0938cf4835162f48578689ef5155ee7d342797d9f756e1cc3e9d85d5bf84aebd"
+    },
+    {
+      "name": "NORAD 43931",
+      "norad_id": 43931,
+      "epoch_utc": "2026-10-31T06:33:38.855232Z",
+      "element_sha256": "fbd0c8a7ede09f13be0469ba56d52270ab773da818393af78b662fe70d45f100"
+    },
+    {
+      "name": "NORAD 43931",
+      "norad_id": 43931,
+      "epoch_utc": "2026-10-31T09:54:34.852032Z",
+      "element_sha256": "dd3f914226d2529aa8719b711d0be115908e5fd196075cb9b7b2f178a015ffb4"
+    },
+    {
+      "name": "NORAD 43931",
+      "norad_id": 43931,
+      "epoch_utc": "2026-10-31T19:57:22.845024Z",
+      "element_sha256": "05bfa1e6938bb95675d5d78e434b7011bd2ec8c61372a3f53fdf18754e2489cb"
+    },
+    {
+      "name": "NORAD 43931",
+      "norad_id": 43931,
+      "epoch_utc": "2026-10-31T21:37:50.841696Z",
+      "element_sha256": "2727fe1169b5a8cd55854303a162ad649cebc78e1a7b68ee50090a7517d73cab"
+    }
+  ],
+  "format_catalog_epoch_valid": true,
+  "provider_authenticity": "requires retrieval evidence",
+  "reception_identity_verified": false,
+  "utc_anchor_verified": false,
+  "navigation_admissible": false
+}

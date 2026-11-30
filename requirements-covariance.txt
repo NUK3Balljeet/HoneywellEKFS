@@ -1,0 +1,4 @@
+# Additive Stage 2 dependencies; original package metadata is preserved.
+# Install with: python -m pip install -r requirements-covariance.txt
+numpy>=1.26,<3
+scipy>=1.14,<2

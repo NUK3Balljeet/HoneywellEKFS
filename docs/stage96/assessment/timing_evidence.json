@@ -1,0 +1,22 @@
+[
+  {
+    "session": "five_minute",
+    "recording_note_local": "2026-10-30T18:59:00-05:00",
+    "provisional_UTC": "2026-10-30T23:59:00+00:00",
+    "UTC_verified": false,
+    "interpretation": "Minute-level note interpreted in America/Chicago, not first-sample hardware UTC."
+  },
+  {
+    "session": "ten_minute",
+    "recording_note_local": "2026-10-30T19:41:00-05:00",
+    "provisional_UTC": "2026-10-31T00:41:00+00:00",
+    "UTC_verified": false,
+    "interpretation": "Minute-level note interpreted in America/Chicago, not first-sample hardware UTC."
+  },
+  {
+    "session": "ten_minute",
+    "analyst_chosen_UTC": "2026-10-31T00:41:06.203Z",
+    "UTC_verified": false,
+    "interpretation": "Original note says I used this time to get results; acquisition provenance/latency/clock accuracy unspecified."
+  }
+]

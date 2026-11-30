@@ -1,0 +1,42 @@
+{
+  "firmware_commit": "aa463b9b6fcf7d515a4683cdbd9386ea0deee4d6",
+  "build": "6cff3ef892f671e4",
+  "review_status": "INDEPENDENT_HUMAN_PENDING",
+  "uploaded": false,
+  "stage_scope_tests": 318,
+  "full_workspace_tests": 331,
+  "concurrent_archive_tests": 13,
+  "new_timing_tests": 27,
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "workspace_source_sha256": {
+    "firmware\\HoneywellTiming86\\.gitattributes": "d60f352d0db1404c70afb4bb8b2ca3fd1c610572aa40720e8a0b7baa7885418c",
+    "firmware\\HoneywellTiming86\\BuildIdentity.h": "5c99ad1fd1b79815d166eb04ed4c20fc35de9ac4821ab0142a35c77cee458d3f",
+    "firmware\\HoneywellTiming86\\Config.h": "4b4c42a7419cd9e7f5cd237191c1a2da7139b9460aefb9719666b4215cdf6088",
+    "firmware\\HoneywellTiming86\\HoneywellTiming86.ino": "c746c025b9524b14227320ffa6d04f6a385e5cefe1e8c1f75814646777a69a38",
+    "firmware\\HoneywellTiming86\\README.md": "742d25f362e395daf966d958ac7bbdd5106507223a77e3acaa34c4c3f1486f95",
+    "firmware\\HoneywellTiming86\\SensorMath.h": "2cd2df11f44ac0464c27927173c607aa27216b3baefb6ad075c5416a4fcb692b",
+    "firmware\\HoneywellTiming86\\THIRD_PARTY_LICENSE.txt": "3caa62221b7d805da40320bafc85fdb28304f15169cf112b54299c9c88995be0",
+    "firmware\\HoneywellTiming86\\TimingCore.h": "fe0c4c922dfe72fe87eebff63f84bca8107851c589a95c691bb347a826f9537b",
+    "src\\honeywell_nav\\acquisition_hwa2.py": "84d76f2aee59f449c9d17a286b60e5a5278f63253bcf452a97de4a0db01ca102",
+    "tools\\build_timing86_firmware.py": "fa5298027ac6baa74f31d6fabcaee250fc99ae41c7b3274fbf0c307f9d6cb88e",
+    "tools\\benchmark_timing86.py": "e1bcb4b8b2182427572d3fb80f54e97df444d153d69813ab45da93d01bf984c1",
+    "tools\\benchmark_ekf_compute86.py": "5cbe08e139541636880f1998de06d2be1b206d83b2f55b1f8a66efaf746ddaf0",
+    "tools\\log_hwa2_acquisition.py": "5e6fd12e8cc69775fa81591837a3507f5f24674b5d0a105485fa071a9dcb02a2",
+    "tests\\test_acquisition_timing86.py": "70d670577a6c6c6ea6c400f36a3dd06c0faa0426c8d0154fd135a3738b84feaf",
+    "tests\\fixtures\\stage86\\Arduino.h": "45393ac2ef3cb1b70b9e36de6dbebdd26621edc58b256eb8da19a48647cc1e4f",
+    "tests\\fixtures\\stage86\\Wire.h": "61054d7637d1ee0646562a33e9abd9b8bafb5f05ed0d7d22e17fe5ee1725775f",
+    "tests\\fixtures\\stage86\\simulator.cpp": "7cf6900e750ae8931f9c105ebf1c8c9de78260a5d701008e10404eff2c43f54d",
+    "ACQUISITION_TIMING_IMPROVEMENTS.md": "f2462cf07f29390ac0fe5466778150b0f8e0d85331f6547eb26eb710f0dc1324"
+  },
+  "installed_core_sources_sha256": {
+    "C:\\Users\\vardh\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\HardwareSerial.cpp": "641c8d9b1f266c7b97ca59bcb0915e09a897ef1fa78dd9cdb2c93ce1c2d19c1b",
+    "C:\\Users\\vardh\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\HardwareSerial.h": "f64d1a45fb14b94ca2425e73978f61bd054a886e5f838089098008d199a9bd73",
+    "C:\\Users\\vardh\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\libraries\\Wire\\src\\Wire.cpp": "e56c6ff92128cc1334b8e112fc463396646166e2dc8f99178b45d5201bb607c3",
+    "C:\\Users\\vardh\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\libraries\\Wire\\src\\utility\\twi.c": "846c0a685d1796990c8c5d06df4364fcf8d4657c2221161a613f8cafb232301d"
+  },
+  "isolated_pypdf_source": "Bundled runtime pypdf 6.21.4 copied for concurrently added archive tests; no installed dependency changes",
+  "compiled_AVR_artifacts": {
+    "HoneywellTiming86.ino.hex": "7465fe1a3373275ae6ebd2b1086642c7e8d0989972e4fbdc4d64fc56ca5dbb7f",
+    "HoneywellTiming86.ino.with_bootloader.hex": "2d3ca9c24fe3dd1c873eebc3b28c89b23f7c4a220f5449e8cc0e9b33bcdaa35b"
+  }
+}

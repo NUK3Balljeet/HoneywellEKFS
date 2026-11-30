@@ -1,0 +1,27 @@
+test_automatic_prefix_uses_waveform_edges (test_independent_iridium.IndependentRfMathTests.test_automatic_prefix_uses_waveform_edges) ... ok
+test_detector_has_no_reference_file_reads (test_independent_iridium.IndependentRfMathTests.test_detector_has_no_reference_file_reads) ... ok
+test_fft_window_boundaries_keep_global_indices (test_independent_iridium.IndependentRfMathTests.test_fft_window_boundaries_keep_global_indices) ... ok
+test_invalid_detector_rate_and_grid_refused (test_independent_iridium.IndependentRfMathTests.test_invalid_detector_rate_and_grid_refused) ... ok
+test_noise_gives_nonzero_conditional_error (test_independent_iridium.IndependentRfMathTests.test_noise_gives_nonzero_conditional_error) ... ok
+test_overlapping_reads_preserve_bytes_without_seeking (test_independent_iridium.IndependentRfMathTests.test_overlapping_reads_preserve_bytes_without_seeking) ... ok
+test_pure_noise_has_no_prefix (test_independent_iridium.IndependentRfMathTests.test_pure_noise_has_no_prefix) ... ok
+test_subbin_phase_frequency_both_signs (test_independent_iridium.IndependentRfMathTests.test_subbin_phase_frequency_both_signs) ... ok
+test_truncated_and_odd_requests_refused (test_independent_iridium.IndependentRfMathTests.test_truncated_and_odd_requests_refused) ... ok
+test_unsigned_IQ_sign_and_sample_count (test_independent_iridium.IndependentRfMathTests.test_unsigned_IQ_sign_and_sample_count) ... ok
+test_CDT_conversion_remains_a_hypothesis (test_independent_iridium.OctoberEvidenceGateTests.test_CDT_conversion_remains_a_hypothesis) ... ok
+test_November_TLE_is_rejected_for_October (test_independent_iridium.OctoberEvidenceGateTests.test_November_TLE_is_rejected_for_October) ... ok
+test_credential_bearing_source_labels_refused (test_independent_iridium.OctoberEvidenceGateTests.test_credential_bearing_source_labels_refused) ... ok
+test_missing_evidence_cannot_admit (test_independent_iridium.OctoberEvidenceGateTests.test_missing_evidence_cannot_admit) ... ok
+test_truthy_placeholders_never_admit (test_independent_iridium.OctoberEvidenceGateTests.test_truthy_placeholders_never_admit) ... ok
+test_actual_IQ_window_reproduces_protocol_packet (test_independent_iridium.RealIridiumDecodeTests.test_actual_IQ_window_reproduces_protocol_packet) ... Warning: no timestamp found in filename
+ok
+test_corrupted_access_is_not_decoded (test_independent_iridium.RealIridiumDecodeTests.test_corrupted_access_is_not_decoded) ... ok
+test_header_corruption_cannot_validate_identity (test_independent_iridium.RealIridiumDecodeTests.test_header_corruption_cannot_validate_identity) ... ok
+test_messaging_carrier_ambiguity_is_retained (test_independent_iridium.RealIridiumDecodeTests.test_messaging_carrier_ambiguity_is_retained) ... ok
+test_ring_alert_channel_requires_validated_packet (test_independent_iridium.RealIridiumDecodeTests.test_ring_alert_channel_requires_validated_packet) ... ok
+test_two_real_protocol_ids_validate_without_NORAD (test_independent_iridium.RealIridiumDecodeTests.test_two_real_protocol_ids_validate_without_NORAD) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.309s
+
+OK

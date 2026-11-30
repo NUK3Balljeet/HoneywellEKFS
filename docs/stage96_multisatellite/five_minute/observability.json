@@ -1,0 +1,64 @@
+{
+  "columns": [
+    "x_m",
+    "y_m",
+    "z_m",
+    "UTC_s",
+    "b_67_Hz",
+    "b_71_Hz",
+    "common_drift_Hz_per_s"
+  ],
+  "scales": [
+    1000.0,
+    1000.0,
+    1000.0,
+    1.0,
+    10.0,
+    10.0,
+    0.1
+  ],
+  "scaled_singular_values": [
+    854.9236960688434,
+    53.87203514415651,
+    30.131052006370332,
+    6.679163745557499,
+    1.4083473331440999,
+    0.030123346653086622,
+    2.285174406699807e-05
+  ],
+  "rank_at_1e7": 6,
+  "dimension": 7,
+  "ranks_by_relative_threshold": {
+    "1e-05": 6,
+    "1e-07": 6,
+    "1e-09": 7
+  },
+  "position_nuisance_projected_Hz_per_km": [
+    10.637084968389358,
+    0.03137958192263531,
+    2.311495138794649e-05
+  ],
+  "individual_satellite_position_Hz_per_km": {
+    "67": [
+      10.616543024801173,
+      0.01812041011613968,
+      1.2962323358572551e-05
+    ],
+    "71": [
+      1.4153835941731784e-14,
+      5.500354533286151e-15
+    ]
+  },
+  "expanded_receiver_and_TX_singular_values": [
+    855.8909030140297,
+    59.076066318654064,
+    32.6066005887808,
+    6.67965851107635,
+    2.0419384347674296,
+    0.030287833596611698,
+    2.2851750767476137e-05,
+    1.6590844329947498e-15
+  ],
+  "calibrated_position_covariance": null,
+  "interpretation": "Numerical unit-Hz weighting and explicit scales; no calibrated accuracy confidence region. Expanded RX/TX constants have an exact gauge null."
+}

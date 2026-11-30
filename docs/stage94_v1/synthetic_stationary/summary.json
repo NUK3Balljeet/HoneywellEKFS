@@ -1,0 +1,127 @@
+{
+  "status": "completed",
+  "mode": "synthetic",
+  "all_measurements_synthetic": true,
+  "summary": {
+    "configuration": "full",
+    "trajectory": "stationary",
+    "profile": "baseline",
+    "seed": 731000,
+    "initial_horizontal_error_m": 20000,
+    "filter_horizontal_prior_sigma_m": 1000.0,
+    "duration_completed_s": 65.0,
+    "failure": null,
+    "final_position_error_m": 62.000433490318514,
+    "final_horizontal_error_m": 61.97986189737425,
+    "final_velocity_error_mps": 0.10993383564826924,
+    "final_heading_error_deg": 0.008508611747110179,
+    "final_nees_15": 9.785472527785988,
+    "final_nees_17": 10.42491261470473,
+    "position_500m_sustained30s_entry_s": 35.0,
+    "position_100m_velocity_1mps_sustained30s_entry_s": 35.0,
+    "final_horizontal_95_ellipse_major_m": 183.60531215260835,
+    "time_fraction_horizontal_in_95_ellipse": 1.0,
+    "counts": {
+      "magnetic:accepted": 60,
+      "pressure:accepted": 59,
+      "rf_missing_links": 0,
+      "doppler:accepted": 30,
+      "pressure:nis_rejected": 1
+    },
+    "timing": {
+      "prediction": {
+        "calls": 300,
+        "mean_ms": 1.8717369999999998,
+        "p95_ms": 2.8389400000000005,
+        "max_ms": 3.4014
+      },
+      "magnetic": {
+        "calls": 60,
+        "mean_ms": 1.2054666666666665,
+        "p95_ms": 1.73564,
+        "max_ms": 1.7779
+      },
+      "pressure": {
+        "calls": 60,
+        "mean_ms": 0.7813266666666667,
+        "p95_ms": 1.1508299999999996,
+        "max_ms": 1.8009
+      },
+      "doppler": {
+        "calls": 30,
+        "mean_ms": 1.8636066666666666,
+        "p95_ms": 2.5845049999999996,
+        "max_ms": 3.6016
+      }
+    },
+    "roundoff_warnings": {},
+    "minimum_reported_scaled_negative_eigenvalue": 0,
+    "unexpected_warnings": [],
+    "observability": {
+      "dimension": 24,
+      "scaled_singular_values": [
+        45944.52690995205,
+        1265.732167302794,
+        565.7301278662765,
+        402.08227188860235,
+        302.3431981073552,
+        99.9143077229384,
+        83.01368058485302,
+        32.164787393955585,
+        20.03684359522191,
+        16.36851906691702,
+        15.212245399742667,
+        5.809937988245745,
+        1.309387602582985,
+        1.2918980539933704,
+        0.8588774709031892,
+        0.7158488893130501,
+        0.18187511145638022,
+        0.12485081393548997,
+        0.014421600159952568,
+        0.004185081218566317,
+        0.0007975853173383922,
+        0.00015781245779093926,
+        5.9220671973317666e-05,
+        1.1500286524590738e-15
+      ],
+      "ranks_by_relative_threshold": {
+        "1e-05": 16,
+        "1e-07": 19,
+        "1e-09": 23
+      },
+      "state_scales": [
+        1000.0,
+        1000.0,
+        1000.0,
+        1.0,
+        1.0,
+        1.0,
+        0.1,
+        0.1,
+        0.1,
+        0.01,
+        0.01,
+        0.01,
+        0.0001,
+        0.0001,
+        0.0001,
+        1e-07,
+        1e-09,
+        10.0,
+        1.0,
+        1e-09,
+        1e-09,
+        1e-09,
+        1e-09,
+        1e-09
+      ],
+      "rows": 390,
+      "interpretation": "local acquired-valid measurement history; includes static nuisance columns and reset coordinates, no prior information; gates not used to select rank rows"
+    },
+    "physical_acquisition_latency_measured": false,
+    "all_measurements_synthetic": true
+  },
+  "accuracy": "synthetic truth only",
+  "HWA2": "Software-tested and AVR-compiled; NOT flashed or independently approved. Poll/read timestamps are not conversion epochs."
+}

@@ -1,0 +1,235 @@
+{
+  "status": "OFFLINE_EXPERIMENT_COMPLETED",
+  "assessment": "CONDITIONAL_NUMERICAL_RESULTS_NOT_CALIBRATED_NAVIGATION_ACCURACY",
+  "sessions": {
+    "five_minute": {
+      "primary": {
+        "latitude_deg": 38.9352004187604,
+        "longitude_deg": -93.91748313942028,
+        "altitude_m": 9999.999999999998,
+        "lag_s": -59.99999999999999,
+        "common_offset_at_train_center_hz": 48.94593706582912,
+        "common_drift_hz_per_s": 0.8847284791863785,
+        "clock_center_relative_s": 160.50324791666665,
+        "train_rms_hz": 6.970805958716156,
+        "heldout_rms_hz": 14.405276493105806,
+        "minimum_train_elevation_deg": 11.781128106556114,
+        "minimum_heldout_elevation_deg": 50.063457943162675,
+        "success": true,
+        "nfev": 47,
+        "optimality": 7.60690904036892e-07,
+        "initial_latitude_deg": 78.28414760510763,
+        "initial_longitude_deg": 0.0,
+        "initial_lag_s": 0.0,
+        "altitude_on_bound": true,
+        "lag_on_bound": true,
+        "satellite_intercepts_hz": {
+          "67": 48.94593706582912,
+          "71": 240.86953613623874
+        },
+        "offset_gauge": "b_sid=f0*(transmitter_sid-receiver_constant); receiver and TX constants not separately identifiable",
+        "start_index": 1,
+        "physical_visibility_satisfied": true,
+        "navigation_admitted": false,
+        "scenario": "primary_free_offsets_drift_UTC",
+        "exact_train_rms_hz": 6.970804315713265,
+        "exact_heldout_rms_hz": 14.405263918523493,
+        "exact_SGP4_vs_spline_max_hz": 9.195853402843568e-05
+      },
+      "reference_comparison": {
+        "scenario": "primary_free_offsets_drift_UTC",
+        "latitude_deg": 38.9352004187604,
+        "longitude_deg": -93.91748313942028,
+        "nominal_reference_surface_distance_m": 675653.5471030753,
+        "altitude_error_m": null
+      },
+      "observability": {
+        "columns": [
+          "x_m",
+          "y_m",
+          "z_m",
+          "UTC_s",
+          "b_67_Hz",
+          "b_71_Hz",
+          "common_drift_Hz_per_s"
+        ],
+        "scales": [
+          1000.0,
+          1000.0,
+          1000.0,
+          1.0,
+          10.0,
+          10.0,
+          0.1
+        ],
+        "scaled_singular_values": [
+          854.9236960688434,
+          53.87203514415651,
+          30.131052006370332,
+          6.679163745557499,
+          1.4083473331440999,
+          0.030123346653086622,
+          2.285174406699807e-05
+        ],
+        "rank_at_1e7": 6,
+        "dimension": 7,
+        "ranks_by_relative_threshold": {
+          "1e-05": 6,
+          "1e-07": 6,
+          "1e-09": 7
+        },
+        "position_nuisance_projected_Hz_per_km": [
+          10.637084968389358,
+          0.03137958192263531,
+          2.311495138794649e-05
+        ],
+        "individual_satellite_position_Hz_per_km": {
+          "67": [
+            10.616543024801173,
+            0.01812041011613968,
+            1.2962323358572551e-05
+          ],
+          "71": [
+            1.4153835941731784e-14,
+            5.500354533286151e-15
+          ]
+        },
+        "expanded_receiver_and_TX_singular_values": [
+          855.8909030140297,
+          59.076066318654064,
+          32.6066005887808,
+          6.67965851107635,
+          2.0419384347674296,
+          0.030287833596611698,
+          2.2851750767476137e-05,
+          1.6590844329947498e-15
+        ],
+        "calibrated_position_covariance": null,
+        "interpretation": "Numerical unit-Hz weighting and explicit scales; no calibrated accuracy confidence region. Expanded RX/TX constants have an exact gauge null."
+      }
+    },
+    "ten_minute": {
+      "primary": {
+        "latitude_deg": 45.7113417666364,
+        "longitude_deg": -93.30675127723794,
+        "altitude_m": -999.9999999999078,
+        "lag_s": 17.88253672373402,
+        "common_offset_at_train_center_hz": 190.3245620396416,
+        "common_drift_hz_per_s": -1.1010996052037285,
+        "clock_center_relative_s": 229.3754536666667,
+        "train_rms_hz": 12.429785299313924,
+        "heldout_rms_hz": 97.16127399898454,
+        "minimum_train_elevation_deg": 15.368262067903016,
+        "minimum_heldout_elevation_deg": 20.583405624105232,
+        "success": true,
+        "nfev": 15,
+        "optimality": 0.0036642516007069988,
+        "initial_latitude_deg": 41.319759680620606,
+        "initial_longitude_deg": -96.11860014690946,
+        "initial_lag_s": 0.0,
+        "altitude_on_bound": true,
+        "lag_on_bound": false,
+        "satellite_intercepts_hz": {
+          "65": 190.3245620396416,
+          "72": 359.8267591791866,
+          "99": 76.64214874475749
+        },
+        "offset_gauge": "b_sid=f0*(transmitter_sid-receiver_constant); receiver and TX constants not separately identifiable",
+        "start_index": 146,
+        "physical_visibility_satisfied": true,
+        "navigation_admitted": false,
+        "scenario": "primary_free_offsets_drift_UTC",
+        "exact_train_rms_hz": 12.429781381686203,
+        "exact_heldout_rms_hz": 97.16131128132416,
+        "exact_SGP4_vs_spline_max_hz": 6.656363143520139e-05
+      },
+      "reference_comparison": {
+        "scenario": "primary_free_offsets_drift_UTC",
+        "latitude_deg": 45.7113417666364,
+        "longitude_deg": -93.30675127723794,
+        "nominal_reference_surface_distance_m": 80811.05385370202,
+        "altitude_error_m": null
+      },
+      "observability": {
+        "columns": [
+          "x_m",
+          "y_m",
+          "z_m",
+          "UTC_s",
+          "b_65_Hz",
+          "b_72_Hz",
+          "b_99_Hz",
+          "common_drift_Hz_per_s"
+        ],
+        "scales": [
+          1000.0,
+          1000.0,
+          1000.0,
+          1.0,
+          10.0,
+          10.0,
+          10.0,
+          0.1
+        ],
+        "scaled_singular_values": [
+          541.4738701252992,
+          70.83234812311262,
+          40.26840454824478,
+          16.774326128634563,
+          11.030066007543384,
+          1.539675917679983,
+          0.5891324103489265,
+          0.004161722038396767
+        ],
+        "rank_at_1e7": 8,
+        "dimension": 8,
+        "ranks_by_relative_threshold": {
+          "1e-05": 7,
+          "1e-07": 8,
+          "1e-09": 8
+        },
+        "position_nuisance_projected_Hz_per_km": [
+          4.093943287449188,
+          1.4556096030590022,
+          0.004228447686278173
+        ],
+        "individual_satellite_position_Hz_per_km": {
+          "65": [
+            0.0006689685996665283,
+            1.583512200247652e-13,
+            1.4982535965842614e-14
+          ],
+          "72": [
+            0.8908354775734219,
+            0.00021867527074546507,
+            5.465913499611721e-06
+          ],
+          "99": [
+            1.2079688520861909,
+            0.0004075972609529236,
+            7.17717417513046e-06
+          ]
+        },
+        "expanded_receiver_and_TX_singular_values": [
+          543.1871503655822,
+          71.05023972650696,
+          40.57723382307843,
+          19.084026006427067,
+          11.0476651979843,
+          2.186595960085789,
+          0.7176886744731433,
+          0.00416389190681043,
+          1.3609412542090188e-15
+        ],
+        "calibrated_position_covariance": null,
+        "interpretation": "Numerical unit-Hz weighting and explicit scales; no calibrated accuracy confidence region. Expanded RX/TX constants have an exact gauge null."
+      }
+    }
+  },
+  "reference_used_only_after_freeze": true,
+  "frozen_blind_sha256": "a6601018dbfb69db5ee4e2cbf2b2bec603825d85853ecee1b6752b929e24b055",
+  "production_admitted": 0,
+  "sessions_linked": false,
+  "constellation_source_sha256": "2bddab56845e0190fda53f395bbaa2788f6748bc4a6b81510ddcb845355c7307",
+  "script_sha256": "add8a25ee0266b0c7737aa313c0bd08ef691cc789b93a871b51dc924f003a844"
+}

@@ -1,0 +1,813 @@
+[
+  {
+    "source": "Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /Notes_NTGN/Iridium_Decode_Figures/5Min/measurement_table.pdf",
+    "kind": "pdf_text",
+    "text_file": "6df07f9150f0de50.txt",
+    "keyword_lines": [
+      {
+        "line": 14,
+        "text": "50 capture_ira_5min:\t52\tdecoded\t+\t115\tby\tDoppler,\t55\trejected"
+      },
+      {
+        "line": 17,
+        "text": "IRIDIUM\t126\tby\tDoppler"
+      },
+      {
+        "line": 18,
+        "text": "IRIDIUM\t132\tby\tDoppler"
+      },
+      {
+        "line": 20,
+        "text": "IRIDIUM\t167\tby\tDoppler"
+      }
+    ]
+  },
+  {
+    "source": "Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /Tyson/Data/5 and 10 minute recording info.docx",
+    "kind": "office_xml_text",
+    "text_file": "ede62ca271c1ee4e.txt",
+    "keyword_lines": [
+      {
+        "line": 3,
+        "text": "Start time: 10/30/26 18:59"
+      },
+      {
+        "line": 5,
+        "text": "Center frequency: 1625.8 MHz"
+      },
+      {
+        "line": 10,
+        "text": "Start time: 10/30/26 19:41"
+      },
+      {
+        "line": 12,
+        "text": "Center frequency: 1625.8 MHz"
+      }
+    ]
+  },
+  {
+    "source": "Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /Requirement Verification Test Matrix_.xlsx",
+    "kind": "office_xml_text",
+    "text_file": "6195e7bc36db60ce.txt",
+    "keyword_lines": [
+      {
+        "line": 630,
+        "text": "Doppler System must track all state data needed to autonomously fly with a latencey of less than 200 ms and 15 Hz"
+      }
+    ]
+  },
+  {
+    "source": "Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /Honeywell Meeting Notes.docx",
+    "kind": "office_xml_text",
+    "text_file": "7457a53c356a5830.txt",
+    "keyword_lines": [
+      {
+        "line": 4,
+        "text": "Two ways: cooperative (limited in use of RF signals, costs money) and noncooperative (our focus - track and acquire signals and get doppler measurements to navigate, free)"
+      },
+      {
+        "line": 7,
+        "text": "Main deliverable: Any way to make doppler measurements from Iridium"
+      },
+      {
+        "line": 9,
+        "text": "Produce errors from expected and measured doppler measurements"
+      },
+      {
+        "line": 19,
+        "text": "Backup if we can\u2019t get a radio: Brian may be able to provide an Iridium radio (cooperative, but provides doppler measurements) or data files with measurements and satellite ID"
+      }
+    ]
+  },
+  {
+    "source": "Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /Meeting with Dr. Gebre Notes.docx",
+    "kind": "office_xml_text",
+    "text_file": "b0878b30a94fcdab.txt",
+    "keyword_lines": [
+      {
+        "line": 35,
+        "text": "MATLAB will work for what we are trying to do "
+      }
+    ]
+  },
+  {
+    "source": "Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /Meeting with Richard Gui Notes.docx",
+    "kind": "office_xml_text",
+    "text_file": "174d9986e03ff97a.txt",
+    "keyword_lines": [
+      {
+        "line": 5,
+        "text": "Using Doppler shift -> if you move things further apart, the waves change "
+      },
+      {
+        "line": 7,
+        "text": "Measure Doppler shift from satellite "
+      },
+      {
+        "line": 9,
+        "text": "Part 1 - get signals, then Doppler shift "
+      },
+      {
+        "line": 14,
+        "text": "Take satellite ID from what you get, then use the Kalman filter to determine the Doppler shift to determine position -> 0.7 Hz error when they did the project per Doppler shift "
+      },
+      {
+        "line": 16,
+        "text": "Doppler error \u2192 check freq accuracy, then check vel error, then estimate radial vel, then test nav error with Kalman filter - could use RK3 "
+      },
+      {
+        "line": 30,
+        "text": "They weren\u2019t getting enough Doppler Shifts to run the EKF "
+      },
+      {
+        "line": 31,
+        "text": "They might also want us to improve on this so you can measure multiple Doppler Shifts "
+      },
+      {
+        "line": 33,
+        "text": "The EKF is just another problem, but the big bottleneck is the real-time section"
+      },
+      {
+        "line": 35,
+        "text": "Good outside research from Ohio about Doppler shift measurement positioning system \u2192 someone wrote a research paper where they got it to run in real time, and Richard is going to try to find us that paper, and he will also share his other research papers as well as equations "
+      },
+      {
+        "line": 37,
+        "text": "Trying to fly a drone into a jammed section of signals: you can use Doppler shifts to get it to its target, but it still needs acceleration and velocity "
+      },
+      {
+        "line": 55,
+        "text": "Doppler Positioning with LEO Satellites"
+      }
+    ]
+  },
+  {
+    "source": "Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /REQUIREMENTS/Requirements Doc.docx",
+    "kind": "office_xml_text",
+    "text_file": "5722cee0fd19ea04.txt",
+    "keyword_lines": [
+      {
+        "line": 18,
+        "text": "Doppler system must track all state data needed to autonomously fly with a latency of less than 200 ms and 15 hz"
+      }
+    ]
+  },
+  {
+    "source": "Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /Weekly Meetings /Weekly Meetings /Weekly Meeting Outline - TEMPLATE.docx",
+    "kind": "office_xml_text",
+    "text_file": "ef700ea073b0410f.txt",
+    "keyword_lines": [
+      {
+        "line": 16,
+        "text": "Raw Doppler Data Sorting "
+      },
+      {
+        "line": 23,
+        "text": "Raw Doppler Data Sorting "
+      }
+    ]
+  },
+  {
+    "source": "Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /Resources/TextBooks/Suggested Reading.docx",
+    "kind": "office_xml_text",
+    "text_file": "907f8cef6896f32d.txt",
+    "keyword_lines": [
+      {
+        "line": 6,
+        "text": "Doppler Only Fix  \u2192 Build EKF \u2192 SDR Doppler Extractor"
+      },
+      {
+        "line": 8,
+        "text": "Groves (Ch. 2-3), Mistra & Enge (Ch. 3-5), Vallado (Ch. 3, 4, 9)  \u2014> Enough information to do the Doppler Only fix [P1]"
+      },
+      {
+        "line": 10,
+        "text": "Kaplan (Ch. 8), Mistra (Ch. 9) \u2014> SDR Doppler Extractor "
+      },
+      {
+        "line": 13,
+        "text": ": Static non-moving gets us important data and helps us optimize for signal capture and decode"
+      },
+      {
+        "line": 14,
+        "text": "No IMU used, using only 1 satellite allows for Doppler Only measurements to solve positioning data"
+      },
+      {
+        "line": 16,
+        "text": "RF/Doppler isolated: No IMU or EKF"
+      },
+      {
+        "line": 18,
+        "text": "TLE Accuracy "
+      },
+      {
+        "line": 29,
+        "text": "Coding: I have not done the coding yet but i think it can all be done in MATLAB at this stage"
+      },
+      {
+        "line": 30,
+        "text": "Process: SGP4 propagate \u2192 predict Doppler \u2192 compare \u2192 least squares "
+      },
+      {
+        "line": 34,
+        "text": "Using the IMU to fill gaps between Doppler Bursts "
+      },
+      {
+        "line": 38,
+        "text": "Integrate => Position, Alt, Vel, between Doppler measurements "
+      },
+      {
+        "line": 39,
+        "text": "Doppler measurements then can correct for the Drift in the system. "
+      },
+      {
+        "line": 44,
+        "text": "Update with doppler Measurements (Update"
+      },
+      {
+        "line": 51,
+        "text": "Synthetic IMU and Synthetic Doppler from SGP4 (confirm the filter converges & covariance matches actual error)"
+      },
+      {
+        "line": 52,
+        "text": "IMU Data from driving in car, synthetic Doppler (Confirms our mechanization is working) "
+      },
+      {
+        "line": 53,
+        "text": "Real IMU & real Doppler from SDR, GNSS being considered truth "
+      },
+      {
+        "line": 55,
+        "text": ": SDR - Doppler Extractor "
+      },
+      {
+        "line": 66,
+        "text": "Doppler range: Iridium orbit speed ~ 7.4 km/s. At low elevation LOS component dominates the following, "
+      },
+      {
+        "line": 83,
+        "text": "Doppler rate @ closest approach should be ~ 300 Hz/s. Leaves us around "
+      }
+    ]
+  },
+  {
+    "source": "Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /Notes_NTGN/Iridium_Decode_Figures/5Min/DecodeComparision.pdf",
+    "kind": "pdf_text",
+    "text_file": "e62de9025bc417eb.txt",
+    "keyword_lines": [
+      {
+        "line": 12,
+        "text": "Error correction failed: 31 [atleast one of the three 31-bit header words had more than 2 bit "
+      }
+    ]
+  },
+  {
+    "source": "Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /Weekly Meetings /Weekly Meetings with Joe/Week 9_ 11_02 - 11_06.pptx",
+    "kind": "office_xml_text",
+    "text_file": "04b84d04ab2a1964.txt",
+    "keyword_lines": [
+      {
+        "line": 44,
+        "text": "Doppler EKF"
+      }
+    ]
+  },
+  {
+    "source": "Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /Notes_NTGN/UpToPDR/Notes&Questions_prePDR.docx",
+    "kind": "office_xml_text",
+    "text_file": "b077d40edb581a94.txt",
+    "keyword_lines": [
+      {
+        "line": 9,
+        "text": "Given a satellite\u2019s mean orbital elements from a TLE (Two-Line Element set) @ a reference epoch \u2192 this predicts teh satellite\u2019s position and velocity at any other time"
+      },
+      {
+        "line": 11,
+        "text": "TLE mean elements (inclination, RAAN, eccentricity, argument of perigee, mean anomaly, mean motion, drag terms)"
+      },
+      {
+        "line": 21,
+        "text": "Position source: Public TLE propagated with SGP4 to each measurement in time"
+      },
+      {
+        "line": 22,
+        "text": "ID: identify which satellite is being heard by matching the measured Doppler curve against SGP4 predicted curves for the satellites in view. Or use the ring alert (Iridium Burst) that some satellites carry to ID the satellite. "
+      },
+      {
+        "line": 25,
+        "text": "Doppler shift gives range rate, relative velocity along the line of sight between the satellite and the drone / antenna. Our position comes from the line of sight unit vector, which depends on where the receiver is. A single measurement cannot find our position, but as the satellite moves across the sky the geometry changes, and the time history of Doppler measurements makes position observable. The consequence of this system is that we need measurements over time rather than an instant fix, so convergence time is something we are trying to characterize in our static test. "
+      },
+      {
+        "line": 26,
+        "text": "3. Your receiver clock is not perfect. How do you separate receiver oscillator error from true Doppler? "
+      },
+      {
+        "line": 27,
+        "text": "Receiver oscillator error looks exactly like velocity. One part per million of frequency error at Iridiums 1.6 GHz corresponds to ~ 300 meters per second of apparent velocity, this is too significant to ignore. We handle it in two ways. First we carry clock bias and drift as states in our EKF, so they are estimated with position and velocity. Second, the clock error is common to every satellite while the geometric Doppler is different for each, so tracking multiple satellites or a long pass lets the filter separate them. "
+      },
+      {
+        "line": 29,
+        "text": "We likely will only have 2 @ best scenarios which requires us to take a long pass to let the filter separate geometric Doppler and our clock error "
+      },
+      {
+        "line": 31,
+        "text": "Clock drift is ~ constant over a pass, geometric Doppler follows a S-curve (literature says \u201ccharacteristic S-curve). Because their shapes are different the filter can easily separate them "
+      },
+      {
+        "line": 37,
+        "text": "4. Why an EKF? What is in you state vector, and what happens between Doppler updates?  "
+      },
+      {
+        "line": 44,
+        "text": "The main risk is that the EKF linearizes, so a poor initial estimate can cause divergence; if this problem were to be observed we would try to use a UKF although that may have more problems due to computing. Between updates or during signal outages, the solution drifts on IMU error alone. We will quantify how long we can coast before exceeding our 100 to 500 meter accuracy target. We will also tune the noise parameters using the IMU datasheet and the measured Doppler noise from our static tests."
+      },
+      {
+        "line": 53,
+        "text": "Doppler \"Position Estimate\" Box. With 1 - 2 Iridium satellites in view we cannot compute a standalone position. "
+      },
+      {
+        "line": 54,
+        "text": "I think the Doppler (range rate) measurements should go directly into the EKF. It may also be helpful to rename the box Doppler / Range-rate Measurements (or something analogous, you had a fine title in the call that I am forgetting now) "
+      },
+      {
+        "line": 57,
+        "text": "We will use a GNSS receiver as our Truth reference. During testing the receiver will run alongside the Doppler system so we can compare our position. In the GNSS off demonstration its excluded from the filter but still logged so we can measure our error against the 500m requirement. "
+      },
+      {
+        "line": 62,
+        "text": "The diagram has simplified this step. The IMU's accelerations and angular rates propagate the state in the EKF's prediction step at a high rate. The Doppler, magnetometer, and barometer measurements then correct that prediction at a lower rate, and the filter feeds IMU bias estimates back to the integration"
+      },
+      {
+        "line": 63,
+        "text": "4. How do you get a position estimate from Doppler before the EKF? "
+      },
+      {
+        "line": 64,
+        "text": "In practice we feed the Doppler measurements directly into the EKF rather than computing position first. With only one or two satellites in view, a standalone fix is NOT possible. The filter builds position up over time as the satellite geometry changes. "
+      },
+      {
+        "line": 71,
+        "text": "The barometer limits altitude, which Doppler from LEO satellites observes poorly, so it improves our vertical solution. The magnetometer limits heading which is weakly observable at low dynamics. They both have known weaknesses: barometric drift with weather, and motor interference for the magnetometer. The filter weights them by their measurement noise, and we will exclude the magnetometer if it proves unreliable/ if it would require to much time to isolate the noise"
+      },
+      {
+        "line": 84,
+        "text": "Drift is driven by IMU error between updates, clock drift, satellite orbit error, and geometry. Our software mitigations are estimating clock bias and drift as filter states, estimating IMU biases, using TLEs, and tracking many satellites to improve geometry. A better IMU is the hardware option if the budget becomes available, our TS1 compares three options at different price tiers. "
+      }
+    ]
+  },
+  {
+    "source": "Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /Weekly Meetings /Weekly Meetings with Joe/Week 10_ 11_9 - 11_13.pptx",
+    "kind": "office_xml_text",
+    "text_file": "5d29ac58e8eb483a.txt",
+    "keyword_lines": [
+      {
+        "line": 44,
+        "text": "Doppler EKF"
+      },
+      {
+        "line": 110,
+        "text": "Captured 3,552 sensor samples in the latest dashboard session, with 0 invalid samples skipped."
+      }
+    ]
+  },
+  {
+    "source": "Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /Weekly Meetings /Weekly Meetings with Joe/Week 10_ 10_19 - 10_23.pptx",
+    "kind": "office_xml_text",
+    "text_file": "ea429e417e6b3a60.txt",
+    "keyword_lines": [
+      {
+        "line": 18,
+        "text": "SDR hardware and system architecture  \u2022  Doppler navigation and heading estimation"
+      },
+      {
+        "line": 82,
+        "text": "EKF baseline, Doppler model, simulation"
+      },
+      {
+        "line": 135,
+        "text": "Established TLE/SGP4 propagation approach for satellite position and Doppler."
+      }
+    ]
+  },
+  {
+    "source": "Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /PDR/Pre Instructor - PDR 2 (Last Updated 10_08).pptx",
+    "kind": "office_xml_text",
+    "text_file": "2815ff8e45def408.txt",
+    "keyword_lines": [
+      {
+        "line": 164,
+        "text": "EKF baseline, Doppler model, simulation"
+      },
+      {
+        "line": 239,
+        "text": ": Bridge Doppler update gaps for 100-500m GNSS denied accuracy"
+      },
+      {
+        "line": 312,
+        "text": "Signal capture"
+      },
+      {
+        "line": 373,
+        "text": "1. Capture RF"
+      },
+      {
+        "line": 374,
+        "text": "Valid bursts + Doppler"
+      },
+      {
+        "line": 417,
+        "text": "real-time I/Q capture"
+      },
+      {
+        "line": 422,
+        "text": "RF signal capture"
+      },
+      {
+        "line": 423,
+        "text": "Iridium antenna + SDR capture was demonstrated by the prior team; L-band receive path is feasible."
+      },
+      {
+        "line": 424,
+        "text": "Outdoor capture test using selected antenna and SDR."
+      },
+      {
+        "line": 425,
+        "text": "Valid bursts logged; SAT ID and Doppler extracted repeatedly."
+      },
+      {
+        "line": 439,
+        "text": "Verification path before CDR: bench RF capture \u2192 synchronization check \u2192 integrated outdoor ground test \u2192 UAV-ready package review"
+      },
+      {
+        "line": 444,
+        "text": "Doppler Estimation Architecture"
+      },
+      {
+        "line": 448,
+        "text": "Trade Study 2: Iridium Doppler Estimation Architecture"
+      },
+      {
+        "line": 453,
+        "text": " To select the primary method for estimating Doppler frequency from a detected Iridium burst"
+      },
+      {
+        "line": 461,
+        "text": "Doppler Estimation Method?"
+      },
+      {
+        "line": 464,
+        "text": "Measured Doppler"
+      },
+      {
+        "line": 477,
+        "text": "Estimate Doppler "
+      },
+      {
+        "line": 484,
+        "text": "Measured Doppler"
+      },
+      {
+        "line": 528,
+        "text": "Must settle during short bursts "
+      },
+      {
+        "line": 537,
+        "text": "Measured Doppler"
+      },
+      {
+        "line": 554,
+        "text": "Doppler Estimation Accuracy"
+      },
+      {
+        "line": 591,
+        "text": "Design Concept - Signal Capture and Processing"
+      },
+      {
+        "line": 604,
+        "text": "Design Concept - Doppler Wave Mechanics"
+      },
+      {
+        "line": 605,
+        "text": "Take converted frequencies and use EKF to estimate the doppler curves of real time satellites and CPA "
+      },
+      {
+        "line": 606,
+        "text": "Use public orbital TLE data to estimate the actual doppler curves for the potential satellites in the area"
+      },
+      {
+        "line": 607,
+        "text": "Compare estimated doppler curves to real doppler curves to identify the exact satellite we are receiving signals from"
+      },
+      {
+        "line": 614,
+        "text": "https://satellitetracking.weebly.com/doppler-shift.html"
+      },
+      {
+        "line": 756,
+        "text": "EKF baseline, Doppler model, simulation"
+      }
+    ]
+  },
+  {
+    "source": "Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /PDR/Pre Instructor - PDR (Last Updated 10_06).pptx",
+    "kind": "office_xml_text",
+    "text_file": "08bf7425447902c2.txt",
+    "keyword_lines": [
+      {
+        "line": 31,
+        "text": "SDR + antenna pipeline captured Iridium signals"
+      },
+      {
+        "line": 32,
+        "text": "Doppler measurement + satellite ID workflow started"
+      },
+      {
+        "line": 33,
+        "text": "EKF framework built using simulated Doppler data"
+      },
+      {
+        "line": 35,
+        "text": "Real-time Doppler processing was not completed"
+      },
+      {
+        "line": 44,
+        "text": "Use previous SDR + Doppler + EKF work as the baseline"
+      },
+      {
+        "line": 55,
+        "text": "Doppler + SAT ID"
+      },
+      {
+        "line": 132,
+        "text": "EKF baseline, Doppler model, simulation"
+      },
+      {
+        "line": 285,
+        "text": ": Bridge Doppler update gaps for 100-500m GNSS denied accuracy"
+      },
+      {
+        "line": 377,
+        "text": "Trade Study 2: Iridium Doppler Estimation Architecture"
+      },
+      {
+        "line": 382,
+        "text": " To select the primary method for estimating Doppler frequency from a detected Iridium burst"
+      },
+      {
+        "line": 390,
+        "text": "Doppler Estimation Method?"
+      },
+      {
+        "line": 393,
+        "text": "Measured Doppler"
+      },
+      {
+        "line": 406,
+        "text": "Estimate Doppler "
+      },
+      {
+        "line": 413,
+        "text": "Measured Doppler"
+      },
+      {
+        "line": 457,
+        "text": "Must settle during short bursts "
+      },
+      {
+        "line": 466,
+        "text": "Measured Doppler"
+      },
+      {
+        "line": 483,
+        "text": "Doppler Estimation Accuracy"
+      },
+      {
+        "line": 515,
+        "text": "Design Concept - Signal Capture and Processing"
+      },
+      {
+        "line": 528,
+        "text": "Design Concept - Doppler Wave Mechanics"
+      },
+      {
+        "line": 529,
+        "text": "Take converted frequencies and use EKF to estimate the doppler curves of real time satellites and CPA "
+      },
+      {
+        "line": 530,
+        "text": "Use public orbital TLE data to estimate the actual doppler curves for the potential satellites in the area"
+      },
+      {
+        "line": 531,
+        "text": "Compare estimated doppler curves to real doppler curves to identify the exact satellite we are receiving signals from"
+      },
+      {
+        "line": 538,
+        "text": "https://satellitetracking.weebly.com/doppler-shift.html"
+      },
+      {
+        "line": 587,
+        "text": "Purpose: Compare hardware options for signal capture,"
+      },
+      {
+        "line": 639,
+        "text": "Supports Doppler and future AoA/heading"
+      },
+      {
+        "line": 659,
+        "text": "Runs capture, decoding, SGP4,"
+      },
+      {
+        "line": 660,
+        "text": "Doppler estimation, and EKF"
+      },
+      {
+        "line": 687,
+        "text": "Configuration prioritizes coherent RF capture first, then adds IMU/GNSS truth data for verification and navigation filtering."
+      },
+      {
+        "line": 706,
+        "text": "real-time I/Q capture"
+      },
+      {
+        "line": 711,
+        "text": "RF signal capture"
+      },
+      {
+        "line": 712,
+        "text": "Iridium antenna + SDR capture was demonstrated by the prior team; L-band receive path is feasible."
+      },
+      {
+        "line": 713,
+        "text": "Outdoor capture test using selected antenna and SDR."
+      },
+      {
+        "line": 714,
+        "text": "Valid bursts logged; SAT ID and Doppler extracted repeatedly."
+      },
+      {
+        "line": 728,
+        "text": "Verification path before CDR: bench RF capture \u2192 synchronization check \u2192 integrated outdoor ground test \u2192 UAV-ready package review"
+      },
+      {
+        "line": 782,
+        "text": "capture"
+      }
+    ]
+  },
+  {
+    "source": "Honeywell 2026 Fall -20261115T004107Z-1-003.zip!Honeywell 2026 Fall /Notes_NTGN/Iridium_Decode_Figures/5Min/doppler_vs_tle_sat_norad_43931.pdf",
+    "kind": "pdf_text",
+    "text_file": "4b282cc5a883bffd.txt",
+    "keyword_lines": [
+      {
+        "line": 13,
+        "text": "NORAD\t43931\tpredicted\tfor\t44.9878\tN,\t-93.2344\tE\tvs.\tmeasured"
+      },
+      {
+        "line": 27,
+        "text": "predicted\tfrom\tthe\tTLE\t+\toffset\t-7\tHz,\tlag\t-0.1\ts\t(rms\t9\tHz)"
+      },
+      {
+        "line": 29,
+        "text": "predicted\tfrom\tthe\tTLE"
+      }
+    ]
+  },
+  {
+    "source": "Honeywell 2026 Fall -20261115T004107Z-1-003.zip!Honeywell 2026 Fall /Notes_NTGN/Iridium_Decode_Figures/5Min/the_whole_pass_norad_43931.pdf",
+    "kind": "pdf_text",
+    "text_file": "c884a22c1a61e9ae.txt",
+    "keyword_lines": [
+      {
+        "line": 3,
+        "text": "Doppler\t+\tfitted\toffset\t[kHz]"
+      },
+      {
+        "line": 12,
+        "text": "40 NORAD\t43931\tover\t44.9878\tN,\t-93.2344\tE:\tthe\trecording\ton\tthe\tpass"
+      },
+      {
+        "line": 25,
+        "text": "predicted\tfrom\tthe\tTLE\t(offset\t-7\tHz,\tlag\t-0.1\ts)"
+      },
+      {
+        "line": 28,
+        "text": "predicted\tfrom\tthe\tTLE"
+      }
+    ]
+  },
+  {
+    "source": "Honeywell 2026 Fall -20261115T004107Z-1-003.zip!Honeywell 2026 Fall /Trade Study 2/Trade Study 2 Ideas.docx",
+    "kind": "office_xml_text",
+    "text_file": "12ba69b56764df54.txt",
+    "keyword_lines": [
+      {
+        "line": 2,
+        "text": "Purpose: To determine the primary method used to estimate Doppler frequency after an Iridium burst has been detected and acquired."
+      },
+      {
+        "line": 17,
+        "text": "Gives smooth, high rate Doppler estimates"
+      }
+    ]
+  },
+  {
+    "source": "Honeywell 2026 Fall -20261115T004107Z-1-003.zip!Honeywell 2026 Fall /Weekly Meetings /Discussion/Weekly Meeting Outline - TEMPLATE.docx",
+    "kind": "office_xml_text",
+    "text_file": "f309c82170f60f50.txt",
+    "keyword_lines": [
+      {
+        "line": 19,
+        "text": "Raw Doppler Data Sorting "
+      }
+    ]
+  },
+  {
+    "source": "Honeywell 2026 Fall -20261115T004107Z-1-003.zip!Honeywell 2026 Fall /Tyson/Iridium140.pdf",
+    "kind": "pdf_text",
+    "text_file": "9db5ae59373a938c.txt",
+    "keyword_lines": [
+      {
+        "line": 10,
+        "text": "Choosing a random evening time ~ in October with iridium_predict.m  "
+      },
+      {
+        "line": 35,
+        "text": "iridium_predict.  "
+      },
+      {
+        "line": 37,
+        "text": "Note: I\u2019ll try to get the doppler predictions up and running to see if we can compare that too, we "
+      }
+    ]
+  },
+  {
+    "source": "Honeywell 2026 Fall -20261115T004107Z-1-003.zip!Honeywell 2026 Fall /Tyson/Honeywell meeting questions.docx",
+    "kind": "office_xml_text",
+    "text_file": "470b41ce84502cf0.txt",
+    "keyword_lines": [
+      {
+        "line": 31,
+        "text": "Doppler shift of signals - LEO satellites have significant doppler shift"
+      },
+      {
+        "line": 33,
+        "text": "Measure doppler shift of satellite"
+      },
+      {
+        "line": 42,
+        "text": "Charlie did SDR work, set up hardware and detected Iridium signals. Has files in matlab that are connected to SDR."
+      },
+      {
+        "line": 51,
+        "text": "Collecting data (collecting doppler shifts) and modulating data to use for estimation of position."
+      },
+      {
+        "line": 52,
+        "text": "EKF filters need to run for a long time for accurate data, need lots of data, lots of doppler shift measurements."
+      }
+    ]
+  },
+  {
+    "source": "Honeywell 2026 Fall -20261115T004107Z-1-003.zip!Honeywell 2026 Fall /Weekly Meetings /Discussion/Weekly Meeting Outline - 09_23.docx",
+    "kind": "office_xml_text",
+    "text_file": "c72068fb68167736.txt",
+    "keyword_lines": [
+      {
+        "line": 28,
+        "text": "Raw Doppler Data Sorting "
+      }
+    ]
+  },
+  {
+    "source": "Honeywell 2026 Fall -20261115T004107Z-1-003.zip!Honeywell 2026 Fall /Weekly Meetings /Discussion/9_28 to 10_2 Weekly Meeting Outline.docx",
+    "kind": "office_xml_text",
+    "text_file": "2e08fe75956c20a7.txt",
+    "keyword_lines": [
+      {
+        "line": 35,
+        "text": "Raw Doppler Data Sorting "
+      },
+      {
+        "line": 83,
+        "text": "A little too busy \u2192 make it look more realistic "
+      }
+    ]
+  },
+  {
+    "source": "Honeywell 2026 Fall -20261115T004107Z-1-003.zip!Honeywell 2026 Fall /Weekly Meetings /Weekly Meetings with Joe/Week 8_ 10_26 - 10_30.pptx",
+    "kind": "office_xml_text",
+    "text_file": "e7bbf6eda684d04f.txt",
+    "keyword_lines": [
+      {
+        "line": 16,
+        "text": "EKF w/Interial & EKF w/Doppler"
+      },
+      {
+        "line": 21,
+        "text": " Trying to find a solution through MATLAB and gr-iridium principles"
+      }
+    ]
+  }
+]

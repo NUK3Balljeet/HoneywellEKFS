@@ -1,0 +1,486 @@
+{
+  "verified_utc": "2026-11-17T10:53:25.450518+00:00",
+  "files": [
+    {
+      "path": "HoneywellPreviousYearTeamGoogleDriveContent\\AEM4333-Build-Test-Proposal.docx",
+      "sha256": "f77f9b9665879a6c9eb10e119a6da8a5c81a1aa779e2a71f29532f220549a7ea",
+      "expected_sha256": "f77f9b9665879a6c9eb10e119a6da8a5c81a1aa779e2a71f29532f220549a7ea",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPreviousYearTeamGoogleDriveContent\\Final Report 2.docx",
+      "sha256": "8dc4c938e0f14efed91680642b04b539370cc60dc3652a1541d5445d6a899f1a",
+      "expected_sha256": "8dc4c938e0f14efed91680642b04b539370cc60dc3652a1541d5445d6a899f1a",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPreviousYearTeamGoogleDriveContent\\Honeywell SoOP Build Slides.pptx",
+      "sha256": "197cfeb69e87ed1c78c261a03b83d88d226d8024c6119734e727e163d764f525",
+      "expected_sha256": "197cfeb69e87ed1c78c261a03b83d88d226d8024c6119734e727e163d764f525",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPreviousYearTeamGoogleDriveContent\\Honeywell SoOP Final Report.docx",
+      "sha256": "bc8e42f20004b2c58ed950a86846cbf12b84c65e445c224f50ea084844480d20",
+      "expected_sha256": "bc8e42f20004b2c58ed950a86846cbf12b84c65e445c224f50ea084844480d20",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPreviousYearTeamGoogleDriveContent\\Infomation Page.docx",
+      "sha256": "e0e315adc3399745bb99179668562415b6510ca1cccf5dc18de4df06cdd4c178",
+      "expected_sha256": "e0e315adc3399745bb99179668562415b6510ca1cccf5dc18de4df06cdd4c178",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPreviousYearTeamGoogleDriveContent\\Meeting Minutes 4_26.docx",
+      "sha256": "66dc00b166d4e3f0352e25f64dbf0e4ae113d57db23a54637583629b06497b4f",
+      "expected_sha256": "66dc00b166d4e3f0352e25f64dbf0e4ae113d57db23a54637583629b06497b4f",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPreviousYearTeamGoogleDriveContent\\SPRING_ Honeywell SoOP Gantt Chart.xlsx",
+      "sha256": "20e8e006e5e831ab07cb69d65ca682aae75173de6865c686a3125bdfbb6169a0",
+      "expected_sha256": "20e8e006e5e831ab07cb69d65ca682aae75173de6865c686a3125bdfbb6169a0",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPreviousYearTeamGoogleDriveContent\\Subsystems\\OLD_subsystem_graph.pdf",
+      "sha256": "c488bc7d95e0578f54dd9debcc60395294f2be7b285a09c6c480fb2057b818f7",
+      "expected_sha256": "c488bc7d95e0578f54dd9debcc60395294f2be7b285a09c6c480fb2057b818f7",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPreviousYearTeamGoogleDriveContent\\Subsystems\\RawBreakup1_1.mat",
+      "sha256": "514cc050f15a2eba1856316e9adf0aa64e3a6236e12af209f3c933042c85a2c7",
+      "expected_sha256": "514cc050f15a2eba1856316e9adf0aa64e3a6236e12af209f3c933042c85a2c7",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPreviousYearTeamGoogleDriveContent\\Subsystems\\SDR\\MATLAB Documentation.docx",
+      "sha256": "9e27701a1c4eeba6ac67354166e40218d3c5b47a5fedca7128e67fa299d1ddd3",
+      "expected_sha256": "9e27701a1c4eeba6ac67354166e40218d3c5b47a5fedca7128e67fa299d1ddd3",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPreviousYearTeamGoogleDriveContent\\Subsystems\\SDR\\orbcomm-rozhrani_02_06_2010.pdf",
+      "sha256": "f46d8646abd557afa163cebecf034fbe3451ce843cb4504b7dcbcd10b823039c",
+      "expected_sha256": "f46d8646abd557afa163cebecf034fbe3451ce843cb4504b7dcbcd10b823039c",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPreviousYearTeamGoogleDriveContent\\Subsystems\\SDR\\USRP_B200mini_Data_Sheet-1.pdf",
+      "sha256": "73f29c73ff04e612702524c05465d42d6ad3695beb2b835d398c05040073305f",
+      "expected_sha256": "73f29c73ff04e612702524c05465d42d6ad3695beb2b835d398c05040073305f",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPreviousYearTeamGoogleDriveContent\\Subsystems\\SDR\\Wav2CI16.m",
+      "sha256": "55e8d35829b48c437e29942310b0d12c84779272a8f4a97f3646254ceee7cbbb",
+      "expected_sha256": "55e8d35829b48c437e29942310b0d12c84779272a8f4a97f3646254ceee7cbbb",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\README.md",
+      "sha256": "474bd3644c2f5c53c7c719b417a25d800a98582fcbb597e56aa20b7566f92b40",
+      "expected_sha256": "474bd3644c2f5c53c7c719b417a25d800a98582fcbb597e56aa20b7566f92b40",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\ISS.OEM_J2K_EPH.txt",
+      "sha256": "9cda2b1c3ca0a5c8204de539530dcebcebb5cf50bcd5585042b6fef28a4eb3a7",
+      "expected_sha256": "9cda2b1c3ca0a5c8204de539530dcebcebb5cf50bcd5585042b6fef28a4eb3a7",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\issErrorPlot.png",
+      "sha256": "34179dcabb9d3d35e2edaa188d266abf30c3c01239b2c71af43066b6df09d02b",
+      "expected_sha256": "34179dcabb9d3d35e2edaa188d266abf30c3c01239b2c71af43066b6df09d02b",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\issTest.py",
+      "sha256": "0770e1f24c9f784687fa7212596ce4345324e0e11b94917ea04bc6cbb274896b",
+      "expected_sha256": "0770e1f24c9f784687fa7212596ce4345324e0e11b94917ea04bc6cbb274896b",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\iss_error_model.png",
+      "sha256": "c019cc15b547a3541284d9d171748096dfcaf5a341c9c86c365c446310275a30",
+      "expected_sha256": "c019cc15b547a3541284d9d171748096dfcaf5a341c9c86c365c446310275a30",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\iss_validation.png",
+      "sha256": "a6f74bc71439e4867cad956531b0b887c2a50255ede2479d568b0ba65fe007ec",
+      "expected_sha256": "a6f74bc71439e4867cad956531b0b887c2a50255ede2479d568b0ba65fe007ec",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\SLTrack.ini",
+      "sha256": "42e1a4ec3705218f92419e88fd03bd891449cd1fe8811d113e074e8e4fc0a05d",
+      "expected_sha256": "42e1a4ec3705218f92419e88fd03bd891449cd1fe8811d113e074e8e4fc0a05d",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\TLEdl2.py",
+      "sha256": "fb9cdcb17987adda7e6c2f1a57efe438ebcfde10676b60dd4add48b9d2750bb4",
+      "expected_sha256": "fb9cdcb17987adda7e6c2f1a57efe438ebcfde10676b60dd4add48b9d2750bb4",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\TLEdownload.py",
+      "sha256": "eb04ae4d2b6a278ce222b66f13236d4717e5e8f110e5008dbd0b3190c1bd67f0",
+      "expected_sha256": "eb04ae4d2b6a278ce222b66f13236d4717e5e8f110e5008dbd0b3190c1bd67f0",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\C++\\prototyping.cpp",
+      "sha256": "15cd3fe8b80becf3fb84f532fb1fbb789d595e9f2d9344994b32c526d937dc13",
+      "expected_sha256": "15cd3fe8b80becf3fb84f532fb1fbb789d595e9f2d9344994b32c526d937dc13",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\C++\\sgp4.cpp",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\C++\\sgp4.hpp",
+      "sha256": "5b423243c387802dabfd4a5cd28982ea85128fbd90094aa846adc33672df13cf",
+      "expected_sha256": "5b423243c387802dabfd4a5cd28982ea85128fbd90094aa846adc33672df13cf",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\srcProp\\earth_texture.jpg",
+      "sha256": "5b54cc586c6cbf2b28762ef4d4011f6cf4227a8b93a637b818a0c54090ce6c2c",
+      "expected_sha256": "5b54cc586c6cbf2b28762ef4d4011f6cf4227a8b93a637b818a0c54090ce6c2c",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\srcProp\\main_test_0.py",
+      "sha256": "bc909efbba84e1e26b4e0684da2acef4c43d7cfbe3b1cf6e2abbdad46850200c",
+      "expected_sha256": "bc909efbba84e1e26b4e0684da2acef4c43d7cfbe3b1cf6e2abbdad46850200c",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\srcProp\\Satellite.py",
+      "sha256": "afb8e05a1b71b86bc6efc04124ea20e9495558f9410ddd308f7e589269810273",
+      "expected_sha256": "afb8e05a1b71b86bc6efc04124ea20e9495558f9410ddd308f7e589269810273",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\srcProp\\satellite_visibility.gif",
+      "sha256": "9b0961d9ce33c5909a433564a41c90e81db093453af4d4fd23d08f924f05e1ba",
+      "expected_sha256": "9b0961d9ce33c5909a433564a41c90e81db093453af4d4fd23d08f924f05e1ba",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\srcProp\\SatIDmap.py",
+      "sha256": "a662e4ede19fa0a16d3966f06a2f61d55040a059f3657edbb1212e1fc187f5dd",
+      "expected_sha256": "a662e4ede19fa0a16d3966f06a2f61d55040a059f3657edbb1212e1fc187f5dd",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\srcProp\\satVisVisualization.py",
+      "sha256": "adb8477eb91b6bc6d0949b158949097bd7d6a02b7a94b84d69ee5120e8e7fefd",
+      "expected_sha256": "adb8477eb91b6bc6d0949b158949097bd7d6a02b7a94b84d69ee5120e8e7fefd",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\srcProp\\sat_visibility_globe.py",
+      "sha256": "3e353a923421a0c48ba0e304a868a5b4b42c294abdc6d25e46e22e34dce5bd40",
+      "expected_sha256": "3e353a923421a0c48ba0e304a868a5b4b42c294abdc6d25e46e22e34dce5bd40",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\srcProp\\test.py",
+      "sha256": "5f5729003cb3df2364babadd0a424415df910c4149edb208eec2f973796cdaaf",
+      "expected_sha256": "5f5729003cb3df2364babadd0a424415df910c4149edb208eec2f973796cdaaf",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\srcProp\\TLEfile\\IridiumTLE-2.csv",
+      "sha256": "465c9f57bd508cc9c2e21957d9927b114b29c8ecd249541c5e5037c50965f3eb",
+      "expected_sha256": "465c9f57bd508cc9c2e21957d9927b114b29c8ecd249541c5e5037c50965f3eb",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\srcProp\\TLEfile\\IridiumTLE-2.json",
+      "sha256": "04c7f3bc516dc1a20a6d40ac94d4d1f4169a46d4f8a46eb802b114477ea0212e",
+      "expected_sha256": "04c7f3bc516dc1a20a6d40ac94d4d1f4169a46d4f8a46eb802b114477ea0212e",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\srcProp\\TLEfile\\IridiumTLE-2.mat",
+      "sha256": "10b2ee983306cb419e09ad18e1148a79f48ab17ea982dbbb1561a05002c34b95",
+      "expected_sha256": "10b2ee983306cb419e09ad18e1148a79f48ab17ea982dbbb1561a05002c34b95",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\srcProp\\TLEfile\\IridiumTLE.csv",
+      "sha256": "1c807b95a531961eafac7edd747ef72629ea66be2b64498e8b7e4f85a8995d15",
+      "expected_sha256": "1c807b95a531961eafac7edd747ef72629ea66be2b64498e8b7e4f85a8995d15",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\srcProp\\TLEfile\\IridiumTLE.json",
+      "sha256": "cfc08bf4fd5da0d42671e6f33922b78c06d8bb8c51978f8b661bef4ab19369d5",
+      "expected_sha256": "cfc08bf4fd5da0d42671e6f33922b78c06d8bb8c51978f8b661bef4ab19369d5",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\srcProp\\TLEfile\\IridiumTLE.mat",
+      "sha256": "57dd7d55db8ab708f7d648a36542de4bf982086246775882e6f730f3cc916031",
+      "expected_sha256": "57dd7d55db8ab708f7d648a36542de4bf982086246775882e6f730f3cc916031",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\srcProp\\TLEfile\\OrbcommTLE-2.csv",
+      "sha256": "35bbb53339cfabd1d5b6e7e651d6b68e44e29019f5fd7b61191e8e9e0d855be6",
+      "expected_sha256": "35bbb53339cfabd1d5b6e7e651d6b68e44e29019f5fd7b61191e8e9e0d855be6",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\srcProp\\TLEfile\\OrbcommTLE-2.json",
+      "sha256": "9f1ac91c570e9fa5eaed933a0e3605870043ccc19ae8df00c8912c3990ccf345",
+      "expected_sha256": "9f1ac91c570e9fa5eaed933a0e3605870043ccc19ae8df00c8912c3990ccf345",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\srcProp\\TLEfile\\OrbcommTLE-2.mat",
+      "sha256": "afd7100caa6c9f4a729e268ccc4a9383a78637a044550d1ac5cf794f23b19c9a",
+      "expected_sha256": "afd7100caa6c9f4a729e268ccc4a9383a78637a044550d1ac5cf794f23b19c9a",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\srcProp\\TLEfile\\OrbcommTLE.csv",
+      "sha256": "637cb2ab1b0b77f8916053c250f0a44bc7d10799330c5a6ceea6efd612aa385a",
+      "expected_sha256": "637cb2ab1b0b77f8916053c250f0a44bc7d10799330c5a6ceea6efd612aa385a",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\srcProp\\TLEfile\\OrbcommTLE.json",
+      "sha256": "a7265da5f3a9cc6ea58737e2738fd7641abb2e6e40217b75be02e93619b223d9",
+      "expected_sha256": "a7265da5f3a9cc6ea58737e2738fd7641abb2e6e40217b75be02e93619b223d9",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\srcProp\\TLEfile\\OrbcommTLE.mat",
+      "sha256": "25eee985c23ff0df6042710acebf6da734d4856a62ca58f4385db4ec988d665c",
+      "expected_sha256": "25eee985c23ff0df6042710acebf6da734d4856a62ca58f4385db4ec988d665c",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\srcProp\\TLEfile\\TLEs-2.csv",
+      "sha256": "aab55c38070915494f34e6b771959a7f44972f98ac176219a55f87ce52cbc1e0",
+      "expected_sha256": "aab55c38070915494f34e6b771959a7f44972f98ac176219a55f87ce52cbc1e0",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\srcProp\\TLEfile\\TLEs-2.json",
+      "sha256": "0af75d85b5b7751882d5689a6604e07b5f98188975025a0f1dff5975727fea71",
+      "expected_sha256": "0af75d85b5b7751882d5689a6604e07b5f98188975025a0f1dff5975727fea71",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\srcProp\\TLEfile\\TLEs-2.mat",
+      "sha256": "165fb0af8a69f29674522e80629f7cd1e9b3e35ad8d12d64745b5df0b5d1758a",
+      "expected_sha256": "165fb0af8a69f29674522e80629f7cd1e9b3e35ad8d12d64745b5df0b5d1758a",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\srcProp\\TLEfile\\TLEs.csv",
+      "sha256": "ce15688be5820caff09c20eb7378b95152617078bf796f93d0b52c7aef66e3c2",
+      "expected_sha256": "ce15688be5820caff09c20eb7378b95152617078bf796f93d0b52c7aef66e3c2",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\srcProp\\TLEfile\\TLEs.json",
+      "sha256": "bc0e9f0d6b36c76eae5b76d6c9bce911ae09b3d7cec66c551292f0e4df0f4d43",
+      "expected_sha256": "bc0e9f0d6b36c76eae5b76d6c9bce911ae09b3d7cec66c551292f0e4df0f4d43",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\srcProp\\TLEfile\\TLEs.mat",
+      "sha256": "04d38c1422bda0b3cd27c15728b0f4eb1d2a19130467e86f4ab8e25bc936688e",
+      "expected_sha256": "04d38c1422bda0b3cd27c15728b0f4eb1d2a19130467e86f4ab8e25bc936688e",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\srcProp\\TLEfile-2\\IridiumTLE-2.csv",
+      "sha256": "381f308815153f67c7c54afbd879de9e922bc77ae1c737281ad59b07d2d670b5",
+      "expected_sha256": "381f308815153f67c7c54afbd879de9e922bc77ae1c737281ad59b07d2d670b5",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\srcProp\\TLEfile-2\\IridiumTLE-2.json",
+      "sha256": "dd7d92529bcb68d79c3c99cf1a9d2eabbc4fbc80af4a838fe7dedf5f155d1bd9",
+      "expected_sha256": "dd7d92529bcb68d79c3c99cf1a9d2eabbc4fbc80af4a838fe7dedf5f155d1bd9",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\srcProp\\TLEfile-2\\IridiumTLE-2.mat",
+      "sha256": "0eb52de131b6e31f5891a41422e875f8a31a127ed08542be42d6e085ad67d8f9",
+      "expected_sha256": "0eb52de131b6e31f5891a41422e875f8a31a127ed08542be42d6e085ad67d8f9",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\srcProp\\TLEfile-2\\OrbcommTLE-2.csv",
+      "sha256": "376cd28234e42cca829174a33328d19925bb64b364e41918514233f810c70746",
+      "expected_sha256": "376cd28234e42cca829174a33328d19925bb64b364e41918514233f810c70746",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\srcProp\\TLEfile-2\\OrbcommTLE-2.json",
+      "sha256": "134b21b5c3b03547e33c31a7d5013d465521216532d8e2c5baa96298ed9f4e78",
+      "expected_sha256": "134b21b5c3b03547e33c31a7d5013d465521216532d8e2c5baa96298ed9f4e78",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\srcProp\\TLEfile-2\\OrbcommTLE-2.mat",
+      "sha256": "063d4ef67dfb0190282289d1848da6c9711e2cb3f961e21eb7edd0889ee3c03a",
+      "expected_sha256": "063d4ef67dfb0190282289d1848da6c9711e2cb3f961e21eb7edd0889ee3c03a",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\srcProp\\TLEfile-2\\TLEs-2.csv",
+      "sha256": "ba61b00e94c6dcbbcbcd1d905a2319da6d152222e26b4584e68e9b15dd1ae4d0",
+      "expected_sha256": "ba61b00e94c6dcbbcbcd1d905a2319da6d152222e26b4584e68e9b15dd1ae4d0",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\srcProp\\TLEfile-2\\TLEs-2.json",
+      "sha256": "d953d8993d729827e57cee91b5342b84ac7ea75b3890846132c1df6f678b2f76",
+      "expected_sha256": "d953d8993d729827e57cee91b5342b84ac7ea75b3890846132c1df6f678b2f76",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\srcProp\\TLEfile-2\\TLEs-2.mat",
+      "sha256": "5adb2bff685d7d569eef10d45ab2c24df9ddb7629022890338823b4da90962de",
+      "expected_sha256": "5adb2bff685d7d569eef10d45ab2c24df9ddb7629022890338823b4da90962de",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\srcProp\\__pycache__\\Satellite.cpython-311.pyc",
+      "sha256": "76814aa2c8d3de5d3efa3478e41de129342b2ca1a95b12fe74cb478ee373d243",
+      "expected_sha256": "76814aa2c8d3de5d3efa3478e41de129342b2ca1a95b12fe74cb478ee373d243",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\srcProp\\__pycache__\\Satellite.cpython-314.pyc",
+      "sha256": "42a8c28ed8da7356ceb99c0d39a9d65b8db4ee85132852ee5f1b044cddf75e8f",
+      "expected_sha256": "42a8c28ed8da7356ceb99c0d39a9d65b8db4ee85132852ee5f1b044cddf75e8f",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\srcProp\\__pycache__\\SatIDmap.cpython-311.pyc",
+      "sha256": "4993bb2a2240de053f9239b9baba55cc06aead6f5d4e26336f752d6bcda99689",
+      "expected_sha256": "4993bb2a2240de053f9239b9baba55cc06aead6f5d4e26336f752d6bcda99689",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\projProp\\srcProp\\__pycache__\\SatIDmap.cpython-314.pyc",
+      "sha256": "3fe3b133aeadffc2ae5e44056054725359a423c693b0d7b973c78997d3e8834d",
+      "expected_sha256": "3fe3b133aeadffc2ae5e44056054725359a423c693b0d7b973c78997d3e8834d",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\Python_Parsing\\diagnostics_satid_check.py",
+      "sha256": "da9695910a71f67244ae98ee797ef36da8b644dd8ec13b703974931331c4eeb8",
+      "expected_sha256": "da9695910a71f67244ae98ee797ef36da8b644dd8ec13b703974931331c4eeb8",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\Python_Parsing\\doppler.py",
+      "sha256": "c40ab27e805f609b4380a7eed6a961e6d0eb89eea56a1113a3ed9d3c4e5bac07",
+      "expected_sha256": "c40ab27e805f609b4380a7eed6a961e6d0eb89eea56a1113a3ed9d3c4e5bac07",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\Python_Parsing\\dopplershifts",
+      "sha256": "01c1d6398d8f42ec36d0f175ac24925507eb25f45956bc6812ea72d708767e5a",
+      "expected_sha256": "01c1d6398d8f42ec36d0f175ac24925507eb25f45956bc6812ea72d708767e5a",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\Python_Parsing\\dopplershiftsnew",
+      "sha256": "904e9629d93e75b94fb800bdaa77ec589c0708f64eae3ec17b03da185024aeb8",
+      "expected_sha256": "904e9629d93e75b94fb800bdaa77ec589c0708f64eae3ec17b03da185024aeb8",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\Python_Parsing\\InitialDemodSkeleton.py",
+      "sha256": "8ca2f19e6c0f7dfdae5fdb7e24cb3da7d2bca996ae4234dd8e847e1124202a0e",
+      "expected_sha256": "8ca2f19e6c0f7dfdae5fdb7e24cb3da7d2bca996ae4234dd8e847e1124202a0e",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\Python_Parsing\\IridiumDuplex.py",
+      "sha256": "2ce50a828f100d6d6e31b423668cacbd737e887f0054cedaa79834398af3f442",
+      "expected_sha256": "2ce50a828f100d6d6e31b423668cacbd737e887f0054cedaa79834398af3f442",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\Python_Parsing\\Main-demodparse.py",
+      "sha256": "f85397b06464e796b33b1ceabc2f5f9c21fc03c3900cc91f8c6444bd1c9d26c4",
+      "expected_sha256": "f85397b06464e796b33b1ceabc2f5f9c21fc03c3900cc91f8c6444bd1c9d26c4",
+      "unchanged": true
+    },
+    {
+      "path": "HoneywellPrviousYearGithubRepo\\Python_Parsing\\parseiridiumframe.py",
+      "sha256": "6b1d7cdaced17572ce38f0bdbcf4e7d3a3748b13cee35166ccc884bf006f97b1",
+      "expected_sha256": "6b1d7cdaced17572ce38f0bdbcf4e7d3a3748b13cee35166ccc884bf006f97b1",
+      "unchanged": true
+    },
+    {
+      "path": "Honeywell 2026 Fall -20261115T004107Z-1-001.zip",
+      "sha256": "c2c6f52e1c26a4c8cf82881018eb2f1369a8b701ddf9b1529413abdee37864b3",
+      "expected_sha256": "c2c6f52e1c26a4c8cf82881018eb2f1369a8b701ddf9b1529413abdee37864b3",
+      "unchanged": true
+    },
+    {
+      "path": "Honeywell 2026 Fall -20261115T004107Z-1-003.zip",
+      "sha256": "f733b6bf3c7ce0ff464111422f298a5cf0a788c82fa5aab70399251a7e9fea97",
+      "expected_sha256": "f733b6bf3c7ce0ff464111422f298a5cf0a788c82fa5aab70399251a7e9fea97",
+      "unchanged": true
+    },
+    {
+      "path": "Honeywell-20261117T090616Z-1-002.zip",
+      "sha256": "d7dc99c89a7270e4d0a53fb72775b0bd81a75a9dbdc10ecadd7c553c58aab92a",
+      "expected_sha256": "d7dc99c89a7270e4d0a53fb72775b0bd81a75a9dbdc10ecadd7c553c58aab92a",
+      "unchanged": true
+    },
+    {
+      "path": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main.zip",
+      "sha256": "999a7d3261c777478b337412afadfb45e9ad2c8531b754fe30d287c80a8c4f88",
+      "expected_sha256": "999a7d3261c777478b337412afadfb45e9ad2c8531b754fe30d287c80a8c4f88",
+      "unchanged": true
+    },
+    {
+      "path": "Previous_Team\\Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main.zip",
+      "sha256": "999a7d3261c777478b337412afadfb45e9ad2c8531b754fe30d287c80a8c4f88",
+      "expected_sha256": "999a7d3261c777478b337412afadfb45e9ad2c8531b754fe30d287c80a8c4f88",
+      "unchanged": true
+    },
+    {
+      "path": "Previous_Team\\Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main\\Honeywell-20261117T090616Z-1-002.zip",
+      "sha256": "d7dc99c89a7270e4d0a53fb72775b0bd81a75a9dbdc10ecadd7c553c58aab92a",
+      "expected_sha256": "d7dc99c89a7270e4d0a53fb72775b0bd81a75a9dbdc10ecadd7c553c58aab92a",
+      "unchanged": true
+    },
+    {
+      "path": "docs\\stage85_v1\\inputs\\Honeywell_V5_Team_Package.zip",
+      "sha256": "ee476d7c7427d525fd3014cfa91b551e32c7ad80e03e90f7cd343880ada19e39",
+      "expected_sha256": "ee476d7c7427d525fd3014cfa91b551e32c7ad80e03e90f7cd343880ada19e39",
+      "unchanged": true
+    },
+    {
+      "path": "libraries\\Adafruit_BNO055\\OBJLoader\\OBJLoader.zip",
+      "sha256": "ad6f40ad8f39f3b04049d092cc64548db412e92dadf5a1bb7e86075b4ef6fba3",
+      "expected_sha256": "ad6f40ad8f39f3b04049d092cc64548db412e92dadf5a1bb7e86075b4ef6fba3",
+      "unchanged": true
+    }
+  ],
+  "all_unchanged": true
+}

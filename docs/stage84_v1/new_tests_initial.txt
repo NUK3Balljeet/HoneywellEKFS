@@ -1,0 +1,41 @@
+test_discover_does_not_create_a_capture (test_controlled_calibration.CalibrationWorkflowTests.test_discover_does_not_create_a_capture) ... ok
+test_hash_bound_selection_and_operator_evidence (test_controlled_calibration.CalibrationWorkflowTests.test_hash_bound_selection_and_operator_evidence) ... ok
+test_sign_mismatch_and_missing_gravity_refused (test_controlled_calibration.CalibrationWorkflowTests.test_sign_mismatch_and_missing_gravity_refused) ... ok
+test_six_face_candidate_recovers_diagonal_synthetic_parameters (test_controlled_calibration.CalibrationWorkflowTests.test_six_face_candidate_recovers_diagonal_synthetic_parameters) ... ok
+setUpClass (test_controlled_calibration.NativePressureGuardTests) ... ERROR
+
+======================================================================
+ERROR: setUpClass (test_controlled_calibration.NativePressureGuardTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\vardh\OneDrive\Documents\HoneywellEKFS\tests\test_controlled_calibration.py", line 77, in setUpClass
+    result=subprocess.run(['cl','/nologo','/EHsc','/std:c++14',str(cpp),'/Fe:'+str(cls.exe),'/Fo:'+str(folder/'guard.obj')],env=env,capture_output=True,text=True)
+  File "C:\Python314\Lib\subprocess.py", line 555, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\subprocess.py", line 1039, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        pass_fds, cwd, env,
+                        ^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+                        gid, gids, uid, umask,
+                        ^^^^^^^^^^^^^^^^^^^^^^
+                        start_new_session, process_group)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\subprocess.py", line 1553, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+                             # no special security
+                             ^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+                             cwd,
+                             ^^^^
+                             startupinfo)
+                             ^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] The system cannot find the file specified
+
+----------------------------------------------------------------------
+Ran 4 tests in 2.553s
+
+FAILED (errors=1)

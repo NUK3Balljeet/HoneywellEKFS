@@ -1,0 +1,45 @@
+source,line,session,relative_s,internal_id,received_frequency_hz,corrections,reasons,norad_id,navigation_admissible
+Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /gr_iridium/5min.parsed,3,five_minute,2.9357972,71,1626236800.0,"[0, 0, 2]",['unclean'],,False
+Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /gr_iridium/5min.parsed,32,five_minute,24.7156514,67,1626303872.0,"[0, 0, 3]",['truncated'],,False
+Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /gr_iridium/5min.parsed,71,five_minute,80.8745373,67,1626301824.0,"[0, 0, 2]",[],,False
+Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /gr_iridium/5min.parsed,74,five_minute,85.1944563,67,1626301696.0,"[0, 0, 0]",[],,False
+Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /gr_iridium/5min.parsed,78,five_minute,89.51437609999999,67,1626301568.0,"[0, 0, 5]",[],,False
+Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /gr_iridium/5min.parsed,80,five_minute,93.8342942,67,1626301056.0,"[0, 0, 4]",[],,False
+Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /gr_iridium/5min.parsed,87,five_minute,102.4741343,67,1626300672.0,"[0, 0, 0]",[],,False
+Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /gr_iridium/5min.parsed,89,five_minute,106.7940544,67,1626300416.0,"[0, 0, 0]",[],,False
+Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /gr_iridium/5min.parsed,149,five_minute,164.2130897,67,1626295424.0,"[0, 0, 0]",[],,False
+Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /gr_iridium/5min.parsed,167,five_minute,190.1327255,67,1626291712.0,"[0, 0, 0]",[],,False
+Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /gr_iridium/5min.parsed,173,five_minute,194.4526653,67,1626290944.0,"[0, 0, 2]",['truncated'],,False
+Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /gr_iridium/5min.parsed,185,five_minute,221.3623771,67,1626285952.0,"[0, 0, 2]",[],,False
+Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /gr_iridium/5min.parsed,200,five_minute,234.3222613,67,1626283136.0,"[0, 0, 0]",[],,False
+Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /gr_iridium/5min.parsed,206,five_minute,242.9622038,67,1626281216.0,"[0, 0, 0]",[],,False
+Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /gr_iridium/5min.parsed,217,five_minute,251.6021552,67,1626279040.0,"[0, 0, 1]",[],,False
+Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /gr_iridium/5min.parsed,225,five_minute,255.9221335,67,1626277760.0,"[0, 0, 0]",[],,False
+Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /gr_iridium/5min.parsed,238,five_minute,263.3021042,67,1626276096.0,"[0, 0, 0]",[],,False
+Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /gr_iridium/5min.parsed,241,five_minute,264.5621034,67,1626275712.0,"[0, 0, 0]",[],,False
+Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /gr_iridium/5min.parsed,252,five_minute,267.622091,67,1626274816.0,"[0, 0, 0]",[],,False
+Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /gr_iridium/5min.parsed,254,five_minute,268.8820902,67,1626274432.0,"[0, 0, 0]",[],,False
+Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /gr_iridium/5min.parsed,267,five_minute,271.9420854,67,1626273664.0,"[0, 0, 0]",[],,False
+Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /gr_iridium/5min.parsed,279,five_minute,277.52207549999997,67,1626272128.0,"[0, 0, 0]",[],,False
+Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /gr_iridium/5min.parsed,289,five_minute,280.5820744,67,1626271232.0,"[0, 0, 0]",[],,False
+Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /gr_iridium/5min.parsed,299,five_minute,284.9020746,67,1626270080.0,"[0, 0, 0]",[],,False
+Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /gr_iridium/5min.parsed,307,five_minute,289.22208059999997,67,1626268928.0,"[0, 0, 0]",[],,False
+Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /gr_iridium/5min.parsed,316,five_minute,293.54208669999997,67,1626267648.0,"[0, 0, 0]",[],,False
+Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /gr_iridium/5min.parsed,327,five_minute,297.86209529999996,67,1626266624.0,"[0, 0, 0]",[],,False
+Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /gr_iridium/5min.parsed,329,five_minute,298.5820963,0,1626099584.0,"[0, 0, 0]","['invalid_decoded_geometry', 'truncated']",,False
+Honeywell 2026 Fall -20261115T004107Z-1-003.zip!Honeywell 2026 Fall /gr_iridium/10min.parsed,6,ten_minute,4.1555963,72,1626272640.0,"[0, 0, 0]",[],,False
+Honeywell 2026 Fall -20261115T004107Z-1-003.zip!Honeywell 2026 Fall /gr_iridium/10min.parsed,158,ten_minute,136.3664422,99,1626293632.0,"[0, 0, 0]",[],,False
+Honeywell 2026 Fall -20261115T004107Z-1-003.zip!Honeywell 2026 Fall /gr_iridium/10min.parsed,178,ten_minute,147.5264468,72,1626251648.0,"[0, 0, 2]",[],,False
+Honeywell 2026 Fall -20261115T004107Z-1-003.zip!Honeywell 2026 Fall /gr_iridium/10min.parsed,180,ten_minute,149.32626430000002,99,1626292224.0,"[0, 0, 0]",[],,False
+Honeywell 2026 Fall -20261115T004107Z-1-003.zip!Honeywell 2026 Fall /gr_iridium/10min.parsed,212,ten_minute,164.8066613,72,1626249856.0,"[0, 0, 0]",[],,False
+Honeywell 2026 Fall -20261115T004107Z-1-003.zip!Honeywell 2026 Fall /gr_iridium/10min.parsed,219,ten_minute,171.01674119999998,0,1626082688.0,"[0, 0, 0]","['invalid_decoded_geometry', 'truncated']",,False
+Honeywell 2026 Fall -20261115T004107Z-1-003.zip!Honeywell 2026 Fall /gr_iridium/10min.parsed,221,ten_minute,173.4467761,72,1626248832.0,"[0, 0, 4]",[],,False
+Honeywell 2026 Fall -20261115T004107Z-1-003.zip!Honeywell 2026 Fall /gr_iridium/10min.parsed,322,ten_minute,258.3153074,99,1626276352.0,"[0, 0, 2]",[],,False
+Honeywell 2026 Fall -20261115T004107Z-1-003.zip!Honeywell 2026 Fall /gr_iridium/10min.parsed,330,ten_minute,262.63529570000003,99,1626275584.0,"[0, 0, 0]",[],,False
+Honeywell 2026 Fall -20261115T004107Z-1-003.zip!Honeywell 2026 Fall /gr_iridium/10min.parsed,523,ten_minute,495.0163098,65,1626281216.0,"[0, 0, 4]",[],,False
+Honeywell 2026 Fall -20261115T004107Z-1-003.zip!Honeywell 2026 Fall /gr_iridium/10min.parsed,532,ten_minute,503.6562595,65,1626279808.0,"[0, 0, 0]",['truncated'],,False
+Honeywell 2026 Fall -20261115T004107Z-1-003.zip!Honeywell 2026 Fall /gr_iridium/10min.parsed,556,ten_minute,522.5561663999999,65,1626277376.0,"[0, 0, 1]",[],,False
+Honeywell 2026 Fall -20261115T004107Z-1-003.zip!Honeywell 2026 Fall /gr_iridium/10min.parsed,560,ten_minute,526.8761513000001,65,1626276736.0,"[0, 0, 0]",[],,False
+Honeywell 2026 Fall -20261115T004107Z-1-003.zip!Honeywell 2026 Fall /gr_iridium/10min.parsed,569,ten_minute,535.5161241999999,65,1626275584.0,"[0, 0, 4]",[],,False
+Honeywell 2026 Fall -20261115T004107Z-1-003.zip!Honeywell 2026 Fall /gr_iridium/10min.parsed,574,ten_minute,544.156105,65,1626274176.0,"[0, 0, 0]",[],,False
+Honeywell 2026 Fall -20261115T004107Z-1-003.zip!Honeywell 2026 Fall /gr_iridium/10min.parsed,577,ten_minute,548.4760924,65,1626273536.0,"[0, 0, 0]",[],,False

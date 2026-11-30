@@ -1,0 +1,132 @@
+Honeywell V5 | Static Sensor Recording
+Team handoff  17 November 2026  source: HoneywellV5_20261117_005329.csv
+Executive summary
+The stationary acquisition contains 106,467 data rows across 84.56 minutes, averaging 20.98 recorded rows/s.
+Sequence numbers reveal 2 missing samples across one gap. All four BNO055 calibration fields are 3 in every
+saved row. These observations support an initial static noise and stability assessment, not proof of absolute
+accuracy or fully characterized inertial bias.
+Acquisition and integrity
+ Metric
+Recorded result
+UTC start
+2026-11-17 06:53:29.814000+00:00
+UTC end
+2026-11-17 08:18:03.554000+00:00
+Duration
+84.56 min
+Samples
+106,467
+Mean logged rate
+20.98 Hz
+Sequence gaps
+2 missing samples
+Number of columns
+39
+Calibration SYS / GYRO / ACCEL / MAG
+3 / 3 / 3 / 3 for all rows
+BNO055 status / self-test / error
+5 / 15 / 0 for all rows
+Sea-level pressure configured
+1024.38 hPa (constant)
+Selected sensor statistics
+ Channel
+Mean
+Std. dev.
+Min
+Max
+ax
+-0.2134
+0.0109
+-0.5500
+0.2100
+ay
+0.1056
+0.0099
+-0.0600
+0.2700
+az
+9.8253
+0.0147
+9.7200
+9.9900
+gx
+-0.0090
+0.0658
+-0.3120
+0.3120
+gy
+-0.0022
+0.0954
+-0.5630
+0.4380
+gz
+-0.0026
+0.0856
+-0.4380
+0.4380
+mx
+18.9236
+0.5301
+16.5620
+21.5620
+my
+4.6712
+0.4496
+2.8750
+6.5000
+mz
+-31.3610
+0.6256
+-34.2500
+-28.8750
+pressure_hpa
+989.7092
+0.0623
+989.4980
+989.8320
+temperature_c
+24.0266
+0.1895
+23.7480
+24.3970
+
+
+Channel
+Mean
+Std. dev.
+Min
+Max
+abs_alt_m
+289.5400
+0.5279
+288.5000
+291.3290
+relative_alt_m
+-0.4594
+0.5324
+-1.5060
+1.3420
+Column units follow the source dashboard convention; verify gyro and magnetometer units against the Arduino sketch before
+interpreting bias physically.
+
+
+Time-series overview
+Altitude observation
+Absolute barometric altitude begins at 289.915 m and ends at 289.263 m (net change -0.652 m). The observed
+minimum and maximum are 288.500 and 291.329 m. Because this is a pressure-derived quantity, changes can
+reflect atmospheric conditions and sensor behavior, not actual vertical motion.
+Interpretation and next steps
+ Use the original CSV for all numerical work; plots here are visual summaries and downsampled for display only.
+ Inspect time spacing, outliers and the two missing sequence numbers before using the dataset to tune a filter.
+ Estimate mean and standard deviation of static channels; use Allan deviation or time-averaging analysis to distinguish white noise
+from slower bias instability.
+
+
+ Calibrated BNO055 outputs and calibration statuses are not a substitute for independently verified raw, uncorrected sensor outputs.
+Verify the sketch and units before reporting intrinsic sensor bias.
+ For independent altitude accuracy, compare against a surveyed height or separately measured reference; the configured sea-level
+pressure is an external input.
+ Repeat static trials across days and temperatures, then add controlled motion trials before validating the UAV navigation EKF.
+Data provenance
+All numerical results were calculated from the supplied CSV. The earlier phone estimate of 946 ft ± 9.84 ft is not used as a truth
+reference in these statistics. No sensor hardware specification or ground-truth calibration was independently verified.

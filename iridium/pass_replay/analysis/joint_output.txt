@@ -1,0 +1,25 @@
+﻿238 pseudoranges, 1053 Doppler points
+
+-- Pseudorange only (gives the crystal error) --
+Pseudorange                                                  +277 m N   -189 m E  |err|   335 m   1σ N  113 E  252   used 234/238  eps -0.572 ppm ±0.000
+Pseudorange + crystal drift                                  +187 m N   -375 m E  |err|   420 m   1σ N  113 E  253   used 235/238  eps -0.573 ppm ±0.000; drift +0.021 ppm/900s ±0.004
+
+-- Doppler only --
+Doppler, crystal error free                                 +1591 m N  -4639 m E  |err|  4904 m   1σ N   79 E  419   used 1002/1053  eps -0.499 ppm ±0.001
+   (Doppler residual robust sigma = 38 Hz, used as Doppler weight below)
+Doppler, crystal error + drift free                          +947 m N   -121 m E  |err|   955 m   1σ N   56 E  422   used 780/1053  eps -0.545 ppm ±0.002; drift +0.184 ppm/900s ±0.009
+Doppler, crystal error FIXED from pseudorange               +2950 m N -13599 m E  |err| 13915 m   1σ N  134 E  675   used 1000/1053  eps -0.572 ppm (fixed)
+Doppler, crystal error+drift FIXED from pseudorange         +2694 m N -12915 m E  |err| 13193 m   1σ N  130 E  657   used 1000/1053  eps -0.573 ppm (fixed)
+
+-- Joint: one crystal error shared by pseudorange timing and Doppler --
+Joint                                                       +2585 m N  -6692 m E  |err|  7174 m   1σ N  108 E  418   used 1236/1291  eps -0.554 ppm ±0.001
+Joint + crystal drift                                       +1520 m N  -5283 m E  |err|  5497 m   1σ N  115 E  376   used 1219/1291  eps -0.560 ppm ±0.001; drift +0.098 ppm/900s ±0.006
+Joint + crystal drift + time-tag error                      +1035 m N  -2909 m E  |err|  3088 m   1σ N   91 E  313   used 1153/1291  eps -0.569 ppm ±0.001; drift +0.080 ppm/900s ±0.005; dt +0.356 s ±0.015
+Joint + crystal drift + per-sat tx offset                   +1073 m N  -3200 m E  |err|  3375 m   1σ N   65 E  173   used 1014/1291  eps -0.573 ppm ±0.000; drift +0.048 ppm/900s ±0.003; tx 43479:+365Hz, 43249:-112Hz, 43480:-108Hz
+
+-- Joint, with a separate constant Doppler offset (tuner/transmitter) so only the crystal DRIFT is shared --
+Joint + drift + Doppler offset                              +1003 m N  -2444 m E  |err|  2642 m   1σ N   66 E  220   used 1234/1291  eps -0.573 ppm ±0.001; drift +0.047 ppm/900s ±0.004; Doppler offset -114 Hz ±2
+Joint + drift + Doppler offset + time-tag                    +954 m N  -2287 m E  |err|  2478 m   1σ N   53 E  180   used 1200/1291  eps -0.574 ppm ±0.000; drift +0.048 ppm/900s ±0.003; Doppler offset -108 Hz ±2; dt +0.051 s ±0.011
+Doppler, crystal fixed from PR + Doppler offset             +1373 m N  -4199 m E  |err|  4418 m   1σ N   77 E  409   used 1002/1053  eps -0.573 ppm (fixed); Doppler offset -116 Hz ±2
+Doppler, crystal fixed from PR + per-sat offsets            +1260 m N  -5104 m E  |err|  5257 m   1σ N  102 E  367   used 788/1053  eps -0.573 ppm (fixed); tx 43479:+159Hz, 43249:-120Hz, 43480:-119Hz
+

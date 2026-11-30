@@ -1,0 +1,85 @@
+{
+  "created_utc": "2026-11-17T10:53:25.451757+00:00",
+  "files": [
+    {
+      "path": "INDEPENDENT_IRIDIUM_DOPPLER.md",
+      "sha256": "d31b26f2c99e0a91715608c75ad7110444cf97c67154189180bc726f1740f99c"
+    },
+    {
+      "path": "HISTORICAL_TLE_RECOVERY.md",
+      "sha256": "88eee0ad9f478adf32fa62acbb9d29f3c28124d7f4d478a83718c1b07036401d"
+    },
+    {
+      "path": "REAL_DOPPLER_READINESS.md",
+      "sha256": "1b977cbaaf594faf7ebe68ebe5a3f46096f6c5db75eb5d19cc33acb7d31ced01"
+    },
+    {
+      "path": "tools\\extract_independent_iridium.py",
+      "sha256": "e9a06ab4996a53d2fa6298a77d680050a265ba4d56dd4eea74cc67e769959084"
+    },
+    {
+      "path": "tools\\assess_independent_iridium.py",
+      "sha256": "f8378db89c2cf4f16091cc44b28f9ef997d0ae0018d6523c08493fe5d4b9ce56"
+    },
+    {
+      "path": "tools\\validate_october_tle.py",
+      "sha256": "84ea61d3f52fb910f93fd33752f6d254539b5f39c808f6e5e3076ec4393661af"
+    },
+    {
+      "path": "tools\\retrieve_october_tle_evidence.py",
+      "sha256": "d795df9e55cf8a2a190b74debbd40e29486197750715d32955d3ae0cdcd1a017"
+    },
+    {
+      "path": "tests\\test_independent_iridium.py",
+      "sha256": "b18beab56bd1e3d878bfed47b2145c36a7fd1a5978aba390ed599ec6d052206c"
+    },
+    {
+      "path": "docs\\independent_iridium\\run_v2\\detections.json",
+      "sha256": "869406f1baaa83ddc913c339196ac82b9f55d0534313d1284b23ff706205c8f5"
+    },
+    {
+      "path": "docs\\independent_iridium\\run_v2\\observations.jsonl",
+      "sha256": "4cee0bf50324cb8ce856d6b87e65fd98ad5b117a4c53a40bcb0071f5c11f48bd"
+    },
+    {
+      "path": "docs\\independent_iridium\\run_v2\\summary.json",
+      "sha256": "cc0ba9f0f06ce38a039b40fec88b89c51a4d4dc059e79b0696d865ec7a73d49b"
+    },
+    {
+      "path": "docs\\independent_iridium\\assessment_v3\\admission_status.json",
+      "sha256": "b2e1402a7b3f481701434783fb640c3fc38182f41c0e2f6526646963ed1c28fd"
+    },
+    {
+      "path": "docs\\independent_iridium\\assessment_v3\\figure_comparison.csv",
+      "sha256": "ece47865b4cf2a1aee954bc039e90b034c730519231d9a04dde027e044980620"
+    },
+    {
+      "path": "docs\\independent_iridium\\assessment_v3\\frequency_observations.jsonl",
+      "sha256": "3c7fb14d66dc051c4a523760e193927cbb19258926b41264badaec5b01e3dcaf"
+    },
+    {
+      "path": "docs\\independent_iridium\\assessment_v3\\independent_received_frequency.png",
+      "sha256": "bebb545470dde5a42d8c7b3e8b38d54e7ecb326952cd4f79b2f876439080cf34"
+    },
+    {
+      "path": "docs\\independent_iridium\\assessment_v3\\independent_vs_historical_figure.png",
+      "sha256": "9ef7a45afb9cb1f9e74966d9c73fe671066b6e3a0f6754066f57ab14293d58b2"
+    },
+    {
+      "path": "docs\\independent_iridium\\assessment_v3\\summary.json",
+      "sha256": "c2e96f3d275e3d285f7e97ad2cbcb2190209609b3f54f4a6edf816bc230d8dda"
+    },
+    {
+      "path": "docs\\independent_iridium\\assessment_v3\\timing.json",
+      "sha256": "fef0ba8f25a4f42b9e67e21eab200f64bf230a64ab7bfd82a858462b802a6808"
+    },
+    {
+      "path": "docs\\independent_iridium\\regression_tests.txt",
+      "sha256": "6a665d1d40fa7dc188b35f5f0f6ee138f3f1565f60de2a595027dd108dea4715"
+    },
+    {
+      "path": "docs\\independent_iridium\\preservation.json",
+      "sha256": "84a828fab78f514574c5ecb165e21333f06d55c6e2b4fb8d455aa68394ba0046"
+    }
+  ]
+}

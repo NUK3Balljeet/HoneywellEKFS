@@ -1,0 +1,217 @@
+{
+  "reference_latitude_deg": 44.987777,
+  "reference_longitude_deg": -93.234399,
+  "reference_height_m": null,
+  "reference_horizontal_uncertainty_m": null,
+  "approximate_distance_method": "WGS84_A times geocentric central angle; descriptive, not geodesic precision",
+  "candidate_errors": [
+    {
+      "latitude_deg": 39.22207243550064,
+      "longitude_deg": -106.59757498532605,
+      "horizontal_surface_distance_approx_m": 1277008.4371354177,
+      "altitude_error_m": null
+    },
+    {
+      "latitude_deg": 46.02627025297355,
+      "longitude_deg": -93.10705366814946,
+      "horizontal_surface_distance_approx_m": 116044.60122178057,
+      "altitude_error_m": null
+    },
+    {
+      "latitude_deg": 39.22207243550064,
+      "longitude_deg": -106.59757498532605,
+      "horizontal_surface_distance_approx_m": 1277008.4371354177,
+      "altitude_error_m": null
+    },
+    {
+      "latitude_deg": 39.4085912509367,
+      "longitude_deg": -106.60762002026706,
+      "horizontal_surface_distance_approx_m": 1266115.136287364,
+      "altitude_error_m": null
+    },
+    {
+      "latitude_deg": 39.502759902883774,
+      "longitude_deg": -106.61270972996307,
+      "horizontal_surface_distance_approx_m": 1260707.811814023,
+      "altitude_error_m": null
+    },
+    {
+      "latitude_deg": 38.93787345820047,
+      "longitude_deg": -93.92104996559348,
+      "horizontal_surface_distance_approx_m": 675382.2162555152,
+      "altitude_error_m": null
+    },
+    {
+      "latitude_deg": 39.22207235403294,
+      "longitude_deg": -106.59757498094847,
+      "horizontal_surface_distance_approx_m": 1277008.441945807,
+      "altitude_error_m": null
+    },
+    {
+      "latitude_deg": 39.82123289852619,
+      "longitude_deg": -106.63001419821141,
+      "horizontal_surface_distance_approx_m": 1242892.8217955085,
+      "altitude_error_m": null
+    },
+    {
+      "latitude_deg": 40.4203549598623,
+      "longitude_deg": -106.66295549284389,
+      "horizontal_surface_distance_approx_m": 1211445.5838769476,
+      "altitude_error_m": null
+    },
+    {
+      "latitude_deg": 41.019437531197525,
+      "longitude_deg": -106.69641164213634,
+      "horizontal_surface_distance_approx_m": 1182879.9758990514,
+      "altitude_error_m": null
+    },
+    {
+      "latitude_deg": 41.61847963202547,
+      "longitude_deg": -106.73039617451711,
+      "horizontal_surface_distance_approx_m": 1157409.7830868706,
+      "altitude_error_m": null
+    },
+    {
+      "latitude_deg": 42.217480320087226,
+      "longitude_deg": -106.76492344800104,
+      "horizontal_surface_distance_approx_m": 1135243.7694412977,
+      "altitude_error_m": null
+    },
+    {
+      "latitude_deg": 42.81643866629044,
+      "longitude_deg": -106.80000867592193,
+      "horizontal_surface_distance_approx_m": 1116579.1264026146,
+      "altitude_error_m": null
+    },
+    {
+      "latitude_deg": 43.41535377643005,
+      "longitude_deg": -106.83566798527742,
+      "horizontal_surface_distance_approx_m": 1101594.2271129957,
+      "altitude_error_m": null
+    },
+    {
+      "latitude_deg": 44.01422477817103,
+      "longitude_deg": -106.8719184752599,
+      "horizontal_surface_distance_approx_m": 1090441.158502245,
+      "altitude_error_m": null
+    },
+    {
+      "latitude_deg": 44.61305082179471,
+      "longitude_deg": -106.90877827663321,
+      "horizontal_surface_distance_approx_m": 1083238.6480935204,
+      "altitude_error_m": null
+    },
+    {
+      "latitude_deg": 45.211831085540524,
+      "longitude_deg": -106.94626662067898,
+      "horizontal_surface_distance_approx_m": 1080066.0825170458,
+      "altitude_error_m": null
+    },
+    {
+      "latitude_deg": 45.81056476612517,
+      "longitude_deg": -106.98440391030626,
+      "horizontal_surface_distance_approx_m": 1080959.2808103152,
+      "altitude_error_m": null
+    },
+    {
+      "latitude_deg": 46.409251087888755,
+      "longitude_deg": -107.02321178271063,
+      "horizontal_surface_distance_approx_m": 1085908.5286244778,
+      "altitude_error_m": null
+    },
+    {
+      "latitude_deg": 39.22207243550064,
+      "longitude_deg": -106.59757498532605,
+      "horizontal_surface_distance_approx_m": 1277008.4371354177,
+      "altitude_error_m": null
+    },
+    {
+      "latitude_deg": 39.22178474668375,
+      "longitude_deg": -106.61398691563718,
+      "horizontal_surface_distance_approx_m": 1278197.0134732854,
+      "altitude_error_m": null
+    },
+    {
+      "latitude_deg": 39.221496824964014,
+      "longitude_deg": -106.63033242653691,
+      "horizontal_surface_distance_approx_m": 1279381.1947537037,
+      "altitude_error_m": null
+    },
+    {
+      "latitude_deg": 39.2209207417292,
+      "longitude_deg": -106.66282631704527,
+      "horizontal_surface_distance_approx_m": 1281736.4749752248,
+      "altitude_error_m": null
+    },
+    {
+      "latitude_deg": 39.218901196011025,
+      "longitude_deg": -106.77453797203586,
+      "horizontal_surface_distance_approx_m": 1289845.9100386326,
+      "altitude_error_m": null
+    },
+    {
+      "latitude_deg": 42.605089015502216,
+      "longitude_deg": -100.28877565585682,
+      "horizontal_surface_distance_approx_m": 627133.7298027971,
+      "altitude_error_m": null
+    },
+    {
+      "latitude_deg": 46.70062915543719,
+      "longitude_deg": -106.92996776139525,
+      "horizontal_surface_distance_approx_m": 1081194.5086787287,
+      "altitude_error_m": null
+    },
+    {
+      "latitude_deg": 38.9561804466686,
+      "longitude_deg": -93.93329716564153,
+      "horizontal_surface_distance_approx_m": 673440.3681600878,
+      "altitude_error_m": null
+    },
+    {
+      "latitude_deg": 45.67825311039468,
+      "longitude_deg": -92.90441267790096,
+      "horizontal_surface_distance_approx_m": 81117.14189217408,
+      "altitude_error_m": null
+    },
+    {
+      "latitude_deg": 42.77416441097024,
+      "longitude_deg": -94.12518520262029,
+      "horizontal_surface_distance_approx_m": 256566.58010591177,
+      "altitude_error_m": null
+    },
+    {
+      "latitude_deg": 46.17800604470968,
+      "longitude_deg": -95.45630456527785,
+      "horizontal_surface_distance_approx_m": 218459.7596306906,
+      "altitude_error_m": null
+    },
+    {
+      "latitude_deg": 38.833266397834684,
+      "longitude_deg": -92.33270767673316,
+      "horizontal_surface_distance_approx_m": 688681.6714366282,
+      "altitude_error_m": null
+    }
+  ],
+  "position_conditioned_baseline": {
+    "latitude_deg": 44.987777,
+    "longitude_deg": -93.234399,
+    "altitude_m": 0.0,
+    "lag_s": 42.33968924334232,
+    "common_offset_at_train_center_hz": -8.489459986651266,
+    "common_drift_hz_per_s": 0.0,
+    "clock_center_relative_s": 177.54735739130433,
+    "train_rms_hz": 9.939515943201137,
+    "heldout_rms_hz": 10.913320538653052,
+    "minimum_train_elevation_deg": 17.527350840157442,
+    "minimum_heldout_elevation_deg": 51.453532418015676,
+    "success": true,
+    "nfev": 12,
+    "optimality": 0.17024853707914372,
+    "initial_latitude_deg": 44.987777,
+    "initial_longitude_deg": -93.234399,
+    "initial_lag_s": -50.0,
+    "altitude_on_bound": false,
+    "lag_on_bound": false,
+    "start_index": 0
+  }
+}

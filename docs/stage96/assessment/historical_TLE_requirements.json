@@ -1,0 +1,70 @@
+{
+  "available_catalog_ids": [
+    43931
+  ],
+  "available_epochs": [
+    "2026-10-29T06:00:06.885216Z",
+    "2026-10-29T22:44:46.886496Z",
+    "2026-10-30T02:05:42.885024Z",
+    "2026-10-30T08:47:34.882944Z",
+    "2026-10-30T20:30:50.879520Z",
+    "2026-10-30T22:11:18.862368Z",
+    "2026-10-31T06:33:38.855232Z",
+    "2026-10-31T09:54:34.852032Z",
+    "2026-10-31T19:57:22.845024Z",
+    "2026-10-31T21:37:50.841696Z"
+  ],
+  "required_mapping_first": [
+    {
+      "session": "five_minute",
+      "internal_ids": [
+        67,
+        71
+      ],
+      "catalog_ids": null
+    },
+    {
+      "session": "ten_minute",
+      "internal_ids": [
+        65,
+        72,
+        99
+      ],
+      "catalog_ids": null
+    },
+    {
+      "session": "unknown_short",
+      "internal_ids": [
+        43
+      ],
+      "catalog_ids": null
+    }
+  ],
+  "October_request_dates": [
+    "2026-10-29",
+    "2026-10-31"
+  ],
+  "predicted_only_candidates": [
+    {
+      "name": "IRIDIUM 126",
+      "norad_id": 42809
+    },
+    {
+      "name": "IRIDIUM 132",
+      "norad_id": 42961
+    }
+  ],
+  "known_conditional_candidate": {
+    "internal_id": 67,
+    "norad_id": 43931,
+    "dated_mapping_verified": false
+  },
+  "undated_short_capture_claim": {
+    "internal_id": 43,
+    "name": "IRIDIUM 140",
+    "norad_id": 43252,
+    "mapping_source": "PDF screenshot says 2020 map",
+    "capture_date": null
+  },
+  "warning": "No ID+100 conversion. Predicted names do not identify received IDs. NORADs for 71/65/72/99 cannot be specified honestly until a dated mapping is supplied."
+}

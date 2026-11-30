@@ -1,0 +1,98 @@
+[
+  {
+    "source": "Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /Notes_NTGN/AllanVariance_Files/log_imu.m",
+    "size": 14782,
+    "sha256": "ccc49fe070f881528c2fb1fa6ad0831954be2e5eff61308798228b047330d1a9",
+    "crc32": "f9ed175d",
+    "fully_read": true,
+    "directory": false
+  },
+  {
+    "source": "Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /gr_iridium/5min.parsed",
+    "size": 169616,
+    "sha256": "426689b491097cab441e97759adbfce3acb625294d6a2a797400f4994c268777",
+    "crc32": "9201030f",
+    "fully_read": true,
+    "directory": false
+  },
+  {
+    "source": "Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /Notes_NTGN/Iridium_Decode_Figures/5Min/measurement_table.pdf",
+    "size": 48342,
+    "sha256": "893cbde2e4c22f9fd7850e7aa2ff875950c099901e9e38f838107522d8e440c8",
+    "crc32": "1774a2fa",
+    "fully_read": true,
+    "directory": false
+  },
+  {
+    "source": "Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /Notes_NTGN/Iridium_Decode_Figures/5Min/DecodeComparision.pdf",
+    "size": 233221,
+    "sha256": "a9d84281c96f0dfe300feb8c814fc9d33bd9d2e60190e97b838e71709e65d134",
+    "crc32": "c0c763ca",
+    "fully_read": true,
+    "directory": false
+  },
+  {
+    "source": "Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /Tyson/Data/capture_ira.iq",
+    "size": 144000000,
+    "sha256": "a6bd57e580e1e873231b6ad522197c21dfa7972609681f816f7e667eae4ea4a3",
+    "crc32": "c44ff818",
+    "fully_read": true,
+    "directory": false
+  },
+  {
+    "source": "Honeywell 2026 Fall -20261115T004107Z-1-003.zip!Honeywell 2026 Fall /Tyson/Data/capture_ira_5min.iq",
+    "size": 1440000000,
+    "sha256": "d83e4c53ecc22b7cf01d401c806841eb5ecbd55bc036f38d00ad462dad91add1",
+    "crc32": "b44c26b0",
+    "fully_read": true,
+    "directory": false
+  },
+  {
+    "source": "Honeywell 2026 Fall -20261115T004107Z-1-003.zip!Honeywell 2026 Fall /Notes_NTGN/Iridium_Decode_Figures/5Min/doppler_vs_tle_sat_norad_43931.pdf",
+    "size": 42217,
+    "sha256": "be7f0e0c054e3b6b024ac9f112f1b53861be8e7b9546f0983805847e8be5fbfa",
+    "crc32": "8a852434",
+    "fully_read": true,
+    "directory": false
+  },
+  {
+    "source": "Honeywell 2026 Fall -20261115T004107Z-1-003.zip!Honeywell 2026 Fall /Notes_NTGN/Iridium_Decode_Figures/5Min/the_whole_pass_norad_43931.pdf",
+    "size": 57138,
+    "sha256": "de25b29cf1db525671b12e0c1fde6fce73fc207488debdd634dc10eb298a27af",
+    "crc32": "2c905811",
+    "fully_read": true,
+    "directory": false
+  },
+  {
+    "source": "Honeywell 2026 Fall -20261115T004107Z-1-003.zip!Honeywell 2026 Fall /gr_iridium/10min.parsed",
+    "size": 266637,
+    "sha256": "68fefcedb3c9f49a0a00a10f5a702f7fea972a1a9c691067b8422a6a95997fbd",
+    "crc32": "0a48c35e",
+    "fully_read": true,
+    "directory": false
+  },
+  {
+    "source": "Honeywell 2026 Fall -20261115T004107Z-1-003.zip!Honeywell 2026 Fall /Notes_NTGN/Iridium_Notes/RecoveringRawIQ_25-2026/RawBreakUp1_3.mat",
+    "size": 22990500,
+    "sha256": "3f915629f396db57d6b26a83ff135bda301a36dd0a841204ab0d3d4b9a6ba64c",
+    "crc32": "beb64bd1",
+    "fully_read": true,
+    "directory": false
+  },
+  {
+    "source": "Honeywell 2026 Fall -20261115T004107Z-1-003.zip!Honeywell 2026 Fall /Notes_NTGN/Iridium_Notes/RecoveringRawIQ_25-2026/RawBreakup1_1.mat",
+    "size": 23097977,
+    "sha256": "514cc050f15a2eba1856316e9adf0aa64e3a6236e12af209f3c933042c85a2c7",
+    "crc32": "29678247",
+    "fully_read": true,
+    "directory": false
+  },
+  {
+    "source": "Honeywell 2026 Fall -20261115T004107Z-1-003.zip!Honeywell 2026 Fall /Notes_NTGN/Iridium_Notes/RecoveringRawIQ_25-2026/RawBreakUp1_2.mat",
+    "size": 22920644,
+    "sha256": "41f67000a2c6d02f9737f15391f6a7793a691407fe37db0be503745b4f6d9893",
+    "crc32": "37fc3d1c",
+    "fully_read": true,
+    "directory": false
+  }
+]

@@ -1,0 +1,22 @@
+﻿ring alerts: 250  timestamp bases: ['CORRELATED_UNIQUE_WORD']
+matched to a satellite with ephemeris: 234
+
+NORAD 43249: 9 ring alerts, t = 480.0-798.2 s, range 793-1952 km
+  offset (mod 90 ms) = 81.1055 ms, drift = -0.554 us/s (-0.554 ppm)
+  residual after offset+drift: robust sigma = 0.80 us (239 m), rms of inliers = 1.31 us (394 m), outliers = 0
+  same fit WITHOUT range correction: rms = 273.5 us  (range-rate signal the model must explain)
+
+NORAD 43479: 131 ring alerts, t = 14.2-403.4 s, range 1366-2066 km
+  offset (mod 90 ms) = 81.3329 ms, drift = -0.575 us/s (-0.575 ppm)
+  residual after offset+drift: robust sigma = 1.93 us (579 m), rms of inliers = 1.84 us (553 m), outliers = 0
+  same fit WITHOUT range correction: rms = 535.1 us  (range-rate signal the model must explain)
+
+NORAD 43480: 94 ring alerts, t = 532.6-884.5 s, range 1521-2053 km
+  offset (mod 90 ms) = 81.0334 ms, drift = -0.570 us/s (-0.570 ppm)
+  residual after offset+drift: robust sigma = 1.72 us (514 m), rms of inliers = 1.64 us (490 m), outliers = 0
+  same fit WITHOUT range correction: rms = 417.9 us  (range-rate signal the model must explain)
+
+JOINT (one clock drift for all satellites + per-satellite offset): drift = -0.572 ppm, rms = 1.82 us (547 m)
+  per-satellite offset mod 90 ms, NORAD 43249: 81.2015 ms
+  per-satellite offset mod 90 ms, NORAD 43479: 81.2040 ms
+  per-satellite offset mod 90 ms, NORAD 43480: 81.2038 ms

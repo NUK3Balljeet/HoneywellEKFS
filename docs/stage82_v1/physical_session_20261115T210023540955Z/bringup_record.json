@@ -1,0 +1,129 @@
+{
+  "created_utc": "2026-11-15T21:00:23.542351+00:00",
+  "authority": [
+    "HARDWARE_BRINGUP.md",
+    "BENCH_TEST_CHECKLIST.md",
+    "HARDWARE_READINESS.md",
+    "OPERATOR_GUIDE.md"
+  ],
+  "operator": null,
+  "asset_ids": {
+    "board": null,
+    "bno055": null,
+    "dps310": null
+  },
+  "observations": [
+    {
+      "date": "2026-11-16",
+      "source": "operator report and supplied dashboard screenshot; no agent device access",
+      "operator_report": {
+        "port": "COM8",
+        "samples": 221,
+        "invalid_rows": 0,
+        "BNO_mode": 12,
+        "cal_sys": 0,
+        "cal_gyro": 3,
+        "cal_accel": 0,
+        "cal_mag": 0,
+        "accel_norm_approx_m_s2": 9.64,
+        "pressure_approx_hpa": 993.7,
+        "bad_baro": 2
+      },
+      "screenshot": {
+        "path": "docs\\stage82_v1\\physical_session_20261115T210023540955Z\\dashboard_v3_20261116.png",
+        "sha256": "205d5c99068ebfb67ebc854bd4d68ebec0f3f775e199cbcccef4d44eba68de0a",
+        "samples": 793,
+        "invalid_rows": 0,
+        "bad_baro": 2,
+        "recording": false,
+        "BNO_mode": 12,
+        "cal_sys": 0,
+        "cal_gyro": 3,
+        "cal_accel": 0,
+        "cal_mag": 0
+      },
+      "interpretation": "Two distinct reported/displayed counter snapshots; no rates or dataset inferred. Values are dashboard observations, not independently calibrated measurements."
+    }
+  ],
+  "checks": [
+    {
+      "id": "E00.power_state",
+      "status": "PASS",
+      "evidence": "Operator reports powered live telemetry on COM8; supply arrangement unverified."
+    },
+    {
+      "id": "E00.board_identity",
+      "status": "INCONCLUSIVE",
+      "evidence": "Operator identifies Uno/BNO055/DPS310; markings/breakout schematics pending."
+    },
+    {
+      "id": "E00.bno_breakout_identity",
+      "status": "INCONCLUSIVE",
+      "evidence": "Operator identifies Uno/BNO055/DPS310; markings/breakout schematics pending."
+    },
+    {
+      "id": "E00.dps_breakout_identity",
+      "status": "INCONCLUSIVE",
+      "evidence": "Operator identifies Uno/BNO055/DPS310; markings/breakout schematics pending."
+    },
+    {
+      "id": "E00.electrical_inspection",
+      "status": "NOT_RUN",
+      "evidence": null
+    },
+    {
+      "id": "E00.mounting",
+      "status": "NOT_RUN",
+      "evidence": null
+    },
+    {
+      "id": "E00.preservation",
+      "status": "NOT_RUN",
+      "evidence": null
+    },
+    {
+      "id": "E00.port_identity",
+      "status": "INCONCLUSIVE",
+      "evidence": "COM8 live stream observed; physical board/MCU and USB asset association not independently documented."
+    },
+    {
+      "id": "E00.upload_approval",
+      "status": "NOT_RUN",
+      "evidence": null
+    },
+    {
+      "id": "V3.live_dashboard_telemetry",
+      "status": "PASS",
+      "evidence": "Operator/screenshot show active parsed values; transport integrity, hardware units and conversion freshness unverified."
+    },
+    {
+      "id": "V3.external_calibration_and_heading",
+      "status": "INCONCLUSIVE",
+      "evidence": "Sys/accel/mag flags 0; gyro 3 is internal status, not external calibration."
+    },
+    {
+      "id": "V3.pressure_clean_run",
+      "status": "INCONCLUSIVE",
+      "evidence": "Bad baro=2 lifetime count; timing/cause and recording membership unknown."
+    },
+    {
+      "id": "V3.stationary_capture",
+      "status": "NOT_RUN",
+      "evidence": null
+    },
+    {
+      "id": "V3.motion_capture",
+      "status": "NOT_RUN",
+      "evidence": null
+    }
+  ],
+  "permissions": {
+    "device_interaction": false,
+    "reset": false,
+    "upload": false,
+    "EEPROM_modification": false
+  },
+  "device_operations_performed": [],
+  "navigation_admitted": false,
+  "diagnostic_only": true
+}

@@ -1,0 +1,13 @@
+test_approach_and_recession_signs (test_real_iridium_orbit_comparison.RealOrbitComparisonTests.test_approach_and_recession_signs) ... ok
+test_exact_existing_sgp4_frame_replay (test_real_iridium_orbit_comparison.RealOrbitComparisonTests.test_exact_existing_sgp4_frame_replay) ... ok
+test_holdout_does_not_change_offset (test_real_iridium_orbit_comparison.RealOrbitComparisonTests.test_holdout_does_not_change_offset) ... ok
+test_real_residuals_recomputed_independently (test_real_iridium_orbit_comparison.RealOrbitComparisonTests.test_real_residuals_recomputed_independently) ... ok
+test_selection_precedes_capture_and_has_valid_checksum (test_real_iridium_orbit_comparison.RealOrbitComparisonTests.test_selection_precedes_capture_and_has_valid_checksum) ... ok
+test_split_and_original_independent_selection (test_real_iridium_orbit_comparison.RealOrbitComparisonTests.test_split_and_original_independent_selection) ... ok
+test_timing_sign_and_interpolation_accuracy (test_real_iridium_orbit_comparison.RealOrbitComparisonTests.test_timing_sign_and_interpolation_accuracy) ... ok
+test_unverified_data_remains_rejected (test_real_iridium_orbit_comparison.RealOrbitComparisonTests.test_unverified_data_remains_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.201s
+
+OK

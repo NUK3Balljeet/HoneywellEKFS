@@ -1,0 +1,135 @@
+{
+  "schema": "honeywell.real-orbit-comparison/1",
+  "tle_path": "C:\\Users\\vardh\\Downloads\\norad_43931_oct29_31_2026.txt",
+  "tle_raw_sha256": "f4aa2fe91736ad90e5af51ef5649115adc533aacef9422df9847fff58a540e7f",
+  "source_provenance": "Space-Track GP_HISTORY; direct download reported by user; retrieval UTC unspecified; exact prior-team set unknown",
+  "utc_anchor_verified": false,
+  "identity_verified": false,
+  "navigation_admissible": false,
+  "capture_start_hypothesis": "2026-10-30T23:59:00.000000Z",
+  "nominal_carrier_hz": 1626270833.3333333,
+  "receiver_lat_deg": 44.987777,
+  "receiver_lon_deg": -93.234399,
+  "receiver_ellipsoid_height_hypothesis_m": 0,
+  "receiver_location_uncertainty_m": null,
+  "receiver_height_uncertainty_m": null,
+  "selected_tle_epoch": "2026-10-30T22:11:18.862368Z",
+  "selected_tle_sha256": "0938cf4835162f48578689ef5155ee7d342797d9f756e1cc3e9d85d5bf84aebd",
+  "selected_line1": "1 43931U 19002K   26303.92452387  .00000029  00000-0  31386-5 0  9993",
+  "selected_line2": "2 43931  86.3921 296.8596 0002254  94.7549 265.3904 14.34217783408413",
+  "tle_age_start_days": 0.07478168555555553,
+  "maximum_tle_age_days": 3,
+  "eop_diagnostics": {
+    "predictive_eop": true,
+    "ut1_minus_utc_s": -0.05383106539297335,
+    "polar_motion_x_rad": 6.790158881293849e-07,
+    "polar_motion_y_rad": 1.5412906126028306e-06,
+    "eop_sha256": "f7c0e9e5033b92ecd2488cf20cdf015c8aa2229f3153eceafd17d862b19fc961",
+    "leap_sha256": "6cb6f5d4b819f2e568e25db4b0b26d89dedf031fdffb18bc94d40f4e94e268d7"
+  },
+  "count": 35,
+  "train_count": 18,
+  "heldout_count": 17,
+  "zero_lag": {
+    "offset_hz": -7540.356881444066,
+    "train_rms_hz": 3891.58907534274,
+    "heldout_rms_hz": 3766.274199017284
+  },
+  "fitted_lag_s": 42.353807664994896,
+  "lag_convention": "prediction evaluated at provisional observation UTC plus lag",
+  "fitted": {
+    "offset_hz": -6.995145854738003,
+    "train_rms_hz": 12.719312556903676,
+    "heldout_rms_hz": 6.649445485539903
+  },
+  "unfitted_rms_hz": 8496.223573861382,
+  "fitted_start_hypothesis": "2026-10-30T23:59:42.353808Z",
+  "all_point_rms_using_training_fit_hz": 10.23120373321812,
+  "chronological_holdout": {
+    "train_count": 23,
+    "heldout_count": 12,
+    "train_last_relative_s": 267.62063666666666,
+    "heldout_first_relative_s": 268.88071,
+    "fitted_lag_s": 42.33968924358723,
+    "offset_hz": -8.489470588715864,
+    "train_rms_hz": 9.939510040215579,
+    "heldout_rms_hz": 10.913301581654405
+  },
+  "narrow_timing_comparisons": [
+    {
+      "lag_s": -0.1,
+      "offset_hz": -7555.905386692485,
+      "train_rms_hz": 3900.0966394969623,
+      "heldout_rms_hz": 3774.498081052091
+    },
+    {
+      "lag_s": 0.0,
+      "offset_hz": -7540.35688032828,
+      "train_rms_hz": 3891.58907771249,
+      "heldout_rms_hz": 3766.274214156629
+    },
+    {
+      "lag_s": 0.1,
+      "offset_hz": -7524.796576962135,
+      "train_rms_hz": 3883.0767201090216,
+      "heldout_rms_hz": 3758.045588304329
+    },
+    {
+      "lag_s": 1.0,
+      "offset_hz": -7384.223726833628,
+      "train_rms_hz": 3806.251064964631,
+      "heldout_rms_hz": 3683.775147374285
+    },
+    {
+      "lag_s": 10.0,
+      "offset_hz": -5926.8400462056825,
+      "train_rms_hz": 3018.1157780647986,
+      "heldout_rms_hz": 2921.335706671072
+    },
+    {
+      "lag_s": 30.0,
+      "offset_hz": -2377.351480769394,
+      "train_rms_hz": 1169.9252955330016,
+      "heldout_rms_hz": 1131.276785029725
+    },
+    {
+      "lag_s": 42.0,
+      "offset_hz": -76.3838896418199,
+      "train_rms_hz": 35.77795224571985,
+      "heldout_rms_hz": 31.882308718747247
+    },
+    {
+      "lag_s": 43.0,
+      "offset_hz": 119.93722466856178,
+      "train_rms_hz": 62.353334461265504,
+      "heldout_rms_hz": 60.51781282979871
+    },
+    {
+      "lag_s": 60.0,
+      "offset_hz": 3533.677458581475,
+      "train_rms_hz": 1635.6647979312017,
+      "heldout_rms_hz": 1578.4493166385914
+    }
+  ],
+  "conditional_iid_linearized_offset_se_hz": 7.329051771022142,
+  "conditional_iid_linearized_lag_se_s": 0.03365071900838775,
+  "frequency_time_parameter_correlation": 0.9009772945238533,
+  "interpolation_exact_prediction_max_difference_hz": 9.269031650660509e-05,
+  "lag_search_bounds_s": [
+    -60,
+    60
+  ],
+  "total_frequency_uncertainty_hz": null,
+  "observed_span_hz": [
+    -4216.780246496201,
+    32140.366025209427
+  ],
+  "predicted_span_hz": [
+    7242.1218431407,
+    33419.68519033335
+  ],
+  "inputs_sha256": {
+    "docs\\independent_iridium\\assessment_v3\\frequency_observations.jsonl": "3c7fb14d66dc051c4a523760e193927cbb19258926b41264badaec5b01e3dcaf",
+    "tools\\compare_real_iridium_orbit.py": "3d4cb5374d84ab175cc72566abaf582f5e5548ed9a4ce0c246768638b24db6af"
+  }
+}

@@ -1,0 +1,452 @@
+[
+  {
+    "seed": 723000,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 117.66538520765702,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723001,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 102.87252094360825,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723002,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 122.04289374740789,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723003,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 120.56659465855937,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723004,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 132.62541960597133,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723005,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 97.58176238153123,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723006,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 128.99945341654794,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723007,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 97.62575164433942,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723008,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 110.07802436087063,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723009,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 120.16555138617177,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723010,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 110.93213171162807,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723011,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 119.63296209332673,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723012,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 109.49808387364851,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723013,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 159.12158622332615,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723014,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 112.61575233477647,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723015,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 136.46322811961122,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723016,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 102.34848924158648,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723017,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 103.36047188885625,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723018,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 114.11754766795084,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723019,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 110.7370655190323,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723020,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 119.14045418317822,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723021,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 108.60289924057788,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723022,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 103.66601242472701,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723023,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 107.78721737112289,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723024,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 125.99126101554714,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723025,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 125.90383544134987,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723026,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 118.15688953275503,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723027,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 145.9232115743794,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723028,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 76.625818802886,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723029,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 109.05509836846782,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723030,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 135.17546429575614,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723031,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 113.69404980570826,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723032,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 114.65340674090473,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723033,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 138.1863141522342,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723034,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 137.6943517227396,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723035,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 117.95232807304691,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723036,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 113.41352329107568,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723037,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 120.93532060683744,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723038,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 102.53324098074877,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723039,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 129.74420850837916,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723040,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 146.15396756032263,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723041,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 117.18234169259819,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723042,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 111.46399953679041,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723043,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 109.69060472369266,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723044,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 120.28596433170253,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723045,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 130.93257827222945,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723046,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 133.71289216875812,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723047,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 106.49459695956327,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723048,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 97.68750277780427,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 723049,
+    "scenario": "unconfirmed_rest",
+    "accepted": false,
+    "reason": "rest_not_independently_confirmed",
+    "stationary_nis": 124.38801458422299,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  }
+]

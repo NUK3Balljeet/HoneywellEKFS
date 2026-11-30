@@ -1,0 +1,29 @@
+﻿python : C:\Users\vardh\AppData\Roaming\Python\Python314\site-packages\numpy\_core\fromnumeric.py:3862: RuntimeWarning: Mean of empty slice
+At line:4 char:1
++ python -P $f "C:\SYSTEMS2Navigationand Localization\iridium_reprocess ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\vardh\... of empty slice:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  return _methods._mean(a, axis=axis, dtype=dtype,
+C:\Users\vardh\AppData\Roaming\Python\Python314\site-packages\numpy\_core\_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+238 pseudoranges, 0 Doppler points
+
+-- Pseudorange only (gives the crystal error) --
+Pseudorange                                                  +277 m N   -189 m E  |err|   335 m   1σ N  113 E  252   used 234/238  eps -0.572 ppm ±0.000
+Pseudorange + crystal drift                                  +187 m N   -375 m E  |err|   420 m   1σ N  113 E  253   used 235/238  eps -0.573 ppm ±0.000; drift +0.021 ppm/900s ±0.004
+
+-- Doppler only --
+Traceback (most recent call last):
+  File "C:\IridiumPassReplay\analysis\joint.py", line 117, in <module>
+    p = fit(['E', 'N', 'eps'], False, True, label='Doppler, crystal error free')
+  File "C:\IridiumPassReplay\analysis\joint.py", line 99, in fit
+    cov = np.linalg.inv(J[mask].T @ J[mask]) * chi**2
+          ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vardh\AppData\Roaming\Python\Python314\site-packages\numpy\linalg\_linalg.py", line 659, in inv
+    ainv = _umath_linalg.inv(a, signature=signature)
+  File "C:\Users\vardh\AppData\Roaming\Python\Python314\site-packages\numpy\linalg\_linalg.py", line 144, in _raise_linalgerror_singular
+    raise LinAlgError("Singular matrix")
+numpy.linalg.LinAlgError: Singular matrix
+

@@ -1,0 +1,1005 @@
+{
+  "acquisition_authenticity": "not_established_by_this_preparation_hash",
+  "archive_members": [
+    {
+      "archive_id": "A",
+      "compressed_bytes": 2,
+      "crc32_central_directory": "00000000",
+      "directory": true,
+      "hash_scope": "container_hash_and_member_CRC_only",
+      "member_path": "Honeywell 2026 Fall /Notes_NTGN/Iridium_Decode_Figures/10Min/",
+      "sha256": null,
+      "size_bytes": 0
+    },
+    {
+      "archive_id": "A",
+      "compressed_bytes": 2,
+      "crc32_central_directory": "00000000",
+      "directory": true,
+      "hash_scope": "container_hash_and_member_CRC_only",
+      "member_path": "Honeywell 2026 Fall /PDR/Photos/",
+      "sha256": null,
+      "size_bytes": 0
+    },
+    {
+      "archive_id": "A",
+      "compressed_bytes": 2370,
+      "crc32_central_directory": "030f1eb0",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /PDR/RiskMatrix.tex",
+      "sha256": "e52b24187a2ea7ab5396e389e79927b6ffd0cbe61a67f45eb9849d1b1cd9d2a5",
+      "size_bytes": 5438
+    },
+    {
+      "archive_id": "A",
+      "compressed_bytes": 4885,
+      "crc32_central_directory": "f9ed175d",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /Notes_NTGN/AllanVariance_Files/log_imu.m",
+      "sha256": "ccc49fe070f881528c2fb1fa6ad0831954be2e5eff61308798228b047330d1a9",
+      "size_bytes": 14782
+    },
+    {
+      "archive_id": "A",
+      "compressed_bytes": 213306,
+      "crc32_central_directory": "7124357e",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /RolesUpdated.pdf",
+      "sha256": "6b45151c7ef32f08c9daf0147d8b4066f0559762e67f86bf4208241505963469",
+      "size_bytes": 221203
+    },
+    {
+      "archive_id": "A",
+      "compressed_bytes": 39932,
+      "crc32_central_directory": "9201030f",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /gr_iridium/5min.parsed",
+      "sha256": "426689b491097cab441e97759adbfce3acb625294d6a2a797400f4994c268777",
+      "size_bytes": 169616
+    },
+    {
+      "archive_id": "A",
+      "compressed_bytes": 329056,
+      "crc32_central_directory": "1728a3af",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /PDR/RISK ASSEMENT MATRIX.png",
+      "sha256": "f37f1a56472adcceff78b2c900977eae2649fde7f9ef6a6a1e89551ff7291953",
+      "size_bytes": 329001
+    },
+    {
+      "archive_id": "A",
+      "compressed_bytes": 42877,
+      "crc32_central_directory": "1774a2fa",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /Notes_NTGN/Iridium_Decode_Figures/5Min/measurement_table.pdf",
+      "sha256": "893cbde2e4c22f9fd7850e7aa2ff875950c099901e9e38f838107522d8e440c8",
+      "size_bytes": 48342
+    },
+    {
+      "archive_id": "A",
+      "compressed_bytes": 176442,
+      "crc32_central_directory": "15a8a6d1",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /gr_iridium/10min_frequency_vs_time.png",
+      "sha256": "7205f0e517bb901462312e999e4a6f7212ec9db5d8979d740b098d1220b18493",
+      "size_bytes": 176412
+    },
+    {
+      "archive_id": "A",
+      "compressed_bytes": 6485,
+      "crc32_central_directory": "2e19c228",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /Tyson/9_21 discussion.docx",
+      "sha256": "86dac3007543052e93c54170fdabb19140f3c02454f1aaad633b94f3a0af5214",
+      "size_bytes": 6480
+    },
+    {
+      "archive_id": "A",
+      "compressed_bytes": 164078,
+      "crc32_central_directory": "69ba7249",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /gr_iridium/5min_frequency_vs_time.png",
+      "sha256": "28db8c839ee8cf627481e16833accbb35e593dfff63baa9993099880ae484955",
+      "size_bytes": 164048
+    },
+    {
+      "archive_id": "A",
+      "compressed_bytes": 321297,
+      "crc32_central_directory": "ee1dff06",
+      "directory": false,
+      "hash_scope": "container_hash_and_member_CRC_only",
+      "member_path": "Honeywell 2026 Fall /Resources/Software_Defined_Radio_Four-Element_Antenna_Array_Design_with_Nanosecond_Synchronisation (1).pdf",
+      "sha256": null,
+      "size_bytes": 348198
+    },
+    {
+      "archive_id": "A",
+      "compressed_bytes": 157969,
+      "crc32_central_directory": "4ddbdc43",
+      "directory": false,
+      "hash_scope": "container_hash_and_member_CRC_only",
+      "member_path": "Honeywell 2026 Fall /Trade Study 2/Improved Frequency Estimation by Interpolated DFT Method.pdf",
+      "sha256": null,
+      "size_bytes": 223049
+    },
+    {
+      "archive_id": "A",
+      "compressed_bytes": 7400,
+      "crc32_central_directory": "f3e80077",
+      "directory": false,
+      "hash_scope": "container_hash_and_member_CRC_only",
+      "member_path": "Honeywell 2026 Fall /Trade Study 2/Links to Resources.docx",
+      "sha256": null,
+      "size_bytes": 7395
+    },
+    {
+      "archive_id": "A",
+      "compressed_bytes": 7300,
+      "crc32_central_directory": "873f58c3",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /Tyson/Data/5 and 10 minute recording info.docx",
+      "sha256": "ea81738d31404be48a75046f2bdb51a970823c1139a0da2199150d87b947d05f",
+      "size_bytes": 7295
+    },
+    {
+      "archive_id": "A",
+      "compressed_bytes": 10339,
+      "crc32_central_directory": "99badeb6",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /Requirement Verification Test Matrix_.xlsx",
+      "sha256": "b6efee02b0ab2b127663595907f07199e939d913c76de9a4510148d5670aa4ff",
+      "size_bytes": 13217
+    },
+    {
+      "archive_id": "A",
+      "compressed_bytes": 31785,
+      "crc32_central_directory": "7c1f14c7",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /PDR/Untitled presentation.pptx",
+      "sha256": "f8d7bf092fb33d6ee039b70d7383b007cb72ac1265ed5469214a279203ef3dcf",
+      "size_bytes": 31780
+    },
+    {
+      "archive_id": "A",
+      "compressed_bytes": 7691,
+      "crc32_central_directory": "86bf6d46",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /Honeywell Meeting Notes.docx",
+      "sha256": "f31b05d70d92aa9bf3df3784afc6b325898a8c875829742003837632c41e95f9",
+      "size_bytes": 7686
+    },
+    {
+      "archive_id": "A",
+      "compressed_bytes": 565027,
+      "crc32_central_directory": "c19c92c8",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /Meeting with Dr. Gebre Notes.docx",
+      "sha256": "f85227c3714a4de021d00a09ff833af992bb5605c114d68ebc2904022170ada6",
+      "size_bytes": 564937
+    },
+    {
+      "archive_id": "A",
+      "compressed_bytes": 875689,
+      "crc32_central_directory": "92b1a570",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /Meeting with Richard Gui Notes.docx",
+      "sha256": "e741f854bd5406ae1b2576aac96cc374d591c46abfb46e12be618a9221c24008",
+      "size_bytes": 875554
+    },
+    {
+      "archive_id": "A",
+      "compressed_bytes": 8014,
+      "crc32_central_directory": "5b7fe8ac",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /REQUIREMENTS/Requirements Doc.docx",
+      "sha256": "c67d950373aa22071fc384e93bff98d6b73212a337e00e395501ae19387ece24",
+      "size_bytes": 8009
+    },
+    {
+      "archive_id": "A",
+      "compressed_bytes": 8194,
+      "crc32_central_directory": "3ccb3ea3",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /Weekly Meetings /Weekly Meetings /Weekly Meeting Outline - TEMPLATE.docx",
+      "sha256": "69374d5919f45e530a5170810a90ec2a8b40d23a6ae34eb9bd58e89781869aad",
+      "size_bytes": 8189
+    },
+    {
+      "archive_id": "A",
+      "compressed_bytes": 140056,
+      "crc32_central_directory": "e9b2919e",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /Tyson/URS-FRS-DDS.docx",
+      "sha256": "5e97a0195458536d9816c501d94e19fed5ce46b2c705bda9da274f22613fd37f",
+      "size_bytes": 140031
+    },
+    {
+      "archive_id": "A",
+      "compressed_bytes": 5750,
+      "crc32_central_directory": "bb09908b",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /Notes_NTGN/UpToPDR/RVTM - Trade Study Requirement Verification Test Matrix_.xlsx",
+      "sha256": "8955c8730cc504fd80f9bfc8f8f38adc4f011d3d88b32cebe0e6ace8125d31dd",
+      "size_bytes": 6774
+    },
+    {
+      "archive_id": "A",
+      "compressed_bytes": 567726,
+      "crc32_central_directory": "8a5b6189",
+      "directory": false,
+      "hash_scope": "container_hash_and_member_CRC_only",
+      "member_path": "Honeywell 2026 Fall /Resources/TextBooks/Suggested Reading.docx",
+      "sha256": null,
+      "size_bytes": 567636
+    },
+    {
+      "archive_id": "A",
+      "compressed_bytes": 188372,
+      "crc32_central_directory": "c0c763ca",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /Notes_NTGN/Iridium_Decode_Figures/5Min/DecodeComparision.pdf",
+      "sha256": "a9d84281c96f0dfe300feb8c814fc9d33bd9d2e60190e97b838e71709e65d134",
+      "size_bytes": 233221
+    },
+    {
+      "archive_id": "A",
+      "compressed_bytes": 189272,
+      "crc32_central_directory": "91c8d342",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /Weekly Meetings /Weekly Meetings with Joe/Week 6_ 10_15 - 10_19.pptx",
+      "sha256": "0831c858ac4e471295cd0cd08f441f9d3831921fcdb718a5cc4e4e6090cbec1b",
+      "size_bytes": 189242
+    },
+    {
+      "archive_id": "A",
+      "compressed_bytes": 225677,
+      "crc32_central_directory": "18a73cdd",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /Weekly Meetings /Weekly Meetings with Joe/Week 9_ 11_02 - 11_06.pptx",
+      "sha256": "a4a447339227eaa095b9caf1a8eb3b7174ae321a82fce00df06c5db440e89f57",
+      "size_bytes": 225642
+    },
+    {
+      "archive_id": "A",
+      "compressed_bytes": 572058,
+      "crc32_central_directory": "783e027f",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /Notes_NTGN/UpToPDR/Notes&Questions_prePDR.docx",
+      "sha256": "2f143a56e5040b7fcc8f9ee846392bc290529d77f484b9b4c8cdeb43439e2cf1",
+      "size_bytes": 571968
+    },
+    {
+      "archive_id": "A",
+      "compressed_bytes": 682584,
+      "crc32_central_directory": "10b98fde",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /Weekly Meetings /Weekly Meetings with Joe/Week 10_ 11_9 - 11_13.pptx",
+      "sha256": "48714515a72710694b4500d3d7e40577146f83061b1e8a941afc62cf30bd3332",
+      "size_bytes": 682479
+    },
+    {
+      "archive_id": "A",
+      "compressed_bytes": 189500,
+      "crc32_central_directory": "ad49472a",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /Weekly Meetings /Weekly Meetings with Joe/Week 5_ 10_09- 10_13.pptx",
+      "sha256": "16b919168d24e603e059cd49ccaa79b4d2d2eea4f2248c1fa6f99c277dd59599",
+      "size_bytes": 189470
+    },
+    {
+      "archive_id": "A",
+      "compressed_bytes": 302898,
+      "crc32_central_directory": "853a671e",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /Weekly Meetings /Weekly Meetings with Joe/Week 10_ 10_19 - 10_23.pptx",
+      "sha256": "f55c10209a91753dcc6bbeb3bbff440a88021e740f05ab6a11c6dd7e8a2149ae",
+      "size_bytes": 302848
+    },
+    {
+      "archive_id": "A",
+      "compressed_bytes": 558606,
+      "crc32_central_directory": "15b2b279",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /Weekly Meetings /Weekly Meetings with Joe/Week 2_ 09_21 - 09_25.pptx",
+      "sha256": "8357bae2cb83df27daf70603108357ddc7add32854420df43b5d30af866853ad",
+      "size_bytes": 558516
+    },
+    {
+      "archive_id": "A",
+      "compressed_bytes": 5324749,
+      "crc32_central_directory": "a824d33b",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /Tyson/Data/Decoded Signal Results.pptx",
+      "sha256": "aa847151cf4684b0b4012b789a462709de37642b7cbf767994514af84011c6fe",
+      "size_bytes": 5323934
+    },
+    {
+      "archive_id": "A",
+      "compressed_bytes": 1219103,
+      "crc32_central_directory": "77d9fc32",
+      "directory": false,
+      "hash_scope": "container_hash_and_member_CRC_only",
+      "member_path": "Honeywell 2026 Fall /Trade Study 2/Receiver architectures for positioning with low earth orbit satellite signals.pdf",
+      "sha256": null,
+      "size_bytes": 1542238
+    },
+    {
+      "archive_id": "A",
+      "compressed_bytes": 3700305,
+      "crc32_central_directory": "0a091506",
+      "directory": false,
+      "hash_scope": "container_hash_and_member_CRC_only",
+      "member_path": "Honeywell 2026 Fall /Trade Study 2/Joint Doppler and Azimuth DOA Tracking for Positioning with Iridium LEO Satellites.pdf",
+      "sha256": null,
+      "size_bytes": 3726384
+    },
+    {
+      "archive_id": "A",
+      "compressed_bytes": 10919892,
+      "crc32_central_directory": "d466ca26",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /PDR/Pre Instructor - PDR 2 (Last Updated 10_08).pptx",
+      "sha256": "c929930c754a26834e2bf698e0bdd6aa4b439e840b7d0c51b8e45caca7c32d2f",
+      "size_bytes": 10918222
+    },
+    {
+      "archive_id": "A",
+      "compressed_bytes": 11542421,
+      "crc32_central_directory": "5d8225df",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /PDR/Pre Instructor - PDR (Last Updated 10_06).pptx",
+      "sha256": "a6df5fe84b05fbb30d72a13713365da1c6fab5ad05ce1dfd7d27dc8fe0bde812",
+      "size_bytes": 11540656
+    },
+    {
+      "archive_id": "A",
+      "compressed_bytes": 8077788,
+      "crc32_central_directory": "6ebb0bb7",
+      "directory": false,
+      "hash_scope": "container_hash_and_member_CRC_only",
+      "member_path": "Honeywell 2026 Fall /Trade Study 2/Multi-Constellation Software-Defined Receiver for Doppler Positioning with LEO Satellites.pdf",
+      "sha256": null,
+      "size_bytes": 8826133
+    },
+    {
+      "archive_id": "A",
+      "compressed_bytes": 114347,
+      "crc32_central_directory": "93d60840",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /PDR/CONOPS Preliminary Design_.jpg",
+      "sha256": "a049206e36af78a1454750cef694d5a6ebabb6b1c5a9b6559a2c55f150a8b5ac",
+      "size_bytes": 114327
+    },
+    {
+      "archive_id": "A",
+      "compressed_bytes": 35841802,
+      "crc32_central_directory": "c44ff818",
+      "directory": false,
+      "hash_scope": "container_hash_and_member_CRC_only",
+      "member_path": "Honeywell 2026 Fall /Tyson/Data/capture_ira.iq",
+      "sha256": null,
+      "size_bytes": 144000000
+    },
+    {
+      "archive_id": "A",
+      "compressed_bytes": 15678677,
+      "crc32_central_directory": "5a1170f3",
+      "directory": false,
+      "hash_scope": "container_hash_and_member_CRC_only",
+      "member_path": "Honeywell 2026 Fall /Resources/TextBooks/Fundamentals_of_Astrodynamics_and_Applications_Vallado_Wertz .pdf",
+      "sha256": null,
+      "size_bytes": 16525584
+    },
+    {
+      "archive_id": "A",
+      "compressed_bytes": 20188491,
+      "crc32_central_directory": "8aab9ddc",
+      "directory": false,
+      "hash_scope": "container_hash_and_member_CRC_only",
+      "member_path": "Honeywell 2026 Fall /Resources/TextBooks/Understanding_GPS_GNSS_ Principles_and_Applications_Kaplan&Hegarty.pdf",
+      "sha256": null,
+      "size_bytes": 43807162
+    },
+    {
+      "archive_id": "A",
+      "compressed_bytes": 16691653,
+      "crc32_central_directory": "74690db1",
+      "directory": false,
+      "hash_scope": "container_hash_and_member_CRC_only",
+      "member_path": "Honeywell 2026 Fall /Resources/TextBooks/Principles_of_GNSS_inertial_and_multi-sensor_integrated_Groves.pdf",
+      "sha256": null,
+      "size_bytes": 32584477
+    },
+    {
+      "archive_id": "B",
+      "compressed_bytes": 347296683,
+      "crc32_central_directory": "b44c26b0",
+      "directory": false,
+      "hash_scope": "container_hash_and_member_CRC_only",
+      "member_path": "Honeywell 2026 Fall /Tyson/Data/capture_ira_5min.iq",
+      "sha256": null,
+      "size_bytes": 1440000000
+    },
+    {
+      "archive_id": "B",
+      "compressed_bytes": 151661,
+      "crc32_central_directory": "de3d9e1d",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /gr_iridium/10min_--harder_frequency_vs_time.png",
+      "sha256": "318b9277174db54e5a5339047dcb6cba0671238157a0d515bc2d7c7b14ceaf84",
+      "size_bytes": 151636
+    },
+    {
+      "archive_id": "B",
+      "compressed_bytes": 36970,
+      "crc32_central_directory": "8a852434",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /Notes_NTGN/Iridium_Decode_Figures/5Min/doppler_vs_tle_sat_norad_43931.pdf",
+      "sha256": "be7f0e0c054e3b6b024ac9f112f1b53861be8e7b9546f0983805847e8be5fbfa",
+      "size_bytes": 42217
+    },
+    {
+      "archive_id": "B",
+      "compressed_bytes": 52295,
+      "crc32_central_directory": "2c905811",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /Notes_NTGN/Iridium_Decode_Figures/5Min/the_whole_pass_norad_43931.pdf",
+      "sha256": "de25b29cf1db525671b12e0c1fde6fce73fc207488debdd634dc10eb298a27af",
+      "size_bytes": 57138
+    },
+    {
+      "archive_id": "B",
+      "compressed_bytes": 156154,
+      "crc32_central_directory": "b70499ec",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /gr_iridium/5min_--harder_frequency_vs_time.png",
+      "sha256": "74331c49d66a07dfc1f069592ef4bebab3f5d13b862d9e58b220eece1d419f75",
+      "size_bytes": 156129
+    },
+    {
+      "archive_id": "B",
+      "compressed_bytes": 1701,
+      "crc32_central_directory": "8248906c",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /Notes_NTGN/AllanVariance_Files/ism330_allan_logger.ino",
+      "sha256": "28ec7d5a14132a4b6483ad66ff792009adfc79ffcc6cbafc3f553d49c13ceef0",
+      "size_bytes": 4152
+    },
+    {
+      "archive_id": "B",
+      "compressed_bytes": 65011,
+      "crc32_central_directory": "0a48c35e",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /gr_iridium/10min.parsed",
+      "sha256": "68fefcedb3c9f49a0a00a10f5a702f7fea972a1a9c691067b8422a6a95997fbd",
+      "size_bytes": 266637
+    },
+    {
+      "archive_id": "B",
+      "compressed_bytes": 222101,
+      "crc32_central_directory": "938de927",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /Notes_NTGN/UpToPDR/TradeStudy01/Weight_sensitivity_PLACEHOLDER.pdf",
+      "sha256": "944615ccf1446d7437da7ef9191edcab7a932f67c201ef4864c27e4eb6748d97",
+      "size_bytes": 307079
+    },
+    {
+      "archive_id": "B",
+      "compressed_bytes": 260479,
+      "crc32_central_directory": "3c7abaa3",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /Notes_NTGN/Iridium_Notes/Parked_vs_Active_Iridium105&166.pdf",
+      "sha256": "b1a7e4c99873014b9e1ce8348728fe65581812b73c7de875d7a28dd73a4e8e1d",
+      "size_bytes": 367666
+    },
+    {
+      "archive_id": "B",
+      "compressed_bytes": 7180,
+      "crc32_central_directory": "7d3b6583",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /Tasks/week 10_19.docx",
+      "sha256": "99823a390b9cc9c39331e7e3251512829b61caf52bd225f5fb77bd8f305e763d",
+      "size_bytes": 7175
+    },
+    {
+      "archive_id": "B",
+      "compressed_bytes": 524826,
+      "crc32_central_directory": "61fb4389",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /Tyson/10_30_2026_NewCapture/predicted_SAT_overhead_10-30-2026.pdf",
+      "sha256": "6e4f06a5b4f777e89c4f2a8dd456fff7986ef3174e9281083c80aefc1bf3e796",
+      "size_bytes": 534531
+    },
+    {
+      "archive_id": "B",
+      "compressed_bytes": 7100,
+      "crc32_central_directory": "e87ec9ce",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /Honeywell email draft.docx",
+      "sha256": "e1effab43f5f3f79508f789667de5eb919e91182bf6a8380c7e0e76b2d8a6280",
+      "size_bytes": 7095
+    },
+    {
+      "archive_id": "B",
+      "compressed_bytes": 7609,
+      "crc32_central_directory": "08f28b57",
+      "directory": false,
+      "hash_scope": "container_hash_and_member_CRC_only",
+      "member_path": "Honeywell 2026 Fall /Trade Study 2/Trade Study 2 Ideas.docx",
+      "sha256": null,
+      "size_bytes": 7604
+    },
+    {
+      "archive_id": "B",
+      "compressed_bytes": 598590,
+      "crc32_central_directory": "908e241a",
+      "directory": false,
+      "hash_scope": "container_hash_and_member_CRC_only",
+      "member_path": "Honeywell 2026 Fall /Resources/Kalman_and_Extended_Kalman_Filters_Conce.pdf",
+      "sha256": null,
+      "size_bytes": 710583
+    },
+    {
+      "archive_id": "B",
+      "compressed_bytes": 8658,
+      "crc32_central_directory": "51cb13d7",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /Weekly Meetings /Discussion/Weekly Meeting Outline - TEMPLATE.docx",
+      "sha256": "db742a9b6436726f69fc3f218bfc361ccc3b7b4e1ca81a9821fbdb76d5d89491",
+      "size_bytes": 8653
+    },
+    {
+      "archive_id": "B",
+      "compressed_bytes": 246135,
+      "crc32_central_directory": "0f9a9a02",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /Tyson/Iridium140.pdf",
+      "sha256": "103990798f648077a9b83b804132f0e10d219f097e9b5492bb54dc9185a2567e",
+      "size_bytes": 262106
+    },
+    {
+      "archive_id": "B",
+      "compressed_bytes": 9288,
+      "crc32_central_directory": "3de1b73d",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /Tyson/Honeywell meeting questions.docx",
+      "sha256": "2aecf5e77382499c629c80cadcedaea46c7a9d03000d5cba95c0cac0dafaa43c",
+      "size_bytes": 9283
+    },
+    {
+      "archive_id": "B",
+      "compressed_bytes": 9178,
+      "crc32_central_directory": "d6018b23",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /Weekly Meetings /Discussion/Weekly Meeting Outline - 09_23.docx",
+      "sha256": "fb9bf3cc9c1fc37d8ac52bad405b4a0fd8429b1e43f5249531aaa6fb1ab63fdb",
+      "size_bytes": 9173
+    },
+    {
+      "archive_id": "B",
+      "compressed_bytes": 566405,
+      "crc32_central_directory": "169199f0",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /FMEA Analysis/Preliminary FMEA Outline.docx",
+      "sha256": "08fd03d22f4a232e88f33ea0f2f0769406b991d30fa6fd5356730d5ee8c0b493",
+      "size_bytes": 566315
+    },
+    {
+      "archive_id": "B",
+      "compressed_bytes": 93204,
+      "crc32_central_directory": "8c09cfd4",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /PDR/Systems Diagram Draft 3.jpg",
+      "sha256": "e99e7619221729be20b98cc662d4e491ad633f509c1ae0ec73595709f0f76d9b",
+      "size_bytes": 93189
+    },
+    {
+      "archive_id": "B",
+      "compressed_bytes": 11740,
+      "crc32_central_directory": "af6c421d",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /Weekly Meetings /Discussion/9_28 to 10_2 Weekly Meeting Outline.docx",
+      "sha256": "72ebd8f2d1a632150c98582c97dee5efc750e201e3ed3ccb8d8f155f1cb1f45d",
+      "size_bytes": 11735
+    },
+    {
+      "archive_id": "B",
+      "compressed_bytes": 102083,
+      "crc32_central_directory": "f8b25315",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /PDR/Systems Diagram Draft 4.jpg",
+      "sha256": "f4d6b2b3f01d5c6093683c701daacf0d0cf9a32a963fc752d67dcc96d66dc55f",
+      "size_bytes": 102063
+    },
+    {
+      "archive_id": "B",
+      "compressed_bytes": 71072,
+      "crc32_central_directory": "f81a531f",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /PDR/Systems Diagram Draft 2.jpg",
+      "sha256": "e09549dcdbd0b5ddb0837019d9b4feb5faead240b715ee2c7376fa36911e31e4",
+      "size_bytes": 71057
+    },
+    {
+      "archive_id": "B",
+      "compressed_bytes": 45144,
+      "crc32_central_directory": "0ee73e70",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /PDR/Systems Diagram Draft 1.jpg",
+      "sha256": "6521cb5f17a2e3724e9c2591940f5e613ac4e89253bcb81d56a8d9a99eec4e1d",
+      "size_bytes": 45134
+    },
+    {
+      "archive_id": "B",
+      "compressed_bytes": 62390,
+      "crc32_central_directory": "90af58fc",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /PDR/RAM.jpg",
+      "sha256": "6d25f8dfc07b8fa3c5f9f35609980dcf06f11d00f81b9edf802614d74bc235aa",
+      "size_bytes": 62380
+    },
+    {
+      "archive_id": "B",
+      "compressed_bytes": 22996578,
+      "crc32_central_directory": "beb64bd1",
+      "directory": false,
+      "hash_scope": "container_hash_and_member_CRC_only",
+      "member_path": "Honeywell 2026 Fall /Notes_NTGN/Iridium_Notes/RecoveringRawIQ_25-2026/RawBreakUp1_3.mat",
+      "sha256": null,
+      "size_bytes": 22990500
+    },
+    {
+      "archive_id": "B",
+      "compressed_bytes": 623007,
+      "crc32_central_directory": "5775c05d",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /Weekly Meetings /Weekly Meetings with Joe/Week 3_ 09_25- 09_30.pptx",
+      "sha256": "1d781c3c3e90cc1943caf4597faadb9f80abec5dde0bcd4f588b9158e5e297aa",
+      "size_bytes": 622907
+    },
+    {
+      "archive_id": "B",
+      "compressed_bytes": 181019,
+      "crc32_central_directory": "10057227",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /Weekly Meetings /Weekly Meetings with Joe/Week 8_ 10_26 - 10_30.pptx",
+      "sha256": "c117dffe8b6717771cf0c4f67cddecc65eed13d6fab8127c2ff65542e9424a77",
+      "size_bytes": 180989
+    },
+    {
+      "archive_id": "B",
+      "compressed_bytes": 23104101,
+      "crc32_central_directory": "29678247",
+      "directory": false,
+      "hash_scope": "container_hash_and_member_CRC_only",
+      "member_path": "Honeywell 2026 Fall /Notes_NTGN/Iridium_Notes/RecoveringRawIQ_25-2026/RawBreakup1_1.mat",
+      "sha256": null,
+      "size_bytes": 23097977
+    },
+    {
+      "archive_id": "B",
+      "compressed_bytes": 3196042,
+      "crc32_central_directory": "580b4fab",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /Notes_NTGN/UpToPDR/General_Structure.pdf",
+      "sha256": "448b05962db9d72ebacdf9b36a8dd53f7b8958b4cee36fd016b58d17363f5211",
+      "size_bytes": 3199850
+    },
+    {
+      "archive_id": "B",
+      "compressed_bytes": 623014,
+      "crc32_central_directory": "0e915516",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /Weekly Meetings /Weekly Meetings with Joe/Week 4_ 10_03 - 10_07.pptx",
+      "sha256": "992d28cab76e628c04689526aca52f2432fe2fd69a26c85c701b2d41721a544a",
+      "size_bytes": 622914
+    },
+    {
+      "archive_id": "B",
+      "compressed_bytes": 239399,
+      "crc32_central_directory": "cd00c69f",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /Weekly Meetings /Weekly Meetings with Joe/Week 7_ 10_19 - 10_23.pptx",
+      "sha256": "5580da09eaaf6f0ec22478165535b84bb331f4168dbf27ff961fe70ebec378c3",
+      "size_bytes": 239359
+    },
+    {
+      "archive_id": "B",
+      "compressed_bytes": 1283262,
+      "crc32_central_directory": "9ad05cb4",
+      "directory": false,
+      "hash_scope": "container_hash_and_member_CRC_only",
+      "member_path": "Honeywell 2026 Fall /Resources/621.full.pdf",
+      "sha256": null,
+      "size_bytes": 1543762
+    },
+    {
+      "archive_id": "B",
+      "compressed_bytes": 22926462,
+      "crc32_central_directory": "37fc3d1c",
+      "directory": false,
+      "hash_scope": "container_hash_and_member_CRC_only",
+      "member_path": "Honeywell 2026 Fall /Notes_NTGN/Iridium_Notes/RecoveringRawIQ_25-2026/RawBreakUp1_2.mat",
+      "sha256": null,
+      "size_bytes": 22920644
+    },
+    {
+      "archive_id": "B",
+      "compressed_bytes": 51626,
+      "crc32_central_directory": "eaf27132",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /PDR/CONOPS Final Design_.jpg",
+      "sha256": "ea8040be754fd283f5e67cdd396581d15749bb2ef433830c6418f66fc3a1ba46",
+      "size_bytes": 51616
+    },
+    {
+      "archive_id": "B",
+      "compressed_bytes": 5664234,
+      "crc32_central_directory": "8b3ef783",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /Notes_NTGN/UpToPDR/10_6_BrianMtg_NTGN.pdf",
+      "sha256": "629f426a4396685bf1e78599fd4b5d9e7e352247b1249e17d2e40a4e17bec973",
+      "size_bytes": 5671864
+    },
+    {
+      "archive_id": "B",
+      "compressed_bytes": 8063582,
+      "crc32_central_directory": "60461b71",
+      "directory": false,
+      "hash_scope": "complete_uncompressed_member",
+      "member_path": "Honeywell 2026 Fall /Notes_NTGN/UpToPDR/preTS1_NTGN.pdf",
+      "sha256": "db99c43ad7fbbedac3fbcfd31f33d2a1f389682d224a1995f7f78e4c20dbe031",
+      "size_bytes": 8080330
+    },
+    {
+      "archive_id": "B",
+      "compressed_bytes": 2544890,
+      "crc32_central_directory": "3769b745",
+      "directory": false,
+      "hash_scope": "container_hash_and_member_CRC_only",
+      "member_path": "Honeywell 2026 Fall /Resources/Papers/GROUND STATION.pdf",
+      "sha256": null,
+      "size_bytes": 3051903
+    },
+    {
+      "archive_id": "B",
+      "compressed_bytes": 20425183,
+      "crc32_central_directory": "91e449e8",
+      "directory": false,
+      "hash_scope": "container_hash_and_member_CRC_only",
+      "member_path": "Honeywell 2026 Fall /Resources/TextBooks/Strapdown_Inertial_Navigation_Technology_Titterton&Weston.pdf",
+      "sha256": null,
+      "size_bytes": 22613166
+    },
+    {
+      "archive_id": "B",
+      "compressed_bytes": 6660405,
+      "crc32_central_directory": "df8064d5",
+      "directory": false,
+      "hash_scope": "container_hash_and_member_CRC_only",
+      "member_path": "Honeywell 2026 Fall /Resources/adafruit-9-dof-orientation-imu-fusion-breakout-bno085.pdf",
+      "sha256": null,
+      "size_bytes": 6784761
+    },
+    {
+      "archive_id": "B",
+      "compressed_bytes": 30938808,
+      "crc32_central_directory": "4ad3a86f",
+      "directory": false,
+      "hash_scope": "container_hash_and_member_CRC_only",
+      "member_path": "Honeywell 2026 Fall /Resources/TextBooks/Global_Positioning_System_Signals_Measurements_and_Performance_Misra_Enge.pdf",
+      "sha256": null,
+      "size_bytes": 31997168
+    },
+    {
+      "archive_id": "B",
+      "compressed_bytes": 4388315,
+      "crc32_central_directory": "ff89e1fd",
+      "directory": false,
+      "hash_scope": "container_hash_and_member_CRC_only",
+      "member_path": "Honeywell 2026 Fall /Resources/TextBooks/Aided_Navigation_GPS_with_High_Rate_Sensors_Farrell.pdf",
+      "sha256": null,
+      "size_bytes": 6574662
+    },
+    {
+      "archive_id": "B",
+      "compressed_bytes": 17470702,
+      "crc32_central_directory": "6efda347",
+      "directory": false,
+      "hash_scope": "container_hash_and_member_CRC_only",
+      "member_path": "Honeywell 2026 Fall /Resources/SDR4Engineers (1).pdf",
+      "sha256": null,
+      "size_bytes": 18147267
+    }
+  ],
+  "files": {
+    "A": {
+      "access": "read_only",
+      "hash_scope": "complete_file",
+      "mtime_ns": 1794703583261679700,
+      "path": "Honeywell 2026 Fall -20261115T004107Z-1-001.zip",
+      "sha256": "c2c6f52e1c26a4c8cf82881018eb2f1369a8b701ddf9b1529413abdee37864b3",
+      "size_bytes": 135919597,
+      "verified_absolute_path": "C:\\Users\\vardh\\OneDrive\\Documents\\HoneywellEKFS\\Honeywell 2026 Fall -20261115T004107Z-1-001.zip"
+    },
+    "B": {
+      "access": "read_only",
+      "hash_scope": "complete_file",
+      "mtime_ns": 1794703633694971400,
+      "path": "Honeywell 2026 Fall -20261115T004107Z-1-003.zip",
+      "sha256": "f733b6bf3c7ce0ff464111422f298a5cf0a788c82fa5aab70399251a7e9fea97",
+      "size_bytes": 522011150,
+      "verified_absolute_path": "C:\\Users\\vardh\\OneDrive\\Documents\\HoneywellEKFS\\Honeywell 2026 Fall -20261115T004107Z-1-003.zip"
+    },
+    "ten_minute_iq": {
+      "access": "read_only",
+      "hash_scope": "complete_file",
+      "mtime_ns": 1794703824309966200,
+      "path": "capture_ira_10min-002.iq",
+      "sha256": "48ff29015620003be79ddeab95d328bec38853bbff1a7c4bfcd6d95f4e85e6ae",
+      "size_bytes": 2880000000,
+      "verified_absolute_path": "C:\\Users\\vardh\\OneDrive\\Documents\\HoneywellEKFS\\capture_ira_10min-002.iq"
+    }
+  },
+  "historical_figures": "preserved analyst products; NOT recomputed observations or calibrated uncertainty",
+  "immutability_policy": "exclusive_create_content_address; revisions create new snapshots; verify digest on read",
+  "legacy_mat_data": "2025-created workspaces; no assumed association to 2026 recordings",
+  "prepared_utc": "2026-11-15T02:28:23.693370+00:00",
+  "project_root_at_verification": "C:\\Users\\vardh\\OneDrive\\Documents\\HoneywellEKFS",
+  "recordings": [
+    {
+      "acquisition_note": {
+        "archive_id": "A",
+        "member_path": "Honeywell 2026 Fall /Tyson/Data/5 and 10 minute recording info.docx"
+      },
+      "analyst_timing_hypothesis": null,
+      "association_status": "plausible_by_name_and_size_NOT_acquisition_authenticated",
+      "iq_location": {
+        "archive_id": "B",
+        "member_path": "Honeywell 2026 Fall /Tyson/Data/capture_ira_5min.iq"
+      },
+      "label": "5min",
+      "parsed_log": {
+        "archive_id": "A",
+        "member_path": "Honeywell 2026 Fall /gr_iridium/5min.parsed"
+      },
+      "reported_settings": {
+        "duration_s": 300,
+        "gain_db": 40,
+        "latitude_longitude_degrees": [
+          44.987777,
+          -93.234399
+        ],
+        "sample_rate_setting": 2400000,
+        "start_text": "2026-10-30 18:59",
+        "status": "written_notes_not_hardware_verified",
+        "timezone": null,
+        "tuner_center_hz": 1625800000
+      },
+      "unknowns": {
+        "I_Q_order": null,
+        "NORAD_associations": null,
+        "RF_orientation": null,
+        "actual_sample_rate_hz": null,
+        "antenna_height_datum": null,
+        "channel_count": null,
+        "clock_reference": null,
+        "frequency_covariance_hz2": null,
+        "hardware_UTC_epoch": null,
+        "nominal_carrier_by_burst": null,
+        "sample_encoding": null,
+        "sample_loss_history": null,
+        "sdr_model": null,
+        "sdr_serial": null,
+        "transmitter_frequency_prior": null
+      }
+    },
+    {
+      "acquisition_note": {
+        "archive_id": "A",
+        "member_path": "Honeywell 2026 Fall /Tyson/Data/5 and 10 minute recording info.docx"
+      },
+      "analyst_timing_hypothesis": "2026-10-31T00:41:06.203 (unverified)",
+      "association_status": "plausible_by_name_and_size_NOT_acquisition_authenticated",
+      "iq_location": {
+        "file_id": "ten_minute_iq"
+      },
+      "label": "10min",
+      "parsed_log": {
+        "archive_id": "B",
+        "member_path": "Honeywell 2026 Fall /gr_iridium/10min.parsed"
+      },
+      "reported_settings": {
+        "duration_s": 600,
+        "gain_db": 40,
+        "latitude_longitude_degrees": [
+          44.987374,
+          -93.231784
+        ],
+        "sample_rate_setting": 2400000,
+        "start_text": "2026-10-30 19:41",
+        "status": "written_notes_not_hardware_verified",
+        "timezone": null,
+        "tuner_center_hz": 1625800000
+      },
+      "unknowns": {
+        "I_Q_order": null,
+        "NORAD_associations": null,
+        "RF_orientation": null,
+        "actual_sample_rate_hz": null,
+        "antenna_height_datum": null,
+        "channel_count": null,
+        "clock_reference": null,
+        "frequency_covariance_hz2": null,
+        "hardware_UTC_epoch": null,
+        "nominal_carrier_by_burst": null,
+        "sample_encoding": null,
+        "sample_loss_history": null,
+        "sdr_model": null,
+        "sdr_serial": null,
+        "transmitter_frequency_prior": null
+      }
+    }
+  ],
+  "schema": "honeywell.iridium.provenance.v1"
+}

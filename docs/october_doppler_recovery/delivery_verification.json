@@ -1,0 +1,97 @@
+{
+  "schema": "honeywell.october-recovery-delivery/1",
+  "previous_team_72_files_unchanged": true,
+  "navigation_source_modified": false,
+  "final_tests": {
+    "passed": 331,
+    "focused_recovery_tests": 13,
+    "duration_s": 24.481
+  },
+  "ekf_admitted_observations": 0,
+  "artifacts": [
+    {
+      "path": "OCTOBER_DOPPLER_RECOVERY.md",
+      "sha256": "37eb393364d3e76e5c4ddfda11f4e42d7cf9f541f20811b94d67533a9a2160fc"
+    },
+    {
+      "path": "OCTOBER_RF_PROVENANCE.md",
+      "sha256": "729f8ada109b776b2b3b66d11fc5ab38402d16b54efbcb35b3a4eb515ed18244"
+    },
+    {
+      "path": "docs\\october_doppler_recovery\\MISSING_EVIDENCE_CHECKLIST.md",
+      "sha256": "d4f280fd8e95577d2b2dfc5ff48084483b16786e35da9c39a6be0aa3dda14e61"
+    },
+    {
+      "path": "tools\\audit_october_archives.py",
+      "sha256": "5d429e7b4b42522a389dd0ca2b6b3fb6a8479c47af8d857c91163a520c471516"
+    },
+    {
+      "path": "tools\\recover_october_vectors.py",
+      "sha256": "3659d91b08080ff29999f78b1d5c4c75f0a0492a2d02ce01dc97f719e34db574"
+    },
+    {
+      "path": "tools\\probe_october_iq.py",
+      "sha256": "8483c1a4a2ddfe3b746a9f24955dea3e1265af4ef04749997307b9ea28bbeb9a"
+    },
+    {
+      "path": "tests\\test_october_doppler_recovery.py",
+      "sha256": "334171a3859fea32fd6b1ebf3d24ef4a59f365aaf489356e84c94c7fcc82cecd"
+    },
+    {
+      "path": "docs\\october_doppler_recovery\\regression_tests_final.txt",
+      "sha256": "76c1f47736274d37b2e97444da3a0040b4ae39803423386a3adff166f1004ccf"
+    },
+    {
+      "path": "docs\\october_doppler_recovery\\vector_v3\\figure_48_approximate.csv",
+      "sha256": "1afe2e8a3d767d4a67e5a2a6774e34a18bed96019af7efad1a08a5ac0a92ae25"
+    },
+    {
+      "path": "docs\\october_doppler_recovery\\vector_v3\\historical_43931_vector_reconstruction.png",
+      "sha256": "c73c3a6b4605ee9678e41cdba06aba8d21b7ec4ea95f5ab8e7d762db06e6ed2c"
+    },
+    {
+      "path": "docs\\october_doppler_recovery\\vector_v3\\joint_log_candidates.csv",
+      "sha256": "60cf686991a4ae110c8e4eb7907787bbc691fbd0e1275d12464e6b8aa53994a1"
+    },
+    {
+      "path": "docs\\october_doppler_recovery\\vector_v3\\measurement_table_decoded_167_approximate.csv",
+      "sha256": "49b34f919bc70edd724eaba0c3627bd1db05c42d9a5e4074d830c27b4ab3c123"
+    },
+    {
+      "path": "docs\\october_doppler_recovery\\vector_v3\\nearest_log_candidates.csv",
+      "sha256": "2c7f94bf9c56849e6ee2444bc3d7c076c841311a22bb168cb50577ae2970eaa3"
+    },
+    {
+      "path": "docs\\october_doppler_recovery\\vector_v3\\plotted_fitted_prediction_curve.csv",
+      "sha256": "1cbe0b1f747dd868045ffaeeb307dd5762b2964716c9463d37ee2b5316232336"
+    },
+    {
+      "path": "docs\\october_doppler_recovery\\vector_v3\\summary.json",
+      "sha256": "6e10ab3fdc06876c62783a002d4f549d3fadd0bec69b1dd6508f1090ccb0fa1c"
+    },
+    {
+      "path": "docs\\october_doppler_recovery\\iq_probe_v2\\iq_frequency_candidates.csv",
+      "sha256": "780d7ed8d85ecba2642938192d3c6c2a68fb7c411ecba2f7fa1d26123bb9ccb9"
+    },
+    {
+      "path": "docs\\october_doppler_recovery\\iq_probe_v2\\iq_vs_figure_candidates.png",
+      "sha256": "f279ea689b7341a12be07ca65110eca10d5327b630775eef403500190216ade9"
+    },
+    {
+      "path": "docs\\october_doppler_recovery\\iq_probe_v2\\result.json",
+      "sha256": "6b25f5339a523122a8faed651530a621b9f1715b60d4b5875186f28680b3245b"
+    },
+    {
+      "path": "docs\\october_doppler_recovery\\iq_probe_v2\\selected_iq_spectrograms.png",
+      "sha256": "f9a5901141b5281a29c564469c8e39902e8bdb8e3d79cc172eaef095d91731da"
+    },
+    {
+      "path": "docs\\october_doppler_recovery\\archive_scan_v3\\scan.json",
+      "sha256": "aa96809227203f9fa49daf4fa3a885f02db031a0649f72caa446c80526167f07"
+    },
+    {
+      "path": "docs\\october_doppler_recovery\\root_iq_verification.json",
+      "sha256": "e1496bd34ac34916fd03863f0f9cf08557d81df90dba48ed3cd9e55159d1e3df"
+    }
+  ]
+}

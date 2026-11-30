@@ -1,0 +1,32 @@
+[
+  {
+    "path": "C:\\Users\\vardh\\OneDrive\\Documents\\HoneywellEKFS\\HoneywellDashboard_20261112_182453.csv",
+    "bytes": 74323,
+    "sha256": "54999ccb49077113e42d9f43032c2c954d02c354d37eb4c6592fee2f97b90ee0",
+    "V3_header": true
+  },
+  {
+    "path": "C:\\Users\\vardh\\OneDrive\\Documents\\HoneywellEKFS\\HoneywellDashboard_20261112_185323.csv",
+    "bytes": 36785,
+    "sha256": "e9cdd6d91799bb0195bc6b0a96daf00aed96691221647868faefa4fbe369acbb",
+    "V3_header": true
+  },
+  {
+    "path": "C:\\Users\\vardh\\OneDrive\\Documents\\HoneywellEKFS\\HoneywellDashboard_20261112_185509.csv",
+    "bytes": 236243,
+    "sha256": "2e71a38b434a56820571fa83c19691998be7930be4f5284a7a62c8a96fa3aff1",
+    "V3_header": true
+  },
+  {
+    "path": "C:\\Users\\vardh\\OneDrive\\Documents\\HoneywellEKFS\\HoneywellDashboard_20261112_193640.csv",
+    "bytes": 647391,
+    "sha256": "6e73b13d565e0257b2d35fc0c2db687d68c92bfd838986da3513d11112db01bc",
+    "V3_header": true
+  },
+  {
+    "path": "C:\\Users\\vardh\\OneDrive\\Documents\\HoneywellEKFS\\HoneywellDashboard_20261116_005830.csv",
+    "bytes": 316100,
+    "sha256": "626ed0c7277290198f793a51978b5d2134ea74c6878d16b8325c8633c9f5fd3a",
+    "V3_header": true
+  }
+]

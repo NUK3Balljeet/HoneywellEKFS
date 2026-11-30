@@ -1,0 +1,43 @@
+         1036896 function calls (1009396 primitive calls) in 0.599 seconds
+
+   Ordered by: cumulative time
+   List reduced from 534 to 35 due to restriction <35>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        5    0.000    0.000    0.599    0.120 C:\Users\vardh\OneDrive\Documents\HoneywellEKFS\src\honeywell_nav\orbits\propagation.py:141(propagate_many)
+       30    0.000    0.000    0.599    0.020 C:\Users\vardh\OneDrive\Documents\HoneywellEKFS\src\honeywell_nav\orbits\propagation.py:145(<genexpr>)
+       25    0.000    0.000    0.599    0.024 C:\Users\vardh\OneDrive\Documents\HoneywellEKFS\src\honeywell_nav\orbits\propagation.py:118(propagate)
+       25    0.001    0.000    0.388    0.016 C:\Users\vardh\OneDrive\Documents\HoneywellEKFS\src\honeywell_nav\orbits\time_frames.py:118(transform)
+   150/25    0.001    0.000    0.242    0.010 C:\Users\vardh\AppData\Local\Temp\honeywell-stage6-python-deps\astropy\coordinates\baseframe.py:1446(transform_to)
+   150/25    0.001    0.000    0.240    0.010 C:\Users\vardh\AppData\Local\Temp\honeywell-stage6-python-deps\astropy\coordinates\transformations\composite.py:95(__call__)
+   150/25    0.002    0.000    0.238    0.010 C:\Users\vardh\AppData\Local\Temp\honeywell-stage6-python-deps\astropy\coordinates\transformations\function.py:159(__call__)
+      575    0.018    0.000    0.212    0.000 C:\Users\vardh\AppData\Local\Temp\honeywell-stage6-python-deps\astropy\utils\iers\iers.py:441(_interpolate)
+       50    0.002    0.000    0.197    0.004 C:\Users\vardh\OneDrive\Documents\HoneywellEKFS\src\honeywell_nav\orbits\time_frames.py:95(diagnostics)
+      125    0.001    0.000    0.146    0.001 C:\Users\vardh\AppData\Local\Temp\honeywell-stage6-python-deps\astropy\coordinates\builtin_frames\intermediate_rotation_transforms.py:276(teme_to_itrs)
+      325    0.001    0.000    0.131    0.000 C:\Users\vardh\AppData\Local\Temp\honeywell-stage6-python-deps\astropy\utils\iers\iers.py:381(pm_xy)
+       25    0.000    0.000    0.098    0.004 C:\Users\vardh\OneDrive\Documents\HoneywellEKFS\src\honeywell_nav\orbits\propagation.py:84(_validated_time)
+      125    0.001    0.000    0.089    0.001 C:\Users\vardh\AppData\Local\Temp\honeywell-stage6-python-deps\astropy\coordinates\builtin_frames\intermediate_rotation_transforms.py:25(teme_to_itrs_mat)
+6500/4900    0.007    0.000    0.083    0.000 C:\Users\vardh\AppData\Local\Temp\honeywell-stage6-python-deps\astropy\time\core.py:1773(__getattr__)
+85675/69325    0.026    0.000    0.082    0.000 {built-in method builtins.getattr}
+      250    0.001    0.000    0.082    0.000 C:\Users\vardh\AppData\Local\Temp\honeywell-stage6-python-deps\astropy\utils\iers\iers.py:315(ut1_utc)
+       25    0.001    0.000    0.076    0.003 C:\Users\vardh\OneDrive\Documents\HoneywellEKFS\src\honeywell_nav\orbits\time_frames.py:199(check_sgp4_leap_policy)
+      125    0.001    0.000    0.059    0.000 C:\Users\vardh\AppData\Local\Temp\honeywell-stage6-python-deps\astropy\coordinates\builtin_frames\utils.py:40(get_polar_motion)
+     6625    0.009    0.000    0.059    0.000 C:\Users\vardh\AppData\Local\Temp\honeywell-stage6-python-deps\astropy\units\quantity.py:1286(__getitem__)
+     3425    0.012    0.000    0.058    0.000 C:\Users\vardh\AppData\Local\Temp\honeywell-stage6-python-deps\astropy\units\quantity.py:622(__array_ufunc__)
+     3050    0.006    0.000    0.058    0.000 C:\Users\vardh\AppData\Local\Temp\honeywell-stage6-python-deps\astropy\time\formats.py:157(__init__)
+      800    0.008    0.000    0.057    0.000 C:\Users\vardh\AppData\Local\Temp\honeywell-stage6-python-deps\astropy\time\core.py:782(_set_scale)
+      125    0.001    0.000    0.055    0.000 C:\Users\vardh\OneDrive\Documents\HoneywellEKFS\src\honeywell_nav\orbits\time_frames.py:75(parse)
+      550    0.002    0.000    0.052    0.000 C:\Users\vardh\AppData\Local\Temp\honeywell-stage6-python-deps\astropy\time\core.py:510(_init_from_vals)
+      650    0.006    0.000    0.051    0.000 C:\Users\vardh\AppData\Local\Temp\honeywell-stage6-python-deps\astropy\coordinates\baseframe.py:540(__init__)
+      550    0.003    0.000    0.047    0.000 C:\Users\vardh\AppData\Local\Temp\honeywell-stage6-python-deps\astropy\time\core.py:583(_get_time_fmt)
+    19250    0.014    0.000    0.045    0.000 C:\Users\vardh\AppData\Local\Temp\honeywell-stage6-python-deps\astropy\units\quantity.py:588(__array_finalize__)
+      200    0.002    0.000    0.039    0.000 C:\Users\vardh\AppData\Local\Temp\honeywell-stage6-python-deps\astropy\time\core.py:2705(__add__)
+      675    0.003    0.000    0.037    0.000 C:\Users\vardh\AppData\Local\Temp\honeywell-stage6-python-deps\astropy\coordinates\representation\cartesian.py:49(__init__)
+     1350    0.004    0.000    0.033    0.000 C:\Users\vardh\AppData\Local\Temp\honeywell-stage6-python-deps\astropy\table\column.py:706(__array_finalize__)
+     7400    0.012    0.000    0.033    0.000 C:\Users\vardh\AppData\Local\Temp\honeywell-stage6-python-deps\astropy\units\quantity.py:773(_new_view)
+     6100    0.004    0.000    0.030    0.000 C:\Users\vardh\AppData\Local\Temp\honeywell-stage6-python-deps\astropy\utils\data_info.py:578(__set__)
+      925    0.004    0.000    0.030    0.000 C:\Users\vardh\AppData\Local\Temp\honeywell-stage6-python-deps\astropy\table\column.py:326(_compare)
+  500/200    0.000    0.000    0.029    0.000 {built-in method builtins.next}
+      150    0.001    0.000    0.029    0.000 C:\Users\vardh\OneDrive\Documents\HoneywellEKFS\src\honeywell_nav\orbits\time_frames.py:62(context)
+
+

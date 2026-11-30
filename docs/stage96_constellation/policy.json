@@ -1,0 +1,21 @@
+{
+  "time_search_s": [
+    -60,
+    60
+  ],
+  "grid_step_s": 2,
+  "closest_epoch_reference": "provisional recording window midpoint",
+  "allow_future_TLE": true,
+  "production_policy_changed": false,
+  "ranking_uses_receiver_position": false,
+  "ranking_uses_RF": false,
+  "identical_duplicates": "deduplicated by exact element SHA; originals preserved",
+  "same_epoch_conflicts": "retained, deterministic SHA representative; winning-track variants checked",
+  "uniqueness_screen": {
+    "best_RMS_km_max": 10,
+    "second_RMS_km_min": 20,
+    "min_best_second_ratio": 5,
+    "same_plane_normal_separation_deg_max": 3
+  },
+  "interpretation": "Orbit-derived associations conditional on packet position semantics, finite supplied catalog, timing envelope and TLE accuracy; not production RF admission"
+}

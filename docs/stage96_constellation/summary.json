@@ -1,0 +1,218 @@
+{
+  "source_path": "C:\\Users\\vardh\\Downloads\\iridium_constellation_oct29_31_2026.txt",
+  "source_sha256": "2bddab56845e0190fda53f395bbaa2788f6748bc4a6b81510ddcb845355c7307",
+  "records": 1021,
+  "distinct_element_pairs": 956,
+  "NORAD_count": 105,
+  "associations": {
+    "five_minute": {
+      "tracks": {
+        "67": {
+          "best_norad_id": 43931,
+          "fitted_shift_s": 42.41778406649029,
+          "position_RMS_km": 1.795788687346583,
+          "max_position_error_km": 2.9634549140323347,
+          "second_best_norad_id": 43070,
+          "second_best_RMS_km": 2879.2903040073425,
+          "best_second_margin_km": 2877.4945151830643,
+          "best_second_ratio": 1603.356845237489,
+          "nearest_same_plane_alternative": {
+            "norad_id": 42809,
+            "fitted_shift_s": -59.99999263197062,
+            "position_RMS_km": 3300.8663448191564,
+            "max_position_error_km": 3302.3200854808656,
+            "at_shift_bound": true,
+            "session": "five_minute",
+            "internal_id": 67,
+            "rank": 4,
+            "spacecraft_points": 18,
+            "plane_normal_separation_from_best_deg": 0.004093095844961663,
+            "tle_sha256": "e7f79375deab86f9ec175f23e252b9bed2c9d0e7d7225b4292d3999b6819792e",
+            "tle_epoch_UTC": "2026-10-31T01:23:06.925920Z"
+          },
+          "spacecraft_points": 18,
+          "unique_within_supplied_catalog_and_time_envelope": true,
+          "interval_velocity_difference_RMS_km_per_s": 0.7713431029268978,
+          "interval_velocity_difference_max_km_per_s": 2.0323378280764803,
+          "velocity_interpretation": "Differences of 4km-quantized position chords, NOT independently decoded instantaneous velocity",
+          "selected_epoch_variants": [
+            {
+              "tle_sha256": "0938cf4835162f48578689ef5155ee7d342797d9f756e1cc3e9d85d5bf84aebd",
+              "position_RMS_km": 1.795788687346583,
+              "difference_from_representative_max_km": 0.0
+            }
+          ],
+          "orbit_interpolation_max_m": 0.0029772113621831012
+        },
+        "71": {
+          "best_norad_id": 42809,
+          "fitted_shift_s": 42.24520618493204,
+          "position_RMS_km": 2.065741985603734,
+          "max_position_error_km": 2.065741985603734,
+          "second_best_norad_id": 24948,
+          "second_best_RMS_km": 331.91357542367894,
+          "best_second_margin_km": 329.8478334380052,
+          "best_second_ratio": 160.67523326995698,
+          "nearest_same_plane_alternative": {
+            "norad_id": 42804,
+            "fitted_shift_s": -59.99999263197062,
+            "position_RMS_km": 3301.6395996866327,
+            "max_position_error_km": 3301.6395996866327,
+            "at_shift_bound": true,
+            "session": "five_minute",
+            "internal_id": 71,
+            "rank": 12,
+            "spacecraft_points": 1,
+            "plane_normal_separation_from_best_deg": 0.004392418564784791,
+            "tle_sha256": "05d209bbb83e59de1a3155cd5a1af1a8c06e7f5c1f62c932866c6121b6e2f13a",
+            "tle_epoch_UTC": "2026-10-31T01:13:58.914912Z"
+          },
+          "spacecraft_points": 1,
+          "unique_within_supplied_catalog_and_time_envelope": true,
+          "interval_velocity_difference_RMS_km_per_s": null,
+          "interval_velocity_difference_max_km_per_s": null,
+          "velocity_interpretation": "Differences of 4km-quantized position chords, NOT independently decoded instantaneous velocity",
+          "selected_epoch_variants": [
+            {
+              "tle_sha256": "e7f79375deab86f9ec175f23e252b9bed2c9d0e7d7225b4292d3999b6819792e",
+              "position_RMS_km": 2.065741985603734,
+              "difference_from_representative_max_km": 0.0
+            }
+          ],
+          "orbit_interpolation_max_m": 0.003583168076462251
+        }
+      },
+      "common_coordinate_timing": {
+        "shift_s": 42.408715511334606,
+        "SV_position_RMS_km": 1.8335456073799832,
+        "independent_absolute_UTC": false,
+        "source": "decoded spacecraft positions only; receiver-free"
+      },
+      "propagation_rejections": []
+    },
+    "ten_minute": {
+      "tracks": {
+        "65": {
+          "best_norad_id": 43925,
+          "fitted_shift_s": 6.114064354747992,
+          "position_RMS_km": 1.8359205723852672,
+          "max_position_error_km": 2.8018607791046892,
+          "second_best_norad_id": 43923,
+          "second_best_RMS_km": 127.53347317752363,
+          "best_second_margin_km": 125.69755280573253,
+          "best_second_ratio": 69.46568878317056,
+          "nearest_same_plane_alternative": {
+            "norad_id": 43923,
+            "fitted_shift_s": 24.03091885854168,
+            "position_RMS_km": 127.53347317752363,
+            "max_position_error_km": 128.98628042029222,
+            "at_shift_bound": false,
+            "session": "ten_minute",
+            "internal_id": 65,
+            "rank": 2,
+            "spacecraft_points": 9,
+            "plane_normal_separation_from_best_deg": 0.23614443555764542,
+            "tle_sha256": "c404ab021ed8deaf5dbc62f231e9348def56e54585c30394ad5c768a774d97ff",
+            "tle_epoch_UTC": "2026-10-30T21:22:19.066944Z"
+          },
+          "spacecraft_points": 9,
+          "unique_within_supplied_catalog_and_time_envelope": true,
+          "interval_velocity_difference_RMS_km_per_s": 0.368885037197919,
+          "interval_velocity_difference_max_km_per_s": 0.6006586835878306,
+          "velocity_interpretation": "Differences of 4km-quantized position chords, NOT independently decoded instantaneous velocity",
+          "selected_epoch_variants": [
+            {
+              "tle_sha256": "2b8d95571e4a73ead4647721d9f39eeab40e4ba9ca927b37dac254f3b6fa4b15",
+              "position_RMS_km": 1.8359205723852672,
+              "difference_from_representative_max_km": 0.0
+            }
+          ],
+          "orbit_interpolation_max_m": 0.0026406111857975065
+        },
+        "72": {
+          "best_norad_id": 43927,
+          "fitted_shift_s": 6.330434193111223,
+          "position_RMS_km": 1.5529266981644656,
+          "max_position_error_km": 1.9225253590913312,
+          "second_best_norad_id": 56728,
+          "second_best_RMS_km": 126.68397288992115,
+          "best_second_margin_km": 125.13104627229771,
+          "best_second_ratio": 81.57756551548788,
+          "nearest_same_plane_alternative": {
+            "norad_id": 56728,
+            "fitted_shift_s": 33.977268739040206,
+            "position_RMS_km": 126.68397288992115,
+            "max_position_error_km": 127.21834852232935,
+            "at_shift_bound": false,
+            "session": "ten_minute",
+            "internal_id": 72,
+            "rank": 2,
+            "spacecraft_points": 4,
+            "plane_normal_separation_from_best_deg": 0.21350674278879908,
+            "tle_sha256": "0e651231b4bf1d4f97973012927f02203589f7a173c213c61420638dc3ec6e4f",
+            "tle_epoch_UTC": "2026-10-31T05:22:46.884864Z"
+          },
+          "spacecraft_points": 4,
+          "unique_within_supplied_catalog_and_time_envelope": true,
+          "interval_velocity_difference_RMS_km_per_s": 0.12298322395082731,
+          "interval_velocity_difference_max_km_per_s": 0.16352051959794991,
+          "velocity_interpretation": "Differences of 4km-quantized position chords, NOT independently decoded instantaneous velocity",
+          "selected_epoch_variants": [
+            {
+              "tle_sha256": "433aebcc400784292b77b12899968d0ceb116c503b3745885a2a75b45f6baa70",
+              "position_RMS_km": 1.5529266981644658,
+              "difference_from_representative_max_km": 0.0
+            }
+          ],
+          "orbit_interpolation_max_m": 0.0014367112779051872
+        },
+        "99": {
+          "best_norad_id": 42962,
+          "fitted_shift_s": 6.24551428808352,
+          "position_RMS_km": 1.7745173865471358,
+          "max_position_error_km": 2.8744481164423594,
+          "second_best_norad_id": 43926,
+          "second_best_RMS_km": 887.4122545178221,
+          "best_second_margin_km": 885.6377382085547,
+          "best_second_ratio": 500.0868405002937,
+          "nearest_same_plane_alternative": {
+            "norad_id": 43926,
+            "fitted_shift_s": 59.99999263197062,
+            "position_RMS_km": 887.4122545178221,
+            "max_position_error_km": 889.5758407521516,
+            "at_shift_bound": true,
+            "session": "ten_minute",
+            "internal_id": 99,
+            "rank": 2,
+            "spacecraft_points": 4,
+            "plane_normal_separation_from_best_deg": 0.07089244070346389,
+            "tle_sha256": "c0e93af93a1719759db50ca62717e424a48626d9d380dd60adb21bef905f8e7e",
+            "tle_epoch_UTC": "2026-10-31T03:56:27.773376Z"
+          },
+          "spacecraft_points": 4,
+          "unique_within_supplied_catalog_and_time_envelope": true,
+          "interval_velocity_difference_RMS_km_per_s": 0.17460025845758817,
+          "interval_velocity_difference_max_km_per_s": 0.296828374069096,
+          "velocity_interpretation": "Differences of 4km-quantized position chords, NOT independently decoded instantaneous velocity",
+          "selected_epoch_variants": [
+            {
+              "tle_sha256": "b8f517fdd6f055bf2fb30d991b572171285555c24e89f8355793fbf1f95e2bf5",
+              "position_RMS_km": 1.774517386547136,
+              "difference_from_representative_max_km": 0.0
+            }
+          ],
+          "orbit_interpolation_max_m": 0.002818005250424653
+        }
+      },
+      "common_coordinate_timing": {
+        "shift_s": 6.1958830347497855,
+        "SV_position_RMS_km": 1.8860346201756895,
+        "independent_absolute_UTC": false,
+        "source": "decoded spacecraft positions only; receiver-free"
+      },
+      "propagation_rejections": []
+    }
+  },
+  "production_admitted": 0,
+  "script_sha256": "cd8ebdbf89f55a181a8b05b304d805659a055f29f0b32b02ef5adbd226a0f932"
+}

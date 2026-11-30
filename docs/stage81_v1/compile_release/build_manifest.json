@@ -1,0 +1,49 @@
+{
+  "build_id": "30315e4fc4a27d11",
+  "sources": {
+    "Config.h": "4946ff423701c3fbbcbece75bc3a76bd6b738f82cf7965040cd3d7710a3e6fc8",
+    "HoneywellAcquisition.ino": "de0b47622f50b83b918ab37b04c224f5ec44ab1444f66797e0c0da6c2e4fd6bb",
+    "SensorMath.h": "2cd2df11f44ac0464c27927173c607aa27216b3baefb6ad075c5416a4fcb692b"
+  },
+  "libraries": {
+    "libraries\\Adafruit_BNO055\\Adafruit_BNO055.cpp": "5142608a1661fe9fe859bb058b02a815e3c547dce965eeed6bb40e645e67d3eb",
+    "libraries\\Adafruit_BNO055\\Adafruit_BNO055.h": "2e6eb6cac3e889e0e17778ce350d0918670278ca757de6af9ebb086b2c1d7f83",
+    "libraries\\Adafruit_BNO055\\library.properties": "73bd40620139a5f16f4e57455d99774dc9de86ae21ba64db150da8153fab8c5d",
+    "libraries\\Adafruit_BusIO\\Adafruit_BusIO_Register.cpp": "9a0af578ea07956296834f4505e5b134ad7e1cc22ac9c9d84a640a07a94f870b",
+    "libraries\\Adafruit_BusIO\\Adafruit_BusIO_Register.h": "91560f9fc1b8cda42ab039ccdfe0abf92bf09c425a6142ff54af099809b9d47a",
+    "libraries\\Adafruit_BusIO\\Adafruit_GenericDevice.cpp": "c26d9c1207c3626fb95884f01cc1f8179fcd7c2c6b0583fff25187c4f2c814d2",
+    "libraries\\Adafruit_BusIO\\Adafruit_GenericDevice.h": "b12c364e359a0aba6aabc440bc64e375b825214a2835fa1bf38ac709f9e25546",
+    "libraries\\Adafruit_BusIO\\Adafruit_I2CDevice.cpp": "317c342821f1df676a0e034f65685b4d6bf240d2ab8dcea91d18f1e063326d37",
+    "libraries\\Adafruit_BusIO\\Adafruit_I2CDevice.h": "88b843d7a44e3f974950d883649e5682f21d9f8ce135daff3a42d015f7cd27e7",
+    "libraries\\Adafruit_BusIO\\Adafruit_I2CRegister.h": "8318d1f65d5468742c0aa48bd50a7e3bd4ddf02e3eba11bc01ad50cf9c20bc67",
+    "libraries\\Adafruit_BusIO\\Adafruit_SPIDevice.cpp": "f846ee438eee41bef174c6dbe1f689f7ccbbd732ca4261c7b9e9337b1e5d08b5",
+    "libraries\\Adafruit_BusIO\\Adafruit_SPIDevice.h": "58ff1433718cef7317638403160d5dd918d92c0f7b4204fb08ad401751d74508",
+    "libraries\\Adafruit_BusIO\\library.properties": "1f1c13c18d84a15f71e8e833aeaf1ada2d505cc915485174167ea661ed085194",
+    "libraries\\Adafruit_DPS310\\Adafruit_DPS310.cpp": "347b189d313191bbd8b1907659bff8c52cb6670bb9c1938796332abdb84a99b7",
+    "libraries\\Adafruit_DPS310\\Adafruit_DPS310.h": "761f1f95bf791533daeab40b81468f923b7c68ccdcb4ee7e63f0ed59c71876f3",
+    "libraries\\Adafruit_DPS310\\library.properties": "fd62e08d5eb94696dbfbb800813a8016a09309b2896c8cffecc825a1b4a77cb4",
+    "libraries\\Adafruit_Unified_Sensor\\Adafruit_Sensor.cpp": "e6cc18df0ce4dd1894b224b232d3b589536cac8ed201025f6e900facd40e7bcb",
+    "libraries\\Adafruit_Unified_Sensor\\Adafruit_Sensor.h": "7f3a6d8889e9d852aecf1c64cdab9d66d801101ae03a9af28e86021245b04c64",
+    "libraries\\Adafruit_Unified_Sensor\\library.properties": "9898dcd235542e85f504cc0d1c5bff9e99f17602607dae944075fdcab6831d37",
+    "libraries\\Adafruit_BNO055\\utility\\imumaths.h": "e6161fda664ac7b7970693326b94607b5e777d7c27cace82bdf65f2454c8a184",
+    "libraries\\Adafruit_BNO055\\utility\\matrix.h": "70eea45f22c896ce515d751bf17fb612ddc204d344e76f2aa7e7b38d19fd8e81",
+    "libraries\\Adafruit_BNO055\\utility\\quaternion.h": "87b6113b44b2e57586d1cc8710ebe966fdbd085030d420324758bebdafd09fdc",
+    "libraries\\Adafruit_BNO055\\utility\\vector.h": "1901021bedb9d924121483400a818bff4c81ee0d1e4353133f5349a45d14c29b"
+  },
+  "command": [
+    "C:/Users/vardh/AppData/Local/Programs/Arduino IDE/resources/app/lib/backend/resources/arduino-cli.exe",
+    "--config-file",
+    "C:\\Users\\vardh\\OneDrive\\Documents\\HoneywellEKFS\\docs\\stage81_v1\\compile_release\\arduino-cli.yaml",
+    "compile",
+    "--fqbn",
+    "arduino:avr:uno",
+    "--build-path",
+    "C:\\Users\\vardh\\OneDrive\\Documents\\HoneywellEKFS\\docs\\stage81_v1\\compile_release\\build",
+    "--libraries",
+    "C:\\Users\\vardh\\OneDrive\\Documents\\HoneywellEKFS\\libraries",
+    "C:\\Users\\vardh\\OneDrive\\Documents\\HoneywellEKFS\\firmware\\HoneywellAcquisition"
+  ],
+  "returncode": 0,
+  "flashed": false,
+  "physical_board_verified": false
+}

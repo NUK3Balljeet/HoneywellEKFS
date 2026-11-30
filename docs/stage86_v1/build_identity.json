@@ -1,0 +1,10 @@
+{
+  "build": "6cff3ef892f671e4",
+  "sources": {
+    "Config.h": "4b4c42a7419cd9e7f5cd237191c1a2da7139b9460aefb9719666b4215cdf6088",
+    "HoneywellTiming86.ino": "c746c025b9524b14227320ffa6d04f6a385e5cefe1e8c1f75814646777a69a38",
+    "SensorMath.h": "2cd2df11f44ac0464c27927173c607aa27216b3baefb6ad075c5416a4fcb692b",
+    "TimingCore.h": "fe0c4c922dfe72fe87eebff63f84bca8107851c589a95c691bb347a826f9537b"
+  },
+  "authoritative_compile": "avr_reviewed/manifest.json"
+}

@@ -1,0 +1,149 @@
+{
+  "baseline": {
+    "trials": 30,
+    "accepted": 28,
+    "rejections": {
+      "accepted": 28,
+      "withheld_innovation_rejected": 2
+    },
+    "accepted_coverage": {
+      "horizontal_95_coverage": {
+        "count": 26,
+        "n": 28,
+        "fraction": 0.9285714285714286,
+        "exact_95_interval": [
+          0.7649652268254092,
+          0.9912295032964729
+        ]
+      },
+      "vertical_95_coverage": {
+        "count": 26,
+        "n": 28,
+        "fraction": 0.9285714285714286,
+        "exact_95_interval": [
+          0.7649652268254092,
+          0.9912295032964729
+        ]
+      }
+    },
+    "candidate_error_median_max_m": [
+      56.09233067188463,
+      262.23702393516805
+    ],
+    "accepted_clock_normalized_error_rms": 0.8019243888190272
+  },
+  "clock_uncertainty": {
+    "trials": 30,
+    "accepted": 28,
+    "rejections": {
+      "accepted": 28,
+      "withheld_innovation_rejected": 2
+    },
+    "accepted_coverage": {
+      "horizontal_95_coverage": {
+        "count": 26,
+        "n": 28,
+        "fraction": 0.9285714285714286,
+        "exact_95_interval": [
+          0.7649652268254092,
+          0.9912295032964729
+        ]
+      },
+      "vertical_95_coverage": {
+        "count": 26,
+        "n": 28,
+        "fraction": 0.9285714285714286,
+        "exact_95_interval": [
+          0.7649652268254092,
+          0.9912295032964729
+        ]
+      }
+    },
+    "candidate_error_median_max_m": [
+      56.11383855637141,
+      262.6641235675432
+    ],
+    "accepted_clock_normalized_error_rms": 0.802765738063977
+  },
+  "poor_geometry": {
+    "trials": 30,
+    "accepted": 0,
+    "rejections": {
+      "horizontal_uncertainty_exceeds_500m": 29,
+      "withheld_innovation_rejected": 1
+    },
+    "accepted_coverage": {},
+    "candidate_error_median_max_m": [
+      7653.1942547467015,
+      22951.89773520602
+    ]
+  },
+  "imu_mismatch": {
+    "trials": 30,
+    "accepted": 28,
+    "rejections": {
+      "accepted": 28,
+      "withheld_innovation_rejected": 2
+    },
+    "accepted_coverage": {
+      "horizontal_95_coverage": {
+        "count": 26,
+        "n": 28,
+        "fraction": 0.9285714285714286,
+        "exact_95_interval": [
+          0.7649652268254092,
+          0.9912295032964729
+        ]
+      },
+      "vertical_95_coverage": {
+        "count": 26,
+        "n": 28,
+        "fraction": 0.9285714285714286,
+        "exact_95_interval": [
+          0.7649652268254092,
+          0.9912295032964729
+        ]
+      }
+    },
+    "candidate_error_median_max_m": [
+      56.09233067188463,
+      262.23702393516805
+    ],
+    "accepted_clock_normalized_error_rms": 0.8019243888190272
+  },
+  "handoff_conditional_mc": {
+    "trials": 30,
+    "coarse_accepted": 28,
+    "completed": 28,
+    "mean_final_nees15": 15.006530134329239,
+    "mean_final_nees17": 17.026099852287594,
+    "final_position_error_m_median_max": [
+      25.310328164391855,
+      63.844844983654326
+    ],
+    "horizontal_coverage_count": 26,
+    "vertical_coverage_count": 27,
+    "NIS_per_dof": {
+      "magnetic": {
+        "all_valid_mean": 0.9971471575696889,
+        "rejected": 85,
+        "valid_count": 8120
+      },
+      "pressure": {
+        "all_valid_mean": 1.042782665080757,
+        "rejected": 107,
+        "valid_count": 8120
+      },
+      "doppler": {
+        "all_valid_mean": 1.0063002677993158,
+        "rejected": 37,
+        "valid_count": 4060
+      }
+    }
+  },
+  "transmitter_uncertainty": {
+    "trials": 40,
+    "accepted": 0,
+    "minimum_horizontal_95_major_m": 1089.4267794024456
+  }
+}

@@ -1,0 +1,6 @@
+session,satellite_id,n,successive_residual_correlation,median_gap_s,interpretation
+five_minute,67,35,0.23545109256673655,4.319900000000004,"Irregular packet order; fitted residuals are dependent, not calibrated noise"
+five_minute,71,2,,4.32,"Irregular packet order; fitted residuals are dependent, not calibrated noise"
+ten_minute,65,15,0.6502769355684309,4.32000000000005,"Irregular packet order; fitted residuals are dependent, not calibrated noise"
+ten_minute,72,9,-0.09935899549315381,4.3201633333333405,"Irregular packet order; fitted residuals are dependent, not calibrated noise"
+ten_minute,99,7,-0.5485666266920797,4.320000000000022,"Irregular packet order; fitted residuals are dependent, not calibrated noise"

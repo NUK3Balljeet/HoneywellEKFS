@@ -1,0 +1,38 @@
+{
+  "previous_stage_manifest_sha256": "6b578665ca70a03ed8cff83104388a4e127c166b44aaf473f1cccad6431ed927",
+  "previous_stage_files_verified": 13,
+  "previous_stage_mismatches": [],
+  "original_preservation": {
+    "assessment": "500M_NOT_DEMONSTRATED",
+    "hardware": "RTL-SDR Blog V3, user confirmed",
+    "independent_calibration_available": false,
+    "admitted_frequency_corrections": 0,
+    "admitted_UTC_corrections": 0,
+    "production_admitted": 0,
+    "blind_results_sha256": "d75bc8ea6bce18f76c8ab611b0cb345c8be32e70d4b9d0c10bde2c0306a8f68e",
+    "original_preservation_checks": 60,
+    "preservation_mismatches": [],
+    "primary_global_reoptimization": "NOT_RUN: no independently justified input correction; exact unchanged fits replayed and geometry recalculated",
+    "source_sha256": {
+      "tools\\run_stage98_rtlsdr.py": "8e7982d370d780fa0c640adbb3e67722668b8eefa81b892efbd4023d18d45793",
+      "tools\\rtlsdr_v3_calibration.py": "4db7b59bc67def97a9e36dfb76a3c8998061f580777f9bb3457af16e4b41f999"
+    },
+    "IQ_hashes_verified": true
+  },
+  "regression_log_sha256": "0ceb12407224c6c88a7a53d024d9f41d154b10564ebc5004deea2c42e76191a5",
+  "source_and_report_sha256": {
+    "STAGE98_CALIBRATION_EXPERIMENT.md": "f3c7330f73d1544d34dbabd1a6844d102eb46cd67ff828c8e9df5594f667f73d",
+    "STAGE98_CLOCK_CALIBRATION.md": "00136a66691a6cb3bfa5ff9d2b077340c6d2f8b8e68a8044a295df3a7eb129b8",
+    "STAGE98_FREQUENCY_CORRECTION.md": "1c860125716120905a10d38bdb756cc334fe647d8d4eed5d8826dcd09774c474",
+    "STAGE98_POSITIONING_IMPACT.md": "0521fbe065d58e6d8d65a072eed38cd32c7bc0f4c3627c99838e674f11669e72",
+    "STAGE98_RTLSDR_HARDWARE_AUDIT.md": "7d28b5d1b8579b88178a89f93d3ae2afdda7e899bfe3951e6748005731bfa351",
+    "tools\\run_stage98_rtlsdr.py": "8e7982d370d780fa0c640adbb3e67722668b8eefa81b892efbd4023d18d45793",
+    "tools\\rtlsdr_v3_calibration.py": "3d49b86b7608a4bffdda10d36f9d758e17d09e3382d92f31ffcb776ba746bbbf",
+    "tools\\finalize_stage98.py": "be066a8c24907a299340ab6acf2dc459d3b98f985bf4ecd1da5b5296109a41ba",
+    "tests\\test_stage98_calibration.py": "d9af99286f09bb303dd889a8f189a0307836cf7f257d5cb2d8677d34e64468e2"
+  },
+  "hardware_operations": 0,
+  "COM8_access": false,
+  "EKF_modified": false,
+  "physical_calibration_measurements": 0
+}

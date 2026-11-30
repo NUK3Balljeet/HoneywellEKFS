@@ -1,0 +1,71 @@
+{
+  "five_minute": {
+    "columns": [
+      "common_receiver_offset_hz",
+      "common_receiver_drift_hz_per_s",
+      "transmitter_67_hz",
+      "transmitter_71_hz"
+    ],
+    "scales": [
+      10.0,
+      0.1,
+      10.0,
+      10.0
+    ],
+    "dimension": 4,
+    "rank": 3,
+    "singular_values": [
+      84.3758609997326,
+      54.524935453244495,
+      14.74003982164408,
+      2.0731056173334804e-15
+    ],
+    "interpretation": "Frequency-nuisance design only; RX constant equals sum of transmitter constants with opposite sign. No orbit-derived position Jacobian can be justified yet."
+  },
+  "ten_minute": {
+    "columns": [
+      "common_receiver_offset_hz",
+      "common_receiver_drift_hz_per_s",
+      "transmitter_65_hz",
+      "transmitter_72_hz",
+      "transmitter_99_hz"
+    ],
+    "scales": [
+      10.0,
+      0.1,
+      10.0,
+      10.0,
+      10.0
+    ],
+    "dimension": 5,
+    "rank": 4,
+    "singular_values": [
+      107.89123759237148,
+      65.06768293011855,
+      27.901427970418485,
+      7.118570318346752,
+      6.245130058809544e-15
+    ],
+    "interpretation": "Frequency-nuisance design only; RX constant equals sum of transmitter constants with opposite sign. No orbit-derived position Jacobian can be justified yet."
+  },
+  "unknown_short": {
+    "columns": [
+      "common_receiver_offset_hz",
+      "common_receiver_drift_hz_per_s",
+      "transmitter_43_hz"
+    ],
+    "scales": [
+      10.0,
+      0.1,
+      10.0
+    ],
+    "dimension": 3,
+    "rank": 2,
+    "singular_values": [
+      48.98979485566357,
+      3.4188035449894674,
+      0.0
+    ],
+    "interpretation": "Frequency-nuisance design only; RX constant equals sum of transmitter constants with opposite sign. No orbit-derived position Jacobian can be justified yet."
+  }
+}

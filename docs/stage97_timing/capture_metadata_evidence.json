@@ -1,0 +1,18 @@
+{
+  "capture_timing_sidecars_found": [],
+  "independent_UTC_anchor_found": false,
+  "nominal_Fs_documented_hz": 2400000.0,
+  "Fs_measured_hz": null,
+  "five_minute_start_note": "2026-10-30 about18:59 America/Chicago ->23:59UTC, minute precision",
+  "ten_minute_start_note": "2026-10-30 about19:41 America/Chicago ->2026-10-31 00:41UTC",
+  "analyst_chosen_ten_minute_UTC": "2026-10-31T00:41:06.203Z; note says I used this time to get results",
+  "timestamps_not_used_as_acquisition": [
+    "filesystem creation/modification",
+    "ZIP export timestamp",
+    "PDF creation time",
+    "orbit-fitted shift",
+    "decoder-generated u-recording token"
+  ],
+  "current_SDR_identity_or_reference_configuration_not_bound": true,
+  "temperature_log_not_found": true
+}

@@ -1,0 +1,165 @@
+{
+  "five_minute": [
+    {
+      "scenario": "known_location_common_drift_fixed_training_SV_time",
+      "height_hypothesis_m": 0,
+      "time_shift_s": 42.4204226704913,
+      "train_rms_hz": 9.143988709998606,
+      "heldout_rms_hz": 11.29218304156147,
+      "per_satellite_combined_intercepts_hz": {
+        "67": 2.683982675923916,
+        "71": 8.578490037842196
+      },
+      "common_drift_hz_per_s": 0.11295944158988114
+    },
+    {
+      "scenario": "known_location_separate_track_drifts_FIXED_time_diagnostic",
+      "height_hypothesis_m": 0,
+      "time_shift_s": 42.4204226704913,
+      "train_rms_hz": 9.058438059859089,
+      "heldout_rms_hz": 11.284595028936522,
+      "combined_track_drifts_hz_per_s": {
+        "67": 0.11280986731998155,
+        "71": 2.1141891714335292
+      },
+      "interpretation": "Hypothetical per-track slopes; RX and transmitter drifts not separately identified. Not hardware calibration or production model."
+    },
+    {
+      "scenario": "known_location_common_drift_fixed_training_SV_time",
+      "height_hypothesis_m": 250.0,
+      "time_shift_s": 42.4204226704913,
+      "train_rms_hz": 8.896839700556386,
+      "heldout_rms_hz": 10.665388561898087,
+      "per_satellite_combined_intercepts_hz": {
+        "67": -0.021521717197822404,
+        "71": 11.597295130028641
+      },
+      "common_drift_hz_per_s": 0.11882861860081739
+    },
+    {
+      "scenario": "known_location_separate_track_drifts_FIXED_time_diagnostic",
+      "height_hypothesis_m": 250.0,
+      "time_shift_s": 42.4204226704913,
+      "train_rms_hz": 8.810089863451092,
+      "heldout_rms_hz": 10.66021647266563,
+      "combined_track_drifts_hz_per_s": {
+        "67": 0.1186800638476484,
+        "71": 2.106417718995455
+      },
+      "interpretation": "Hypothetical per-track slopes; RX and transmitter drifts not separately identified. Not hardware calibration or production model."
+    },
+    {
+      "latitude_deg": 44.987777,
+      "longitude_deg": -93.234399,
+      "altitude_m": 0.0,
+      "lag_s": 42.99706553496202,
+      "common_offset_at_train_center_hz": 82.30674099204614,
+      "common_drift_hz_per_s": 0.8133836780980488,
+      "clock_center_relative_s": 160.50324791666665,
+      "train_rms_hz": 7.006446897055027,
+      "heldout_rms_hz": 15.305263591977837,
+      "minimum_train_elevation_deg": 12.036824559281406,
+      "minimum_heldout_elevation_deg": 51.4081955569925,
+      "success": true,
+      "nfev": 7,
+      "optimality": 0.00021089138619563816,
+      "initial_latitude_deg": 44.987777,
+      "initial_longitude_deg": -93.234399,
+      "initial_lag_s": 50.0,
+      "altitude_on_bound": false,
+      "lag_on_bound": false,
+      "satellite_intercepts_hz": {
+        "67": 82.30674099204614,
+        "71": 117.51087703518799
+      },
+      "offset_gauge": "b_sid=f0*(transmitter_sid-receiver_constant); receiver and TX constants not separately identifiable",
+      "physical_visibility_satisfied": true,
+      "navigation_admitted": false,
+      "scenario": "known_location_free_RF_time_common_drift"
+    }
+  ],
+  "ten_minute": [
+    {
+      "scenario": "known_location_common_drift_fixed_training_SV_time",
+      "height_hypothesis_m": 0,
+      "time_shift_s": 6.231308773001709,
+      "train_rms_hz": 41.95359477014586,
+      "heldout_rms_hz": 58.5691877657294,
+      "per_satellite_combined_intercepts_hz": {
+        "65": 613.9706603186881,
+        "72": 135.72299983800832,
+        "99": 128.74960738936147
+      },
+      "common_drift_hz_per_s": -1.946259989965938
+    },
+    {
+      "scenario": "known_location_separate_track_drifts_FIXED_time_diagnostic",
+      "height_hypothesis_m": 0,
+      "time_shift_s": 6.231308773001709,
+      "train_rms_hz": 18.365220218139523,
+      "heldout_rms_hz": 31.85521443234373,
+      "combined_track_drifts_hz_per_s": {
+        "65": 0.43399005214730835,
+        "72": -2.6218285467465705,
+        "99": -1.047522198093052
+      },
+      "interpretation": "Hypothetical per-track slopes; RX and transmitter drifts not separately identified. Not hardware calibration or production model."
+    },
+    {
+      "scenario": "known_location_common_drift_fixed_training_SV_time",
+      "height_hypothesis_m": 250.0,
+      "time_shift_s": 6.231308773001709,
+      "train_rms_hz": 41.93424837847629,
+      "heldout_rms_hz": 58.62006798234472,
+      "per_satellite_combined_intercepts_hz": {
+        "65": 610.2816138782257,
+        "72": 138.028540919009,
+        "99": 127.75581321283886
+      },
+      "common_drift_hz_per_s": -1.9357642633281387
+    },
+    {
+      "scenario": "known_location_separate_track_drifts_FIXED_time_diagnostic",
+      "height_hypothesis_m": 250.0,
+      "time_shift_s": 6.231308773001709,
+      "train_rms_hz": 18.289377674061388,
+      "heldout_rms_hz": 31.78867759468052,
+      "combined_track_drifts_hz_per_s": {
+        "65": 0.44403768022736756,
+        "72": -2.6116157474838246,
+        "99": -1.0366378389951938
+      },
+      "interpretation": "Hypothetical per-track slopes; RX and transmitter drifts not separately identified. Not hardware calibration or production model."
+    },
+    {
+      "latitude_deg": 44.987374,
+      "longitude_deg": -93.231784,
+      "altitude_m": 0.0,
+      "lag_s": 4.911038488842803,
+      "common_offset_at_train_center_hz": 443.2617395842915,
+      "common_drift_hz_per_s": -1.968478613528462,
+      "clock_center_relative_s": 229.3754536666667,
+      "train_rms_hz": 20.38774504199408,
+      "heldout_rms_hz": 43.600351436748035,
+      "minimum_train_elevation_deg": 15.11788874837471,
+      "minimum_heldout_elevation_deg": 19.972578059225246,
+      "success": true,
+      "nfev": 10,
+      "optimality": 0.033362840060995665,
+      "initial_latitude_deg": 44.987374,
+      "initial_longitude_deg": -93.231784,
+      "initial_lag_s": 6.231308773001709,
+      "altitude_on_bound": false,
+      "lag_on_bound": false,
+      "satellite_intercepts_hz": {
+        "65": 443.2617395842915,
+        "72": 3.674146876368752,
+        "99": -35.93785841638389
+      },
+      "offset_gauge": "b_sid=f0*(transmitter_sid-receiver_constant); receiver and TX constants not separately identifiable",
+      "physical_visibility_satisfied": true,
+      "navigation_admitted": false,
+      "scenario": "known_location_free_RF_time_common_drift"
+    }
+  ]
+}

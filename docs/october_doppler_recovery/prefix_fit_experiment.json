@@ -1,0 +1,146 @@
+[
+  {
+    "figure_index": 0,
+    "interval_ms": [
+      0.25,
+      1.75
+    ],
+    "rf_hypothesis_hz": 1626303894.1952267,
+    "minus_figure_hz": -6.532517671585083
+  },
+  {
+    "figure_index": 0,
+    "interval_ms": [
+      0.25,
+      2
+    ],
+    "rf_hypothesis_hz": 1626303905.8868675,
+    "minus_figure_hz": 5.159123182296753
+  },
+  {
+    "figure_index": 0,
+    "interval_ms": [
+      0.5,
+      2.25
+    ],
+    "rf_hypothesis_hz": 1626303896.6481535,
+    "minus_figure_hz": -4.079590797424316
+  },
+  {
+    "figure_index": 0,
+    "interval_ms": [
+      0.5,
+      2.5
+    ],
+    "rf_hypothesis_hz": 1626304013.6575937,
+    "minus_figure_hz": 112.92984938621521
+  },
+  {
+    "figure_index": 3,
+    "interval_ms": [
+      0.25,
+      1.75
+    ],
+    "rf_hypothesis_hz": 1626301925.733915,
+    "minus_figure_hz": -1.8330817222595215
+  },
+  {
+    "figure_index": 3,
+    "interval_ms": [
+      0.25,
+      2
+    ],
+    "rf_hypothesis_hz": 1626301917.432212,
+    "minus_figure_hz": -10.134784698486328
+  },
+  {
+    "figure_index": 3,
+    "interval_ms": [
+      0.5,
+      2.25
+    ],
+    "rf_hypothesis_hz": 1626302010.70394,
+    "minus_figure_hz": 83.13694310188293
+  },
+  {
+    "figure_index": 3,
+    "interval_ms": [
+      0.5,
+      2.5
+    ],
+    "rf_hypothesis_hz": 1626302244.2298553,
+    "minus_figure_hz": 316.66285848617554
+  },
+  {
+    "figure_index": 27,
+    "interval_ms": [
+      0.25,
+      1.75
+    ],
+    "rf_hypothesis_hz": 1626279084.0804546,
+    "minus_figure_hz": 10.054825067520142
+  },
+  {
+    "figure_index": 27,
+    "interval_ms": [
+      0.25,
+      2
+    ],
+    "rf_hypothesis_hz": 1626279078.350345,
+    "minus_figure_hz": 4.3247153759002686
+  },
+  {
+    "figure_index": 27,
+    "interval_ms": [
+      0.5,
+      2.25
+    ],
+    "rf_hypothesis_hz": 1626279074.0020664,
+    "minus_figure_hz": -0.023563146591186523
+  },
+  {
+    "figure_index": 27,
+    "interval_ms": [
+      0.5,
+      2.5
+    ],
+    "rf_hypothesis_hz": 1626279068.915321,
+    "minus_figure_hz": -5.110308408737183
+  },
+  {
+    "figure_index": 47,
+    "interval_ms": [
+      0.25,
+      1.75
+    ],
+    "rf_hypothesis_hz": 1626266366.0835114,
+    "minus_figure_hz": 12.136738300323486
+  },
+  {
+    "figure_index": 47,
+    "interval_ms": [
+      0.25,
+      2
+    ],
+    "rf_hypothesis_hz": 1626266357.3405275,
+    "minus_figure_hz": 3.393754482269287
+  },
+  {
+    "figure_index": 47,
+    "interval_ms": [
+      0.5,
+      2.25
+    ],
+    "rf_hypothesis_hz": 1626266356.2105925,
+    "minus_figure_hz": 2.263819456100464
+  },
+  {
+    "figure_index": 47,
+    "interval_ms": [
+      0.5,
+      2.5
+    ],
+    "rf_hypothesis_hz": 1626266459.7796237,
+    "minus_figure_hz": 105.83285069465637
+  }
+]

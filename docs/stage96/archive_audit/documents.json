@@ -1,0 +1,68 @@
+[
+  {
+    "source": "SattliteRAWDATA\\SATDATA\\10_30_2026_NewCapture\\predicted_SAT_overhead_10-30-2026.pdf",
+    "text_file": "1f3f1536e9a0dc31.txt",
+    "text_sha256": "a9483e348f5da031d57ac7a0f23399fdbf6dd64c020a4a6df91633fb8b5ebd5e",
+    "metadata": {
+      "/Author": "Nils Narum",
+      "/Creator": "Microsoft\u00ae Word for Microsoft 365",
+      "/CreationDate": "D:20261030164328-05'00'",
+      "/ModDate": "D:20261030164328-05'00'",
+      "/Producer": "Microsoft\u00ae Word for Microsoft 365"
+    }
+  },
+  {
+    "source": "SattliteRAWDATA\\SATDATA\\Iridium140.pdf",
+    "text_file": "6f6f950cfc6bbd56.txt",
+    "text_sha256": "e3ffce0844f89c3829db8bfc1a5b0c58ab93818bc8d553b5554572621ecb1c6f",
+    "metadata": {
+      "/Author": "Nils Narum",
+      "/Creator": "Microsoft\u00ae Word for Microsoft 365",
+      "/CreationDate": "D:20261029235411-05'00'",
+      "/ModDate": "D:20261029235411-05'00'",
+      "/Producer": "Microsoft\u00ae Word for Microsoft 365"
+    }
+  },
+  {
+    "source": "SattliteRAWDATA\\SATDATA\\URS-FRS-DDS.docx",
+    "text_file": "48f5c8bd3094639e.txt",
+    "text_sha256": "1002954d758f815cc3bdc5a445075ab09ea6fac9f44e3c503bf620fd6e13d4a7",
+    "metadata": {}
+  },
+  {
+    "source": "Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /Tyson/Data/5 and 10 minute recording info.docx",
+    "text_file": "ede62ca271c1ee4e.txt",
+    "text_sha256": "5b1832da0a5a48d83959a51ec443b30dc0037b384eb679e7a2481a0346bf2e45",
+    "metadata": {}
+  },
+  {
+    "source": "Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /Tyson/URS-FRS-DDS.docx",
+    "text_file": "19050de2ffc4a8e8.txt",
+    "text_sha256": "1002954d758f815cc3bdc5a445075ab09ea6fac9f44e3c503bf620fd6e13d4a7",
+    "metadata": {}
+  },
+  {
+    "source": "Honeywell 2026 Fall -20261115T004107Z-1-003.zip!Honeywell 2026 Fall /Tyson/10_30_2026_NewCapture/predicted_SAT_overhead_10-30-2026.pdf",
+    "text_file": "dec9cd4832677b94.txt",
+    "text_sha256": "a9483e348f5da031d57ac7a0f23399fdbf6dd64c020a4a6df91633fb8b5ebd5e",
+    "metadata": {
+      "/Author": "Nils Narum",
+      "/Creator": "Microsoft\u00ae Word for Microsoft 365",
+      "/CreationDate": "D:20261030164328-05'00'",
+      "/ModDate": "D:20261030164328-05'00'",
+      "/Producer": "Microsoft\u00ae Word for Microsoft 365"
+    }
+  },
+  {
+    "source": "Honeywell 2026 Fall -20261115T004107Z-1-003.zip!Honeywell 2026 Fall /Tyson/Iridium140.pdf",
+    "text_file": "9db5ae59373a938c.txt",
+    "text_sha256": "e3ffce0844f89c3829db8bfc1a5b0c58ab93818bc8d553b5554572621ecb1c6f",
+    "metadata": {
+      "/Author": "Nils Narum",
+      "/Creator": "Microsoft\u00ae Word for Microsoft 365",
+      "/CreationDate": "D:20261029235411-05'00'",
+      "/ModDate": "D:20261029235411-05'00'",
+      "/Producer": "Microsoft\u00ae Word for Microsoft 365"
+    }
+  }
+]

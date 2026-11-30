@@ -1,0 +1,50 @@
+{
+  "scope": "5-candidate exact-epoch SI orbit batches; existing validation checks retained; no RF or acquisition",
+  "candidate_ids": [
+    40086,
+    42959,
+    42963,
+    43571,
+    56729
+  ],
+  "samples": 12,
+  "physical_latency_measured": false,
+  "cold_epoch_batch_ms": {
+    "mean": 264.3719333333334,
+    "p95": 395.8287999999999,
+    "max": 492.7575
+  },
+  "exact_epoch_cache_hit_batch_ms": {
+    "mean": 79.700475,
+    "p95": 130.15061499999996,
+    "max": 166.044
+  },
+  "cold_samples_ms": [
+    278.1942,
+    202.3921,
+    315.1021,
+    131.095,
+    291.9321,
+    316.5235,
+    492.7575,
+    176.376,
+    281.9251,
+    277.1965,
+    200.1354,
+    208.8337
+  ],
+  "warm_samples_ms": [
+    166.044,
+    49.1387,
+    47.8633,
+    47.3049,
+    98.9165,
+    97.2638,
+    59.9308,
+    100.7833,
+    91.8371,
+    41.253,
+    75.3159,
+    80.7544
+  ]
+}

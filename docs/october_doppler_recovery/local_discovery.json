@@ -1,0 +1,50 @@
+{
+  "archives": [
+    {
+      "path": "Honeywell 2026 Fall -20261115T004107Z-1-001.zip",
+      "size": 135919597
+    },
+    {
+      "path": "Honeywell 2026 Fall -20261115T004107Z-1-003.zip",
+      "size": 522011150
+    },
+    {
+      "path": "Honeywell-20261117T090616Z-1-002.zip",
+      "size": 1670667034
+    },
+    {
+      "path": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main.zip",
+      "size": 3392522
+    },
+    {
+      "path": "docs\\stage85_v1\\inputs\\Honeywell_V5_Team_Package.zip",
+      "size": 3228058
+    },
+    {
+      "path": "libraries\\Adafruit_BNO055\\OBJLoader\\OBJLoader.zip",
+      "size": 5834665
+    },
+    {
+      "path": "Previous_Team\\Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main.zip",
+      "size": 3392522
+    },
+    {
+      "path": "Previous_Team\\Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main\\Honeywell-20261117T090616Z-1-002.zip",
+      "size": 1670667034
+    }
+  ],
+  "fall_related": [
+    {
+      "path": "Honeywell 2026 Fall -20261115T004107Z-1-001.zip",
+      "size": 135919597
+    },
+    {
+      "path": "Honeywell 2026 Fall -20261115T004107Z-1-003.zip",
+      "size": 522011150
+    },
+    {
+      "path": "Honeywell-20261117T090616Z-1-002\\Honeywell\\Fall Semester\\FALL_Honeywell Gantt chart.xlsx",
+      "size": 32807
+    }
+  ]
+}

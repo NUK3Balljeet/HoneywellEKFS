@@ -1,0 +1,20 @@
+{
+  "status": "PREPARED_NOT_RUN",
+  "navigation_admitted": false,
+  "authoritative_path_unchanged": true,
+  "source_sha256": "27f8b3c23054b8a6242cc70b0fc437d3db03e052cc70ac9b23ecbb776fd292c5",
+  "output_label": "DIAGNOSTIC_PREDICTION_ONLY_NO_ACCURACY_CLAIM",
+  "source_interval": null,
+  "sensor_to_body": null,
+  "initial_ECEF_position_velocity_attitude": null,
+  "initial_biases_and_mode_interpretation": null,
+  "17_state_covariance_and_cross_correlations": null,
+  "oscillator_prior": null,
+  "process_noise_and_shared_calibration_uncertainty": null,
+  "conversion_support_and_gap_policy": null,
+  "relative_loop_clock_model": "Descriptive sidecar only; not a verified physical calibration",
+  "run_prerequisite": "Explicit lab assumptions and uncertainties must be supplied/reviewed; no dummy SensorContract; no initial fused quaternion as independent truth",
+  "corrections_enabled": false,
+  "purpose": "Prediction/covariance sensitivity and numerical checks only, never navigation admission or position accuracy",
+  "reason_not_run": "Missing mounting, physical interval support, state/prior and residual noise evidence; not appropriate to choose these silently."
+}

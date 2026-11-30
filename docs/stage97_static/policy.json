@@ -1,0 +1,17 @@
+{
+  "primary_models": [
+    "M0 per-satellite constants",
+    "M1 constants + common linear drift",
+    "M2 per-satellite constants and linear trends"
+  ],
+  "primary_selection": "Minimum training BIC among successful visible fits; holdouts never select/tune model",
+  "baseline_M0_M1": "Reuse immutable Stage9.6 194-start fits; replay exact orbit predictions. No need to rerun unchanged optimization.",
+  "M2_starts": "144 deterministic globe/time plus 50 training-beam/time starts, same as Stage9.6",
+  "primary_height": "No surveyed height; broad -1000 to10000m terrestrial envelope, not a measured prior",
+  "primary_UTC": "Free +/-60s per session; no measured UTC calibration",
+  "primary_frequency_covariance": "Identity numerical weights, not calibrated physical R",
+  "split": "Same first floor(2N/3) observations train; last remainder held out",
+  "nonlinear_temperature_model": "NOT_RUN: no SDR temperature/reference data",
+  "receiver_reference_read": "Only after both new blind results and all diagnostics are frozen",
+  "production_admitted": 0
+}

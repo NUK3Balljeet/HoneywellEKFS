@@ -1,0 +1,18 @@
+test_archive_traversal_names_never_extract (test_october_doppler_recovery.ArchiveRecoveryTests.test_archive_traversal_names_never_extract) ... ok
+test_duplicate_member_refused (test_october_doppler_recovery.ArchiveRecoveryTests.test_duplicate_member_refused) ... ok
+test_nested_attachment_and_numeric_chart_cache_are_inspected (test_october_doppler_recovery.ArchiveRecoveryTests.test_nested_attachment_and_numeric_chart_cache_are_inspected) ... ok
+test_graphics_transform_stack_and_reflection (test_october_doppler_recovery.FigureRecoveryTests.test_graphics_transform_stack_and_reflection) ... ok
+test_log_correspondence_does_not_promote_identity (test_october_doppler_recovery.FigureRecoveryTests.test_log_correspondence_does_not_promote_identity) ... ok
+test_original_48_points_and_internal_residual_consistency (test_october_doppler_recovery.FigureRecoveryTests.test_original_48_points_and_internal_residual_consistency) ... ok
+test_original_classification_figure_is_same_48_points (test_october_doppler_recovery.FigureRecoveryTests.test_original_classification_figure_is_same_48_points) ... ok
+test_tick_calibration (test_october_doppler_recovery.FigureRecoveryTests.test_tick_calibration) ... ok
+test_unreviewed_pdf_refused (test_october_doppler_recovery.FigureRecoveryTests.test_unreviewed_pdf_refused) ... ok
+test_overlap_odd_bounds_and_truncation_refused (test_october_doppler_recovery.IqProbeTests.test_overlap_odd_bounds_and_truncation_refused) ... ok
+test_positive_and_negative_frequency_sign_and_no_admission (test_october_doppler_recovery.IqProbeTests.test_positive_and_negative_frequency_sign_and_no_admission) ... ok
+test_streamed_windows_and_complete_hash (test_october_doppler_recovery.IqProbeTests.test_streamed_windows_and_complete_hash) ... ok
+test_timestamp_counts_complex_samples (test_october_doppler_recovery.IqProbeTests.test_timestamp_counts_complex_samples) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.100s
+
+OK

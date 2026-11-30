@@ -1,0 +1,283 @@
+[
+  {
+    "path": "Honeywell_20261112_172731.csv",
+    "status": "refused_before_Stage72_numeric_fit",
+    "reasons": [
+      "exact_firmware_build_not_bound_to_recording",
+      "sensor_to_body_mounting_not_verified",
+      "IMU_conversion_identity_and_interval_timing_not_verified",
+      "magnetic_conversion_identity_and_epoch_not_verified",
+      "pressure_conversion_identity_and_epoch_not_verified",
+      "IMU_calibration_and_process_noise_not_characterized",
+      "independent_rest_evidence_missing",
+      "initial_ECEF_position_velocity_prior_missing",
+      "magnetic_calibration_and_local_reference_missing",
+      "pressure_noise_independent_datum_and_reference_covariance_missing",
+      "cal_sys_below_3_observed",
+      "cal_accel_below_3_observed",
+      "cal_mag_below_3_observed",
+      "cal_gyro_below_3_observed"
+    ]
+  },
+  {
+    "path": "Honeywell_20261112_174423.csv",
+    "status": "refused_before_Stage72_numeric_fit",
+    "reasons": [
+      "exact_firmware_build_not_bound_to_recording",
+      "sensor_to_body_mounting_not_verified",
+      "IMU_conversion_identity_and_interval_timing_not_verified",
+      "magnetic_conversion_identity_and_epoch_not_verified",
+      "pressure_conversion_identity_and_epoch_not_verified",
+      "IMU_calibration_and_process_noise_not_characterized",
+      "independent_rest_evidence_missing",
+      "initial_ECEF_position_velocity_prior_missing",
+      "magnetic_calibration_and_local_reference_missing",
+      "pressure_noise_independent_datum_and_reference_covariance_missing",
+      "cal_sys_below_3_observed",
+      "cal_accel_below_3_observed",
+      "cal_mag_below_3_observed",
+      "cal_gyro_below_3_observed"
+    ]
+  },
+  {
+    "path": "Honeywell_20261112_174455.csv",
+    "status": "refused_before_Stage72_numeric_fit",
+    "reasons": [
+      "exact_firmware_build_not_bound_to_recording",
+      "sensor_to_body_mounting_not_verified",
+      "IMU_conversion_identity_and_interval_timing_not_verified",
+      "magnetic_conversion_identity_and_epoch_not_verified",
+      "pressure_conversion_identity_and_epoch_not_verified",
+      "IMU_calibration_and_process_noise_not_characterized",
+      "independent_rest_evidence_missing",
+      "initial_ECEF_position_velocity_prior_missing",
+      "magnetic_calibration_and_local_reference_missing",
+      "pressure_noise_independent_datum_and_reference_covariance_missing",
+      "cal_sys_below_3_observed",
+      "cal_accel_below_3_observed",
+      "cal_mag_below_3_observed",
+      "cal_gyro_below_3_observed"
+    ]
+  },
+  {
+    "path": "Honeywell_20261112_174523.csv",
+    "status": "refused_before_Stage72_numeric_fit",
+    "reasons": [
+      "exact_firmware_build_not_bound_to_recording",
+      "sensor_to_body_mounting_not_verified",
+      "IMU_conversion_identity_and_interval_timing_not_verified",
+      "magnetic_conversion_identity_and_epoch_not_verified",
+      "pressure_conversion_identity_and_epoch_not_verified",
+      "IMU_calibration_and_process_noise_not_characterized",
+      "independent_rest_evidence_missing",
+      "initial_ECEF_position_velocity_prior_missing",
+      "magnetic_calibration_and_local_reference_missing",
+      "pressure_noise_independent_datum_and_reference_covariance_missing",
+      "cal_sys_below_3_observed",
+      "cal_accel_below_3_observed",
+      "cal_mag_below_3_observed",
+      "cal_gyro_below_3_observed"
+    ]
+  },
+  {
+    "path": "Honeywell_20261112_174604.csv",
+    "status": "refused_before_Stage72_numeric_fit",
+    "reasons": [
+      "empty_recording"
+    ]
+  },
+  {
+    "path": "Honeywell_20261112_174839.csv",
+    "status": "refused_before_Stage72_numeric_fit",
+    "reasons": [
+      "exact_firmware_build_not_bound_to_recording",
+      "sensor_to_body_mounting_not_verified",
+      "IMU_conversion_identity_and_interval_timing_not_verified",
+      "magnetic_conversion_identity_and_epoch_not_verified",
+      "pressure_conversion_identity_and_epoch_not_verified",
+      "IMU_calibration_and_process_noise_not_characterized",
+      "independent_rest_evidence_missing",
+      "initial_ECEF_position_velocity_prior_missing",
+      "magnetic_calibration_and_local_reference_missing",
+      "pressure_noise_independent_datum_and_reference_covariance_missing",
+      "cal_sys_below_3_observed",
+      "cal_accel_below_3_observed",
+      "cal_mag_below_3_observed",
+      "cal_gyro_below_3_observed"
+    ]
+  },
+  {
+    "path": "Honeywell_20261112_175923.csv",
+    "status": "refused_before_Stage72_numeric_fit",
+    "reasons": [
+      "exact_firmware_build_not_bound_to_recording",
+      "sensor_to_body_mounting_not_verified",
+      "IMU_conversion_identity_and_interval_timing_not_verified",
+      "magnetic_conversion_identity_and_epoch_not_verified",
+      "pressure_conversion_identity_and_epoch_not_verified",
+      "IMU_calibration_and_process_noise_not_characterized",
+      "independent_rest_evidence_missing",
+      "initial_ECEF_position_velocity_prior_missing",
+      "magnetic_calibration_and_local_reference_missing",
+      "pressure_noise_independent_datum_and_reference_covariance_missing",
+      "cal_sys_below_3_observed",
+      "cal_accel_below_3_observed",
+      "cal_mag_below_3_observed",
+      "cal_gyro_below_3_observed"
+    ]
+  },
+  {
+    "path": "Honeywell_Static_RAW_20261112_223142.csv",
+    "status": "refused_before_Stage72_numeric_fit",
+    "reasons": [
+      "exact_firmware_build_not_bound_to_recording",
+      "sensor_to_body_mounting_not_verified",
+      "IMU_conversion_identity_and_interval_timing_not_verified",
+      "magnetic_conversion_identity_and_epoch_not_verified",
+      "pressure_conversion_identity_and_epoch_not_verified",
+      "IMU_calibration_and_process_noise_not_characterized",
+      "independent_rest_evidence_missing",
+      "initial_ECEF_position_velocity_prior_missing",
+      "magnetic_calibration_and_local_reference_missing",
+      "pressure_noise_independent_datum_and_reference_covariance_missing",
+      "V5_producer_firmware_missing",
+      "V5_units_and_raw_specific_force_definition_not_verified",
+      "baro_new_semantics_not_verified",
+      "fused_quaternion_frame_not_verified",
+      "cal_sys_below_3_observed",
+      "cal_accel_below_3_observed",
+      "cal_mag_below_3_observed",
+      "cal_gyro_below_3_observed"
+    ]
+  },
+  {
+    "path": "Honeywell_Static_STATIONARY_20261112_223142.csv",
+    "status": "refused_before_Stage72_numeric_fit",
+    "reasons": [
+      "exact_firmware_build_not_bound_to_recording",
+      "sensor_to_body_mounting_not_verified",
+      "IMU_conversion_identity_and_interval_timing_not_verified",
+      "magnetic_conversion_identity_and_epoch_not_verified",
+      "pressure_conversion_identity_and_epoch_not_verified",
+      "IMU_calibration_and_process_noise_not_characterized",
+      "independent_rest_evidence_missing",
+      "initial_ECEF_position_velocity_prior_missing",
+      "magnetic_calibration_and_local_reference_missing",
+      "pressure_noise_independent_datum_and_reference_covariance_missing",
+      "V5_producer_firmware_missing",
+      "V5_units_and_raw_specific_force_definition_not_verified",
+      "baro_new_semantics_not_verified",
+      "fused_quaternion_frame_not_verified",
+      "cal_sys_below_3_observed",
+      "cal_accel_below_3_observed",
+      "cal_mag_below_3_observed",
+      "cal_gyro_below_3_observed"
+    ]
+  },
+  {
+    "path": "Honeywell_Static_SUMMARY_20261112_202615.csv",
+    "status": "refused_before_Stage72_numeric_fit",
+    "reasons": [
+      "summary_is_not_a_sensor_time_series"
+    ]
+  },
+  {
+    "path": "Honeywell_Static_SUMMARY_20261112_202719.csv",
+    "status": "refused_before_Stage72_numeric_fit",
+    "reasons": [
+      "summary_is_not_a_sensor_time_series"
+    ]
+  },
+  {
+    "path": "Honeywell_Static_SUMMARY_20261112_202750.csv",
+    "status": "refused_before_Stage72_numeric_fit",
+    "reasons": [
+      "summary_is_not_a_sensor_time_series"
+    ]
+  },
+  {
+    "path": "Honeywell_Static_SUMMARY_20261112_223142.csv",
+    "status": "refused_before_Stage72_numeric_fit",
+    "reasons": [
+      "summary_is_not_a_sensor_time_series"
+    ]
+  },
+  {
+    "path": "HoneywellDashboard_20261112_182453.csv",
+    "status": "refused_before_Stage72_numeric_fit",
+    "reasons": [
+      "exact_firmware_build_not_bound_to_recording",
+      "sensor_to_body_mounting_not_verified",
+      "IMU_conversion_identity_and_interval_timing_not_verified",
+      "magnetic_conversion_identity_and_epoch_not_verified",
+      "pressure_conversion_identity_and_epoch_not_verified",
+      "IMU_calibration_and_process_noise_not_characterized",
+      "independent_rest_evidence_missing",
+      "initial_ECEF_position_velocity_prior_missing",
+      "magnetic_calibration_and_local_reference_missing",
+      "pressure_noise_independent_datum_and_reference_covariance_missing",
+      "cal_sys_below_3_observed",
+      "cal_accel_below_3_observed",
+      "cal_mag_below_3_observed",
+      "cal_gyro_below_3_observed"
+    ]
+  },
+  {
+    "path": "HoneywellDashboard_20261112_185323.csv",
+    "status": "refused_before_Stage72_numeric_fit",
+    "reasons": [
+      "exact_firmware_build_not_bound_to_recording",
+      "sensor_to_body_mounting_not_verified",
+      "IMU_conversion_identity_and_interval_timing_not_verified",
+      "magnetic_conversion_identity_and_epoch_not_verified",
+      "pressure_conversion_identity_and_epoch_not_verified",
+      "IMU_calibration_and_process_noise_not_characterized",
+      "independent_rest_evidence_missing",
+      "initial_ECEF_position_velocity_prior_missing",
+      "magnetic_calibration_and_local_reference_missing",
+      "pressure_noise_independent_datum_and_reference_covariance_missing",
+      "cal_sys_below_3_observed",
+      "cal_accel_below_3_observed",
+      "cal_mag_below_3_observed"
+    ]
+  },
+  {
+    "path": "HoneywellDashboard_20261112_185509.csv",
+    "status": "refused_before_Stage72_numeric_fit",
+    "reasons": [
+      "exact_firmware_build_not_bound_to_recording",
+      "sensor_to_body_mounting_not_verified",
+      "IMU_conversion_identity_and_interval_timing_not_verified",
+      "magnetic_conversion_identity_and_epoch_not_verified",
+      "pressure_conversion_identity_and_epoch_not_verified",
+      "IMU_calibration_and_process_noise_not_characterized",
+      "independent_rest_evidence_missing",
+      "initial_ECEF_position_velocity_prior_missing",
+      "magnetic_calibration_and_local_reference_missing",
+      "pressure_noise_independent_datum_and_reference_covariance_missing",
+      "cal_sys_below_3_observed",
+      "cal_accel_below_3_observed",
+      "cal_mag_below_3_observed",
+      "cal_gyro_below_3_observed"
+    ]
+  },
+  {
+    "path": "HoneywellDashboard_20261112_193640.csv",
+    "status": "refused_before_Stage72_numeric_fit",
+    "reasons": [
+      "exact_firmware_build_not_bound_to_recording",
+      "sensor_to_body_mounting_not_verified",
+      "IMU_conversion_identity_and_interval_timing_not_verified",
+      "magnetic_conversion_identity_and_epoch_not_verified",
+      "pressure_conversion_identity_and_epoch_not_verified",
+      "IMU_calibration_and_process_noise_not_characterized",
+      "independent_rest_evidence_missing",
+      "initial_ECEF_position_velocity_prior_missing",
+      "magnetic_calibration_and_local_reference_missing",
+      "pressure_noise_independent_datum_and_reference_covariance_missing",
+      "cal_sys_below_3_observed",
+      "cal_accel_below_3_observed",
+      "cal_mag_below_3_observed"
+    ]
+  }
+]

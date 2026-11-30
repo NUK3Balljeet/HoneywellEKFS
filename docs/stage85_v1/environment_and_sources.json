@@ -1,0 +1,20 @@
+{
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2",
+  "source_hashes": {
+    "tools/validate_v5_recording.py": "e0f5d2db7dcecda3b432aada1afb2abf862e1e2e8fb0073fc3d35fbe6962538d",
+    "tests/test_v5_validation.py": "4e942bed8b7c16032789f8d7784d703d6b3e41e2d7c72d9f23892e681cddb1bc",
+    "src/honeywell_nav/recorded_sensors.py": "1105fd9d5ba425353347070b2dc9b6d4e1dae979963cb1cdc3d20683ffdf8d51",
+    "src/honeywell_nav/acquisition_admission.py": "812fbd6138204a6da4602759df3c28314edda57f39381d3198c98609616ae797",
+    "libraries/Adafruit_BNO055/Adafruit_BNO055.cpp": "5142608a1661fe9fe859bb058b02a815e3c547dce965eeed6bb40e645e67d3eb",
+    "libraries/Adafruit_BNO055/Adafruit_BNO055.h": "2e6eb6cac3e889e0e17778ce350d0918670278ca757de6af9ebb086b2c1d7f83",
+    "libraries/Adafruit_DPS310/Adafruit_DPS310.cpp": "347b189d313191bbd8b1907659bff8c52cb6670bb9c1938796332abdb84a99b7",
+    "libraries/Adafruit_DPS310/Adafruit_DPS310.h": "761f1f95bf791533daeab40b81468f923b7c68ccdcb4ee7e63f0ed59c71876f3",
+    "V5_SENSOR_VALIDATION.md": "f75ea99564cb9a412d48a6b20914d53c51fe332eaa72a8b460fa365db66dd610"
+  },
+  "pdf_reading": "Bundled Python pypdf 6.21.4; Poppler read-only rendering",
+  "hardware_access": false,
+  "navigation_admitted": false
+}

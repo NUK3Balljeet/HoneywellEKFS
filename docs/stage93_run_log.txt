@@ -1,0 +1,67 @@
+{
+  "schema": "honeywell.real-orbit-comparison/1",
+  "tle_path": "C:\\Users\\vardh\\Downloads\\norad_43931_oct29_31_2026.txt",
+  "tle_raw_sha256": "f4aa2fe91736ad90e5af51ef5649115adc533aacef9422df9847fff58a540e7f",
+  "source_provenance": "User-supplied historical export; provider/retrieval UTC unverified",
+  "utc_anchor_verified": false,
+  "identity_verified": false,
+  "navigation_admissible": false,
+  "capture_start_hypothesis": "2026-10-30T23:59:00.000000Z",
+  "nominal_carrier_hz": 1626270833.3333333,
+  "receiver_lat_deg": 44.987777,
+  "receiver_lon_deg": -93.234399,
+  "receiver_ellipsoid_height_hypothesis_m": 0,
+  "receiver_location_uncertainty_m": null,
+  "receiver_height_uncertainty_m": null,
+  "selected_tle_epoch": "2026-10-30T22:11:18.862368Z",
+  "selected_tle_sha256": "0938cf4835162f48578689ef5155ee7d342797d9f756e1cc3e9d85d5bf84aebd",
+  "selected_line1": "1 43931U 19002K   26303.92452387  .00000029  00000-0  31386-5 0  9993",
+  "selected_line2": "2 43931  86.3921 296.8596 0002254  94.7549 265.3904 14.34217783408413",
+  "tle_age_start_days": 0.07478168555555553,
+  "maximum_tle_age_days": 3,
+  "eop_diagnostics": {
+    "predictive_eop": true,
+    "ut1_minus_utc_s": -0.05383106539297335,
+    "polar_motion_x_rad": 6.790158881293849e-07,
+    "polar_motion_y_rad": 1.5412906126028306e-06,
+    "eop_sha256": "f7c0e9e5033b92ecd2488cf20cdf015c8aa2229f3153eceafd17d862b19fc961",
+    "leap_sha256": "6cb6f5d4b819f2e568e25db4b0b26d89dedf031fdffb18bc94d40f4e94e268d7"
+  },
+  "count": 35,
+  "train_count": 18,
+  "heldout_count": 17,
+  "zero_lag": {
+    "offset_hz": -7540.356881444066,
+    "train_rms_hz": 3891.58907534274,
+    "heldout_rms_hz": 3766.274199017284
+  },
+  "fitted_lag_s": 42.353807664994896,
+  "lag_convention": "prediction evaluated at provisional observation UTC plus lag",
+  "fitted": {
+    "offset_hz": -6.995145854738003,
+    "train_rms_hz": 12.719312556903676,
+    "heldout_rms_hz": 6.649445485539903
+  },
+  "unfitted_rms_hz": 8496.223573861382,
+  "conditional_iid_linearized_offset_se_hz": 7.329051771022142,
+  "conditional_iid_linearized_lag_se_s": 0.03365071900838775,
+  "frequency_time_parameter_correlation": 0.9009772945238533,
+  "interpolation_exact_prediction_max_difference_hz": 9.269031650660509e-05,
+  "lag_search_bounds_s": [
+    -60,
+    60
+  ],
+  "total_frequency_uncertainty_hz": null,
+  "observed_span_hz": [
+    -4216.780246496201,
+    32140.366025209427
+  ],
+  "predicted_span_hz": [
+    7242.1218431407,
+    33419.68519033335
+  ],
+  "inputs_sha256": {
+    "docs\\independent_iridium\\assessment_v3\\frequency_observations.jsonl": "3c7fb14d66dc051c4a523760e193927cbb19258926b41264badaec5b01e3dcaf",
+    "tools\\compare_real_iridium_orbit.py": "b895099e0f995e214b8311c7bf71383a1f51fc410f6a4a86ba2c0671f9d63f83"
+  }
+}

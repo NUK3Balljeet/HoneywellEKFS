@@ -1,0 +1,8 @@
+{
+  "sample_indices": [],
+  "elapsed_reference_s": [],
+  "sigma_s": [],
+  "nominal_fs_hz": 2400000,
+  "absolute_UTC_origin": null,
+  "warning": "Supply decoded independent marker epochs, calibrated latency and uncertainty; never use USB delivery times"
+}

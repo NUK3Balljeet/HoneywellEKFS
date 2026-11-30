@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Clock Errors and Next Test Plan</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+@page{size:Letter;margin:14mm 14mm 16mm}
+:root{--ink:#17212b;--muted:#55626f;--line:#cfd8e1;--soft:#f3f5f7;--iri:#1f6fbf;--sdr:#c0392b;--gen:#b26a00;--derived:#6b4fbf;--ok:#17804b;
+  --f-display:"IBM Plex Sans Condensed","Arial Narrow",Arial,sans-serif;--f-body:"IBM Plex Sans","Segoe UI",Arial,sans-serif;--f-mono:"IBM Plex Mono",Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:10.5pt/1.45 var(--f-body);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+h1{font-family:var(--f-display);font-size:22pt;margin:0 0 2pt}
+h2{font-family:var(--f-display);font-size:14pt;margin:14pt 0 6pt}
+h3{font-size:11pt;margin:10pt 0 4pt}
+p{margin:0 0 6pt}
+.lede{color:var(--muted);max-width:170mm}
+.meta{font-size:9pt;color:var(--muted);margin-bottom:8pt}
+.fig{border:1px solid var(--line);border-radius:8px;padding:6pt;margin:8pt 0}
+svg{display:block;width:100%;height:auto}
+svg text{font-family:var(--f-body);fill:var(--ink)}
+svg .mono{font-family:var(--f-mono)} svg .mut{fill:var(--muted)}
+table{border-collapse:collapse;width:100%;font-size:9.5pt;margin:4pt 0 8pt}
+th,td{text-align:left;vertical-align:top;padding:5pt 6pt;border-top:1px solid var(--line)}
+th{font-size:8pt;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600;border-top:none}
+td.num{font-family:var(--f-mono);white-space:nowrap}
+.sw{display:inline-block;width:8pt;height:8pt;border-radius:2pt;margin-right:4pt;vertical-align:-1pt}
+.break{break-before:page}
+ol.steps{margin:0;padding-left:16pt} ol.steps li{margin:0 0 5pt}
+.t{font-family:var(--f-mono);font-size:9pt;color:var(--muted);display:inline-block;min-width:44pt}
+code,pre{font-family:var(--f-mono);font-size:9pt}
+pre{background:var(--soft);border:1px solid var(--line);border-radius:6px;padding:6pt 8pt;margin:4pt 0 6pt;white-space:pre-wrap}
+.box{border:1px solid var(--line);border-left:4pt solid var(--iri);border-radius:6px;padding:7pt 9pt;margin:6pt 0 8pt;break-inside:avoid}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:10pt}
+.chk li{list-style:none;margin:0 0 4pt;padding-left:14pt;position:relative}
+.chk li::before{content:"";position:absolute;left:0;top:2.5pt;width:8pt;height:8pt;border:1.2pt solid var(--muted);border-radius:2pt}
+.chk{padding:0;margin:0}
+.small{font-size:9pt;color:var(--muted)}
+</style></head><body>
+
+<h1>Three clocks, three tests</h1>
+<div class="meta">Iridium Doppler / pseudorange project · data: 11-25 10:20 PM run (Tyson's laptop) and the function-generator bench test · prepared 11-26-2026</div>
+<p class="lede">Every frequency or timing test compares two clocks and reports the difference between them. Put the three tests side by side and each clock's own error falls out.</p>
+
+<div class="fig">
+<svg viewBox="0 0 960 560" xmlns="http://www.w3.org/2000/svg">
+  <line x1="420" y1="120" x2="160" y2="400" style="stroke:#c0392b;stroke-width:3"/>
+  <line x1="470" y1="135" x2="215" y2="415" style="stroke:#1f6fbf;stroke-width:3;stroke-dasharray:8 6"/>
+  <line x1="265" y1="450" x2="695" y2="450" style="stroke:#b26a00;stroke-width:3"/>
+  <line x1="540" y1="120" x2="790" y2="395" style="stroke:#6b4fbf;stroke-width:2.5;stroke-dasharray:2 6;stroke-linecap:round"/>
+  <rect x="370" y="40" width="220" height="78" rx="12" style="fill:#fff;stroke:#1f6fbf;stroke-width:2.5"/>
+  <text x="480" y="70" text-anchor="middle" style="font-weight:600;font-size:17px">Iridium frame timing</text>
+  <text x="480" y="94" text-anchor="middle" class="mut" style="font-size:13px">90 ms grid · the reference</text>
+  <rect x="70" y="410" width="200" height="82" rx="12" style="fill:#fff;stroke:#c0392b;stroke-width:2.5"/>
+  <text x="170" y="441" text-anchor="middle" style="font-weight:600;font-size:17px">RTL-SDR crystal</text>
+  <text x="170" y="466" text-anchor="middle" class="mono" style="font-size:15px;fill:#c0392b">≈ −0.57 ppm</text>
+  <rect x="690" y="410" width="210" height="82" rx="12" style="fill:#fff;stroke:#b26a00;stroke-width:2.5"/>
+  <text x="795" y="441" text-anchor="middle" style="font-weight:600;font-size:17px">Function generator</text>
+  <text x="795" y="466" text-anchor="middle" class="mono" style="font-size:15px;fill:#b26a00">≈ 4.4–5.6 ppm off</text>
+  <rect x="22" y="196" width="232" height="92" rx="8" style="fill:#f3f5f7;stroke:#cfd8e1"/>
+  <text x="36" y="220" style="font-weight:600;font-size:14px;fill:#c0392b">① Pseudorange timing</text>
+  <text x="36" y="243" class="mono" style="font-size:14px">SDR = −0.572 ppm</text>
+  <text x="36" y="264" class="mut" style="font-size:12.5px">ring-alert arrival times vs</text>
+  <text x="36" y="280" class="mut" style="font-size:12.5px">the 90 ms grid · no generator</text>
+  <rect x="330" y="240" width="250" height="110" rx="8" style="fill:#f3f5f7;stroke:#cfd8e1"/>
+  <text x="344" y="264" style="font-weight:600;font-size:14px;fill:#1f6fbf">② Doppler frequency</text>
+  <text x="344" y="287" class="mono" style="font-size:14px">SDR ≈ −0.50 to −0.55 ppm</text>
+  <text x="344" y="308" class="mono" style="font-size:14px">+ leftover ≈ −115 Hz</text>
+  <text x="344" y="329" class="mut" style="font-size:12.5px">≈ 0.07 ppm the crystal doesn't</text>
+  <text x="344" y="343" class="mut" style="font-size:12.5px">explain (tuner or satellite)</text>
+  <rect x="345" y="470" width="270" height="76" rx="8" style="fill:#f3f5f7;stroke:#cfd8e1"/>
+  <text x="359" y="494" style="font-weight:600;font-size:14px;fill:#b26a00">③ Function-generator test</text>
+  <text x="359" y="516" class="mono" style="font-size:14px">−25 Hz at 5 MHz ≈ −5 ppm</text>
+  <text x="359" y="536" class="mut" style="font-size:12.5px">generator + SDR combined · steady</text>
+  <rect x="700" y="196" width="238" height="96" rx="8" style="fill:#f3f5f7;stroke:#cfd8e1"/>
+  <text x="714" y="220" style="font-weight:600;font-size:14px;fill:#6b4fbf">Worked out from ① and ③</text>
+  <text x="714" y="243" class="mono" style="font-size:14px">generator ≈ 4.4–5.6 ppm</text>
+  <text x="714" y="264" class="mut" style="font-size:12.5px">5 ppm total − 0.57 ppm SDR;</text>
+  <text x="714" y="280" class="mut" style="font-size:12.5px">range depends on sign convention</text>
+</svg>
+</div>
+
+<table>
+<thead><tr><th>Test</th><th>Result</th><th>Compares</th><th>Tells you</th></tr></thead>
+<tbody>
+<tr><td><span class="sw" style="background:var(--sdr)"></span><b>① Pseudorange timing</b></td><td class="num">−0.572 ppm</td><td>SDR sample clock vs Iridium's 90 ms frame timing, from when each ring alert arrived</td><td>The SDR crystal's error on its own. Drift over 15 min was only ~0.02 ppm. Position from pseudorange alone: 335 m from truth.</td></tr>
+<tr><td><span class="sw" style="background:var(--iri)"></span><b>② Doppler frequency</b></td><td class="num">−0.50 to −0.55 ppm<br>+ ≈ −115 Hz</td><td>SDR tuning vs the satellites' signal frequency (same crystal)</td><td>Confirms the shared-crystal link. A fixed leftover of ~−115 Hz must be found before Doppler and pseudorange can be combined.</td></tr>
+<tr><td><span class="sw" style="background:var(--gen)"></span><b>③ Function-generator test</b></td><td class="num">≈ −5 ppm</td><td>SDR vs the generator's 5 MHz tone (−25 Hz)</td><td>The offset is steady; the number is both clocks combined. With ① it gives the generator's own error, ~4.4–5.6 ppm.</td></tr>
+</tbody></table>
+<p class="small">Position results so far (error from the true antenna): pseudorange only 335 m; the run's final Doppler estimate ≈ 860 m; combining them now gives 2.5–7 km because of the unexplained −115 Hz Doppler offset.</p>
+
+<div class="break"></div>
+<h1>Next test: overlapping-pass pseudorange run</h1>
+<div class="meta">Recording laptop: Tyson's (the one that ran 11-25) · Antenna, RTL-SDR, gain and sample rate unchanged from 11-25</div>
+
+<h2>What the test is for</h2>
+<div class="cols">
+<div class="box"><b>1. Better pseudorange fix.</b> Capture a window where two or three Iridium satellites are up at the same time. On 11-25 they came one after another, which is why one satellite alone was 5–35 km off.</div>
+<div class="box" style="border-left-color:var(--sdr)"><b>2. Find the −115 Hz Doppler offset.</b> If the same offset shows up again on different satellites, it comes from our receiver (tuner), not the satellites, and can be calibrated out.</div>
+<div class="box" style="border-left-color:var(--ok)"><b>3. Clean time stamps.</b> Sync the laptop clock first so satellite positions are computed at the right moment (0.28 s error ≈ 2 km of satellite position).</div>
+<div class="box" style="border-left-color:var(--gen)"><b>4. Optional: calibrate the generator.</b> Only if a frequency counter or GPS-locked source is on hand. Not needed for the run itself.</div>
+</div>
+
+<h2>How the test runs</h2>
+<h3>Day of the test</h3>
+<ol class="steps">
+<li><span class="t">Morning</span> Download fresh Iridium TLEs (CelesTrak) and pick a 30-minute window with at least two satellites above 20° at the same time for several minutes. Save the TLE file; it goes with the run.</li>
+</ol>
+<h3>At the site</h3>
+<ol class="steps" start="2">
+<li><span class="t">T−40 min</span> Set up the antenna on a clear-sky spot. Record its position and height: a surveyed point, or phone GPS averaged for 5+ minutes. Note the exact spot so it can be re-used.</li>
+<li><span class="t">T−30 min</span> Plug the RTL-SDR into Tyson's laptop and leave it powered for 20 minutes so the crystal warms up and settles.</li>
+<li><span class="t">T−10 min</span> Sync the laptop clock and write down the offset (run in an administrator PowerShell):
+<pre>net start w32time
+w32tm /resync
+w32tm /stripchart /computer:time.windows.com /samples:5 /dataonly</pre></li>
+<li><span class="t">T−5 min</span> Confirm settings: 1625.8 MHz, 2.024 MS/s, 40 dB gain, raw IQ saved, <b>decoder off</b> (raw-only capture, as Nils asked).</li>
+<li><span class="t">T 0</span> Start the capture: 30 minutes. Write the start time.</li>
+<li><span class="t">During</span> Don't touch the antenna, laptop or USB cable. Keep the laptop on mains power with sleep disabled. Note anything unusual (people nearby, weather).</li>
+<li><span class="t">T+30 min</span> Stop the capture and immediately record the clock offset again:
+<pre>w32tm /stripchart /computer:time.windows.com /samples:5 /dataonly</pre></li>
+</ol>
+<h3>Optional bench check (any time, 10 minutes)</h3>
+<ol class="steps" start="9">
+<li>Only with a frequency counter or GPS-locked reference: measure the function generator's 5 MHz output directly. That gives its correction, so future generator tests measure the SDR alone.</li>
+</ol>
+
+<h2>Files to copy off afterwards</h2>
+<ul class="chk">
+<li>Raw IQ file and <code>capture.metadata.json</code></li>
+<li><code>capture.utc_model.json</code></li>
+<li><code>navigation_settings.ini</code>, <code>navigation_oscillator_profile.ini</code>, <code>transmitter_calibration.csv</code> (also the 11-25 copies of these)</li>
+<li>The TLE file used, the antenna position/height, and the before/after clock offsets</li>
+</ul>
+
+<h2>Analysis afterwards, and what counts as success</h2>
+<table>
+<thead><tr><th>Step</th><th>Check</th><th>Target</th></tr></thead>
+<tbody>
+<tr><td>Decode ring alerts offline from the raw IQ</td><td>Ring alerts per satellite, overlap time</td><td>≥ 2 satellites overlapping for ≥ 5 min; ≥ 300 ring alerts</td></tr>
+<tr><td>Timing test (<code>prtest.py</code>)</td><td>Scatter after removing clock offset + drift; same drift on every satellite</td><td>≤ 2 µs scatter; drifts agree within 0.05 ppm</td></tr>
+<tr><td>Pseudorange-only solve (<code>prsolve.py</code>)</td><td>Error from the true antenna</td><td>Better than 11-25's 335 m</td></tr>
+<tr><td>Doppler + pseudorange (<code>joint.py</code>)</td><td>Leftover Doppler offset, per satellite</td><td>Same ≈ −115 Hz on all satellites → receiver offset to calibrate out</td></tr>
+<tr><td>Clock check</td><td>Offset before vs after</td><td>Within a few ms; drift noted</td></tr>
+</tbody></table>
+<p class="small">Scripts are in C:\IridiumPassReplay\analysis on OASIS. They currently read the run's CSV exports; for the new run they need the decoded ring-alert and Doppler CSVs from the same pipeline.</p>
+</body></html>

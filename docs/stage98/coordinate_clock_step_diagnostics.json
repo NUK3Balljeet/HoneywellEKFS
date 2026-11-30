@@ -1,0 +1,219 @@
+{
+  "five_minute": {
+    "candidates": [
+      {
+        "model": "constant",
+        "step_nominal_s": null,
+        "coefficients": [
+          -3.47690411678413e-05
+        ],
+        "train_RMS_s": 0.09529757118639628,
+        "heldout_RMS_s": 0.14515970165121245,
+        "BIC": -58.55457546275486,
+        "AICc": -58.75588845658003,
+        "interpretation": "Training-only iid-Gaussian diagnostic with unknown common variance; correlated errors/bounds violate formal evidence assumptions"
+      },
+      {
+        "model": "linear",
+        "step_nominal_s": null,
+        "coefficients": [
+          -3.476904116784129e-05,
+          1.0840745368889416e-05
+        ],
+        "train_RMS_s": 0.09529375291555901,
+        "heldout_RMS_s": 0.14546774761604103,
+        "BIC": -55.99066786353967,
+        "AICc": -55.92056657846274,
+        "interpretation": "Training-only iid-Gaussian diagnostic with unknown common variance; correlated errors/bounds violate formal evidence assumptions"
+      },
+      {
+        "model": "single_step",
+        "step_nominal_s": 98.15280333333334,
+        "coefficients": [
+          0.028503169036652485,
+          -0.041221466112407124
+        ],
+        "train_RMS_s": 0.09337914829536054,
+        "heldout_RMS_s": 0.14245150561457415,
+        "BIC": -53.953419396126996,
+        "AICc": -52.98160080184494,
+        "interpretation": "Training-only iid-Gaussian diagnostic with unknown common variance; correlated errors/bounds violate formal evidence assumptions"
+      },
+      {
+        "model": "single_step",
+        "step_nominal_s": 106.79260333333333,
+        "coefficients": [
+          0.020124454467523503,
+          -0.03275873820162341
+        ],
+        "train_RMS_s": 0.09395547158750475,
+        "heldout_RMS_s": 0.14246589859970032,
+        "BIC": -53.793444129638246,
+        "AICc": -52.82162553535619,
+        "interpretation": "Training-only iid-Gaussian diagnostic with unknown common variance; correlated errors/bounds violate formal evidence assumptions"
+      },
+      {
+        "model": "single_step",
+        "step_nominal_s": 137.6619,
+        "coefficients": [
+          0.0016521772689162854,
+          -0.0031329002901562333
+        ],
+        "train_RMS_s": 0.09528477227393177,
+        "heldout_RMS_s": 0.14479741903100812,
+        "BIC": -53.42816890474975,
+        "AICc": -52.45635031046769,
+        "interpretation": "Training-only iid-Gaussian diagnostic with unknown common variance; correlated errors/bounds violate formal evidence assumptions"
+      },
+      {
+        "model": "single_step",
+        "step_nominal_s": 172.85160833333333,
+        "coefficients": [
+          0.007751603046574178,
+          -0.01687047285677437
+        ],
+        "train_RMS_s": 0.09492573352550952,
+        "heldout_RMS_s": 0.14311106926783107,
+        "BIC": -53.52632350989723,
+        "AICc": -52.554504915615176,
+        "interpretation": "Training-only iid-Gaussian diagnostic with unknown common variance; correlated errors/bounds violate formal evidence assumptions"
+      },
+      {
+        "model": "single_step",
+        "step_nominal_s": 203.586415,
+        "coefficients": [
+          0.018359681557553895,
+          -0.04782557155667651
+        ],
+        "train_RMS_s": 0.09241351510195987,
+        "heldout_RMS_s": 0.14055904901296626,
+        "BIC": -54.22368506364105,
+        "AICc": -53.251866469358994,
+        "interpretation": "Training-only iid-Gaussian diagnostic with unknown common variance; correlated errors/bounds violate formal evidence assumptions"
+      },
+      {
+        "model": "single_step",
+        "step_nominal_s": 230.00086,
+        "coefficients": [
+          0.00039346298121348315,
+          -0.0013917540727393038
+        ],
+        "train_RMS_s": 0.09529540630602314,
+        "heldout_RMS_s": 0.1449167888578324,
+        "BIC": -53.42526739802724,
+        "AICc": -52.45344880374518,
+        "interpretation": "Training-only iid-Gaussian diagnostic with unknown common variance; correlated errors/bounds violate formal evidence assumptions"
+      }
+    ],
+    "selection": {
+      "model": "constant",
+      "step_nominal_s": null,
+      "coefficients": [
+        -3.47690411678413e-05
+      ],
+      "train_RMS_s": 0.09529757118639628,
+      "heldout_RMS_s": 0.14515970165121245,
+      "BIC": -58.55457546275486,
+      "AICc": -58.75588845658003,
+      "interpretation": "Training-only iid-Gaussian diagnostic with unknown common variance; correlated errors/bounds violate formal evidence assumptions"
+    },
+    "actual_sample_loss_inferred": false,
+    "warning": "Projected coordinate residual, not independent clock measurement; step location is a training-only diagnostic"
+  },
+  "ten_minute": {
+    "candidates": [
+      {
+        "model": "constant",
+        "step_nominal_s": null,
+        "coefficients": [
+          2.56103269757697e-05
+        ],
+        "train_RMS_s": 0.1583009549637691,
+        "heldout_RMS_s": 0.17563635398027125,
+        "BIC": -38.153764876052485,
+        "AICc": -38.107215704406414,
+        "interpretation": "Training-only iid-Gaussian diagnostic with unknown common variance; correlated errors/bounds violate formal evidence assumptions"
+      },
+      {
+        "model": "linear",
+        "step_nominal_s": null,
+        "coefficients": [
+          2.561032697576457e-05,
+          -0.000598946629155415
+        ],
+        "train_RMS_s": 0.1241466649324312,
+        "heldout_RMS_s": 0.15694362236614756,
+        "BIC": -41.10262532758489,
+        "AICc": -40.398415873181634,
+        "interpretation": "Training-only iid-Gaussian diagnostic with unknown common variance; correlated errors/bounds violate formal evidence assumptions"
+      },
+      {
+        "model": "single_step",
+        "step_nominal_s": 154.90483,
+        "coefficients": [
+          0.04613522210085712,
+          -0.07245796135895641
+        ],
+        "train_RMS_s": 0.1544159323780773,
+        "heldout_RMS_s": 0.16202321164988556,
+        "BIC": -33.90463425183853,
+        "AICc": -31.669748641662213,
+        "interpretation": "Training-only iid-Gaussian diagnostic with unknown common variance; correlated errors/bounds violate formal evidence assumptions"
+      },
+      {
+        "model": "single_step",
+        "step_nominal_s": 159.22493,
+        "coefficients": [
+          0.0845617518485247,
+          -0.1549829261228397
+        ],
+        "train_RMS_s": 0.13821683323549439,
+        "heldout_RMS_s": 0.1471900501907579,
+        "BIC": -36.34280875736323,
+        "AICc": -34.10792314718691,
+        "interpretation": "Training-only iid-Gaussian diagnostic with unknown common variance; correlated errors/bounds violate formal evidence assumptions"
+      },
+      {
+        "model": "single_step",
+        "step_nominal_s": 169.12529,
+        "coefficients": [
+          0.06375628429491181,
+          -0.1402074827294593
+        ],
+        "train_RMS_s": 0.14207488791884523,
+        "heldout_RMS_s": 0.14608221376631167,
+        "BIC": -35.73713575670798,
+        "AICc": -33.50225014653166,
+        "interpretation": "Training-only iid-Gaussian diagnostic with unknown common variance; correlated errors/bounds violate formal evidence assumptions"
+      },
+      {
+        "model": "single_step",
+        "step_nominal_s": 220.19963666666666,
+        "coefficients": [
+          0.0923000084214477,
+          -0.25375459475979784
+        ],
+        "train_RMS_s": 0.10079039830743475,
+        "heldout_RMS_s": 0.15651894183609164,
+        "BIC": -43.28998220251109,
+        "AICc": -41.05509659233477,
+        "interpretation": "Training-only iid-Gaussian diagnostic with unknown common variance; correlated errors/bounds violate formal evidence assumptions"
+      }
+    ],
+    "selection": {
+      "model": "single_step",
+      "step_nominal_s": 220.19963666666666,
+      "coefficients": [
+        0.0923000084214477,
+        -0.25375459475979784
+      ],
+      "train_RMS_s": 0.10079039830743475,
+      "heldout_RMS_s": 0.15651894183609164,
+      "BIC": -43.28998220251109,
+      "AICc": -41.05509659233477,
+      "interpretation": "Training-only iid-Gaussian diagnostic with unknown common variance; correlated errors/bounds violate formal evidence assumptions"
+    },
+    "actual_sample_loss_inferred": false,
+    "warning": "Projected coordinate residual, not independent clock measurement; step location is a training-only diagnostic"
+  }
+}

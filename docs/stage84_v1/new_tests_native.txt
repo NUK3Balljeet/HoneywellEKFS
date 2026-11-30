@@ -1,0 +1,15 @@
+test_discover_does_not_create_a_capture (test_controlled_calibration.CalibrationWorkflowTests.test_discover_does_not_create_a_capture) ... ok
+test_hash_bound_selection_and_operator_evidence (test_controlled_calibration.CalibrationWorkflowTests.test_hash_bound_selection_and_operator_evidence) ... ok
+test_sign_mismatch_and_missing_gravity_refused (test_controlled_calibration.CalibrationWorkflowTests.test_sign_mismatch_and_missing_gravity_refused) ... ok
+test_six_face_candidate_recovers_diagonal_synthetic_parameters (test_controlled_calibration.CalibrationWorkflowTests.test_six_face_candidate_recovers_diagonal_synthetic_parameters) ... ok
+test_bad_current_does_not_rezero_reference (test_controlled_calibration.NativePressureGuardTests.test_bad_current_does_not_rezero_reference) ... ok
+test_cached_no_update_cannot_fill_window (test_controlled_calibration.NativePressureGuardTests.test_cached_no_update_cannot_fill_window) ... ok
+test_impossible_startup_rejected (test_controlled_calibration.NativePressureGuardTests.test_impossible_startup_rejected) ... ok
+test_settled_reference_and_zero_altitude (test_controlled_calibration.NativePressureGuardTests.test_settled_reference_and_zero_altitude) ... ok
+test_unstable_window_never_forced_ready (test_controlled_calibration.NativePressureGuardTests.test_unstable_window_never_forced_ready) ... ok
+test_warmup_crosses_unsigned_clock_rollover (test_controlled_calibration.NativePressureGuardTests.test_warmup_crosses_unsigned_clock_rollover) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 2.825s
+
+OK

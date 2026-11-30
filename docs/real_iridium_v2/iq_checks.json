@@ -1,0 +1,405 @@
+{
+  "RF_orientation_verified": false,
+  "actual_sample_rate_verified": false,
+  "analysis_bytes_read": 41943040,
+  "channel_order_verified": false,
+  "format_verified": false,
+  "full_file_hash_reads": "separate sequential 1 MiB reads; no full IQ array",
+  "new_Doppler_observations": 0,
+  "windows": [
+    {
+      "archive_id": null,
+      "assumed_bytes_per_complex_sample": 2,
+      "assumed_complex_order": "byte0 + j*byte1; DC removed",
+      "assumed_sample_rate_hz": 2400000.0,
+      "byte_channel_mean": [
+        127.39806652069092,
+        127.39873814582825
+      ],
+      "byte_channel_std": [
+        0.7082191495229154,
+        0.7085554457636598
+      ],
+      "byte_max": 131,
+      "byte_min": 124,
+      "conditional_dc_counts_real_imag": [
+        -0.10193347930908203,
+        -0.10126185417175293
+      ],
+      "conditional_logged_burst_probes": [
+        {
+          "assumed_tuner_center_hz": 1625800000,
+          "branches": {
+            "mirrored_RF_mapping": {
+              "conditional_frame_center_s": 1.20144125,
+              "peak_over_spectral_median": 12.33481084663457,
+              "spectral_peak_hz": -297070.3125
+            },
+            "positive_RF_mapping": {
+              "conditional_frame_center_s": 1.1843745833333332,
+              "peak_over_spectral_median": 829.7703077651564,
+              "spectral_peak_hz": 306445.3125
+            }
+          },
+          "expected_baseband_offset_hz": 306496.0,
+          "logged_estimated_burst_frequency_hz": 1626106496.0,
+          "logged_relative_time_s": 1.1856011000000002,
+          "search_halfwidth_frequency_hz": 20000,
+          "search_halfwidth_time_s": 0.02,
+          "source_line_number": 2,
+          "status": "conditional_spectral_agreement_NOT_format_verification"
+        },
+        {
+          "assumed_tuner_center_hz": 1625800000,
+          "branches": {
+            "mirrored_RF_mapping": {
+              "conditional_frame_center_s": 1.4364504166666667,
+              "peak_over_spectral_median": 12.967861111857053,
+              "spectral_peak_hz": -304101.5625
+            },
+            "positive_RF_mapping": {
+              "conditional_frame_center_s": 1.4543704166666667,
+              "peak_over_spectral_median": 299.32273875652976,
+              "spectral_peak_hz": 306445.3125
+            }
+          },
+          "expected_baseband_offset_hz": 306624.0,
+          "logged_estimated_burst_frequency_hz": 1626106624.0,
+          "logged_relative_time_s": 1.4555972,
+          "search_halfwidth_frequency_hz": 20000,
+          "search_halfwidth_time_s": 0.02,
+          "source_line_number": 3,
+          "status": "conditional_spectral_agreement_NOT_format_verification"
+        }
+      ],
+      "conditional_time_span_s": [
+        0.0,
+        1.7476266666666667
+      ],
+      "count_bytes": 8388608,
+      "fraction_at_unsigned_rails": 0.0,
+      "label": "10min_start",
+      "logged_times_inside_conditional_window": [
+        1.1856011000000002,
+        1.4555972
+      ],
+      "offset_bytes": 0,
+      "peak_1ms_bin_time_s": 1.1885,
+      "peak_1ms_power_over_median": 1.2073674201965332,
+      "peak_window_spectral_frequency_hz": 304687.5,
+      "sha256": "36f99ac0c872dcc76053f384b2a66f5d4699808665b966a663ee949b8af930e4",
+      "signed_int8_channel_std": [
+        126.00001525878906,
+        126.00682830810547
+      ],
+      "source": "capture_ira_10min-002.iq",
+      "spectral_bin_hz": 585.9375,
+      "status": "unverified_interleaved_uint8_hypothesis",
+      "unresolved": [
+        "dtype",
+        "I_Q_order",
+        "RF_frequency_sign",
+        "physical_channel_count",
+        "actual_sample_clock_rate",
+        "UTC_epoch",
+        "RF_calibration"
+      ]
+    },
+    {
+      "archive_id": null,
+      "assumed_bytes_per_complex_sample": 2,
+      "assumed_complex_order": "byte0 + j*byte1; DC removed",
+      "assumed_sample_rate_hz": 2400000.0,
+      "byte_channel_mean": [
+        127.39756774902344,
+        127.39795422554016
+      ],
+      "byte_channel_std": [
+        0.67217475541161,
+        0.6719667746276868
+      ],
+      "byte_max": 131,
+      "byte_min": 124,
+      "conditional_dc_counts_real_imag": [
+        -0.1024322509765625,
+        -0.10204577445983887
+      ],
+      "conditional_logged_burst_probes": [
+        {
+          "assumed_tuner_center_hz": 1625800000,
+          "branches": {
+            "mirrored_RF_mapping": {
+              "conditional_frame_center_s": 300.71171625,
+              "peak_over_spectral_median": 11.401515300466539,
+              "spectral_peak_hz": -310546.875
+            },
+            "positive_RF_mapping": {
+              "conditional_frame_center_s": 300.70659625,
+              "peak_over_spectral_median": 5698.161324018705,
+              "spectral_peak_hz": 301757.8125
+            }
+          },
+          "expected_baseband_offset_hz": 301888.0,
+          "logged_estimated_burst_frequency_hz": 1626101888.0,
+          "logged_relative_time_s": 300.7052628,
+          "search_halfwidth_frequency_hz": 20000,
+          "search_halfwidth_time_s": 0.02,
+          "source_line_number": 380,
+          "status": "conditional_spectral_agreement_NOT_format_verification"
+        }
+      ],
+      "conditional_time_span_s": [
+        299.0,
+        300.7476266666667
+      ],
+      "count_bytes": 8388608,
+      "fraction_at_unsigned_rails": 0.0,
+      "label": "10min_middle",
+      "logged_times_inside_conditional_window": [
+        300.7052628
+      ],
+      "offset_bytes": 1435200000,
+      "peak_1ms_bin_time_s": 300.7035,
+      "peak_1ms_power_over_median": 2.7470836639404297,
+      "peak_window_spectral_frequency_hz": 301757.8125,
+      "sha256": "1017e2ffd5d78e7c4d5619af6a049837fd487f2372f0cee95b270adb568f7278",
+      "signed_int8_channel_std": [
+        126.08736419677734,
+        126.09661102294922
+      ],
+      "source": "capture_ira_10min-002.iq",
+      "spectral_bin_hz": 585.9375,
+      "status": "unverified_interleaved_uint8_hypothesis",
+      "unresolved": [
+        "dtype",
+        "I_Q_order",
+        "RF_frequency_sign",
+        "physical_channel_count",
+        "actual_sample_clock_rate",
+        "UTC_epoch",
+        "RF_calibration"
+      ]
+    },
+    {
+      "archive_id": null,
+      "assumed_bytes_per_complex_sample": 2,
+      "assumed_complex_order": "byte0 + j*byte1; DC removed",
+      "assumed_sample_rate_hz": 2400000.0,
+      "byte_channel_mean": [
+        127.39761304855347,
+        127.39745950698853
+      ],
+      "byte_channel_std": [
+        0.6679235508108871,
+        0.6682811286849967
+      ],
+      "byte_max": 131,
+      "byte_min": 124,
+      "conditional_dc_counts_real_imag": [
+        -0.1023869514465332,
+        -0.10254049301147461
+      ],
+      "conditional_logged_burst_probes": [
+        {
+          "assumed_tuner_center_hz": 1625800000,
+          "branches": {
+            "mirrored_RF_mapping": {
+              "conditional_frame_center_s": 598.6991675,
+              "peak_over_spectral_median": 11.547280792484642,
+              "spectral_peak_hz": -292968.75
+            },
+            "positive_RF_mapping": {
+              "conditional_frame_center_s": 598.6974608333334,
+              "peak_over_spectral_median": 629.473276795644,
+              "spectral_peak_hz": 299414.0625
+            }
+          },
+          "expected_baseband_offset_hz": 299456.0,
+          "logged_estimated_burst_frequency_hz": 1626099456.0,
+          "logged_relative_time_s": 598.6961275,
+          "search_halfwidth_frequency_hz": 20000,
+          "search_halfwidth_time_s": 0.02,
+          "source_line_number": 620,
+          "status": "conditional_spectral_agreement_NOT_format_verification"
+        },
+        {
+          "assumed_tuner_center_hz": 1625800000,
+          "branches": {
+            "mirrored_RF_mapping": {
+              "conditional_frame_center_s": 599.4903983333334,
+              "peak_over_spectral_median": 13.033622023846695,
+              "spectral_peak_hz": -297070.3125
+            },
+            "positive_RF_mapping": {
+              "conditional_frame_center_s": 599.507465,
+              "peak_over_spectral_median": 1580.618369054257,
+              "spectral_peak_hz": 299414.0625
+            }
+          },
+          "expected_baseband_offset_hz": 299072.0,
+          "logged_estimated_burst_frequency_hz": 1626099072.0,
+          "logged_relative_time_s": 599.5061316,
+          "search_halfwidth_frequency_hz": 20000,
+          "search_halfwidth_time_s": 0.02,
+          "source_line_number": 621,
+          "status": "conditional_spectral_agreement_NOT_format_verification"
+        }
+      ],
+      "conditional_time_span_s": [
+        598.0,
+        599.7476266666666
+      ],
+      "count_bytes": 8388608,
+      "fraction_at_unsigned_rails": 0.0,
+      "label": "10min_end",
+      "logged_times_inside_conditional_window": [
+        598.6961275,
+        599.5061316
+      ],
+      "offset_bytes": 2870400000,
+      "peak_1ms_bin_time_s": 599.5085,
+      "peak_1ms_power_over_median": 1.4358785152435303,
+      "peak_window_spectral_frequency_hz": 307031.25,
+      "sha256": "22a53ed372567662fc479ed1bc8fdb1bf9e6ef4feee0095353cd3f5112807fba",
+      "signed_int8_channel_std": [
+        126.08538055419922,
+        126.07666015625
+      ],
+      "source": "capture_ira_10min-002.iq",
+      "spectral_bin_hz": 585.9375,
+      "status": "unverified_interleaved_uint8_hypothesis",
+      "unresolved": [
+        "dtype",
+        "I_Q_order",
+        "RF_frequency_sign",
+        "physical_channel_count",
+        "actual_sample_clock_rate",
+        "UTC_epoch",
+        "RF_calibration"
+      ]
+    },
+    {
+      "archive_id": "B",
+      "assumed_bytes_per_complex_sample": 2,
+      "assumed_complex_order": "byte0 + j*byte1; DC removed",
+      "assumed_sample_rate_hz": 2400000.0,
+      "byte_channel_mean": [
+        127.39814519882202,
+        127.39798617362976
+      ],
+      "byte_channel_std": [
+        0.6660758717464865,
+        0.6660994992231059
+      ],
+      "byte_max": 131,
+      "byte_min": 124,
+      "conditional_dc_counts_real_imag": [
+        -0.10185480117797852,
+        -0.10201382637023926
+      ],
+      "conditional_logged_burst_probes": [
+        {
+          "assumed_tuner_center_hz": 1625800000,
+          "branches": {
+            "mirrored_RF_mapping": {
+              "conditional_frame_center_s": 1.319655,
+              "peak_over_spectral_median": 16.15270927927679,
+              "spectral_peak_hz": -254882.8125
+            },
+            "positive_RF_mapping": {
+              "conditional_frame_center_s": 1.317095,
+              "peak_over_spectral_median": 1230.1111668023666,
+              "spectral_peak_hz": 270117.1875
+            }
+          },
+          "expected_baseband_offset_hz": 270144.0,
+          "logged_estimated_burst_frequency_hz": 1626070144.0,
+          "logged_relative_time_s": 1.3157617,
+          "search_halfwidth_frequency_hz": 20000,
+          "search_halfwidth_time_s": 0.02,
+          "source_line_number": 2,
+          "status": "conditional_spectral_agreement_NOT_format_verification"
+        }
+      ],
+      "conditional_time_span_s": [
+        0.0,
+        1.7476266666666667
+      ],
+      "count_bytes": 8388608,
+      "fraction_at_unsigned_rails": 0.0,
+      "label": "5min_prefix",
+      "logged_times_inside_conditional_window": [
+        1.3157617
+      ],
+      "offset_bytes": 0,
+      "peak_1ms_bin_time_s": 1.3275,
+      "peak_1ms_power_over_median": 1.333813190460205,
+      "peak_window_spectral_frequency_hz": 261328.125,
+      "sha256": "3df4d86fa9c4cea99fd442d6c22eab4ca3ad00c0a0988d3c7159413156247021",
+      "signed_int8_channel_std": [
+        126.08688354492188,
+        126.0818862915039
+      ],
+      "source": "Honeywell 2026 Fall /Tyson/Data/capture_ira_5min.iq",
+      "spectral_bin_hz": 585.9375,
+      "status": "unverified_interleaved_uint8_hypothesis",
+      "unresolved": [
+        "dtype",
+        "I_Q_order",
+        "RF_frequency_sign",
+        "physical_channel_count",
+        "actual_sample_clock_rate",
+        "UTC_epoch",
+        "RF_calibration"
+      ]
+    },
+    {
+      "archive_id": "A",
+      "assumed_bytes_per_complex_sample": 2,
+      "assumed_complex_order": "byte0 + j*byte1; DC removed",
+      "assumed_sample_rate_hz": 2400000.0,
+      "byte_channel_mean": [
+        127.39713215827942,
+        127.39815783500671
+      ],
+      "byte_channel_std": [
+        0.6932009653107745,
+        0.692497712003065
+      ],
+      "byte_max": 131,
+      "byte_min": 124,
+      "conditional_dc_counts_real_imag": [
+        -0.10286784172058105,
+        -0.10184216499328613
+      ],
+      "conditional_time_span_s": [
+        0.0,
+        1.7476266666666667
+      ],
+      "count_bytes": 8388608,
+      "fraction_at_unsigned_rails": 0.0,
+      "label": "short_prefix",
+      "offset_bytes": 0,
+      "peak_1ms_bin_time_s": 0.0005,
+      "peak_1ms_power_over_median": 1.4094548225402832,
+      "peak_window_spectral_frequency_hz": 609960.9375,
+      "sha256": "5e70f452a112044305138a7694e0196b5f37d2e231831f8e77b216d20dda5f3d",
+      "signed_int8_channel_std": [
+        125.97008514404297,
+        125.97462463378906
+      ],
+      "source": "Honeywell 2026 Fall /Tyson/Data/capture_ira.iq",
+      "spectral_bin_hz": 585.9375,
+      "status": "unverified_interleaved_uint8_hypothesis",
+      "unresolved": [
+        "dtype",
+        "I_Q_order",
+        "RF_frequency_sign",
+        "physical_channel_count",
+        "actual_sample_clock_rate",
+        "UTC_epoch",
+        "RF_calibration"
+      ]
+    }
+  ]
+}

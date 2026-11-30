@@ -1,0 +1,167 @@
+{
+  "datasets": {
+    "10min": {
+      "any_rejection_lines": 352,
+      "candidate_internal_id_counts_without_rejection_flags": {
+        "65": 6,
+        "72": 4,
+        "99": 4
+      },
+      "complete_valid_headers": 530,
+      "diagnostic_or_unparsed_lines": 1,
+      "ekf_observations_created": 0,
+      "frequency_mod_128_counts": {
+        "0": 620
+      },
+      "frequency_span_hz": [
+        1625749888.0,
+        1626467200.0
+      ],
+      "gap_meaning": "gaps in logged burst candidates, not proof of missing ADC samples",
+      "internal_id_counts": {
+        "0": 1,
+        "65": 7,
+        "72": 4,
+        "99": 4
+      },
+      "largest_logged_gaps_s": [
+        {
+          "from_s": 470.1764925,
+          "gap_s": 7.380490900000041,
+          "to_s": 477.55698340000004
+        },
+        {
+          "from_s": 535.6061226,
+          "gap_s": 4.229989299999943,
+          "to_s": 539.8361119
+        },
+        {
+          "from_s": 478.81642550000004,
+          "gap_s": 3.060629000000006,
+          "to_s": 481.87705450000004
+        },
+        {
+          "from_s": 548.5660916,
+          "gap_s": 2.3399994999998626,
+          "to_s": 550.9060910999999
+        },
+        {
+          "from_s": 544.2461002,
+          "gap_s": 2.3399961000000076,
+          "to_s": 546.5860963
+        }
+      ],
+      "median_inter_record_gap_s": 0.7219948000000045,
+      "message_counts": {
+        "IME": 4,
+        "IMS": 36,
+        "IRA": 16,
+        "IRI": 147,
+        "ITL": 219,
+        "RAW": 198
+      },
+      "no_rejection_lines_NOT_EKF_ready": 269,
+      "numeric_time_frequency_rows": 620,
+      "observed_integer_frequency_difference_gcd_hz": 128,
+      "physical_lines": 621,
+      "rejection_reason_counts": {
+        "access_code_missing": 89,
+        "decoder_error": 350,
+        "invalid_burst_frequency": 1,
+        "invalid_confidence": 1,
+        "invalid_decoded_geometry": 1,
+        "invalid_relative_time": 1,
+        "invalid_signal_levels": 1,
+        "malformed_missing_length_direction": 90,
+        "truncated": 2
+      },
+      "repeated_time_frequency_pairs": 0,
+      "time_regressions": 0,
+      "time_span_s": [
+        1.1856011000000002,
+        599.5061316
+      ]
+    },
+    "5min": {
+      "any_rejection_lines": 226,
+      "candidate_internal_id_counts_without_rejection_flags": {
+        "67": 24
+      },
+      "complete_valid_headers": 280,
+      "diagnostic_or_unparsed_lines": 1,
+      "ekf_observations_created": 0,
+      "frequency_mod_128_counts": {
+        "0": 330
+      },
+      "frequency_span_hz": [
+        1626068992.0,
+        1626470784.0
+      ],
+      "gap_meaning": "gaps in logged burst candidates, not proof of missing ADC samples",
+      "internal_id_counts": {
+        "0": 1,
+        "67": 26,
+        "71": 1
+      },
+      "largest_logged_gaps_s": [
+        {
+          "from_s": 167.0030455,
+          "gap_s": 8.36987769999999,
+          "to_s": 175.3729232
+        },
+        {
+          "from_s": 195.8026534,
+          "gap_s": 8.27989500000001,
+          "to_s": 204.0825484
+        },
+        {
+          "from_s": 184.4628017,
+          "gap_s": 4.949935100000005,
+          "to_s": 189.4127368
+        },
+        {
+          "from_s": 212.7224551,
+          "gap_s": 4.319960100000003,
+          "to_s": 217.0424152
+        },
+        {
+          "from_s": 208.4025029,
+          "gap_s": 4.319952199999989,
+          "to_s": 212.7224551
+        }
+      ],
+      "median_inter_record_gap_s": 0.5399900000000031,
+      "message_counts": {
+        "IME": 3,
+        "IMS": 30,
+        "IRA": 28,
+        "IRI": 86,
+        "ITL": 51,
+        "RAW": 132
+      },
+      "no_rejection_lines_NOT_EKF_ready": 105,
+      "numeric_time_frequency_rows": 330,
+      "observed_integer_frequency_difference_gcd_hz": 128,
+      "physical_lines": 331,
+      "rejection_reason_counts": {
+        "access_code_missing": 49,
+        "decoder_error": 222,
+        "invalid_burst_frequency": 1,
+        "invalid_confidence": 1,
+        "invalid_decoded_geometry": 1,
+        "invalid_relative_time": 1,
+        "invalid_signal_levels": 1,
+        "malformed_missing_length_direction": 50,
+        "truncated": 3,
+        "unclean": 1
+      },
+      "repeated_time_frequency_pairs": 0,
+      "time_regressions": 0,
+      "time_span_s": [
+        1.3157617,
+        299.1220986
+      ]
+    }
+  },
+  "manifest": "manifest-0ab9b8349fc4e7aa41580de26f7943225a8f89bdc39a8c59c92005d7a11cc973.json"
+}

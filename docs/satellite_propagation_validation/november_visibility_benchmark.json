@@ -1,0 +1,72 @@
+{
+  "constellations": {
+    "Iridium_NEXT": {
+      "total": 80,
+      "visible": [
+        {
+          "azimuth_rad": 6.158698271521425,
+          "elevation_rad": 0.12779990483002993,
+          "minimum_elevation_rad": 0.08726646259971647,
+          "name": "IRIDIUM 119",
+          "norad_id": 42959,
+          "range_m": 2551971.1232111203,
+          "range_rate_mps": -6544.286985282983,
+          "visible": true
+        },
+        {
+          "azimuth_rad": 3.170069492835337,
+          "elevation_rad": 0.3906595336964757,
+          "minimum_elevation_rad": 0.08726646259971647,
+          "name": "IRIDIUM 139",
+          "norad_id": 42963,
+          "range_m": 1628969.9001199924,
+          "range_rate_mps": 6122.595401943961,
+          "visible": true
+        },
+        {
+          "azimuth_rad": 1.114074649876641,
+          "elevation_rad": 0.1401183514939724,
+          "minimum_elevation_rad": 0.08726646259971647,
+          "name": "IRIDIUM 158",
+          "norad_id": 43571,
+          "range_m": 2488997.5262535294,
+          "range_rate_mps": -165.86362741725458,
+          "visible": true
+        },
+        {
+          "azimuth_rad": 3.199823911371063,
+          "elevation_rad": 0.5493288493601826,
+          "minimum_elevation_rad": 0.08726646259971647,
+          "name": "IRIDIUM 178",
+          "norad_id": 56729,
+          "range_m": 1093320.7683524773,
+          "range_rate_mps": 5816.576282861063,
+          "visible": true
+        }
+      ]
+    },
+    "ORBCOMM": {
+      "total": 14,
+      "visible": [
+        {
+          "azimuth_rad": 3.196888581814737,
+          "elevation_rad": 0.41078910916204203,
+          "minimum_elevation_rad": 0.08726646259971647,
+          "name": "ORBCOMM FM109",
+          "norad_id": 40086,
+          "range_m": 1439419.0747579322,
+          "range_rate_mps": -3737.663490879282,
+          "visible": true
+        }
+      ]
+    }
+  },
+  "epoch_utc": "2026-11-14T12:00:00Z",
+  "mask_degrees": 5,
+  "meaning": "nonhistorical offline component benchmark, NOT October reception evidence",
+  "site_geodetic_degrees_m": [
+    45,
+    -93,
+    250
+  ]
+}

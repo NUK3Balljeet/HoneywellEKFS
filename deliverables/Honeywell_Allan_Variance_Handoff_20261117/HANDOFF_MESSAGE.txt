@@ -1,0 +1,7 @@
+Honeywell V5 Allan-variance data handoff — November17,2026
+
+Attached is the full475,661-row recording (HoneywellV5_20261117_085344.csv), approximately6h18min, with checksums, units, timing sidecar, quality plots, source-family provenance and reproduction scripts.
+
+Please read README.md and ANALYST_HANDOFF.md before fitting Allan curves. The recording has periodic V5 acquisition pauses, five micros() rollovers, one host-clock reversal and handling/motion at the beginning and near3h28m. It is not a uniformly sampled25Hz stationary dataset. No data have been filtered or interpolated and no noise coefficients have been claimed.
+
+Please return per-axis results with explicit interval selection, timing assumptions, uncertainty limitations and reproducible code. Missing operator/environment facts are listed in OPERATOR_NOTES_TEMPLATE.md.

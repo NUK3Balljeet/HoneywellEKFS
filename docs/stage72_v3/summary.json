@@ -1,0 +1,365 @@
+{
+  "small": {
+    "trials": 50,
+    "accepted": 50,
+    "reasons": {
+      "accepted": 50
+    },
+    "first_order_accepted": 50,
+    "mean_attitude_error_deg": 1.2583529862554534,
+    "mean_heading_error_deg": -0.5546453067491371,
+    "mean_accel_bias_error_mps2": 0.03461955430750156,
+    "mean_gyro_bias_error_radps": 6.793244959607611e-05,
+    "mean_nees17": 16.850597423705928,
+    "mean_nees_attitude": 2.735129342543985,
+    "mean_heldout_nis9": 9.215687202320872,
+    "mean_joint_95": 0.92,
+    "mean_attitude_95": 0.98,
+    "mean_heading_95": 0.98,
+    "mean_fit_statistic": 5.459222571379261,
+    "first_order_mean_attitude_error_deg": 1.2305238247933248,
+    "successful_within_5deg": 50,
+    "mean_nees17_reference95": [
+      15.421985494320184,
+      18.6537739113531
+    ],
+    "heading_rms_deg": 1.4329632914244057,
+    "joint_95_exact_binomial95": [
+      0.8076572164040372,
+      0.9777720363450703
+    ],
+    "attitude_95_exact_binomial95": [
+      0.8935304542885001,
+      0.9994937720169592
+    ],
+    "heading_95_exact_binomial95": [
+      0.8935304542885001,
+      0.9994937720169592
+    ]
+  },
+  "large": {
+    "trials": 50,
+    "accepted": 50,
+    "reasons": {
+      "accepted": 50
+    },
+    "first_order_accepted": 0,
+    "mean_attitude_error_deg": 1.2051457369260807,
+    "mean_heading_error_deg": 0.05033474230460335,
+    "mean_accel_bias_error_mps2": 0.03619167899221743,
+    "mean_gyro_bias_error_radps": 6.814792731725883e-05,
+    "mean_nees17": 18.28119425683181,
+    "mean_nees_attitude": 2.854799326872952,
+    "mean_heldout_nis9": 9.248175998946442,
+    "mean_joint_95": 0.92,
+    "mean_attitude_95": 0.96,
+    "mean_heading_95": 0.96,
+    "mean_fit_statistic": 6.074441902076704,
+    "first_order_mean_attitude_error_deg": null,
+    "successful_within_5deg": 50,
+    "mean_nees17_reference95": [
+      15.421985494320184,
+      18.6537739113531
+    ],
+    "heading_rms_deg": 1.4934382542292146,
+    "joint_95_exact_binomial95": [
+      0.8076572164040372,
+      0.9777720363450703
+    ],
+    "attitude_95_exact_binomial95": [
+      0.8628623743960326,
+      0.9951185665738356
+    ],
+    "heading_95_exact_binomial95": [
+      0.8628623743960326,
+      0.9951185665738356
+    ]
+  },
+  "moving": {
+    "trials": 50,
+    "accepted": 0,
+    "reasons": {
+      "nonstationary_variation": 50
+    },
+    "first_order_accepted": 0,
+    "mean_attitude_error_deg": null,
+    "mean_heading_error_deg": null,
+    "mean_accel_bias_error_mps2": null,
+    "mean_gyro_bias_error_radps": null,
+    "mean_nees17": null,
+    "mean_nees_attitude": null,
+    "mean_heldout_nis9": null,
+    "mean_joint_95": null,
+    "mean_attitude_95": null,
+    "mean_heading_95": null,
+    "mean_fit_statistic": null,
+    "first_order_mean_attitude_error_deg": null,
+    "successful_within_5deg": 0
+  },
+  "unconfirmed_rest": {
+    "trials": 50,
+    "accepted": 0,
+    "reasons": {
+      "nonstationary_variation": 1,
+      "rest_not_independently_confirmed": 49
+    },
+    "first_order_accepted": 0,
+    "mean_attitude_error_deg": null,
+    "mean_heading_error_deg": null,
+    "mean_accel_bias_error_mps2": null,
+    "mean_gyro_bias_error_radps": null,
+    "mean_nees17": null,
+    "mean_nees_attitude": null,
+    "mean_heldout_nis9": null,
+    "mean_joint_95": null,
+    "mean_attitude_95": null,
+    "mean_heading_95": null,
+    "mean_fit_statistic": null,
+    "first_order_mean_attitude_error_deg": null,
+    "successful_within_5deg": 0
+  },
+  "poor_geometry": {
+    "trials": 50,
+    "accepted": 0,
+    "reasons": {
+      "ambiguous_field_geometry": 49,
+      "nonstationary_variation": 1
+    },
+    "first_order_accepted": 1,
+    "mean_attitude_error_deg": null,
+    "mean_heading_error_deg": null,
+    "mean_accel_bias_error_mps2": null,
+    "mean_gyro_bias_error_radps": null,
+    "mean_nees17": null,
+    "mean_nees_attitude": null,
+    "mean_heldout_nis9": null,
+    "mean_joint_95": null,
+    "mean_attitude_95": null,
+    "mean_heading_95": null,
+    "mean_fit_statistic": null,
+    "first_order_mean_attitude_error_deg": 111.63380797647667,
+    "successful_within_5deg": 0
+  },
+  "norm_interference": {
+    "trials": 50,
+    "accepted": 0,
+    "reasons": {
+      "invalid_magnetic: magnetic_magnitude_out_of_bounds": 50
+    },
+    "first_order_accepted": 0,
+    "mean_attitude_error_deg": null,
+    "mean_heading_error_deg": null,
+    "mean_accel_bias_error_mps2": null,
+    "mean_gyro_bias_error_radps": null,
+    "mean_nees17": null,
+    "mean_nees_attitude": null,
+    "mean_heldout_nis9": null,
+    "mean_joint_95": null,
+    "mean_attitude_95": null,
+    "mean_heading_95": null,
+    "mean_fit_statistic": null,
+    "first_order_mean_attitude_error_deg": null,
+    "successful_within_5deg": 0
+  },
+  "flagged_interference": {
+    "trials": 50,
+    "accepted": 0,
+    "reasons": {
+      "invalid_magnetic: external_magnetic_interference": 49,
+      "nonstationary_variation": 1
+    },
+    "first_order_accepted": 0,
+    "mean_attitude_error_deg": null,
+    "mean_heading_error_deg": null,
+    "mean_accel_bias_error_mps2": null,
+    "mean_gyro_bias_error_radps": null,
+    "mean_nees17": null,
+    "mean_nees_attitude": null,
+    "mean_heldout_nis9": null,
+    "mean_joint_95": null,
+    "mean_attitude_95": null,
+    "mean_heading_95": null,
+    "mean_fit_statistic": null,
+    "first_order_mean_attitude_error_deg": null,
+    "successful_within_5deg": 0
+  },
+  "wrong_mounting": {
+    "trials": 50,
+    "accepted": 49,
+    "reasons": {
+      "accepted": 49,
+      "static_vector_model_rejected": 1
+    },
+    "first_order_accepted": 0,
+    "mean_attitude_error_deg": 24.672263500708464,
+    "mean_heading_error_deg": 24.66860181858994,
+    "mean_accel_bias_error_mps2": 0.03541460258862365,
+    "mean_gyro_bias_error_radps": 7.399153562272184e-05,
+    "mean_nees17": 319.49463202909584,
+    "mean_nees_attitude": 300.32134998708295,
+    "mean_heldout_nis9": 162.64438657617646,
+    "mean_joint_95": 0.0,
+    "mean_attitude_95": 0.0,
+    "mean_heading_95": 0.0,
+    "mean_fit_statistic": 5.317024712455141,
+    "first_order_mean_attitude_error_deg": null,
+    "successful_within_5deg": 0,
+    "mean_nees17_reference95": [
+      15.40635984969441,
+      18.670945398898127
+    ],
+    "heading_rms_deg": 24.715991946032283,
+    "joint_95_exact_binomial95": [
+      0.0,
+      0.07251926366427738
+    ],
+    "attitude_95_exact_binomial95": [
+      0.0,
+      0.07251926366427738
+    ],
+    "heading_95_exact_binomial95": [
+      0.0,
+      0.07251926366427738
+    ]
+  },
+  "direction_interference": {
+    "trials": 50,
+    "accepted": 49,
+    "reasons": {
+      "accepted": 49,
+      "static_vector_model_rejected": 1
+    },
+    "first_order_accepted": 0,
+    "mean_attitude_error_deg": 24.9840172032481,
+    "mean_heading_error_deg": 24.98188578640597,
+    "mean_accel_bias_error_mps2": 0.037150072807191334,
+    "mean_gyro_bias_error_radps": 6.583392841447212e-05,
+    "mean_nees17": 323.5288195704358,
+    "mean_nees_attitude": 307.61292723405063,
+    "mean_heldout_nis9": 166.79096011877127,
+    "mean_joint_95": 0.0,
+    "mean_attitude_95": 0.0,
+    "mean_heading_95": 0.0,
+    "mean_fit_statistic": 6.272933884944675,
+    "first_order_mean_attitude_error_deg": null,
+    "successful_within_5deg": 0,
+    "mean_nees17_reference95": [
+      15.40635984969441,
+      18.670945398898127
+    ],
+    "heading_rms_deg": 25.024625429755208,
+    "joint_95_exact_binomial95": [
+      0.0,
+      0.07251926366427738
+    ],
+    "attitude_95_exact_binomial95": [
+      0.0,
+      0.07251926366427738
+    ],
+    "heading_95_exact_binomial95": [
+      0.0,
+      0.07251926366427738
+    ]
+  },
+  "false_stationary": {
+    "trials": 50,
+    "accepted": 0,
+    "reasons": {
+      "static_vector_model_rejected": 50
+    },
+    "first_order_accepted": 0,
+    "mean_attitude_error_deg": null,
+    "mean_heading_error_deg": null,
+    "mean_accel_bias_error_mps2": null,
+    "mean_gyro_bias_error_radps": null,
+    "mean_nees17": null,
+    "mean_nees_attitude": null,
+    "mean_heldout_nis9": null,
+    "mean_joint_95": null,
+    "mean_attitude_95": null,
+    "mean_heading_95": null,
+    "mean_fit_statistic": null,
+    "first_order_mean_attitude_error_deg": null,
+    "successful_within_5deg": 0
+  },
+  "subtle_false_stationary": {
+    "trials": 50,
+    "accepted": 49,
+    "reasons": {
+      "accepted": 49,
+      "nonstationary_variation": 1
+    },
+    "first_order_accepted": 0,
+    "mean_attitude_error_deg": 1.1346187975361026,
+    "mean_heading_error_deg": -0.11854865574499869,
+    "mean_accel_bias_error_mps2": 0.03466733674775597,
+    "mean_gyro_bias_error_radps": 6.762689687620322e-05,
+    "mean_nees17": 209.1099742549602,
+    "mean_nees_attitude": 5.92396483219566,
+    "mean_heldout_nis9": 106.51293929419303,
+    "mean_joint_95": 0.0,
+    "mean_attitude_95": 0.6938775510204082,
+    "mean_heading_95": 0.9795918367346939,
+    "mean_fit_statistic": 6.1682800953368995,
+    "first_order_mean_attitude_error_deg": null,
+    "successful_within_5deg": 49,
+    "mean_nees17_reference95": [
+      15.40635984969441,
+      18.670945398898127
+    ],
+    "heading_rms_deg": 1.2578321228044658,
+    "joint_95_exact_binomial95": [
+      0.0,
+      0.07251926366427738
+    ],
+    "attitude_95_exact_binomial95": [
+      0.5458475634947543,
+      0.8174805523541264
+    ],
+    "heading_95_exact_binomial95": [
+      0.891458236031593,
+      0.9994834435024067
+    ]
+  },
+  "bias_mismatch": {
+    "trials": 50,
+    "accepted": 3,
+    "reasons": {
+      "accepted": 3,
+      "nonstationary_mean": 13,
+      "nonstationary_variation": 1,
+      "static_vector_model_rejected": 33
+    },
+    "first_order_accepted": 0,
+    "mean_attitude_error_deg": 1.808189023089741,
+    "mean_heading_error_deg": -0.20618672571653188,
+    "mean_accel_bias_error_mps2": 0.2365077952818405,
+    "mean_gyro_bias_error_radps": 0.00010867460672767679,
+    "mean_nees17": 86.93965357125977,
+    "mean_nees_attitude": 69.16197731821545,
+    "mean_heldout_nis9": 11.780361402512604,
+    "mean_joint_95": 0.0,
+    "mean_attitude_95": 0.0,
+    "mean_heading_95": 1.0,
+    "mean_fit_statistic": 12.553433399009107,
+    "first_order_mean_attitude_error_deg": null,
+    "successful_within_5deg": 3,
+    "mean_nees17_reference95": [
+      11.053928789708978,
+      24.20533075636195
+    ],
+    "heading_rms_deg": 0.905217263737775,
+    "joint_95_exact_binomial95": [
+      0.0,
+      0.7075982261787133
+    ],
+    "attitude_95_exact_binomial95": [
+      0.0,
+      0.7075982261787133
+    ],
+    "heading_95_exact_binomial95": [
+      0.2924017738212867,
+      1.0
+    ]
+  }
+}

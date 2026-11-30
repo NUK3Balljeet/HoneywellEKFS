@@ -1,0 +1,57 @@
+C:\Users\vardh\OneDrive\Documents\HoneywellEKFS\src\honeywell_nav\covariance.py:71: RuntimeWarning: Qd has roundoff-scale negative eigenvalue -3.26434e-16; not clipped
+  qd = checked_covariance(qd, n, name="Qd")
+C:\Users\vardh\OneDrive\Documents\HoneywellEKFS\src\honeywell_nav\covariance.py:71: RuntimeWarning: Qd has roundoff-scale negative eigenvalue -8.76223e-16; not clipped
+  qd = checked_covariance(qd, n, name="Qd")
+C:\Users\vardh\OneDrive\Documents\HoneywellEKFS\src\honeywell_nav\sensor_calibration.py:49: RuntimeWarning: invalid value encountered in divide
+  s=np.linalg.svd(h/np.linalg.norm(h,axis=0),compute_uv=False)
+Warning: no timestamp found in filename
+----------------------------------------------------------------------
+Ran 428 tests in 76.824s
+
+OK
+
+Synthetic moving: duration=6.00s, accepted=30/30, dropped_links=53, velocity_error=0.071605m/s, offset_error=1.95973e-10, drift_error=4.15455e-12/s; position_error=1.874676m (not an accuracy claim)
+
+Synthetic stationary: duration=6.00s, accepted=30/30, dropped_links=46, velocity_error=0.074087m/s, offset_error=2.50842e-10, drift_error=2.8078e-12/s; position_error=1.020902m (not an accuracy claim)
+
+6s local observability (explicit scales, relative threshold 1e-7): known transmitters rank=13/17, free persistent transmitters rank=20/25; known singular values=[9.626e+04 2.269e+03 2.012e+03 1.660e+03 6.209e+02 3.101e+02 2.474e+02
+ 1.826e+02 1.459e+02 8.590e+00 2.424e+00 1.979e+00 4.754e-01 5.128e-05
+ 7.554e-14 2.832e-15 1.316e-15]
+
+Instantaneous scaled observability: velocity+receiver-offset rank=4/4; full navigation+free transmitters rank=8/25; common-frequency gauge verified
+
+Doppler test covariance warnings recorded=102, minimum scaled eigenvalue=-1.78677e-16; no clipping/repair
+
+MC seed=2101, dt=0.002, N=6000: mean NEES=14.976680, 99.9% bounds=[14.768416,15.233768], 95% coverage=0.9505, max variance defect=0.03313, max whitened offdiag=0.03129
+
+MC seed=2102, dt=0.001, N=6000: mean NEES=15.050214, 99.9% bounds=[14.768416,15.233768], 95% coverage=0.9478, max variance defect=0.01713, max whitened offdiag=0.03297
+{
+  "status": "refused",
+  "mode": "real-fusion",
+  "navigation_admitted": false,
+  "navigation_quantities": null,
+  "accuracy": null,
+  "reasons": [
+    "No SensorContract, simultaneous admitted RF, independent seed/noise or nuisance priors supplied.",
+    "October 30 SDR and November 17 V5 are different sessions and cannot be fused."
+  ],
+  "HWA2": "Software-tested and AVR-compiled; NOT flashed or independently approved. Poll/read timestamps are not conversion epochs."
+}
+
+Vallado golden cases=23, max component TEME error=4.99841e-06 m, 4.97259e-07 m/s
+
+Real archived Iridium trajectory / hypothetical carrier experiment: accepted=10/10; frequency-offset error=8.91763e-11; finite-range-difference vs analytic Doppler max=0.0135368 Hz; position error=0.319658 m (conditional synthetic result only)
+
+Actual propagated-position finite-difference velocity max component discrepancy=0.0197823 m/s
+
+Iridium NEXT at 2026-11-14T12:00:00Z, site 45N 93W h=250m, geometric mask=5deg: 4/80 visible; IDs/elevation_deg=[(42959, np.float64(7.322)), (42963, np.float64(22.383)), (43571, np.float64(8.028)), (56729, np.float64(31.474))]
+
+ORBCOMM at 2026-11-14T12:00:00Z, site 45N 93W h=250m, geometric mask=5deg: 1/14 visible; IDs/elevation_deg=[(40086, np.float64(23.536))]
+
+Frame-only position finite-difference velocity error <= 7.31647e-06 m/s; omitted rotation-rate term=510.656 m/s
+
+Vallado Appendix C max component ITRS error=0.276974 m, 0.000165984 m/s
+
+Orbital integration covariance warnings recorded=21, minimum scaled eigenvalue=-8.19905e-17; no clipping
+
+Synthetic fusion: initial/final vertical error=0.800000/0.000103 m; magnetic residual=8.88085e-07/2.96256e-11 T; duration=0.40 s

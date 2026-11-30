@@ -1,0 +1,17 @@
+{
+  "assessment": "500M_NOT_DEMONSTRATED",
+  "hardware": "RTL-SDR Blog V3, user confirmed",
+  "independent_calibration_available": false,
+  "admitted_frequency_corrections": 0,
+  "admitted_UTC_corrections": 0,
+  "production_admitted": 0,
+  "blind_results_sha256": "d75bc8ea6bce18f76c8ab611b0cb345c8be32e70d4b9d0c10bde2c0306a8f68e",
+  "original_preservation_checks": 60,
+  "preservation_mismatches": [],
+  "primary_global_reoptimization": "NOT_RUN: no independently justified input correction; exact unchanged fits replayed and geometry recalculated",
+  "source_sha256": {
+    "tools\\run_stage98_rtlsdr.py": "8e7982d370d780fa0c640adbb3e67722668b8eefa81b892efbd4023d18d45793",
+    "tools\\rtlsdr_v3_calibration.py": "4db7b59bc67def97a9e36dfb76a3c8998061f580777f9bb3457af16e4b41f999"
+  },
+  "IQ_hashes_verified": true
+}

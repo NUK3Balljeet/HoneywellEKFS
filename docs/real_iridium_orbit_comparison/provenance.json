@@ -1,0 +1,16 @@
+{
+  "schema": "honeywell.historical-tle-provenance/1",
+  "original_path": "C:\\Users\\vardh\\Downloads\\norad_43931_oct29_31_2026.txt",
+  "original_bytes": 1420,
+  "sha256": "f4aa2fe91736ad90e5af51ef5649115adc533aacef9422df9847fff58a540e7f",
+  "source": "Space-Track GP_HISTORY",
+  "source_evidence": "User confirms direct Space-Track GP_HISTORY download in Stage 9.3 conversation",
+  "retrieval_utc": null,
+  "request_url": null,
+  "provider_independently_authenticated": false,
+  "exact_previous_team_tle_known": false,
+  "recorded_utc": "2026-11-17T11:15:27.280531+00:00",
+  "filesystem_mtime_utc": "2026-11-17T11:07:20.762014+00:00",
+  "filesystem_mtime_is_retrieval_proof": false,
+  "original_modified": false
+}

@@ -1,0 +1,11 @@
+{
+  "pre_existing_files_checked": 1157,
+  "all_unchanged": true,
+  "changed": [],
+  "compiled_source_hashes_match": true,
+  "firmware_git_commit": "aa463b9b6fcf7d515a4683cdbd9386ea0deee4d6",
+  "independent_human_review": "PENDING",
+  "hardware_actions": [],
+  "full_workspace_tests": 331,
+  "stage_scope_tests": 318
+}

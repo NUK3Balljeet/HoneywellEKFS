@@ -1,0 +1,6 @@
+{
+  "url": "https://datasets-server.huggingface.co/filter?dataset=oxzoid%2Fspace-track-tle-history&config=default&split=train&where=%22norad_id%22+IN+%2842807%2C42809%2C42961%2C43927%2C43931%29+AND+%22epoch%22+%3E%3D+%272026-10-28%27+AND+%22epoch%22+%3C%3D+%272026-11-01%27&length=100",
+  "attempted_utc": "2026-11-15T04:03:05.085334+00:00",
+  "purpose": "historical metadata lead only; no original TLE lines in schema",
+  "error": "HTTP Error 422: Unprocessable Content"
+}

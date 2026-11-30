@@ -1,0 +1,18 @@
+Detected 120 prefix candidates from 72000000 IQ samples
+Traceback (most recent call last):
+  File "C:\Users\vardh\OneDrive\Documents\HoneywellEKFS\tools\extract_independent_iridium.py", line 380, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\vardh\OneDrive\Documents\HoneywellEKFS\tools\extract_independent_iridium.py", line 361, in main
+    row = analyze(raw, request[0]//2, detection, settings)
+  File "C:\Users\vardh\OneDrive\Documents\HoneywellEKFS\tools\extract_independent_iridium.py", line 321, in analyze
+    decoded = decode_toolkit(demod, frequency, epoch_sample/settings.sample_rate_hz)
+  File "C:\Users\vardh\OneDrive\Documents\HoneywellEKFS\tools\extract_independent_iridium.py", line 271, in decode_toolkit
+    packet = bitsparser.Message(line).upgrade()
+             ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\vardh\OneDrive\Documents\HoneywellEKFS\tools\vendor\iridium_toolkit_7938ae032e2a\bitsparser.py", line 64, in __init__
+    self.lineno=fileinput.lineno()
+                ~~~~~~~~~~~~~~~~^^
+  File "C:\Python314\Lib\fileinput.py", line 131, in lineno
+    raise RuntimeError("no active input()")
+RuntimeError: no active input()

@@ -1,0 +1,1 @@
+Incomplete preliminary run: report serialization failed before a complete matrix was saved. Original measurements were untouched. Use ../navigation_validation_v2/ for the complete 52-run results. Geometry was reused with archived-input checks.

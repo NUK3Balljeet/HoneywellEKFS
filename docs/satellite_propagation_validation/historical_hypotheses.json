@@ -1,0 +1,736 @@
+{
+  "historical_TLEs_retrieved": false,
+  "historical_fits_performed": 0,
+  "historical_trajectories_generated": 0,
+  "hypotheses": [
+    {
+      "RF_association_confirmed": false,
+      "available_elements": [
+        {
+          "epoch_utc": "2026-11-13T09:48:47.497248Z",
+          "signed_age_days": -13.409577514444445,
+          "source": "CelesTrak November snapshot, manifest tests/data/orbits/archive_manifest.json",
+          "tle_sha256": "fa6b6a829775595cc28d71b176ef2b06bf0a6dbcc5ad0459ff2000d02cc50c37"
+        }
+      ],
+      "hypothetical_utc": "2026-10-30T23:59:00Z",
+      "label": "5min_CDT_minute_start",
+      "norad_id": 42807,
+      "prediction": null,
+      "provenance": "unverified capture-note/timezone or analyst hypothesis; not an observation epoch",
+      "status": "blocked_only_future_elements"
+    },
+    {
+      "RF_association_confirmed": false,
+      "available_elements": [
+        {
+          "epoch_utc": "2026-11-13T10:52:42.890880Z",
+          "signed_age_days": -13.453968644444446,
+          "source": "CelesTrak November snapshot, manifest tests/data/orbits/archive_manifest.json",
+          "tle_sha256": "159d06cd3b62ee4a47f6a85aef481ba25c99310029b37e097239c4495cc575ec"
+        }
+      ],
+      "hypothetical_utc": "2026-10-30T23:59:00Z",
+      "label": "5min_CDT_minute_start",
+      "norad_id": 42809,
+      "prediction": null,
+      "provenance": "unverified capture-note/timezone or analyst hypothesis; not an observation epoch",
+      "status": "blocked_only_future_elements"
+    },
+    {
+      "RF_association_confirmed": false,
+      "available_elements": [
+        {
+          "epoch_utc": "2026-11-14T07:03:14.625792Z",
+          "signed_age_days": -14.294613724444444,
+          "source": "CelesTrak November snapshot, manifest tests/data/orbits/archive_manifest.json",
+          "tle_sha256": "cf5a011d2e74a70a1d4858679d34b47a999bc4e7dafcaaa3a202f5d29ef1833a"
+        }
+      ],
+      "hypothetical_utc": "2026-10-30T23:59:00Z",
+      "label": "5min_CDT_minute_start",
+      "norad_id": 42961,
+      "prediction": null,
+      "provenance": "unverified capture-note/timezone or analyst hypothesis; not an observation epoch",
+      "status": "blocked_only_future_elements"
+    },
+    {
+      "RF_association_confirmed": false,
+      "available_elements": [
+        {
+          "epoch_utc": "2026-11-14T01:02:06.630720Z",
+          "signed_age_days": -14.043826744444445,
+          "source": "CelesTrak November snapshot, manifest tests/data/orbits/archive_manifest.json",
+          "tle_sha256": "ebaba024524ec213a31ca49bd6740d4928096ef74e59c4baa3df89177e033ca3"
+        }
+      ],
+      "hypothetical_utc": "2026-10-30T23:59:00Z",
+      "label": "5min_CDT_minute_start",
+      "norad_id": 43927,
+      "prediction": null,
+      "provenance": "unverified capture-note/timezone or analyst hypothesis; not an observation epoch",
+      "status": "blocked_only_future_elements"
+    },
+    {
+      "RF_association_confirmed": false,
+      "available_elements": [
+        {
+          "epoch_utc": "2026-11-14T08:47:54.913056Z",
+          "signed_age_days": -14.367302234444447,
+          "source": "CelesTrak November snapshot, manifest tests/data/orbits/archive_manifest.json",
+          "tle_sha256": "0bbca1d92eaf9b27970ffb1eacd81b4d75bd2a5f03a83547dcfe84897c87fe83"
+        }
+      ],
+      "hypothetical_utc": "2026-10-30T23:59:00Z",
+      "label": "5min_CDT_minute_start",
+      "norad_id": 43931,
+      "prediction": null,
+      "provenance": "unverified capture-note/timezone or analyst hypothesis; not an observation epoch",
+      "status": "blocked_only_future_elements"
+    },
+    {
+      "RF_association_confirmed": false,
+      "available_elements": [
+        {
+          "epoch_utc": "2026-11-13T09:48:47.497248Z",
+          "signed_age_days": -13.408883081574077,
+          "source": "CelesTrak November snapshot, manifest tests/data/orbits/archive_manifest.json",
+          "tle_sha256": "fa6b6a829775595cc28d71b176ef2b06bf0a6dbcc5ad0459ff2000d02cc50c37"
+        }
+      ],
+      "hypothetical_utc": "2026-10-30T23:59:59.999Z",
+      "label": "5min_CDT_minute_end_bound",
+      "norad_id": 42807,
+      "prediction": null,
+      "provenance": "unverified capture-note/timezone or analyst hypothesis; not an observation epoch",
+      "status": "blocked_only_future_elements"
+    },
+    {
+      "RF_association_confirmed": false,
+      "available_elements": [
+        {
+          "epoch_utc": "2026-11-13T10:52:42.890880Z",
+          "signed_age_days": -13.453274211574074,
+          "source": "CelesTrak November snapshot, manifest tests/data/orbits/archive_manifest.json",
+          "tle_sha256": "159d06cd3b62ee4a47f6a85aef481ba25c99310029b37e097239c4495cc575ec"
+        }
+      ],
+      "hypothetical_utc": "2026-10-30T23:59:59.999Z",
+      "label": "5min_CDT_minute_end_bound",
+      "norad_id": 42809,
+      "prediction": null,
+      "provenance": "unverified capture-note/timezone or analyst hypothesis; not an observation epoch",
+      "status": "blocked_only_future_elements"
+    },
+    {
+      "RF_association_confirmed": false,
+      "available_elements": [
+        {
+          "epoch_utc": "2026-11-14T07:03:14.625792Z",
+          "signed_age_days": -14.293919291574072,
+          "source": "CelesTrak November snapshot, manifest tests/data/orbits/archive_manifest.json",
+          "tle_sha256": "cf5a011d2e74a70a1d4858679d34b47a999bc4e7dafcaaa3a202f5d29ef1833a"
+        }
+      ],
+      "hypothetical_utc": "2026-10-30T23:59:59.999Z",
+      "label": "5min_CDT_minute_end_bound",
+      "norad_id": 42961,
+      "prediction": null,
+      "provenance": "unverified capture-note/timezone or analyst hypothesis; not an observation epoch",
+      "status": "blocked_only_future_elements"
+    },
+    {
+      "RF_association_confirmed": false,
+      "available_elements": [
+        {
+          "epoch_utc": "2026-11-14T01:02:06.630720Z",
+          "signed_age_days": -14.043132311574077,
+          "source": "CelesTrak November snapshot, manifest tests/data/orbits/archive_manifest.json",
+          "tle_sha256": "ebaba024524ec213a31ca49bd6740d4928096ef74e59c4baa3df89177e033ca3"
+        }
+      ],
+      "hypothetical_utc": "2026-10-30T23:59:59.999Z",
+      "label": "5min_CDT_minute_end_bound",
+      "norad_id": 43927,
+      "prediction": null,
+      "provenance": "unverified capture-note/timezone or analyst hypothesis; not an observation epoch",
+      "status": "blocked_only_future_elements"
+    },
+    {
+      "RF_association_confirmed": false,
+      "available_elements": [
+        {
+          "epoch_utc": "2026-11-14T08:47:54.913056Z",
+          "signed_age_days": -14.366607801574075,
+          "source": "CelesTrak November snapshot, manifest tests/data/orbits/archive_manifest.json",
+          "tle_sha256": "0bbca1d92eaf9b27970ffb1eacd81b4d75bd2a5f03a83547dcfe84897c87fe83"
+        }
+      ],
+      "hypothetical_utc": "2026-10-30T23:59:59.999Z",
+      "label": "5min_CDT_minute_end_bound",
+      "norad_id": 43931,
+      "prediction": null,
+      "provenance": "unverified capture-note/timezone or analyst hypothesis; not an observation epoch",
+      "status": "blocked_only_future_elements"
+    },
+    {
+      "RF_association_confirmed": false,
+      "available_elements": [
+        {
+          "epoch_utc": "2026-11-13T09:48:47.497248Z",
+          "signed_age_days": -13.367910847777777,
+          "source": "CelesTrak November snapshot, manifest tests/data/orbits/archive_manifest.json",
+          "tle_sha256": "fa6b6a829775595cc28d71b176ef2b06bf0a6dbcc5ad0459ff2000d02cc50c37"
+        }
+      ],
+      "hypothetical_utc": "2026-10-31T00:59:00Z",
+      "label": "5min_wrong_CST_diagnostic",
+      "norad_id": 42807,
+      "prediction": null,
+      "provenance": "unverified capture-note/timezone or analyst hypothesis; not an observation epoch",
+      "status": "blocked_only_future_elements"
+    },
+    {
+      "RF_association_confirmed": false,
+      "available_elements": [
+        {
+          "epoch_utc": "2026-11-13T10:52:42.890880Z",
+          "signed_age_days": -13.412301977777778,
+          "source": "CelesTrak November snapshot, manifest tests/data/orbits/archive_manifest.json",
+          "tle_sha256": "159d06cd3b62ee4a47f6a85aef481ba25c99310029b37e097239c4495cc575ec"
+        }
+      ],
+      "hypothetical_utc": "2026-10-31T00:59:00Z",
+      "label": "5min_wrong_CST_diagnostic",
+      "norad_id": 42809,
+      "prediction": null,
+      "provenance": "unverified capture-note/timezone or analyst hypothesis; not an observation epoch",
+      "status": "blocked_only_future_elements"
+    },
+    {
+      "RF_association_confirmed": false,
+      "available_elements": [
+        {
+          "epoch_utc": "2026-11-14T07:03:14.625792Z",
+          "signed_age_days": -14.252947057777778,
+          "source": "CelesTrak November snapshot, manifest tests/data/orbits/archive_manifest.json",
+          "tle_sha256": "cf5a011d2e74a70a1d4858679d34b47a999bc4e7dafcaaa3a202f5d29ef1833a"
+        }
+      ],
+      "hypothetical_utc": "2026-10-31T00:59:00Z",
+      "label": "5min_wrong_CST_diagnostic",
+      "norad_id": 42961,
+      "prediction": null,
+      "provenance": "unverified capture-note/timezone or analyst hypothesis; not an observation epoch",
+      "status": "blocked_only_future_elements"
+    },
+    {
+      "RF_association_confirmed": false,
+      "available_elements": [
+        {
+          "epoch_utc": "2026-11-14T01:02:06.630720Z",
+          "signed_age_days": -14.002160077777779,
+          "source": "CelesTrak November snapshot, manifest tests/data/orbits/archive_manifest.json",
+          "tle_sha256": "ebaba024524ec213a31ca49bd6740d4928096ef74e59c4baa3df89177e033ca3"
+        }
+      ],
+      "hypothetical_utc": "2026-10-31T00:59:00Z",
+      "label": "5min_wrong_CST_diagnostic",
+      "norad_id": 43927,
+      "prediction": null,
+      "provenance": "unverified capture-note/timezone or analyst hypothesis; not an observation epoch",
+      "status": "blocked_only_future_elements"
+    },
+    {
+      "RF_association_confirmed": false,
+      "available_elements": [
+        {
+          "epoch_utc": "2026-11-14T08:47:54.913056Z",
+          "signed_age_days": -14.325635567777777,
+          "source": "CelesTrak November snapshot, manifest tests/data/orbits/archive_manifest.json",
+          "tle_sha256": "0bbca1d92eaf9b27970ffb1eacd81b4d75bd2a5f03a83547dcfe84897c87fe83"
+        }
+      ],
+      "hypothetical_utc": "2026-10-31T00:59:00Z",
+      "label": "5min_wrong_CST_diagnostic",
+      "norad_id": 43931,
+      "prediction": null,
+      "provenance": "unverified capture-note/timezone or analyst hypothesis; not an observation epoch",
+      "status": "blocked_only_future_elements"
+    },
+    {
+      "RF_association_confirmed": false,
+      "available_elements": [
+        {
+          "epoch_utc": "2026-11-13T09:48:47.497248Z",
+          "signed_age_days": -13.380410847777778,
+          "source": "CelesTrak November snapshot, manifest tests/data/orbits/archive_manifest.json",
+          "tle_sha256": "fa6b6a829775595cc28d71b176ef2b06bf0a6dbcc5ad0459ff2000d02cc50c37"
+        }
+      ],
+      "hypothetical_utc": "2026-10-31T00:41:00Z",
+      "label": "10min_CDT_minute_start",
+      "norad_id": 42807,
+      "prediction": null,
+      "provenance": "unverified capture-note/timezone or analyst hypothesis; not an observation epoch",
+      "status": "blocked_only_future_elements"
+    },
+    {
+      "RF_association_confirmed": false,
+      "available_elements": [
+        {
+          "epoch_utc": "2026-11-13T10:52:42.890880Z",
+          "signed_age_days": -13.42480197777778,
+          "source": "CelesTrak November snapshot, manifest tests/data/orbits/archive_manifest.json",
+          "tle_sha256": "159d06cd3b62ee4a47f6a85aef481ba25c99310029b37e097239c4495cc575ec"
+        }
+      ],
+      "hypothetical_utc": "2026-10-31T00:41:00Z",
+      "label": "10min_CDT_minute_start",
+      "norad_id": 42809,
+      "prediction": null,
+      "provenance": "unverified capture-note/timezone or analyst hypothesis; not an observation epoch",
+      "status": "blocked_only_future_elements"
+    },
+    {
+      "RF_association_confirmed": false,
+      "available_elements": [
+        {
+          "epoch_utc": "2026-11-14T07:03:14.625792Z",
+          "signed_age_days": -14.265447057777777,
+          "source": "CelesTrak November snapshot, manifest tests/data/orbits/archive_manifest.json",
+          "tle_sha256": "cf5a011d2e74a70a1d4858679d34b47a999bc4e7dafcaaa3a202f5d29ef1833a"
+        }
+      ],
+      "hypothetical_utc": "2026-10-31T00:41:00Z",
+      "label": "10min_CDT_minute_start",
+      "norad_id": 42961,
+      "prediction": null,
+      "provenance": "unverified capture-note/timezone or analyst hypothesis; not an observation epoch",
+      "status": "blocked_only_future_elements"
+    },
+    {
+      "RF_association_confirmed": false,
+      "available_elements": [
+        {
+          "epoch_utc": "2026-11-14T01:02:06.630720Z",
+          "signed_age_days": -14.014660077777778,
+          "source": "CelesTrak November snapshot, manifest tests/data/orbits/archive_manifest.json",
+          "tle_sha256": "ebaba024524ec213a31ca49bd6740d4928096ef74e59c4baa3df89177e033ca3"
+        }
+      ],
+      "hypothetical_utc": "2026-10-31T00:41:00Z",
+      "label": "10min_CDT_minute_start",
+      "norad_id": 43927,
+      "prediction": null,
+      "provenance": "unverified capture-note/timezone or analyst hypothesis; not an observation epoch",
+      "status": "blocked_only_future_elements"
+    },
+    {
+      "RF_association_confirmed": false,
+      "available_elements": [
+        {
+          "epoch_utc": "2026-11-14T08:47:54.913056Z",
+          "signed_age_days": -14.338135567777776,
+          "source": "CelesTrak November snapshot, manifest tests/data/orbits/archive_manifest.json",
+          "tle_sha256": "0bbca1d92eaf9b27970ffb1eacd81b4d75bd2a5f03a83547dcfe84897c87fe83"
+        }
+      ],
+      "hypothetical_utc": "2026-10-31T00:41:00Z",
+      "label": "10min_CDT_minute_start",
+      "norad_id": 43931,
+      "prediction": null,
+      "provenance": "unverified capture-note/timezone or analyst hypothesis; not an observation epoch",
+      "status": "blocked_only_future_elements"
+    },
+    {
+      "RF_association_confirmed": false,
+      "available_elements": [
+        {
+          "epoch_utc": "2026-11-13T09:48:47.497248Z",
+          "signed_age_days": -13.37971641490741,
+          "source": "CelesTrak November snapshot, manifest tests/data/orbits/archive_manifest.json",
+          "tle_sha256": "fa6b6a829775595cc28d71b176ef2b06bf0a6dbcc5ad0459ff2000d02cc50c37"
+        }
+      ],
+      "hypothetical_utc": "2026-10-31T00:41:59.999Z",
+      "label": "10min_CDT_minute_end_bound",
+      "norad_id": 42807,
+      "prediction": null,
+      "provenance": "unverified capture-note/timezone or analyst hypothesis; not an observation epoch",
+      "status": "blocked_only_future_elements"
+    },
+    {
+      "RF_association_confirmed": false,
+      "available_elements": [
+        {
+          "epoch_utc": "2026-11-13T10:52:42.890880Z",
+          "signed_age_days": -13.424107544907407,
+          "source": "CelesTrak November snapshot, manifest tests/data/orbits/archive_manifest.json",
+          "tle_sha256": "159d06cd3b62ee4a47f6a85aef481ba25c99310029b37e097239c4495cc575ec"
+        }
+      ],
+      "hypothetical_utc": "2026-10-31T00:41:59.999Z",
+      "label": "10min_CDT_minute_end_bound",
+      "norad_id": 42809,
+      "prediction": null,
+      "provenance": "unverified capture-note/timezone or analyst hypothesis; not an observation epoch",
+      "status": "blocked_only_future_elements"
+    },
+    {
+      "RF_association_confirmed": false,
+      "available_elements": [
+        {
+          "epoch_utc": "2026-11-14T07:03:14.625792Z",
+          "signed_age_days": -14.264752624907405,
+          "source": "CelesTrak November snapshot, manifest tests/data/orbits/archive_manifest.json",
+          "tle_sha256": "cf5a011d2e74a70a1d4858679d34b47a999bc4e7dafcaaa3a202f5d29ef1833a"
+        }
+      ],
+      "hypothetical_utc": "2026-10-31T00:41:59.999Z",
+      "label": "10min_CDT_minute_end_bound",
+      "norad_id": 42961,
+      "prediction": null,
+      "provenance": "unverified capture-note/timezone or analyst hypothesis; not an observation epoch",
+      "status": "blocked_only_future_elements"
+    },
+    {
+      "RF_association_confirmed": false,
+      "available_elements": [
+        {
+          "epoch_utc": "2026-11-14T01:02:06.630720Z",
+          "signed_age_days": -14.01396564490741,
+          "source": "CelesTrak November snapshot, manifest tests/data/orbits/archive_manifest.json",
+          "tle_sha256": "ebaba024524ec213a31ca49bd6740d4928096ef74e59c4baa3df89177e033ca3"
+        }
+      ],
+      "hypothetical_utc": "2026-10-31T00:41:59.999Z",
+      "label": "10min_CDT_minute_end_bound",
+      "norad_id": 43927,
+      "prediction": null,
+      "provenance": "unverified capture-note/timezone or analyst hypothesis; not an observation epoch",
+      "status": "blocked_only_future_elements"
+    },
+    {
+      "RF_association_confirmed": false,
+      "available_elements": [
+        {
+          "epoch_utc": "2026-11-14T08:47:54.913056Z",
+          "signed_age_days": -14.337441134907408,
+          "source": "CelesTrak November snapshot, manifest tests/data/orbits/archive_manifest.json",
+          "tle_sha256": "0bbca1d92eaf9b27970ffb1eacd81b4d75bd2a5f03a83547dcfe84897c87fe83"
+        }
+      ],
+      "hypothetical_utc": "2026-10-31T00:41:59.999Z",
+      "label": "10min_CDT_minute_end_bound",
+      "norad_id": 43931,
+      "prediction": null,
+      "provenance": "unverified capture-note/timezone or analyst hypothesis; not an observation epoch",
+      "status": "blocked_only_future_elements"
+    },
+    {
+      "RF_association_confirmed": false,
+      "available_elements": [
+        {
+          "epoch_utc": "2026-11-13T09:48:47.497248Z",
+          "signed_age_days": -13.380339053796297,
+          "source": "CelesTrak November snapshot, manifest tests/data/orbits/archive_manifest.json",
+          "tle_sha256": "fa6b6a829775595cc28d71b176ef2b06bf0a6dbcc5ad0459ff2000d02cc50c37"
+        }
+      ],
+      "hypothetical_utc": "2026-10-31T00:41:06.203Z",
+      "label": "10min_analyst_anchor_UNVERIFIED",
+      "norad_id": 42807,
+      "prediction": null,
+      "provenance": "unverified capture-note/timezone or analyst hypothesis; not an observation epoch",
+      "status": "blocked_only_future_elements"
+    },
+    {
+      "RF_association_confirmed": false,
+      "available_elements": [
+        {
+          "epoch_utc": "2026-11-13T10:52:42.890880Z",
+          "signed_age_days": -13.424730183796294,
+          "source": "CelesTrak November snapshot, manifest tests/data/orbits/archive_manifest.json",
+          "tle_sha256": "159d06cd3b62ee4a47f6a85aef481ba25c99310029b37e097239c4495cc575ec"
+        }
+      ],
+      "hypothetical_utc": "2026-10-31T00:41:06.203Z",
+      "label": "10min_analyst_anchor_UNVERIFIED",
+      "norad_id": 42809,
+      "prediction": null,
+      "provenance": "unverified capture-note/timezone or analyst hypothesis; not an observation epoch",
+      "status": "blocked_only_future_elements"
+    },
+    {
+      "RF_association_confirmed": false,
+      "available_elements": [
+        {
+          "epoch_utc": "2026-11-14T07:03:14.625792Z",
+          "signed_age_days": -14.265375263796296,
+          "source": "CelesTrak November snapshot, manifest tests/data/orbits/archive_manifest.json",
+          "tle_sha256": "cf5a011d2e74a70a1d4858679d34b47a999bc4e7dafcaaa3a202f5d29ef1833a"
+        }
+      ],
+      "hypothetical_utc": "2026-10-31T00:41:06.203Z",
+      "label": "10min_analyst_anchor_UNVERIFIED",
+      "norad_id": 42961,
+      "prediction": null,
+      "provenance": "unverified capture-note/timezone or analyst hypothesis; not an observation epoch",
+      "status": "blocked_only_future_elements"
+    },
+    {
+      "RF_association_confirmed": false,
+      "available_elements": [
+        {
+          "epoch_utc": "2026-11-14T01:02:06.630720Z",
+          "signed_age_days": -14.014588283796297,
+          "source": "CelesTrak November snapshot, manifest tests/data/orbits/archive_manifest.json",
+          "tle_sha256": "ebaba024524ec213a31ca49bd6740d4928096ef74e59c4baa3df89177e033ca3"
+        }
+      ],
+      "hypothetical_utc": "2026-10-31T00:41:06.203Z",
+      "label": "10min_analyst_anchor_UNVERIFIED",
+      "norad_id": 43927,
+      "prediction": null,
+      "provenance": "unverified capture-note/timezone or analyst hypothesis; not an observation epoch",
+      "status": "blocked_only_future_elements"
+    },
+    {
+      "RF_association_confirmed": false,
+      "available_elements": [
+        {
+          "epoch_utc": "2026-11-14T08:47:54.913056Z",
+          "signed_age_days": -14.338063773796295,
+          "source": "CelesTrak November snapshot, manifest tests/data/orbits/archive_manifest.json",
+          "tle_sha256": "0bbca1d92eaf9b27970ffb1eacd81b4d75bd2a5f03a83547dcfe84897c87fe83"
+        }
+      ],
+      "hypothetical_utc": "2026-10-31T00:41:06.203Z",
+      "label": "10min_analyst_anchor_UNVERIFIED",
+      "norad_id": 43931,
+      "prediction": null,
+      "provenance": "unverified capture-note/timezone or analyst hypothesis; not an observation epoch",
+      "status": "blocked_only_future_elements"
+    },
+    {
+      "RF_association_confirmed": false,
+      "available_elements": [
+        {
+          "epoch_utc": "2026-11-13T09:48:47.497248Z",
+          "signed_age_days": -13.33874418111111,
+          "source": "CelesTrak November snapshot, manifest tests/data/orbits/archive_manifest.json",
+          "tle_sha256": "fa6b6a829775595cc28d71b176ef2b06bf0a6dbcc5ad0459ff2000d02cc50c37"
+        }
+      ],
+      "hypothetical_utc": "2026-10-31T01:41:00Z",
+      "label": "10min_wrong_CST_diagnostic",
+      "norad_id": 42807,
+      "prediction": null,
+      "provenance": "unverified capture-note/timezone or analyst hypothesis; not an observation epoch",
+      "status": "blocked_only_future_elements"
+    },
+    {
+      "RF_association_confirmed": false,
+      "available_elements": [
+        {
+          "epoch_utc": "2026-11-13T10:52:42.890880Z",
+          "signed_age_days": -13.383135311111111,
+          "source": "CelesTrak November snapshot, manifest tests/data/orbits/archive_manifest.json",
+          "tle_sha256": "159d06cd3b62ee4a47f6a85aef481ba25c99310029b37e097239c4495cc575ec"
+        }
+      ],
+      "hypothetical_utc": "2026-10-31T01:41:00Z",
+      "label": "10min_wrong_CST_diagnostic",
+      "norad_id": 42809,
+      "prediction": null,
+      "provenance": "unverified capture-note/timezone or analyst hypothesis; not an observation epoch",
+      "status": "blocked_only_future_elements"
+    },
+    {
+      "RF_association_confirmed": false,
+      "available_elements": [
+        {
+          "epoch_utc": "2026-11-14T07:03:14.625792Z",
+          "signed_age_days": -14.223780391111111,
+          "source": "CelesTrak November snapshot, manifest tests/data/orbits/archive_manifest.json",
+          "tle_sha256": "cf5a011d2e74a70a1d4858679d34b47a999bc4e7dafcaaa3a202f5d29ef1833a"
+        }
+      ],
+      "hypothetical_utc": "2026-10-31T01:41:00Z",
+      "label": "10min_wrong_CST_diagnostic",
+      "norad_id": 42961,
+      "prediction": null,
+      "provenance": "unverified capture-note/timezone or analyst hypothesis; not an observation epoch",
+      "status": "blocked_only_future_elements"
+    },
+    {
+      "RF_association_confirmed": false,
+      "available_elements": [
+        {
+          "epoch_utc": "2026-11-14T01:02:06.630720Z",
+          "signed_age_days": -13.972993411111112,
+          "source": "CelesTrak November snapshot, manifest tests/data/orbits/archive_manifest.json",
+          "tle_sha256": "ebaba024524ec213a31ca49bd6740d4928096ef74e59c4baa3df89177e033ca3"
+        }
+      ],
+      "hypothetical_utc": "2026-10-31T01:41:00Z",
+      "label": "10min_wrong_CST_diagnostic",
+      "norad_id": 43927,
+      "prediction": null,
+      "provenance": "unverified capture-note/timezone or analyst hypothesis; not an observation epoch",
+      "status": "blocked_only_future_elements"
+    },
+    {
+      "RF_association_confirmed": false,
+      "available_elements": [
+        {
+          "epoch_utc": "2026-11-14T08:47:54.913056Z",
+          "signed_age_days": -14.296468901111112,
+          "source": "CelesTrak November snapshot, manifest tests/data/orbits/archive_manifest.json",
+          "tle_sha256": "0bbca1d92eaf9b27970ffb1eacd81b4d75bd2a5f03a83547dcfe84897c87fe83"
+        }
+      ],
+      "hypothetical_utc": "2026-10-31T01:41:00Z",
+      "label": "10min_wrong_CST_diagnostic",
+      "norad_id": 43931,
+      "prediction": null,
+      "provenance": "unverified capture-note/timezone or analyst hypothesis; not an observation epoch",
+      "status": "blocked_only_future_elements"
+    },
+    {
+      "RF_association_confirmed": false,
+      "available_elements": [
+        {
+          "epoch_utc": "2026-11-14T01:02:06.630720Z",
+          "signed_age_days": -14.084798966666666,
+          "source": "CelesTrak November snapshot, manifest tests/data/orbits/archive_manifest.json",
+          "tle_sha256": "ebaba024524ec213a31ca49bd6740d4928096ef74e59c4baa3df89177e033ca3"
+        }
+      ],
+      "hypothetical_utc": "2026-10-30T23:00:00Z",
+      "label": "overhead_18h00",
+      "norad_id": 43927,
+      "prediction": null,
+      "provenance": "archived overhead PDF claim, assuming CDT; prediction not confirmed RF identity",
+      "status": "blocked_only_future_elements"
+    },
+    {
+      "RF_association_confirmed": false,
+      "available_elements": [
+        {
+          "epoch_utc": "2026-11-13T09:48:47.497248Z",
+          "signed_age_days": -13.429716403333334,
+          "source": "CelesTrak November snapshot, manifest tests/data/orbits/archive_manifest.json",
+          "tle_sha256": "fa6b6a829775595cc28d71b176ef2b06bf0a6dbcc5ad0459ff2000d02cc50c37"
+        }
+      ],
+      "hypothetical_utc": "2026-10-30T23:30:00Z",
+      "label": "overhead_18h30",
+      "norad_id": 42807,
+      "prediction": null,
+      "provenance": "archived overhead PDF claim, assuming CDT; prediction not confirmed RF identity",
+      "status": "blocked_only_future_elements"
+    },
+    {
+      "RF_association_confirmed": false,
+      "available_elements": [
+        {
+          "epoch_utc": "2026-11-13T10:52:42.890880Z",
+          "signed_age_days": -13.45362142222222,
+          "source": "CelesTrak November snapshot, manifest tests/data/orbits/archive_manifest.json",
+          "tle_sha256": "159d06cd3b62ee4a47f6a85aef481ba25c99310029b37e097239c4495cc575ec"
+        }
+      ],
+      "hypothetical_utc": "2026-10-30T23:59:30Z",
+      "label": "overhead_18h59m30",
+      "norad_id": 42809,
+      "prediction": null,
+      "provenance": "archived overhead PDF claim, assuming CDT; prediction not confirmed RF identity",
+      "status": "blocked_only_future_elements"
+    },
+    {
+      "RF_association_confirmed": false,
+      "available_elements": [
+        {
+          "epoch_utc": "2026-11-14T08:47:54.913056Z",
+          "signed_age_days": -14.36695501222222,
+          "source": "CelesTrak November snapshot, manifest tests/data/orbits/archive_manifest.json",
+          "tle_sha256": "0bbca1d92eaf9b27970ffb1eacd81b4d75bd2a5f03a83547dcfe84897c87fe83"
+        }
+      ],
+      "hypothetical_utc": "2026-10-30T23:59:30Z",
+      "label": "overhead_18h59m30",
+      "norad_id": 43931,
+      "prediction": null,
+      "provenance": "archived overhead PDF claim, assuming CDT; prediction not confirmed RF identity",
+      "status": "blocked_only_future_elements"
+    },
+    {
+      "RF_association_confirmed": false,
+      "available_elements": [
+        {
+          "epoch_utc": "2026-11-13T10:52:42.890880Z",
+          "signed_age_days": -13.45298484814815,
+          "source": "CelesTrak November snapshot, manifest tests/data/orbits/archive_manifest.json",
+          "tle_sha256": "159d06cd3b62ee4a47f6a85aef481ba25c99310029b37e097239c4495cc575ec"
+        }
+      ],
+      "hypothetical_utc": "2026-10-31T00:00:25Z",
+      "label": "overhead_19h00m25",
+      "norad_id": 42809,
+      "prediction": null,
+      "provenance": "archived overhead PDF claim, assuming CDT; prediction not confirmed RF identity",
+      "status": "blocked_only_future_elements"
+    },
+    {
+      "RF_association_confirmed": false,
+      "available_elements": [
+        {
+          "epoch_utc": "2026-11-14T08:47:54.913056Z",
+          "signed_age_days": -14.36631843814815,
+          "source": "CelesTrak November snapshot, manifest tests/data/orbits/archive_manifest.json",
+          "tle_sha256": "0bbca1d92eaf9b27970ffb1eacd81b4d75bd2a5f03a83547dcfe84897c87fe83"
+        }
+      ],
+      "hypothetical_utc": "2026-10-31T00:00:25Z",
+      "label": "overhead_19h00m25",
+      "norad_id": 43931,
+      "prediction": null,
+      "provenance": "archived overhead PDF claim, assuming CDT; prediction not confirmed RF identity",
+      "status": "blocked_only_future_elements"
+    },
+    {
+      "RF_association_confirmed": false,
+      "available_elements": [
+        {
+          "epoch_utc": "2026-11-14T07:03:14.625792Z",
+          "signed_age_days": -14.293629928148148,
+          "source": "CelesTrak November snapshot, manifest tests/data/orbits/archive_manifest.json",
+          "tle_sha256": "cf5a011d2e74a70a1d4858679d34b47a999bc4e7dafcaaa3a202f5d29ef1833a"
+        }
+      ],
+      "hypothetical_utc": "2026-10-31T00:00:25Z",
+      "label": "overhead_19h00m25",
+      "norad_id": 42961,
+      "prediction": null,
+      "provenance": "archived overhead PDF claim, assuming CDT; prediction not confirmed RF identity",
+      "status": "blocked_only_future_elements"
+    }
+  ],
+  "internal_Iridium_IDs_separate": {
+    "10min": [
+      65,
+      72,
+      99
+    ],
+    "5min": [
+      67,
+      71
+    ]
+  },
+  "internal_to_NORAD_mapping": null,
+  "status_counts": {
+    "blocked_only_future_elements": 42
+  }
+}

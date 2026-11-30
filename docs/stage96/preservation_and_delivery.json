@@ -1,0 +1,17 @@
+{
+  "original_archive_container_hashes_match": true,
+  "all_60_Stage95_preserved_sources_still_match": true,
+  "raw_IQ_copied": false,
+  "COM_port_accessed": false,
+  "firmware_flashed": false,
+  "production_EKF_modified": false,
+  "deliverable_sha256": {
+    "MULTISATELLITE_ARCHIVE_AUDIT.md": "9b1e23c7b1897977379dae5e1ccad0a02a49b949048f9518c2548697caea6a83",
+    "MULTISATELLITE_DOPPLER_RECOVERY.md": "81e91778289d6d788e041008d08f82156db7bf7ced62b1051d4de0c4b7ca7a4e",
+    "REAL_MULTISAT_STATIC_POSITIONING.md": "7a3c3ac192666849b1265b51fddbab94b77a49f34112312b7e38d287cdbc1fc5",
+    "tools/audit_multisatellite_archive.py": "de34f2e261d57e4bda078cd93e5a53de916113472b960ab0d61c4d79e7aeccff",
+    "tools/recover_additional_iridium.py": "15dfa64225eac76774e72ce58a05d56b2056496211e8418f94e659a34a2274a1",
+    "tools/assess_multisatellite_recovery.py": "5de9e8ba922652820227f2d43f1768360a34c0ab0a8928a7273ccc695be8a756"
+  },
+  "regression_tests": 382
+}

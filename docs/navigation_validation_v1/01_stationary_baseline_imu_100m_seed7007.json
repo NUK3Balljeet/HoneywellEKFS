@@ -1,0 +1,11 @@
+{
+  "history": [
+    {
+      "clock_drift_error_per_s": -6.77404175487868e-11,
+      "clock_offset_error": 1.9990730512427515e-07,
+      "clock_offset_sigma": 2e-07,
+      "heading_error_deg": 9.999729461150501,
+      "heading_sigma_deg": 19.990901336619437,
+      "horizontal_95_ellipse_major_m": 2447.7468306808164,
+      "horizontal_error_m": 100.00000000024083,
+      "horizontal_in_95_ellipse": 

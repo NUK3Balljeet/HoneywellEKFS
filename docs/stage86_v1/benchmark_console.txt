@@ -1,0 +1,38 @@
+{
+  "healthy": {
+    "simulated_span_us": 30018488,
+    "native_runtime_ns": 7429600,
+    "polls": 600,
+    "iterations": 195992,
+    "missed_polls": 0,
+    "tx_drops": 0,
+    "tx_overflows": 0,
+    "io_errors": 0,
+    "timeouts": 0,
+    "dps_enabled": 1,
+    "data_frames": 600,
+    "wire_bytes": 142574,
+    "minimum_data_frame_bytes": 166,
+    "maximum_data_frame_bytes": 233,
+    "mean_data_frame_bytes": 232.48166666666665,
+    "host_parse_ns_per_frame": 54846.42750373692
+  },
+  "faults": {
+    "simulated_span_us": 30010917,
+    "native_runtime_ns": 8259300,
+    "polls": 596,
+    "iterations": 219961,
+    "missed_polls": 3,
+    "tx_drops": 20,
+    "tx_overflows": 0,
+    "io_errors": 18,
+    "timeouts": 5,
+    "dps_enabled": 0,
+    "data_frames": 576,
+    "wire_bytes": 139083,
+    "minimum_data_frame_bytes": 166,
+    "maximum_data_frame_bytes": 242,
+    "mean_data_frame_bytes": 236.10763888888889,
+    "host_parse_ns_per_frame": 50846.88372093023
+  }
+}

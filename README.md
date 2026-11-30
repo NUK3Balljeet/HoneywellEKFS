@@ -18,6 +18,20 @@ and Iridium pseudorange work feeding the EKF/INS navigation filter.
 | `docs/` | Capture README, code walkthrough, run notes, Iridium fix notes, GitHub setup notes |
 | `data/` | Raw IMU recordings, snapshots and logs. **Not in Git** (too big); kept on the local PC / OneDrive |
 
+## Added from laptop OASIS (EKF / Iridium development)
+
+| Where | What's in it |
+|---|---|
+| `src/honeywell_nav/` | Full navigation package (EKF state, Doppler, orbits, acquisition, simulation) |
+| `tools/`, `tests/` | Analysis/acquisition tools and the unittest suite (`python -B -m unittest discover -s tests -v`) |
+| `firmware/` | HoneywellAcquisition, HoneywellTiming86, ENOCH_V3_ReferenceGuard, HoneywellAllan sketches |
+| `*.md` at the root | Stage-by-stage design and results notes (start with `PROJECT_AUDIT.md`, `FINAL_EKF.md`) |
+| `docs/<stage>/` | Small evidence outputs per stage (files over 1 MB are kept locally) |
+| `analysis/allan_run1/`, `allan_run3_4.72h/`, `allan_summaries/` | Allan run 1 and run 3 results (raw IMU CSVs kept locally) |
+| `deliverables/` | Allan variance handoff package (without the raw data) |
+| `iridium/pass_replay/` | Pass-replay analysis scripts, clock-error test plan, app source (no Electron binaries) |
+| `early_bench/` | Early dashboards, loggers and Arduino sketches from the first bench tests |
+
 ## Key results (Allan run 2)
 
 See `analysis/allan_24h_run2/FINDINGS.md` and `analysis/allan_corrected/CORRECTED_RESULTS.md`.

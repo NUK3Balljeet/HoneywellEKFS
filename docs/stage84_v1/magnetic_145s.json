@@ -1,0 +1,41 @@
+{
+  "window_definition": "Operator-requested inspection around145s: before [125,145), after [145,165); no event labels or causal inference",
+  "before_rows": 167,
+  "after_rows": 167,
+  "before_vector_mean_ut": [
+    8.834206586826348,
+    10.383982035928144,
+    -49.262724550898206
+  ],
+  "after_vector_mean_ut": [
+    8.717814371257486,
+    10.633233532934131,
+    -50.47193113772455
+  ],
+  "before_norm_mean_ut": 51.117907553608056,
+  "after_norm_mean_ut": 52.31482623387006,
+  "norm_difference_ut": 1.1969186802620015,
+  "neighbor_comparisons": [
+    {
+      "center_s": 105,
+      "difference_ut": -0.10247536385877254
+    },
+    {
+      "center_s": 125,
+      "difference_ut": -0.00396966787358366
+    },
+    {
+      "center_s": 145,
+      "difference_ut": 1.1969186802620015
+    },
+    {
+      "center_s": 165,
+      "difference_ut": -0.05786924489016343
+    },
+    {
+      "center_s": 185,
+      "difference_ut": 0.10321637659285443
+    }
+  ],
+  "diagnostic_only": true
+}

@@ -1,0 +1,44 @@
+{
+  "schema": "honeywell.additional-iridium/1",
+  "source_path": "C:\\Users\\vardh\\OneDrive\\Documents\\HoneywellEKFS\\capture_ira_10min-002.iq",
+  "member": null,
+  "size": 2880000000,
+  "input": {
+    "complex_samples": 1440000000,
+    "sha256": "48ff29015620003be79ddeab95d328bec38853bbff1a7c4bfcd6d95f4e85e6ae",
+    "hash_scope": "full_member",
+    "spectral_peak_frames": 15442
+  },
+  "settings": {
+    "sample_rate_hz": 2400000,
+    "tuner_hz": 1625800000,
+    "nfft": 2048,
+    "hop": 1024,
+    "peak_ratio": 50,
+    "concentration": 0.35,
+    "minimum_frames": 2
+  },
+  "duration_hypothesis_s": 600.0,
+  "detector_uses_logs_figures_or_orbits": false,
+  "protocol_validated_unique": 31,
+  "duplicates": {},
+  "validated_protocol_id_counts": {
+    "72": 9,
+    "99": 7,
+    "65": 15
+  },
+  "strict_frequency_protocol_counts": {
+    "72": 9,
+    "99": 7,
+    "65": 15
+  },
+  "frequency_consistent_count": 703,
+  "detections": 2166,
+  "navigation_admitted_count": 0,
+  "calibrated_frequency_covariance": null,
+  "verified_norad_mapping": null,
+  "verified_UTC": null,
+  "pipeline_sha256": "e9a06ab4996a53d2fa6298a77d680050a265ba4d56dd4eea74cc67e769959084",
+  "wrapper_sha256": "15dfa64225eac76774e72ce58a05d56b2056496211e8418f94e659a34a2274a1",
+  "toolkit_commit": "7938ae032e2a4e0da554a611ebc7f12a23101e0f"
+}

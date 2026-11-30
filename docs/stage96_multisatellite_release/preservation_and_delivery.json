@@ -1,0 +1,11 @@
+{
+  "original_60_source_navigation_firmware_hashes_match": true,
+  "constellation_source_hash_preserved": true,
+  "frozen_blind_results_hash_preserved": true,
+  "all_recorded_script_hashes_match": true,
+  "production_admitted": 0,
+  "COM_access": false,
+  "firmware_operations": false,
+  "tests_passed": 398,
+  "report_sha256": "66b5249c7ad6a2076192d127fcbb6083bc47e0413cc296930cc8beef69e488bb"
+}

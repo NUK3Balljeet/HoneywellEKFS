@@ -1,0 +1,22 @@
+
+
+
+
+
+
+
+
+URS:
+Need to be able to estimate position on earth without the use of GPS
+
+FRS:
+Must use signals of opportunity using software defined radio (SDR). AKA, use available satellite signals to estimate position.
+
+DDS:
+Must be able to operate in variable weather conditions
+Power efficient
+Be able to detect and filter satellite signals
+Decode satellite signal information and make use of it 
+Calculate an estimated position based on satellite information 
+Be able to store the results
+Communicate the results for use

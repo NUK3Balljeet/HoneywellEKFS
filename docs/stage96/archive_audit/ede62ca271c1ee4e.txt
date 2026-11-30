@@ -1,0 +1,24 @@
+5 minute recording
+
+Start time: 10/30/26 18:59
+Coordinates: 44.987777, -93.234399
+Center frequency: 1625.8 MHz
+Sampling rate: 2400000
+Gain: 40 dB
+Duration: 5 minutes
+
+10 minute recording
+
+Start time: 10/30/26 19:41
+Coordinates: 44.987374, -93.231784
+Center frequency: 1625.8 MHz
+Sampling rate: 2400000
+Gain: 40 dB
+Duration: 10 minutes
+
+
+
+
+Note (Nils):
+ Daylight Saving Time change screwed this up a bit I used 2026-10-31   T00:41:06.203 to get results
+I am also using an altitude of 250 m for all of my decodes right now, google says we are ~ 253 m (I should have asked if we need to be more accurate in meeting 11/03/2026)

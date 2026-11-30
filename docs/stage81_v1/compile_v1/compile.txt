@@ -1,0 +1,10 @@
+Downloading index: library_index.tar.bz2 Download failed: performing HEAD request: Head "https://downloads.arduino.cc/libraries/library_index.tar.bz2": dial tcp: lookup downloads.arduino.cc: no such host
+
+Error initializing instance: Error downloading index 'https://downloads.arduino.cc/libraries/library_index.tar.bz2': Download failed: performing HEAD request: Head "https://downloads.arduino.cc/libraries/library_index.tar.bz2": dial tcp: lookup downloads.arduino.cc: no such host
+Error initializing instance: Loading index file: loading json index file C:\Users\vardh\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{a13a007b-2b4c-48f9-8c1c-d4e69b421472}\Arduino15\package_index.json: open C:\Users\vardh\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{a13a007b-2b4c-48f9-8c1c-d4e69b421472}\Arduino15\package_index.json: The system cannot find the file specified.
+Error initializing instance: Error loading hardware platform: discovery builtin:serial-discovery not found
+Error initializing instance: Error loading hardware platform: discovery builtin:mdns-discovery not found
+Error initializing instance: Loading index file: index file not found: C:\Users\vardh\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{a13a007b-2b4c-48f9-8c1c-d4e69b421472}\Arduino15\library_index.json
+Error during build: Platform 'arduino:avr' not found: platform not installed
+Platform arduino:avr is not found in any known index
+Maybe you need to add a 3rd party URL?

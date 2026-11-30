@@ -1,0 +1,753 @@
+{
+  "all_measurements_synthetic": true,
+  "historical_RF_used": false,
+  "physical_latency_measured": false,
+  "python": "3.14.7",
+  "dependencies": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "astropy": "8.0.2",
+    "sgp4": "2.27",
+    "matplotlib": "3.11.2"
+  },
+  "raw_recording_verification": "preservation.json (full-file streaming hashes)",
+  "experiments_completed": {
+    "isolations": 10,
+    "prior_sampled_MC": 200,
+    "initialization_matrix": 30,
+    "coarse_MC": 120,
+    "additional_TX_cases": 40,
+    "accepted_handoff_MC": 28,
+    "refused_handoff_MC": 2
+  },
+  "regression": {
+    "preserved": 160,
+    "new": 17,
+    "passed": 177,
+    "failed": 0,
+    "skipped": 0,
+    "log": "regression_tests_complete.txt"
+  },
+  "artifacts_and_sources": {
+    "docs\\navigation_validation_v2\\artifact_manifest.json": {
+      "size_bytes": 16387,
+      "sha256": "b9bd5fba2ce3410f955698e7ad3e8aa5cb802be88e4c4514f922cb5801d48445"
+    },
+    "docs\\stage71_v1\\coarse_01.json": {
+      "size_bytes": 48278,
+      "sha256": "1b9b8223337542f8c49a3c5f198035f1e34a3e0f149f4bcf7c35942f39c691e8"
+    },
+    "docs\\stage71_v1\\coarse_02.json": {
+      "size_bytes": 48318,
+      "sha256": "89c818028e81321f5085d7881df286a1aa1f55724a0f0b090d1c161db1ed51a4"
+    },
+    "docs\\stage71_v1\\coarse_03.json": {
+      "size_bytes": 48281,
+      "sha256": "8304a0cba9c0b9ab22cfd6365238bd59b9861f8a9a9b432ab729a83eac15ee4c"
+    },
+    "docs\\stage71_v1\\coarse_04.json": {
+      "size_bytes": 48264,
+      "sha256": "889c281fc358e7f144f232adc8470fd03e0974ae0187c5dd72915c025decafc5"
+    },
+    "docs\\stage71_v1\\coarse_05.json": {
+      "size_bytes": 48333,
+      "sha256": "69d550d5b9cd451a5f28a1255140865dcfea417484282f3a5481f4bca5605b2b"
+    },
+    "docs\\stage71_v1\\coarse_06.json": {
+      "size_bytes": 38114,
+      "sha256": "d4b7660310910d612ea6310c692743d18b06674dbc3cb248df3afe4a567fa2c4"
+    },
+    "docs\\stage71_v1\\coarse_07.json": {
+      "size_bytes": 38108,
+      "sha256": "ab49107a0c20d9d1dcfd57ed79d064a507c8887de672c548f97d3fa8888c2030"
+    },
+    "docs\\stage71_v1\\coarse_08.json": {
+      "size_bytes": 38093,
+      "sha256": "b72eac2bdc3e41bfe92bc45ccdc710a40d85eac0037e7f474543ecb5cad77318"
+    },
+    "docs\\stage71_v1\\coarse_09.json": {
+      "size_bytes": 38057,
+      "sha256": "2b378fc19f62e197e6b85036475b04c7da05bd6120d85e1239111dacc112b403"
+    },
+    "docs\\stage71_v1\\coarse_10.json": {
+      "size_bytes": 38072,
+      "sha256": "a1d240b9d2e97ca63c7967745e3182c7b0b813894649858e3d3c6918471ccaec"
+    },
+    "docs\\stage71_v1\\coarse_11.json": {
+      "size_bytes": 48317,
+      "sha256": "148c09574d0592dfdef35825f80aa3a0fcffb10694ce628764bf7076d8a15a8e"
+    },
+    "docs\\stage71_v1\\coarse_12.json": {
+      "size_bytes": 48282,
+      "sha256": "8ba28e89eeb17f56f790b22a8fff6f9b0b562d752bf07e163d29fb23f44047b7"
+    },
+    "docs\\stage71_v1\\coarse_13.json": {
+      "size_bytes": 48291,
+      "sha256": "e8c7ae771cf4e1e579f9033f2238cf9b73e30252f69779fe29c6ba2dc88dd33d"
+    },
+    "docs\\stage71_v1\\coarse_14.json": {
+      "size_bytes": 48277,
+      "sha256": "c6f49f0158fa5e6a95dcb22d180246b71c8a09b161dc2a68b32cff7cc0419f90"
+    },
+    "docs\\stage71_v1\\coarse_15.json": {
+      "size_bytes": 48287,
+      "sha256": "f3c9b3155cd74486b7786cb4b2ac088fbe60b9d91a643a914ccc1ecdf8149955"
+    },
+    "docs\\stage71_v1\\coarse_16.json": {
+      "size_bytes": 48278,
+      "sha256": "a724b92b5e08d3ba0309d438f8db38a750cc9fe399f277fba463bb74a385c332"
+    },
+    "docs\\stage71_v1\\coarse_17.json": {
+      "size_bytes": 48207,
+      "sha256": "220b4cbf45c623e2812737e4cf104d9877ef9b902037793776a0785186c91d46"
+    },
+    "docs\\stage71_v1\\coarse_18.json": {
+      "size_bytes": 48242,
+      "sha256": "81decf1efa9ccffef9694191505ad4030758ce501d7c7cc1ff50ad1609ec8293"
+    },
+    "docs\\stage71_v1\\coarse_19.json": {
+      "size_bytes": 48209,
+      "sha256": "4cb027179a0ca1bb5cc43ffdf35a53b87382825e400a505fb3a355c4309deef7"
+    },
+    "docs\\stage71_v1\\coarse_20.json": {
+      "size_bytes": 48276,
+      "sha256": "4228fb907b7d8724275a78ba55f22f013814df0d533909358d457c98b222db6f"
+    },
+    "docs\\stage71_v1\\coarse_21.json": {
+      "size_bytes": 38108,
+      "sha256": "e7891a44c0e1dca6560ce7479aa6e54b2b6411b761e7f019bc6271af678c5ab1"
+    },
+    "docs\\stage71_v1\\coarse_22.json": {
+      "size_bytes": 38110,
+      "sha256": "2dabd86575f037c683d859704f4a8aa5ccd766b70c361863e336440c17848686"
+    },
+    "docs\\stage71_v1\\coarse_23.json": {
+      "size_bytes": 38034,
+      "sha256": "1e54dc42a3966777674d22c802a0c008da23eff66f43c804c85aa06e98404898"
+    },
+    "docs\\stage71_v1\\coarse_24.json": {
+      "size_bytes": 38073,
+      "sha256": "d6bc314cbf2204433208577cc77305d6989550027b2bfdee2bdcde1e5d5bb583"
+    },
+    "docs\\stage71_v1\\coarse_25.json": {
+      "size_bytes": 38084,
+      "sha256": "3158fb77a9a852346880bf93047aa1e008eb4231c3e174162ceed3c7980fa217"
+    },
+    "docs\\stage71_v1\\coarse_26.json": {
+      "size_bytes": 48270,
+      "sha256": "5378d736abb86b113592764e055a6c72648c80c2de9dc6b2f0efa6404d8c685d"
+    },
+    "docs\\stage71_v1\\coarse_27.json": {
+      "size_bytes": 48308,
+      "sha256": "20d7d2f479dc01091f9f1e76287fb8e6acf8598e0c49e861df6861a4ec8efa8b"
+    },
+    "docs\\stage71_v1\\coarse_28.json": {
+      "size_bytes": 48275,
+      "sha256": "f621d05218a524f03052be0613f410dc99b6423c3d09f7b4a64d6a6d90ef96e2"
+    },
+    "docs\\stage71_v1\\coarse_29.json": {
+      "size_bytes": 48279,
+      "sha256": "9305d5c9c204fe16d9357f1093dc0626b39bb997dd1999d13ad5431f7b2341cb"
+    },
+    "docs\\stage71_v1\\coarse_30.json": {
+      "size_bytes": 48301,
+      "sha256": "8d8ed6598ee25537bc29fefa2a0425a5d125295a7b0a0192170f2318095a8113"
+    },
+    "docs\\stage71_v1\\coarse_mc.png": {
+      "size_bytes": 65643,
+      "sha256": "782543465161e854e017becad60b93b23a54b2d69459b7fb389e72d9bf7f2907"
+    },
+    "docs\\stage71_v1\\coarse_mc_all.json": {
+      "size_bytes": 2956178,
+      "sha256": "2ee067466b3a9a154536cdc157fb72e839bd2a972dd5e8c9f34d9335322e5c5e"
+    },
+    "docs\\stage71_v1\\coarse_mc_baseline.json": {
+      "size_bytes": 764240,
+      "sha256": "8af6c42e962a18247a4376b8c5973832517b17f19a57ac2d91e4e9860500b0d9"
+    },
+    "docs\\stage71_v1\\coarse_mc_clock_uncertainty.json": {
+      "size_bytes": 764598,
+      "sha256": "b016ff70372e78601cf03f9ace404f59732b3b57fae39b98eaa32bbb4f1430cb"
+    },
+    "docs\\stage71_v1\\coarse_mc_imu_mismatch.json": {
+      "size_bytes": 764360,
+      "sha256": "ff40456eb7ae33164c0620da8f4bb8482a5f9a41790acd6150e71464b72da450"
+    },
+    "docs\\stage71_v1\\coarse_mc_poor_geometry.json": {
+      "size_bytes": 662995,
+      "sha256": "04536e445bde22c6a8a99194826a19a5e9f5a51cad5df2a331bca99883d36293"
+    },
+    "docs\\stage71_v1\\consistency_mc.png": {
+      "size_bytes": 73247,
+      "sha256": "984443cc8b42fd4acf3f45ec5eb372636a973202c8213b32b5f2b2c5f7b772df"
+    },
+    "docs\\stage71_v1\\consistency_mc_summary.json": {
+      "size_bytes": 3661,
+      "sha256": "cd3343c6b046321444dac7a0a95a777d6f14a574583ba4344da28206eef19c90"
+    },
+    "docs\\stage71_v1\\derived_statistics.txt": {
+      "size_bytes": 3698,
+      "sha256": "f732c27de676142a0378b9c7abae1f1fa6a59db92d92aa8dca6db2f31df9ac31"
+    },
+    "docs\\stage71_v1\\handoff_01.json": {
+      "size_bytes": 2019411,
+      "sha256": "88bbf3d089ec8e6ee98c016b8d9153b999529f6f3c03dafed9d4576244fdebe8"
+    },
+    "docs\\stage71_v1\\handoff_02.json": {
+      "size_bytes": 2019593,
+      "sha256": "35b8434853ebfed3ddaa36a9d7644203f205ae156aa24265627f47d85b93fd80"
+    },
+    "docs\\stage71_v1\\handoff_03.json": {
+      "size_bytes": 2019663,
+      "sha256": "f163d3eedb5bb9eeb73497de069fab80aba9cb0bffb9671528c650a77ab151be"
+    },
+    "docs\\stage71_v1\\handoff_04.json": {
+      "size_bytes": 2019622,
+      "sha256": "1ae8cb4ea4ebb0b8b06ec78f9cd1c71ce7ea46b7e663c35180f516519a82a1c8"
+    },
+    "docs\\stage71_v1\\handoff_05.json": {
+      "size_bytes": 2019501,
+      "sha256": "e0c5ddcc6da5d4bff46f432d81e5c4a1e1a4c4c096efabbd55d063f3b5a71515"
+    },
+    "docs\\stage71_v1\\handoff_11.json": {
+      "size_bytes": 2019444,
+      "sha256": "ac644b96d88970d59835c033fed00aae4de94d9f30e20bfee9cbcd7b6d21118f"
+    },
+    "docs\\stage71_v1\\handoff_12.json": {
+      "size_bytes": 2019605,
+      "sha256": "4a27d94e6105d906b22bdde8c96ca2cdb388691048de60f0efd005237996e55e"
+    },
+    "docs\\stage71_v1\\handoff_13.json": {
+      "size_bytes": 2019364,
+      "sha256": "a2e208c1fe80e68d65acc74488dbffcef4910d0e2714bd23ffa3f7d42a82ac57"
+    },
+    "docs\\stage71_v1\\handoff_14.json": {
+      "size_bytes": 2019497,
+      "sha256": "6e52d96794b01f7077f29521ca4c0ad21b4972d7b9f019b185ca9c0fc3bc6dc9"
+    },
+    "docs\\stage71_v1\\handoff_15.json": {
+      "size_bytes": 2019565,
+      "sha256": "6a0005d7b7603dc1f096b64e6f15df6b476eac6ab7065ec094fef4f9899f07b5"
+    },
+    "docs\\stage71_v1\\handoff_16.json": {
+      "size_bytes": 2023857,
+      "sha256": "165c06a725ad898366d84a4c81857d93bce10aa93129849ac9c0b978263473e1"
+    },
+    "docs\\stage71_v1\\handoff_17.json": {
+      "size_bytes": 2024010,
+      "sha256": "14d4684db6117a74a5bb8a9b1c29e486ceec54a377dd364191a778c127880f06"
+    },
+    "docs\\stage71_v1\\handoff_18.json": {
+      "size_bytes": 2024225,
+      "sha256": "396c5c6e5fa1be4bc3ee17ae90ed28f6f3d2865d317eddbe5c11c06ad354eb51"
+    },
+    "docs\\stage71_v1\\handoff_19.json": {
+      "size_bytes": 2024116,
+      "sha256": "f5b43d5e86205110edc5add3a638474265350f14e8a6bbff6af370f40a6e65da"
+    },
+    "docs\\stage71_v1\\handoff_20.json": {
+      "size_bytes": 2024176,
+      "sha256": "8f7066d0e8b83783afaaef6aecda9028cd4e5a872208ff7707bd600e9a79bf3e"
+    },
+    "docs\\stage71_v1\\handoff_26.json": {
+      "size_bytes": 2024302,
+      "sha256": "cc9e3ab0c89296cd23a49e9d4ef54c90d98caab4c4d24c2791aa7e7cd20ca94c"
+    },
+    "docs\\stage71_v1\\handoff_27.json": {
+      "size_bytes": 2024206,
+      "sha256": "02d6454021aec6d19b7e37422a54921a1a753045841a2bf90dda28ed64bc0500"
+    },
+    "docs\\stage71_v1\\handoff_28.json": {
+      "size_bytes": 2023833,
+      "sha256": "97b524dfd4896945c9cc5704625034e8ff509a216d7ad1fd6f64b0e90339d263"
+    },
+    "docs\\stage71_v1\\handoff_29.json": {
+      "size_bytes": 2024039,
+      "sha256": "01e682bfed03198e0ded9fc99a95d487bb203c58841eb939899cc9cee798040d"
+    },
+    "docs\\stage71_v1\\handoff_30.json": {
+      "size_bytes": 2023890,
+      "sha256": "e27a13147f12fcb70b8febac00246d5331bb4e98f2c7bc164328d96e8c60b056"
+    },
+    "docs\\stage71_v1\\handoff_mc_00.json": {
+      "size_bytes": 1363140,
+      "sha256": "b55bf9b321ceaa071447fe4df19a46921393e342aa8815c6e425736d63f97f11"
+    },
+    "docs\\stage71_v1\\handoff_mc_01.json": {
+      "size_bytes": 1363863,
+      "sha256": "0634c52f660cf157ec07c3d46327a853c6e054dd67a6a2118ebe294bfc5e0f83"
+    },
+    "docs\\stage71_v1\\handoff_mc_02.json": {
+      "size_bytes": 1362824,
+      "sha256": "db16e5cd94ad30bfe79cd09b1c9d1099ff5b83549e8360e47aee22341267a27b"
+    },
+    "docs\\stage71_v1\\handoff_mc_03.json": {
+      "size_bytes": 1363495,
+      "sha256": "ae0d352a58d2f2225dc3c69db945f5491d5bf1ce2449a04a14c3a623bd2207b8"
+    },
+    "docs\\stage71_v1\\handoff_mc_04.json": {
+      "size_bytes": 1363391,
+      "sha256": "8bcb348cbe38f82ffdb6857f66ae2709f8dc9baae0cc19aaa187fdec057bd034"
+    },
+    "docs\\stage71_v1\\handoff_mc_05.json": {
+      "size_bytes": 1363134,
+      "sha256": "8b0eba4551418b75a07d2a71bd4ecbe25a7b5083daa493a1dd9ffb324dbeab40"
+    },
+    "docs\\stage71_v1\\handoff_mc_06.json": {
+      "size_bytes": 1362814,
+      "sha256": "2e39332369cca1fb9ddf0e9b9bb93e519ae593dd495773f5f79f63738d1cd4c6"
+    },
+    "docs\\stage71_v1\\handoff_mc_07.json": {
+      "size_bytes": 1363645,
+      "sha256": "6020f32159ac57ccde921c2ef4c1209b345c26910e47d396dddeaa33d97e6680"
+    },
+    "docs\\stage71_v1\\handoff_mc_08.json": {
+      "size_bytes": 1363698,
+      "sha256": "f5dd9a000d4b5ff3c4e0ad1b2d55e39956e6d112ec3e448948fc85b514f84bab"
+    },
+    "docs\\stage71_v1\\handoff_mc_09.json": {
+      "size_bytes": 1363450,
+      "sha256": "f724b17dabf579891b101e7469916165ea80e4773e118f306ff192beefd0301d"
+    },
+    "docs\\stage71_v1\\handoff_mc_10.json": {
+      "size_bytes": 1363902,
+      "sha256": "5cda7930815e44428bf160ee87bbb2de3265584d37d6b4fddeb997097a2f3abb"
+    },
+    "docs\\stage71_v1\\handoff_mc_11.json": {
+      "size_bytes": 1362152,
+      "sha256": "d840fefd5976a50e84d5bf898d57290e96b83a7d852bc84cc7788fbc608ce94b"
+    },
+    "docs\\stage71_v1\\handoff_mc_13.json": {
+      "size_bytes": 1363137,
+      "sha256": "e910eedd265e0b0b3e76b325609686bba40bbbb1d66834020961f20a16424507"
+    },
+    "docs\\stage71_v1\\handoff_mc_14.json": {
+      "size_bytes": 1364311,
+      "sha256": "8a5a7a3fb35f44320d1595dae060b7d0f9801193166324592fff14c497c29a73"
+    },
+    "docs\\stage71_v1\\handoff_mc_15.json": {
+      "size_bytes": 1363815,
+      "sha256": "fdff9292b5c2ae801a6290e31c952c1764b034ddce908c617e891a83f1891105"
+    },
+    "docs\\stage71_v1\\handoff_mc_16.json": {
+      "size_bytes": 1363188,
+      "sha256": "854f0c36903b4521be6ec3633b15eb57587548163c8dd2525e93559287c1a2c9"
+    },
+    "docs\\stage71_v1\\handoff_mc_17.json": {
+      "size_bytes": 1363062,
+      "sha256": "1362ff137ae1f97f09153472c023771c55baf8eb413e1b3805714798480d44d5"
+    },
+    "docs\\stage71_v1\\handoff_mc_18.json": {
+      "size_bytes": 1363981,
+      "sha256": "870de52185ec9b7dc6ceb2783daec1b4d4f45629bdfd0fbc18b54c07de0326cc"
+    },
+    "docs\\stage71_v1\\handoff_mc_19.json": {
+      "size_bytes": 1363723,
+      "sha256": "ed25842f8041e40928f2fac5fa99f76dbd1337fd118f751ddfbf3db7c9e4ee99"
+    },
+    "docs\\stage71_v1\\handoff_mc_20.json": {
+      "size_bytes": 1363127,
+      "sha256": "2e25aa62e2a7fd1e4cf797036cd99f9945a6cde03bf7b26525625f7e8401a4d7"
+    },
+    "docs\\stage71_v1\\handoff_mc_21.json": {
+      "size_bytes": 1363049,
+      "sha256": "dd9f9946f4e40be2df42582924a91872b525723583de82b0b7b9fdc4cef4ca5a"
+    },
+    "docs\\stage71_v1\\handoff_mc_22.json": {
+      "size_bytes": 1362928,
+      "sha256": "8c1fd9b0c7643299cd64a601b0bab5636b6be91ac1a39aea3a155ef9d22012ee"
+    },
+    "docs\\stage71_v1\\handoff_mc_23.json": {
+      "size_bytes": 1364086,
+      "sha256": "8bb1c944448b6c4f1e1bcf6e41e513e5c1fa909cd476143d2936070b219e0543"
+    },
+    "docs\\stage71_v1\\handoff_mc_24.json": {
+      "size_bytes": 1363120,
+      "sha256": "ce33ad2814aa8eef8b47d6888f72de837c3c6914d141a6fa15509282a486de23"
+    },
+    "docs\\stage71_v1\\handoff_mc_26.json": {
+      "size_bytes": 1362324,
+      "sha256": "13cefd1b444ab7eb8b49772693690c97fbf374e5d9e1a1fe677f5583095715c4"
+    },
+    "docs\\stage71_v1\\handoff_mc_27.json": {
+      "size_bytes": 1363231,
+      "sha256": "21138d42319903d9917d10a6d7b32e58651b6e106ad577cec30795a1fc19bace"
+    },
+    "docs\\stage71_v1\\handoff_mc_28.json": {
+      "size_bytes": 1363646,
+      "sha256": "8f2e288c618d3257b1b21a72a408a15c5472f9a99ad363c7422d3d0e3c15a8fd"
+    },
+    "docs\\stage71_v1\\handoff_mc_29.json": {
+      "size_bytes": 1363010,
+      "sha256": "9de5652a4680c89e858238776afac2c327d377edd383d2c0f5ceeba9d277340d"
+    },
+    "docs\\stage71_v1\\handoff_mc_summary.json": {
+      "size_bytes": 464718,
+      "sha256": "ea017c99518d7a0ee53d3b757c9952971d1cc6114d0e0df6ff2109c42dc9440b"
+    },
+    "docs\\stage71_v1\\initialization_comparison.png": {
+      "size_bytes": 55547,
+      "sha256": "6df86b86f423b336c36510628c91cda209705810e9abfff597bb4760e02c666e"
+    },
+    "docs\\stage71_v1\\initialization_matrix.json": {
+      "size_bytes": 1443581,
+      "sha256": "9c8c91e3a1ba01a119d6253cb84400a2d7ef5bc2a93510731011d18325df4d34"
+    },
+    "docs\\stage71_v1\\isolation_00.json": {
+      "size_bytes": 2189673,
+      "sha256": "11446298d3cf15dd56de181044227bef880cb8dd549436783f513f43ec2b0d1d"
+    },
+    "docs\\stage71_v1\\isolation_01.json": {
+      "size_bytes": 2194450,
+      "sha256": "f24d3c712d750af424731bf95c841d1512565b060e3333034b9fe4651879706d"
+    },
+    "docs\\stage71_v1\\isolation_02.json": {
+      "size_bytes": 1863317,
+      "sha256": "5555f5bcb4ae4f65bed3ae0b876daf182eb5e8e76d4a8c40d0993e9443cf03ae"
+    },
+    "docs\\stage71_v1\\isolation_03.json": {
+      "size_bytes": 1961861,
+      "sha256": "34d9f4ecaa5ac94d8fd2d8276cd66dbf38449aec70359eed9125fa3d0dc8dfce"
+    },
+    "docs\\stage71_v1\\isolation_04.json": {
+      "size_bytes": 2119649,
+      "sha256": "f4a6d9f7169d90b8550e20c580a1f7189ab7db68a111847789d86d160e1e67ab"
+    },
+    "docs\\stage71_v1\\isolation_05.json": {
+      "size_bytes": 2196817,
+      "sha256": "aa9f8fae64e07e56c70daaf287ee96665e5f4106823e9039a4277e6112aef271"
+    },
+    "docs\\stage71_v1\\isolation_06.json": {
+      "size_bytes": 2195063,
+      "sha256": "234f3cbe57e8317d0083715fbcd595dc9568d52c67be1490556b2b4d6b2a14aa"
+    },
+    "docs\\stage71_v1\\isolation_07.json": {
+      "size_bytes": 2189977,
+      "sha256": "c3ae5a372542e5cd18ee6151284f6a9add1bae9feda785528e637f173a92fc7a"
+    },
+    "docs\\stage71_v1\\isolation_08.json": {
+      "size_bytes": 2191279,
+      "sha256": "cc36bbacff288ce71f350b63f96ce348e7c1cd8bd2e5d8105833e74541e87040"
+    },
+    "docs\\stage71_v1\\isolation_09.json": {
+      "size_bytes": 2189590,
+      "sha256": "6d11bd687ae3825194d2026bf577a504966635e9c93dd47dfbe93d042bb9250c"
+    },
+    "docs\\stage71_v1\\isolation_histories.png": {
+      "size_bytes": 101966,
+      "sha256": "1ceddddfe6ac04210d09d0caedea08f4028355629fe6ad0776db60ce576c25ea"
+    },
+    "docs\\stage71_v1\\isolations_summary.json": {
+      "size_bytes": 35530,
+      "sha256": "e10ad49219471cf0644b72de75b837710b3070c5aadfb1dc99a30eab2ca2459e"
+    },
+    "docs\\stage71_v1\\mc_broad_imu.json": {
+      "size_bytes": 561868,
+      "sha256": "fc8ce95eb0a063b077e46f00bdf138689ee909cdb34c6a8e21a3ad3c3da02e18"
+    },
+    "docs\\stage71_v1\\mc_broad_mag_baro.json": {
+      "size_bytes": 615674,
+      "sha256": "0ec667ed3f6c9acac94defdc22f70fe1534d6a1dd0295f056a8aff5d26337880"
+    },
+    "docs\\stage71_v1\\mc_narrow_imu_mismatch.json": {
+      "size_bytes": 619953,
+      "sha256": "7ba3771b68e0d46248043c0bdeab6eb5cceecc68a51b4d6e0eef3c12ca7b7acd"
+    },
+    "docs\\stage71_v1\\mc_narrow_mag_baro.json": {
+      "size_bytes": 619266,
+      "sha256": "d838a38abe490f4e99cef78969ff25d326149b051dd24a2825d45b485c97f79d"
+    },
+    "docs\\stage71_v1\\nees_isolations.png": {
+      "size_bytes": 55152,
+      "sha256": "9a449f05cd0b83bdef829e197bd711600823ca770e8ec08e4c5af64c82efd74b"
+    },
+    "docs\\stage71_v1\\nonlinear_force_moments.json": {
+      "size_bytes": 2337,
+      "sha256": "7a24ea1fc39780f03a731adfa900f3896e043f0de19ce8d3f3890e9b38a51baa"
+    },
+    "docs\\stage71_v1\\orbit_performance.json": {
+      "size_bytes": 4005,
+      "sha256": "70ec112c6110111d3b557c9579a8b866726226dbeea304faf82e0b563ce32ca0"
+    },
+    "docs\\stage71_v1\\orbit_performance.png": {
+      "size_bytes": 32902,
+      "sha256": "fbe658b2c499eea3e5edfa79e0a5035ebed39dff02c954e4dabf9b7baf62e331"
+    },
+    "docs\\stage71_v1\\orbit_profile_original.txt": {
+      "size_bytes": 5606,
+      "sha256": "fd3dbd26ab2ba3d7323722fb6ae6904f3097da74819e72555908a44ae44e3a36"
+    },
+    "docs\\stage71_v1\\orbit_profile_shared.txt": {
+      "size_bytes": 5659,
+      "sha256": "74b1a1953a131fed9e6f50863051c47d04dc84f0f71bd81b10a77f2c00494cf8"
+    },
+    "docs\\stage71_v1\\preservation.json": {
+      "size_bytes": 12664,
+      "sha256": "8e654086d6c7f9ea92965313b33627bebdf0de034be7d10a6677e0d0213e1f67"
+    },
+    "docs\\stage71_v1\\regression_tests.txt": {
+      "size_bytes": 29192,
+      "sha256": "a0cee0e35390e26e8efa97f672e5d4615f30f6870b89483332f2119e53d22c02"
+    },
+    "docs\\stage71_v1\\regression_tests_complete.txt": {
+      "size_bytes": 29656,
+      "sha256": "85b36cc8457065979732a16c25fc800af95794b9a4b9793295f56f71c414b754"
+    },
+    "docs\\stage71_v1\\regression_tests_final.txt": {
+      "size_bytes": 29505,
+      "sha256": "fe56ad9bf790b7925b8bd074dab94faeb55e7043c5677fcfbbbacacb0efae450"
+    },
+    "docs\\stage71_v1\\statistical_summary.json": {
+      "size_bytes": 3696,
+      "sha256": "4724520a0b013abe65683c4ce8b32599d88767a90e1c9a641cbd93b35a1b4cc3"
+    },
+    "docs\\stage71_v1\\transmitter_uncertainty_cases.json": {
+      "size_bytes": 1008066,
+      "sha256": "37d38be9aaf64fa91174b8ef1835ef3eaa5b39e172289fab431575f4a3f1f485"
+    },
+    "src\\honeywell_nav\\__init__.py": {
+      "size_bytes": 279,
+      "sha256": "efc9b7237d2921474c71e3a6551c140cdf1da874bbf32f6ae7064a67be7894b2"
+    },
+    "src\\honeywell_nav\\_validation.py": {
+      "size_bytes": 520,
+      "sha256": "e2c177f8e3f9585524483bbe871de8cc15efd9634ca148c8234f0181b1974155"
+    },
+    "src\\honeywell_nav\\coarse_initialization.py": {
+      "size_bytes": 15283,
+      "sha256": "f8df49d22dc93c3493d63ee7f1bb1ee25c6e1fa6e76612a4b3c026b8b37bcd2f"
+    },
+    "src\\honeywell_nav\\covariance.py": {
+      "size_bytes": 5560,
+      "sha256": "bb0796f2a2acbda1251102ef62ac37cd315e65866583f9d74378e28fdeec962f"
+    },
+    "src\\honeywell_nav\\doppler.py": {
+      "size_bytes": 15188,
+      "sha256": "6708ccb58801c53a62551dd79155262e0f785e9451ae84fbdde3d7a9bf054b88"
+    },
+    "src\\honeywell_nav\\earth.py": {
+      "size_bytes": 1587,
+      "sha256": "37305af7a9f35d66938bd039f85adf9f748192fcc12d6ac388fd25100f399760"
+    },
+    "src\\honeywell_nav\\error_dynamics.py": {
+      "size_bytes": 2329,
+      "sha256": "e5ddbbeb321d8ae909da5b90ae6a1e1c41309390300448de6e5e15342f9d3d0c"
+    },
+    "src\\honeywell_nav\\frames.py": {
+      "size_bytes": 1557,
+      "sha256": "ec705178c5935e6677bc04d87dd4274fa1c7dfb2fc075211f7e79b4c852ac5e1"
+    },
+    "src\\honeywell_nav\\ins.py": {
+      "size_bytes": 3463,
+      "sha256": "d86708542c6c24eb877d3d4621c7751a7b5c0689de96943d8ff90c14ff851b44"
+    },
+    "src\\honeywell_nav\\measurement_update.py": {
+      "size_bytes": 14968,
+      "sha256": "96918c2a9e6823421c3dd9aad9e21f4b85c4464780cf43550a2ab4cb29de0eba"
+    },
+    "src\\honeywell_nav\\observability.py": {
+      "size_bytes": 2285,
+      "sha256": "65d487a884465180c98de4602c3f3fea90e7d9cd89dbfc78c54e6eea2f9f8828"
+    },
+    "src\\honeywell_nav\\orbits\\__init__.py": {
+      "size_bytes": 79,
+      "sha256": "3501e9932a69362255bc68e30ba5c4b7193d1ac19f74b44cfb73186da97dd288"
+    },
+    "src\\honeywell_nav\\orbits\\propagation.py": {
+      "size_bytes": 10312,
+      "sha256": "66a4a75847b5fb60bf13e29c58f34e331cdde615fb96dcd2a6204a9ab1a37b8a"
+    },
+    "src\\honeywell_nav\\orbits\\time_frames.py": {
+      "size_bytes": 12212,
+      "sha256": "fe2f5c251c8321801b26e8282d6b7c8c98217403039ea7e4e2dc59a728df3116"
+    },
+    "src\\honeywell_nav\\orbits\\tle.py": {
+      "size_bytes": 5364,
+      "sha256": "47b8dc84cc1982a33802756b2c9add518ec80f21bdd07eaef8294bafe2ab6c50"
+    },
+    "src\\honeywell_nav\\orbits\\validation.py": {
+      "size_bytes": 6227,
+      "sha256": "026a251c0a72f8e951a650ba701995a9189bb130649ef264e828c42bbfa2c19f"
+    },
+    "src\\honeywell_nav\\orbits\\visibility.py": {
+      "size_bytes": 1605,
+      "sha256": "5eee43db609247923ed719614a724e6481198e008077cc5efb1daa5e71276554"
+    },
+    "src\\honeywell_nav\\oscillator.py": {
+      "size_bytes": 2172,
+      "sha256": "9d4298f4ff9fd885d2496889a16c4ddf3e2774e70519b4a94aac05a55720d899"
+    },
+    "src\\honeywell_nav\\process_noise.py": {
+      "size_bytes": 2625,
+      "sha256": "4775ccc9d27d60582acd1214b16452aafeaf50592b23506409afb34d007b951c"
+    },
+    "src\\honeywell_nav\\quaternion.py": {
+      "size_bytes": 1686,
+      "sha256": "ea2d485a85f4f6453ed2cfb54cf222c96d53c8aaa6536cb8f13f09d9cf9932c5"
+    },
+    "src\\honeywell_nav\\recorded_iridium\\__init__.py": {
+      "size_bytes": 229,
+      "sha256": "16d908f7fe5759262f45c6c0e2054a7eea6f22988e43bfae81bf63c2f93982c5"
+    },
+    "src\\honeywell_nav\\recorded_iridium\\iq.py": {
+      "size_bytes": 7669,
+      "sha256": "3426653e58432ce8b59ddee626b8888f07d162c9c786a0beb1b2f9bda16f9582"
+    },
+    "src\\honeywell_nav\\recorded_iridium\\parsed.py": {
+      "size_bytes": 8440,
+      "sha256": "0dc7622d86057329d504f503d3201f8084a28d061d705bd6b3d9df097a48a574"
+    },
+    "src\\honeywell_nav\\recorded_iridium\\provenance.py": {
+      "size_bytes": 2135,
+      "sha256": "2f1f9438ea8c0eb093ab7054de38a5e37fcb9d5ad30b489a36dfba468dd68c40"
+    },
+    "src\\honeywell_nav\\sensor_measurements\\__init__.py": {
+      "size_bytes": 89,
+      "sha256": "75bceaaf1ca12fd56edfa124eb2c5ceccb9a846222951cf79ac30ace12406c78"
+    },
+    "src\\honeywell_nav\\sensor_measurements\\barometric.py": {
+      "size_bytes": 15247,
+      "sha256": "277894394143a90d8a1845799b7541c788742d0921de0c5847068301b20a5480"
+    },
+    "src\\honeywell_nav\\sensor_measurements\\common.py": {
+      "size_bytes": 1822,
+      "sha256": "c423d9dd5e842a17de2fe1dd81a52296fb10998c77352f51f469a12f6e4f91c9"
+    },
+    "src\\honeywell_nav\\sensor_measurements\\magnetic.py": {
+      "size_bytes": 7564,
+      "sha256": "b464592544d8833e2341bfd6b2ba5151dc15fcbb434689c66b12f2a7a20532b2"
+    },
+    "src\\honeywell_nav\\simulation\\__init__.py": {
+      "size_bytes": 81,
+      "sha256": "5ba646a371ecc49bd5e6bd23385a76ef3f7892aecbc25bb478a537ea8c9da484"
+    },
+    "src\\honeywell_nav\\simulation\\coarse_cases.py": {
+      "size_bytes": 4691,
+      "sha256": "511e2c0ffc54721e1d2a542468934f730c395f3b83e65513754d884e57ccd90b"
+    },
+    "src\\honeywell_nav\\simulation\\config.py": {
+      "size_bytes": 2953,
+      "sha256": "5cd8244fb69cf6354488769646bf68808fcbb277ad2d6f4c07245e9f01426348"
+    },
+    "src\\honeywell_nav\\simulation\\consistency.py": {
+      "size_bytes": 2804,
+      "sha256": "8b9fe31f566bbbdac785fbb4bbe2bf749252e7bbe46cfe211bac04276d836479"
+    },
+    "src\\honeywell_nav\\simulation\\experiment.py": {
+      "size_bytes": 17933,
+      "sha256": "12053b00e30e06475a4d653d1469c35c3e158927f60496d2eb314ad36ff3c733"
+    },
+    "src\\honeywell_nav\\simulation\\orbits.py": {
+      "size_bytes": 3743,
+      "sha256": "4a6fa6132d8401d4e9506386ad4745754f5c8923ffa338902a1802f83e71d897"
+    },
+    "src\\honeywell_nav\\simulation\\truth.py": {
+      "size_bytes": 6935,
+      "sha256": "ad6a0d208734ba2822db10bc41783b7757bda77437839ba6081f4d12c1b095dd"
+    },
+    "src\\honeywell_nav\\state.py": {
+      "size_bytes": 4929,
+      "sha256": "4cc3e5c009a1fffdbd712ff3abae39cd11dc542603f21780c9114a979a493390"
+    },
+    "src\\honeywell_nav\\synthetic_doppler.py": {
+      "size_bytes": 5733,
+      "sha256": "a2bc9bba11bb068051fd67dc387b282b8ea6e5f0914aa940bcdc385cc09a3795"
+    },
+    "STAGE7_FAILURE_ANALYSIS.md": {
+      "size_bytes": 38945,
+      "sha256": "f5bd4eb7afa49b7e5dd3cfd97deb435769e02c6be7ca090d151777788a4552f0"
+    },
+    "tests\\test_doppler.py": {
+      "size_bytes": 29881,
+      "sha256": "42748e798c0b8af8a1475e0386b2d894a9f6178307d63de77df15cf528603914"
+    },
+    "tests\\test_error_dynamics.py": {
+      "size_bytes": 22081,
+      "sha256": "d25f67a46868574be9c8fc1e81b271792f17c8dbbfe94bf84037dd236fbd97ff"
+    },
+    "tests\\test_inertial_foundation.py": {
+      "size_bytes": 14273,
+      "sha256": "3fa7e2ce5812348aaa5264500a36aefb3ce22f426847492f2f8492898bcf5a84"
+    },
+    "tests\\test_measurement_update.py": {
+      "size_bytes": 21972,
+      "sha256": "31474641a3587030d872bb15d98b88f98a11cad7a8cafe30ea0a2d42bb77d70f"
+    },
+    "tests\\test_navigation_validation.py": {
+      "size_bytes": 6746,
+      "sha256": "ae65a2cb541ad59fa5d764c26876d387d90bbe731b1f63e13664f7714e03891a"
+    },
+    "tests\\test_orbit_completion.py": {
+      "size_bytes": 8920,
+      "sha256": "0847a57dbf1e031e6f01c484427bea3ddd45e69e587af8fbba4f059423e5fb48"
+    },
+    "tests\\test_recorded_iridium.py": {
+      "size_bytes": 10098,
+      "sha256": "9afde839defa9b74c725c6b15c58a8fa73cab0f78f563bdf6d81f43faa9b6a40"
+    },
+    "tests\\test_satellite_propagation.py": {
+      "size_bytes": 24685,
+      "sha256": "1d3182d29a484072f1f9ac07609061db987d03dcff8718d4a947fb5067606d31"
+    },
+    "tests\\test_sensor_measurements.py": {
+      "size_bytes": 19346,
+      "sha256": "0b3ed2512122b04d8d7250c264c7db2297ffe4cb03b95d394f034341427a16b0"
+    },
+    "tests\\test_stage71.py": {
+      "size_bytes": 12604,
+      "sha256": "03321b707b45f3fa4ce63249590ab00fb9c9cc5c9a6409c671a040a8e2c2c3ae"
+    },
+    "tools\\analyze_stage71_consistency.py": {
+      "size_bytes": 5924,
+      "sha256": "f2ca1510a1589ec0a0f9b91cb10fdc1a2b0ec1d0be1146b801e3e337738fffb7"
+    },
+    "tools\\evaluate_stage71_handoff_mc.py": {
+      "size_bytes": 2220,
+      "sha256": "1ab45359476abea992050f0096d58e318cb4988329954bfe7d09c371d33b1f67"
+    },
+    "tools\\evaluate_stage71_initialization.py": {
+      "size_bytes": 5428,
+      "sha256": "df35bdad5defbfa57496d916158a442bae9570a563acee4b68203740b21f2e9c"
+    },
+    "tools\\evaluate_stage71_transmitters.py": {
+      "size_bytes": 1727,
+      "sha256": "14d4e52a27da40966fb2cb9d304ac6039d031e1d0c13f45bfd3778dea61a43ae"
+    },
+    "tools\\prepare_iridium_data.py": {
+      "size_bytes": 15715,
+      "sha256": "8bd0368c37c3b2212bedec2fdedb68c4fda8906519ef0e1e5bf55f576b549bf7"
+    },
+    "tools\\profile_navigation_validation.py": {
+      "size_bytes": 3981,
+      "sha256": "4fc88cc27b901f4853d8746c2ce84026e94fbef489d45dc296e0448c56d56759"
+    },
+    "tools\\profile_stage71_orbits.py": {
+      "size_bytes": 4827,
+      "sha256": "6c980c7eeb9f3fa931e5d64c9f715355549322e2a0020941e7597d3bb3e6c7d6"
+    },
+    "tools\\run_navigation_validation.py": {
+      "size_bytes": 12674,
+      "sha256": "494f5d3ef74a61add8885433d3728e61e442f51686cf04525348cbfa10762640"
+    },
+    "tools\\summarize_navigation_validation.py": {
+      "size_bytes": 13646,
+      "sha256": "3124400ad9fb18a3238999c7b700a177617eb98b4066dbd22194163c5f46e6f8"
+    },
+    "tools\\summarize_stage71.py": {
+      "size_bytes": 8596,
+      "sha256": "3c820e24b15c019e989967cc397a8a6a1d1f42b80754651048ab4a39aa0937d5"
+    },
+    "tools\\validate_satellite_propagation.py": {
+      "size_bytes": 9215,
+      "sha256": "7a1b6f071afcba14ad50b09ac52d6fe801bb21af7676e523c68d2fc5891d111c"
+    },
+    "tools\\verify_stage71_preservation.py": {
+      "size_bytes": 2007,
+      "sha256": "c33a9b1cde11d31c2e9c7b2a980096f9624a46be662f95e6337940a5269e3363"
+    },
+    "tools\\write_stage71_manifest.py": {
+      "size_bytes": 1648,
+      "sha256": "491d52c8b3273b15372143240e3abc2c3c9d174c32b37913a8cecac5edc5803a"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "trials": 32,
+  "cases": [
+    "ideal",
+    "gyro_noise",
+    "gyro_bias",
+    "transfer_mismatch",
+    "accel_noise",
+    "accel_bias",
+    "initial_attitude",
+    "combined_old_prior",
+    "combined_matched_prior",
+    "combined_no_transfer",
+    "combined_small_attitude"
+  ],
+  "seed_sets": {
+    "holdout": 800000,
+    "development": 900000,
+    "refinement": 1000000,
+    "rf": 1100000
+  },
+  "covariance_floor": 0,
+  "source_sha256": "0ee3cbee9afba95a8b9dcfd160e352a1632a87882e1e5045f05950091edef230",
+  "preceding_results_sha256": "133ffb998053225c488c4e5a196b2382b28229211528b174b637acb632c50d6e"
+}

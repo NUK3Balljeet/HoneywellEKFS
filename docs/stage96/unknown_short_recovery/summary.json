@@ -1,0 +1,40 @@
+{
+  "schema": "honeywell.additional-iridium/1",
+  "source_path": "C:\\Users\\vardh\\OneDrive\\Documents\\HoneywellEKFS\\SattliteRAWDATA\\SATDATA\\Data\\capture_ira.iq",
+  "member": null,
+  "size": 144000000,
+  "input": {
+    "complex_samples": 72000000,
+    "sha256": "a6bd57e580e1e873231b6ad522197c21dfa7972609681f816f7e667eae4ea4a3",
+    "hash_scope": "full_member",
+    "spectral_peak_frames": 1323
+  },
+  "settings": {
+    "sample_rate_hz": 2400000,
+    "tuner_hz": 1625800000,
+    "nfft": 2048,
+    "hop": 1024,
+    "peak_ratio": 50,
+    "concentration": 0.35,
+    "minimum_frames": 2
+  },
+  "duration_hypothesis_s": 30.0,
+  "detector_uses_logs_figures_or_orbits": false,
+  "protocol_validated_unique": 12,
+  "duplicates": {},
+  "validated_protocol_id_counts": {
+    "43": 12
+  },
+  "strict_frequency_protocol_counts": {
+    "43": 12
+  },
+  "frequency_consistent_count": 67,
+  "detections": 195,
+  "navigation_admitted_count": 0,
+  "calibrated_frequency_covariance": null,
+  "verified_norad_mapping": null,
+  "verified_UTC": null,
+  "pipeline_sha256": "e9a06ab4996a53d2fa6298a77d680050a265ba4d56dd4eea74cc67e769959084",
+  "wrapper_sha256": "15dfa64225eac76774e72ce58a05d56b2056496211e8418f94e659a34a2274a1",
+  "toolkit_commit": "7938ae032e2a4e0da554a611ebc7f12a23101e0f"
+}

@@ -1,0 +1,70 @@
+{
+  "created_utc": "2026-11-15T21:00:23.542351+00:00",
+  "authority": [
+    "HARDWARE_BRINGUP.md",
+    "BENCH_TEST_CHECKLIST.md",
+    "HARDWARE_READINESS.md",
+    "OPERATOR_GUIDE.md"
+  ],
+  "operator": null,
+  "asset_ids": {
+    "board": null,
+    "bno055": null,
+    "dps310": null
+  },
+  "observations": [],
+  "checks": [
+    {
+      "id": "E00.power_state",
+      "status": "NOT_RUN",
+      "evidence": null
+    },
+    {
+      "id": "E00.board_identity",
+      "status": "NOT_RUN",
+      "evidence": null
+    },
+    {
+      "id": "E00.bno_breakout_identity",
+      "status": "NOT_RUN",
+      "evidence": null
+    },
+    {
+      "id": "E00.dps_breakout_identity",
+      "status": "NOT_RUN",
+      "evidence": null
+    },
+    {
+      "id": "E00.electrical_inspection",
+      "status": "NOT_RUN",
+      "evidence": null
+    },
+    {
+      "id": "E00.mounting",
+      "status": "NOT_RUN",
+      "evidence": null
+    },
+    {
+      "id": "E00.preservation",
+      "status": "NOT_RUN",
+      "evidence": null
+    },
+    {
+      "id": "E00.port_identity",
+      "status": "NOT_RUN",
+      "evidence": null
+    },
+    {
+      "id": "E00.upload_approval",
+      "status": "NOT_RUN",
+      "evidence": null
+    }
+  ],
+  "permissions": {
+    "device_interaction": false,
+    "reset": false,
+    "upload": false,
+    "EEPROM_modification": false
+  },
+  "device_operations_performed": []
+}

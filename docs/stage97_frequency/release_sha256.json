@@ -1,0 +1,15 @@
+{
+  "tools\\analyze_stage97_frequency.py": "9ece1d3d9bcd71238be40875fdbe99dc6a15f3433c0d7383fe8ac95a2c4ececd",
+  "tools\\analyze_stage97_timing.py": "11f5be6a9c5165f935eab698a7a3889807ca1f95cc3b70ea350bee5ba28b5d09",
+  "tools\\run_stage97_static.py": "ced8024b045455fff8bdd501120b6bcde3e4d6797f3caf6c9f4b98940558fca0",
+  "tools\\stage97_common.py": "17fc27b5b320182440321d9351ddfbc0945c0088dd239b46bad5cea0b1beeaeb",
+  "tools\\summarize_stage97.py": "c62261f6cc0f89a5bc0e3b4c1c229df9c4153d45eaa33ef69b622531f8f778c8",
+  "tests\\test_stage97_analysis.py": "b95246e42f5b7fbc44e2fa34feba203ab025336d38d87398a57447229446cc35",
+  "STAGE97_FREQUENCY_ANALYSIS.md": "d0098dc5206ca19c8dc0a23f2f46d1512b30665e0e791c81f2957c75c49a73c9",
+  "STAGE97_HARDWARE_RECOMMENDATIONS.md": "f7ef77d82de66f127958c8922e242928d50f07c23cd05327318bacb891dd61fc",
+  "STAGE97_STATIC_POSITIONING.md": "8129df74b9a17d195dbb2ae8dbd3339ea356adda2bd067941fa4b6bf89844f1b",
+  "STAGE97_TIMING_ANALYSIS.md": "c77947452d5c39a5a2f6c43ded723806e14aeb8b77df8968cf77edddff14cf5b",
+  "docs\\stage97_static_release\\blind_results.json": "d75bc8ea6bce18f76c8ab611b0cb345c8be32e70d4b9d0c10bde2c0306a8f68e",
+  "docs\\stage97_static_release\\summary.json": "c6d77b07fec46ec41584bb51829f0014b190ec09e0b3b18080faed4a6933e890",
+  "C:\\Users\\vardh\\Downloads\\iridium_constellation_oct29_31_2026.txt": "2bddab56845e0190fda53f395bbaa2788f6748bc4a6b81510ddcb845355c7307"
+}

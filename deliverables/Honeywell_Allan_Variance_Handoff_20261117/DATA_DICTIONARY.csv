@@ -1,0 +1,42 @@
+column,units,origin,meaning_and_cautions
+pc_received_utc,UTC text,PC dashboard,"Host receipt/write time, millisecond formatted; not sensor conversion time; one backwards clock event"
+seq,count,MCU V5,Telemetry sequence identifier; preserved original integer; no saved sequence gaps in this file
+t_us,microseconds uint32,MCU micros(),Loop timestamp before sequential sensor reads; wraps every 2^32 us; use diagnostic sidecar without editing this field
+ax,m/s^2,BNO055 accelerometer vector,Sensor-axis acceleration including gravity response; native axes/mounting not independently verified
+ay,m/s^2,BNO055 accelerometer vector,Sensor-axis acceleration including gravity response; native axes/mounting not independently verified
+az,m/s^2,BNO055 accelerometer vector,Sensor-axis acceleration including gravity response; native axes/mounting not independently verified
+gx,deg/s,BNO055 getVector gyroscope,Angular rate per sensor axis; multiply pi/180 for rad/s; internally processed/quantized output
+gy,deg/s,BNO055 getVector gyroscope,Angular rate per sensor axis; multiply pi/180 for rad/s; internally processed/quantized output
+gz,deg/s,BNO055 getVector gyroscope,Angular rate per sensor axis; multiply pi/180 for rad/s; internally processed/quantized output
+mx,microtesla,BNO055 magnetometer vector,Sensor-axis magnetic field; not an independent attitude truth
+my,microtesla,BNO055 magnetometer vector,Sensor-axis magnetic field; not an independent attitude truth
+mz,microtesla,BNO055 magnetometer vector,Sensor-axis magnetic field; not an independent attitude truth
+linx,m/s^2,BNO055 fused linear acceleration,Fusion-derived gravity-removed acceleration; not independent accelerometer noise samples
+liny,m/s^2,BNO055 fused linear acceleration,Fusion-derived gravity-removed acceleration; not independent accelerometer noise samples
+linz,m/s^2,BNO055 fused linear acceleration,Fusion-derived gravity-removed acceleration; not independent accelerometer noise samples
+gravx,m/s^2,BNO055 fused gravity,Fusion-derived gravity vector
+gravy,m/s^2,BNO055 fused gravity,Fusion-derived gravity vector
+gravz,m/s^2,BNO055 fused gravity,Fusion-derived gravity vector
+qw,dimensionless,BNO055 fused quaternion,"Scalar-first w,x,y,z; native BNO frame; no verified body-to-navigation mounting transform"
+qx,dimensionless,BNO055 fused quaternion,"Scalar-first w,x,y,z; native BNO frame; no verified body-to-navigation mounting transform"
+qy,dimensionless,BNO055 fused quaternion,"Scalar-first w,x,y,z; native BNO frame; no verified body-to-navigation mounting transform"
+qz,dimensionless,BNO055 fused quaternion,"Scalar-first w,x,y,z; native BNO frame; no verified body-to-navigation mounting transform"
+heading_deg,deg,BNO055 fused Euler,Native fused Euler angles; not validated navigation attitude; heading not independent ground truth
+roll_deg,deg,BNO055 fused Euler,Native fused Euler angles; not validated navigation attitude; heading not independent ground truth
+pitch_deg,deg,BNO055 fused Euler,Native fused Euler angles; not validated navigation attitude; heading not independent ground truth
+pressure_hpa,hPa,DPS310 via MCU,Pressure; cached between fresh events; multiply100 for Pa
+temperature_c,degC,DPS310 via MCU,"Barometer/board temperature, not a direct BNO die/ambient temperature measurement; cached"
+relative_alt_m,m,MCU pressure-derived,"Height relative to MCU reference_hpa; pressure formula, not vertical truth"
+baro_new,0/1,MCU V5,1=fresh pressure/temperature event fetched in this loop; 0=held cached values
+cal_sys,integer0..3,BNO055 calibration telemetry,"Reported calibration level; 3 is highest; not proof of stationarity, stable bias or accuracy"
+cal_gyro,integer0..3,BNO055 calibration telemetry,"Reported calibration level; 3 is highest; not proof of stationarity, stable bias or accuracy"
+cal_accel,integer0..3,BNO055 calibration telemetry,"Reported calibration level; 3 is highest; not proof of stationarity, stable bias or accuracy"
+cal_mag,integer0..3,BNO055 calibration telemetry,"Reported calibration level; 3 is highest; not proof of stationarity, stable bias or accuracy"
+sys_status,integer code,BNO055 cached status,"5 in all saved rows; status is checked periodically, not a fresh independent status per row"
+self_test,bitmask,BNO055 cached self-test,15=0x0F in all rows; library/firmware interpretation; cached
+sys_error,integer code,BNO055 cached error,0 in all saved rows; not a comprehensive acquisition integrity guarantee
+reference_hpa,hPa,MCU V5,Startup pressure baseline used for MCU relative altitude
+abs_alt_m,m,Dashboard derived,QNH/sea_level_hpa pressure altitude estimate labeled MSL in UI; not surveyed altitude
+sea_level_hpa,hPa,Dashboard user setting,QNH used for absolute altitude; not a pressure-sensor measurement
+rel_height_m,m,Dashboard derived,Relative pressure height using selected dashboard/MCU baseline; not independent displacement
+rel_baseline_hpa,hPa,Dashboard setting/MCU baseline,Pressure reference selected for dashboard relative height

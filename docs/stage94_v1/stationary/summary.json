@@ -1,0 +1,10 @@
+{
+  "status": "diagnostics_only",
+  "mode": "stationary",
+  "navigation_admitted": false,
+  "navigation_quantities": null,
+  "accuracy": null,
+  "reason": "Missing verified mounting, conversion timing/freshness, calibration, noise and independent state prior. No independent navigation truth.",
+  "replay": "Not run: diagnostic sensor analysis is justified; a fabricated navigation seed is not.",
+  "HWA2": "Software-tested and AVR-compiled; NOT flashed or independently approved. Poll/read timestamps are not conversion epochs."
+}

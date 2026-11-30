@@ -1,0 +1,335 @@
+{
+  "all_measurements_synthetic": true,
+  "artifacts_and_sources": {
+    "NAVIGATION_VALIDATION.md": {
+      "sha256": "2dc4d8c3fda9868bce8aff463e450810b213950b992c55d383c116381fd3d039",
+      "size_bytes": 35360
+    },
+    "docs\\navigation_validation_v2\\01_stationary_baseline_imu_100m_seed7007.json": {
+      "sha256": "77417ff4dd427e56bbf27abb4af60303c3010ebb515e03c096eb6df9a1daf6db",
+      "size_bytes": 222210
+    },
+    "docs\\navigation_validation_v2\\02_stationary_baseline_mag_baro_100m_seed7007.json": {
+      "sha256": "d108b51f0658a9eca00ab23e43ac6c72ffe58e53dc87cd63d1fba5eb52a1da64",
+      "size_bytes": 355310
+    },
+    "docs\\navigation_validation_v2\\03_stationary_baseline_full_100m_seed7007.json": {
+      "sha256": "3fd1528e8328ce39d08ee3e0bcdfdb2c2a487bd8d85665b96dc0a578ddb44afe",
+      "size_bytes": 415235
+    },
+    "docs\\navigation_validation_v2\\04_stationary_baseline_imu_500m_seed7007.json": {
+      "sha256": "8a904c150360ecd69e77923195cb941dad7710227667bdb84923a3517fe8191c",
+      "size_bytes": 222077
+    },
+    "docs\\navigation_validation_v2\\05_stationary_baseline_mag_baro_500m_seed7007.json": {
+      "sha256": "94e9eae66a7d1d3a37ae11499735885522d3b099549d2ba330be7e7cbf2d24c0",
+      "size_bytes": 355160
+    },
+    "docs\\navigation_validation_v2\\06_stationary_baseline_full_500m_seed7007.json": {
+      "sha256": "ea6c1f6303e50de91bd26691ab2fb035835e7579cba90991206ef6d7eaa45924",
+      "size_bytes": 415280
+    },
+    "docs\\navigation_validation_v2\\07_stationary_baseline_imu_1000m_seed7007.json": {
+      "sha256": "99431f1d97329715c6a27f34aec5cc575fbeefb13c6b82b89acb4261670ea82e",
+      "size_bytes": 222141
+    },
+    "docs\\navigation_validation_v2\\08_stationary_baseline_mag_baro_1000m_seed7007.json": {
+      "sha256": "59bb3e90e56e642e390c50354575d7c57a828b381866e9babe01f8e899d719a6",
+      "size_bytes": 355175
+    },
+    "docs\\navigation_validation_v2\\09_stationary_baseline_full_1000m_seed7007.json": {
+      "sha256": "f2c6e9c57728a784d861c808f46d93aa8643bba8d0da98d9bf8d0c185fd795b9",
+      "size_bytes": 415246
+    },
+    "docs\\navigation_validation_v2\\10_stationary_baseline_imu_5000m_seed7007.json": {
+      "sha256": "0014ce13a19a86c2ff2fc59c29025c4894cb6ace28f6e62bb99f39892d5984da",
+      "size_bytes": 221898
+    },
+    "docs\\navigation_validation_v2\\11_stationary_baseline_mag_baro_5000m_seed7007.json": {
+      "sha256": "96554c9daeb98b46d8d0f1ce6553bf01d2c9de99b2d482f89e213e3aec8048ff",
+      "size_bytes": 355284
+    },
+    "docs\\navigation_validation_v2\\12_stationary_baseline_full_5000m_seed7007.json": {
+      "sha256": "792b81aedbfba846e4f6593353bf0db5765f12397c5e46f342886525f1f45eb2",
+      "size_bytes": 414132
+    },
+    "docs\\navigation_validation_v2\\13_stationary_baseline_imu_20000m_seed7007.json": {
+      "sha256": "d9dbe271879b67ab5cb515f85c22b7c5973752a215635b094cdda16bfdf521cc",
+      "size_bytes": 222513
+    },
+    "docs\\navigation_validation_v2\\14_stationary_baseline_mag_baro_20000m_seed7007.json": {
+      "sha256": "6649851af8ededd8d6d4a41075edba4a8b6fc0cc8d4559267bf8cb99ba6d613d",
+      "size_bytes": 355504
+    },
+    "docs\\navigation_validation_v2\\15_stationary_baseline_full_20000m_seed7007.json": {
+      "sha256": "01e049824a3293d7b01e1c55f2266bfc3e029928173ce21a77fe2c1f11d05e48",
+      "size_bytes": 414419
+    },
+    "docs\\navigation_validation_v2\\16_stationary_dropout_full_500m_seed7007.json": {
+      "sha256": "4744d1a5243fd3e8f7a5a721af1edf77bd76029e5e54be2a4a4c2740150e1c47",
+      "size_bytes": 402612
+    },
+    "docs\\navigation_validation_v2\\17_stationary_poor_geometry_full_500m_seed7007.json": {
+      "sha256": "20e590f815789e95bf05ad2ba713f4302eb8d2442a85abc6be5556a51065274f",
+      "size_bytes": 411782
+    },
+    "docs\\navigation_validation_v2\\18_stationary_clock_uncertainty_full_500m_seed7007.json": {
+      "sha256": "ca97406f632fa8490e2c5ca045025d1b4631f5fe6034696818b2dd7a4c001df6",
+      "size_bytes": 415309
+    },
+    "docs\\navigation_validation_v2\\19_stationary_transmitter_uncertainty_full_500m_seed7007.json": {
+      "sha256": "573afb721234f3a98f752acdfcc6cc74b2fb1dcadcfc27e25c8ae61b7c7194f4",
+      "size_bytes": 414225
+    },
+    "docs\\navigation_validation_v2\\20_stationary_imu_mismatch_full_500m_seed7007.json": {
+      "sha256": "b156b9ae93bd3e774623ca05f30b441eb698d5f5b00ccf2ce34886548e85da24",
+      "size_bytes": 414733
+    },
+    "docs\\navigation_validation_v2\\21_stationary_magnetic_interference_full_500m_seed7007.json": {
+      "sha256": "4b21aef5da05f223a66c4c20f65e924df44695d498a5f1cdd102ebc1fbc4918a",
+      "size_bytes": 400745
+    },
+    "docs\\navigation_validation_v2\\22_stationary_baseline_full_500m_seed7008.json": {
+      "sha256": "abbd8b0ffdba47988f22ea25c6a940dc33535c0d06911fb2dc6432aa2ca86edb",
+      "size_bytes": 415442
+    },
+    "docs\\navigation_validation_v2\\23_stationary_baseline_full_500m_seed7009.json": {
+      "sha256": "3cf579ffd74f19df48098216f4138113f6200f6157f12f9d6f8b5000adb9a098",
+      "size_bytes": 415597
+    },
+    "docs\\navigation_validation_v2\\24_stationary_baseline_full_500m_seed7010.json": {
+      "sha256": "e726aab03b5aa13185e87a210c0ca28e8caa3a5c4cf5862b70e01f0b4f007606",
+      "size_bytes": 415050
+    },
+    "docs\\navigation_validation_v2\\25_stationary_baseline_full_500m_seed7011.json": {
+      "sha256": "e13b6ac302f2c24925666ed0d23984fdc6e391a962c8961f387f016a65145f8f",
+      "size_bytes": 415116
+    },
+    "docs\\navigation_validation_v2\\26_stationary_baseline_full_500m_seed7007_mesh.json": {
+      "sha256": "2e1160d420c3f31178874353c857cd54d76d2feddd294faca934f45ce891409f",
+      "size_bytes": 415285
+    },
+    "docs\\navigation_validation_v2\\27_moving_baseline_imu_100m_seed7007.json": {
+      "sha256": "ebdbf15cfaf3420e8600534f0f0cdb46ba2ed4c1c0e63e268553b9d62a118313",
+      "size_bytes": 230150
+    },
+    "docs\\navigation_validation_v2\\28_moving_baseline_mag_baro_100m_seed7007.json": {
+      "sha256": "0edcef17a4b6c11665f1730ee1a778981b11a14f702bab1de9973d54595c9c52",
+      "size_bytes": 362890
+    },
+    "docs\\navigation_validation_v2\\29_moving_baseline_full_100m_seed7007.json": {
+      "sha256": "b25d99c87367415c7e9a7a839531fbcee00dd681c294d1b1e46ee55963248ebf",
+      "size_bytes": 422980
+    },
+    "docs\\navigation_validation_v2\\30_moving_baseline_imu_500m_seed7007.json": {
+      "sha256": "3a9e8af0bb4ce1358c5433418bc7b70e5bc4d45db09b5a894a9101269fd085cf",
+      "size_bytes": 230124
+    },
+    "docs\\navigation_validation_v2\\31_moving_baseline_mag_baro_500m_seed7007.json": {
+      "sha256": "0d7333939c60be1e1f50e3091d669dbed9b9b9a39204ac2b2a4cea73030d591e",
+      "size_bytes": 362962
+    },
+    "docs\\navigation_validation_v2\\32_moving_baseline_full_500m_seed7007.json": {
+      "sha256": "f33e048f32f4393c1c0ef107024d6d9d998f37766097295cd1398a498ab565b6",
+      "size_bytes": 422931
+    },
+    "docs\\navigation_validation_v2\\33_moving_baseline_imu_1000m_seed7007.json": {
+      "sha256": "b0799a856b537f3f4e0886552f7533860a6189e2ba0929b929669011a7e74ba5",
+      "size_bytes": 230171
+    },
+    "docs\\navigation_validation_v2\\34_moving_baseline_mag_baro_1000m_seed7007.json": {
+      "sha256": "9d29abc8c8d55b40d289676885949ee46926196c0828a4b9547520e19f1ee345",
+      "size_bytes": 362919
+    },
+    "docs\\navigation_validation_v2\\35_moving_baseline_full_1000m_seed7007.json": {
+      "sha256": "fdb9de4795d9cfed004f1c74f2fc5d84a10e66a08d94a7aaa363712230cc7d69",
+      "size_bytes": 422984
+    },
+    "docs\\navigation_validation_v2\\36_moving_baseline_imu_5000m_seed7007.json": {
+      "sha256": "0252108796bc845907f7c43d707c44152cdb4b296ff19c26fe443419898e04dd",
+      "size_bytes": 229880
+    },
+    "docs\\navigation_validation_v2\\37_moving_baseline_mag_baro_5000m_seed7007.json": {
+      "sha256": "d4774b05309202c3a9b3ea4bd91717766b53fccad61408e37638ba738e5883b0",
+      "size_bytes": 363062
+    },
+    "docs\\navigation_validation_v2\\38_moving_baseline_full_5000m_seed7007.json": {
+      "sha256": "6bcb32b0aac56c729e5ea25ea3fbd68f4a0487c03d191f5a78e3803fcc11db65",
+      "size_bytes": 421865
+    },
+    "docs\\navigation_validation_v2\\39_moving_baseline_imu_20000m_seed7007.json": {
+      "sha256": "9eebaded9e40cde34f0368e1c9937b2b5daa2ade90db7b10479a19a2d69e4c94",
+      "size_bytes": 230595
+    },
+    "docs\\navigation_validation_v2\\40_moving_baseline_mag_baro_20000m_seed7007.json": {
+      "sha256": "b3ad134812367ae4743d94247c70fecfef23e3a193f38fcc03368c99c4d7045a",
+      "size_bytes": 363316
+    },
+    "docs\\navigation_validation_v2\\41_moving_baseline_full_20000m_seed7007.json": {
+      "sha256": "1f4036d0470539cfcb4ce7ac63e8765fea7efd227bdb7c2dc35273eb3e116ee1",
+      "size_bytes": 422141
+    },
+    "docs\\navigation_validation_v2\\42_moving_dropout_full_500m_seed7007.json": {
+      "sha256": "8b034ee17aca60d89f7b19a72104225a7b68927281cc4620c99eb5960f85b55e",
+      "size_bytes": 410260
+    },
+    "docs\\navigation_validation_v2\\43_moving_poor_geometry_full_500m_seed7007.json": {
+      "sha256": "f84a9b439e98a95288121f9a477335b765dc0e64d3b20e4ea248f7274227e5b7",
+      "size_bytes": 419408
+    },
+    "docs\\navigation_validation_v2\\44_moving_clock_uncertainty_full_500m_seed7007.json": {
+      "sha256": "70fd1d482d203248d0eea15b3ebdb8e2000681013e20ca61be86f85307fd0e6b",
+      "size_bytes": 422973
+    },
+    "docs\\navigation_validation_v2\\45_moving_transmitter_uncertainty_full_500m_seed7007.json": {
+      "sha256": "cbeaffeed757cfa80a91258ec9a74f7c3fe28c2207dd01fe6ea371fc75d3a5b0",
+      "size_bytes": 422013
+    },
+    "docs\\navigation_validation_v2\\46_moving_imu_mismatch_full_500m_seed7007.json": {
+      "sha256": "99e2b668d3fb5c960afb3a217a4a64d01dbef25987034709e5e3ff509788fc5d",
+      "size_bytes": 422543
+    },
+    "docs\\navigation_validation_v2\\47_moving_magnetic_interference_full_500m_seed7007.json": {
+      "sha256": "c756d71b8a4ee1f5f0da8692cdf96a2b39a586296d04817794c39953e1f05e2c",
+      "size_bytes": 408402
+    },
+    "docs\\navigation_validation_v2\\48_moving_baseline_full_500m_seed7008.json": {
+      "sha256": "4d554ec20f1c2056fe7d84d5142f1c988c053de7f865e8778a8e51f690ec5e14",
+      "size_bytes": 422869
+    },
+    "docs\\navigation_validation_v2\\49_moving_baseline_full_500m_seed7009.json": {
+      "sha256": "673cf5d516e1652b0c5b36659034f4bac0b918205e5ceb4b7120cddea77c1c44",
+      "size_bytes": 423060
+    },
+    "docs\\navigation_validation_v2\\50_moving_baseline_full_500m_seed7010.json": {
+      "sha256": "3f6a73942ec4f03eb1ccbb2ec0a5bbb742c7cfbad67c9a5fa1f859bf51927cad",
+      "size_bytes": 423076
+    },
+    "docs\\navigation_validation_v2\\51_moving_baseline_full_500m_seed7011.json": {
+      "sha256": "acec281f46180959f013b4b6666e62037e4a078953491fff97efaa735954de2d",
+      "size_bytes": 422994
+    },
+    "docs\\navigation_validation_v2\\52_moving_baseline_full_500m_seed7007_mesh.json": {
+      "sha256": "16512a6e1913cfe40278ca660da2f57bbc0207f98bb2315eeeed08b7d5e68647",
+      "size_bytes": 422932
+    },
+    "docs\\navigation_validation_v2\\RESULTS.md": {
+      "sha256": "54166e091fe09fe722c1f17adda90f7960be61bd411151c2182a87a177c0bff2",
+      "size_bytes": 7518
+    },
+    "docs\\navigation_validation_v2\\consistency_failures.png": {
+      "sha256": "e3b39a96c83e01bc0ce55161a7d6a02585acc5b558cd1c6433e7c8ff57f3a763",
+      "size_bytes": 333443
+    },
+    "docs\\navigation_validation_v2\\derived_metrics.json": {
+      "sha256": "9bd8f848f3c314f7ec2b4c1561dabc21030a4e6183421d211fe1722d12af30be",
+      "size_bytes": 211372
+    },
+    "docs\\navigation_validation_v2\\initialization_matrix.png": {
+      "sha256": "fae9489f3577044146b99eb9e586514510431406221ca8a216cb9771a540f559",
+      "size_bytes": 298011
+    },
+    "docs\\navigation_validation_v2\\isolated_compute_profile.json": {
+      "sha256": "85cc970494adf6635f11a853bb8ef93448269cc6a990b8a2faeb230cc78cbb3a",
+      "size_bytes": 6751
+    },
+    "docs\\navigation_validation_v2\\nees_nis_clock.png": {
+      "sha256": "6ce65c594934b042dc96dc8d497e91a626b4224ad65d0a70559568460cd2e1bb",
+      "size_bytes": 444698
+    },
+    "docs\\navigation_validation_v2\\november_geometry.npz": {
+      "sha256": "cab9697bde0d490c42c57f0a0152fc350486bf85a0baeeadeee2f189fa074340",
+      "size_bytes": 84843
+    },
+    "docs\\navigation_validation_v2\\orbit_compute_profile.json": {
+      "sha256": "077ba876162e161c44d8c0790c22c8866bfc370dc36bc38e87f4a76f37080128",
+      "size_bytes": 907
+    },
+    "docs\\navigation_validation_v2\\parameters.json": {
+      "sha256": "745539ff52cc20c90b57b2852860c74c24358c6acb1b5523e6497cd15daf9929",
+      "size_bytes": 2661
+    },
+    "docs\\navigation_validation_v2\\raw_preservation.json": {
+      "sha256": "98082054016b06444ce9def81e93b63cdd09667e4a219cb8bb78ad66aca3c198",
+      "size_bytes": 1372
+    },
+    "docs\\navigation_validation_v2\\receiver_clock_detail.png": {
+      "sha256": "a2f21146936b06b05311e61bebb9acfa23820a9012be11dec2eaba9bb23cc451",
+      "size_bytes": 473562
+    },
+    "docs\\navigation_validation_v2\\stress_geometry_observability.png": {
+      "sha256": "fe5b94ac58e526093759fb2849424c032255abb1947c32d667e56eaa73465bea",
+      "size_bytes": 409588
+    },
+    "docs\\navigation_validation_v2\\summary.csv": {
+      "sha256": "d1fd053aa2d9aee51d955da13d76fb452944e6fa561d1bc427086c16dadb03d1",
+      "size_bytes": 10837
+    },
+    "docs\\navigation_validation_v2\\summary.json": {
+      "sha256": "57f6be96fd3f09f0ee2dd3dd10c8cc80443c4de413442fbe59aeee158ea77d8c",
+      "size_bytes": 169086
+    },
+    "docs\\navigation_validation_v2\\trajectory_uncertainty_heading.png": {
+      "sha256": "ed8b49601f522b9e2d482837fd49ba468518784f5c1aebbbd91990d92bc22b7c",
+      "size_bytes": 257821
+    },
+    "requirements-navigation-validation.txt": {
+      "sha256": "af4119ddd9f447bf540d983a2cf0755ac123c682177bb7d19b9025371eb118fa",
+      "size_bytes": 158
+    },
+    "src\\honeywell_nav\\simulation\\__init__.py": {
+      "sha256": "5ba646a371ecc49bd5e6bd23385a76ef3f7892aecbc25bb478a537ea8c9da484",
+      "size_bytes": 81
+    },
+    "src\\honeywell_nav\\simulation\\config.py": {
+      "sha256": "5cd8244fb69cf6354488769646bf68808fcbb277ad2d6f4c07245e9f01426348",
+      "size_bytes": 2953
+    },
+    "src\\honeywell_nav\\simulation\\experiment.py": {
+      "sha256": "d78a92df6f66c053db101c2a584474070b1a5451c05cd4669f050c56e7427528",
+      "size_bytes": 15482
+    },
+    "src\\honeywell_nav\\simulation\\orbits.py": {
+      "sha256": "4a6fa6132d8401d4e9506386ad4745754f5c8923ffa338902a1802f83e71d897",
+      "size_bytes": 3743
+    },
+    "src\\honeywell_nav\\simulation\\truth.py": {
+      "sha256": "ad6a0d208734ba2822db10bc41783b7757bda77437839ba6081f4d12c1b095dd",
+      "size_bytes": 6935
+    },
+    "stage7_regression_tests.txt": {
+      "sha256": "1fe69cf23ef63f929f40d4a17d52e931a3b041a58f24ef9bcd220834397a3cda",
+      "size_bytes": 27044
+    },
+    "tests\\test_navigation_validation.py": {
+      "sha256": "ae65a2cb541ad59fa5d764c26876d387d90bbe731b1f63e13664f7714e03891a",
+      "size_bytes": 6746
+    },
+    "tools\\profile_navigation_validation.py": {
+      "sha256": "4fc88cc27b901f4853d8746c2ce84026e94fbef489d45dc296e0448c56d56759",
+      "size_bytes": 3981
+    },
+    "tools\\run_navigation_validation.py": {
+      "sha256": "494f5d3ef74a61add8885433d3728e61e442f51686cf04525348cbfa10762640",
+      "size_bytes": 12674
+    },
+    "tools\\summarize_navigation_validation.py": {
+      "sha256": "3124400ad9fb18a3238999c7b700a177617eb98b4066dbd22194163c5f46e6f8",
+      "size_bytes": 13646
+    }
+  },
+  "experimental_accuracy_demonstrated": false,
+  "historical_October_validation_performed": false,
+  "known_issues": [
+    "fixed-prior 5km/20km non-recovery",
+    "two-link geometry non-recovery",
+    "mag/baro-only covariance inconsistency",
+    "IMU-mismatch covariance inconsistency",
+    "on-demand 5-satellite orbit batch above 200ms mean"
+  ],
+  "physical_200ms_latency_demonstrated": false,
+  "recorded_RF_used": false,
+  "regression_tests_passed": 160,
+  "run_count": 52,
+  "schema": "honeywell.synthetic-navigation-validation.v1"
+}

@@ -1,0 +1,12 @@
+{
+  "status": "refused",
+  "mode": "real-fusion",
+  "navigation_admitted": false,
+  "navigation_quantities": null,
+  "accuracy": null,
+  "reasons": [
+    "No SensorContract, simultaneous admitted RF, independent seed/noise or nuisance priors supplied.",
+    "October 30 SDR and November 17 V5 are different sessions and cannot be fused."
+  ],
+  "HWA2": "Software-tested and AVR-compiled; NOT flashed or independently approved. Poll/read timestamps are not conversion epochs."
+}

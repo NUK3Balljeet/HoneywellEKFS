@@ -1,0 +1,452 @@
+[
+  {
+    "seed": 722000,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 26191.815707652062,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722001,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 25950.502795305445,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722002,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 26368.945577303268,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722003,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 26810.84785952242,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722004,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 25813.938814966972,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722005,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 26069.018651015187,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722006,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 26022.825209429124,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722007,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 26341.360533252475,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722008,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 25756.547896728578,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722009,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 26307.40744365221,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722010,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 25711.97551727206,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722011,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 25803.1208118371,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722012,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 25977.214922550116,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722013,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 25521.249889996172,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722014,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 26388.114875658393,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722015,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 25979.21837319533,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722016,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 25678.628702762097,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722017,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 26434.027622217778,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722018,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 25817.822611669602,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722019,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 26104.002407174656,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722020,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 26140.529227709358,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722021,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 26096.237026178336,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722022,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 25995.472127207326,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722023,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 26183.22636893412,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722024,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 26079.82414870458,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722025,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 26517.103838047442,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722026,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 27110.545976758956,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722027,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 25985.308939467704,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722028,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 26609.35819629864,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722029,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 25922.61074826478,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722030,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 26047.274876093597,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722031,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 26068.739847534496,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722032,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 26614.417278614725,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722033,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 26667.363512748285,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722034,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 25869.206052277797,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722035,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 25856.361510250703,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722036,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 25916.929135188948,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722037,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 26223.502768125207,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722038,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 25483.490021527166,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722039,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 26188.25645714852,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722040,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 26526.708563040556,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722041,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 26489.676271899858,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722042,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 26423.725033028983,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722043,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 26029.35131695373,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722044,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 26578.320711746765,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722045,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 26212.157268951076,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722046,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 26420.239514008437,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722047,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 25867.34239468644,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722048,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 26614.66936897979,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 722049,
+    "scenario": "moving",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 26148.801916073393,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  }
+]

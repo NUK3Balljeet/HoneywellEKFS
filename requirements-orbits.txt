@@ -1,0 +1,4 @@
+# Stage 6 offline orbital propagation (in addition to requirements-covariance.txt).
+sgp4>=2.27,<3
+astropy>=8.0,<9
+pyerfa>=2.0.1.5,<3

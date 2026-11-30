@@ -1,0 +1,124 @@
+{
+  "status": "COMPLETED",
+  "assessment": "500M_REQUIREMENT_NOT_DEMONSTRATED",
+  "frozen_blind_sha256": "d75bc8ea6bce18f76c8ab611b0cb345c8be32e70d4b9d0c10bde2c0306a8f68e",
+  "sessions": {
+    "five_minute": {
+      "selected_model": "M1",
+      "primary": {
+        "latitude_deg": 38.9352004187604,
+        "longitude_deg": -93.91748313942028,
+        "altitude_m": 9999.999999999998,
+        "lag_s": -59.99999999999999,
+        "clock_center_relative_s": 160.50324791666665,
+        "train_rms_hz": 6.970805958716156,
+        "heldout_rms_hz": 14.405276493105806,
+        "minimum_train_elevation_deg": 11.781128106556114,
+        "minimum_heldout_elevation_deg": 50.063457943162675,
+        "success": true,
+        "nfev": 47,
+        "optimality": 7.60690904036892e-07,
+        "initial_latitude_deg": 78.28414760510763,
+        "initial_longitude_deg": 0.0,
+        "initial_lag_s": 0.0,
+        "altitude_on_bound": true,
+        "lag_on_bound": true,
+        "offset_gauge": "b_sid=f0*(transmitter_sid-receiver_constant); receiver and TX constants not separately identifiable",
+        "start_index": 1,
+        "physical_visibility_satisfied": true,
+        "navigation_admitted": false,
+        "scenario": "M1_unconstrained",
+        "exact_train_rms_hz": 6.970804315713265,
+        "exact_heldout_rms_hz": 14.405263918523493,
+        "exact_SGP4_vs_spline_max_hz": 9.195853402843568e-05,
+        "model": "M1",
+        "receiver_constant_offset_hz": null,
+        "receiver_drift_independently_calibrated": false,
+        "combined_intercepts_hz": {
+          "67": 48.94593706582912,
+          "71": 240.86953613623874
+        },
+        "combined_track_slopes_hz_per_s": {
+          "67": 0.8847284791863785,
+          "71": 0.8847284791863785
+        },
+        "conditional_common_drift_hz_per_s": 0.8847284791863785,
+        "free_parameter_count": 7,
+        "training_RSS_hz2": 1166.2112571377438,
+        "weighted_training_score": 1166.2112571377438,
+        "BIC": 115.44945764195239,
+        "AICc": 114.20308082951676,
+        "interpretation": "Training-only iid-Gaussian diagnostic with unknown common variance; correlated errors/bounds violate formal evidence assumptions",
+        "optimization_source": "Frozen Stage9.6 multistart replay"
+      },
+      "nominal_reference_comparison": {
+        "scenario": "M1_unconstrained",
+        "latitude_deg": 38.9352004187604,
+        "longitude_deg": -93.91748313942028,
+        "nominal_reference_surface_distance_m": 675653.5471030753,
+        "altitude_error_m": null
+      }
+    },
+    "ten_minute": {
+      "selected_model": "M2",
+      "primary": {
+        "latitude_deg": 44.91217485643236,
+        "longitude_deg": -93.5178778985703,
+        "altitude_m": 9999.999999999887,
+        "lag_s": 4.522920722705886,
+        "clock_center_relative_s": 229.3754536666667,
+        "train_rms_hz": 6.764285083178544,
+        "heldout_rms_hz": 21.833852766090914,
+        "minimum_train_elevation_deg": 14.936610680329617,
+        "minimum_heldout_elevation_deg": 20.10699902500466,
+        "success": true,
+        "nfev": 20,
+        "optimality": 0.002041782981758984,
+        "initial_latitude_deg": 49.319759680620606,
+        "initial_longitude_deg": -92.11860014690946,
+        "initial_lag_s": 0.0,
+        "altitude_on_bound": true,
+        "lag_on_bound": false,
+        "offset_gauge": "b_sid=f0*(transmitter_sid-receiver_constant); receiver and TX constants not separately identifiable",
+        "model": "M2",
+        "receiver_constant_offset_hz": null,
+        "receiver_drift_independently_calibrated": false,
+        "combined_intercepts_hz": {
+          "65": -601.4375040117811,
+          "72": 452.50957566356834,
+          "99": 101.37041284930659
+        },
+        "combined_track_slopes_hz_per_s": {
+          "65": 2.317341713604037,
+          "72": -1.286974501433889,
+          "99": -2.472957463922265
+        },
+        "conditional_common_drift_hz_per_s": null,
+        "free_parameter_count": 10,
+        "training_RSS_hz2": 915.1110537302353,
+        "weighted_training_score": 915.1110537302353,
+        "BIC": 106.42358582661475,
+        "AICc": 120.9107075355193,
+        "interpretation": "Training-only iid-Gaussian diagnostic with unknown common variance; correlated errors/bounds violate formal evidence assumptions",
+        "start_index": 190,
+        "physical_visibility_satisfied": true,
+        "navigation_admitted": false,
+        "exact_train_rms_hz": 6.764285825147241,
+        "exact_heldout_rms_hz": 21.833815273832826,
+        "exact_SGP4_vs_spline_max_hz": 6.790276461288158e-05,
+        "scenario": "M2_unconstrained"
+      },
+      "nominal_reference_comparison": {
+        "scenario": "M2_unconstrained",
+        "latitude_deg": 44.91217485643236,
+        "longitude_deg": -93.5178778985703,
+        "nominal_reference_surface_distance_m": 24114.470240364393,
+        "altitude_error_m": null
+      }
+    }
+  },
+  "position_covariance": null,
+  "production_admitted": 0,
+  "script_sha256": "ced8024b045455fff8bdd501120b6bcde3e4d6797f3caf6c9f4b98940558fca0",
+  "helper_sha256": "17fc27b5b320182440321d9351ddfbc0945c0088dd239b46bad5cea0b1beeaeb"
+}

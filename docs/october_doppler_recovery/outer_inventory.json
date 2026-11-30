@@ -1,0 +1,4680 @@
+[
+  {
+    "path": "Honeywell 2026 Fall -20261115T004107Z-1-001.zip",
+    "members": [
+      {
+        "name": "Honeywell 2026 Fall /Notes_NTGN/Iridium_Decode_Figures/10Min/",
+        "size": 0,
+        "compressed": 2,
+        "crc": "00000000"
+      },
+      {
+        "name": "Honeywell 2026 Fall /PDR/Photos/",
+        "size": 0,
+        "compressed": 2,
+        "crc": "00000000"
+      },
+      {
+        "name": "Honeywell 2026 Fall /PDR/RiskMatrix.tex",
+        "size": 5438,
+        "compressed": 2370,
+        "crc": "030f1eb0"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Notes_NTGN/AllanVariance_Files/log_imu.m",
+        "size": 14782,
+        "compressed": 4885,
+        "crc": "f9ed175d"
+      },
+      {
+        "name": "Honeywell 2026 Fall /RolesUpdated.pdf",
+        "size": 221203,
+        "compressed": 213306,
+        "crc": "7124357e"
+      },
+      {
+        "name": "Honeywell 2026 Fall /gr_iridium/5min.parsed",
+        "size": 169616,
+        "compressed": 39932,
+        "crc": "9201030f"
+      },
+      {
+        "name": "Honeywell 2026 Fall /PDR/RISK ASSEMENT MATRIX.png",
+        "size": 329001,
+        "compressed": 329056,
+        "crc": "1728a3af"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Notes_NTGN/Iridium_Decode_Figures/5Min/measurement_table.pdf",
+        "size": 48342,
+        "compressed": 42877,
+        "crc": "1774a2fa"
+      },
+      {
+        "name": "Honeywell 2026 Fall /gr_iridium/10min_frequency_vs_time.png",
+        "size": 176412,
+        "compressed": 176442,
+        "crc": "15a8a6d1"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Tyson/9_21 discussion.docx",
+        "size": 6480,
+        "compressed": 6485,
+        "crc": "2e19c228"
+      },
+      {
+        "name": "Honeywell 2026 Fall /gr_iridium/5min_frequency_vs_time.png",
+        "size": 164048,
+        "compressed": 164078,
+        "crc": "69ba7249"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Resources/Software_Defined_Radio_Four-Element_Antenna_Array_Design_with_Nanosecond_Synchronisation (1).pdf",
+        "size": 348198,
+        "compressed": 321297,
+        "crc": "ee1dff06"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Trade Study 2/Improved Frequency Estimation by Interpolated DFT Method.pdf",
+        "size": 223049,
+        "compressed": 157969,
+        "crc": "4ddbdc43"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Trade Study 2/Links to Resources.docx",
+        "size": 7395,
+        "compressed": 7400,
+        "crc": "f3e80077"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Tyson/Data/5 and 10 minute recording info.docx",
+        "size": 7295,
+        "compressed": 7300,
+        "crc": "873f58c3"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Requirement Verification Test Matrix_.xlsx",
+        "size": 13217,
+        "compressed": 10339,
+        "crc": "99badeb6"
+      },
+      {
+        "name": "Honeywell 2026 Fall /PDR/Untitled presentation.pptx",
+        "size": 31780,
+        "compressed": 31785,
+        "crc": "7c1f14c7"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Honeywell Meeting Notes.docx",
+        "size": 7686,
+        "compressed": 7691,
+        "crc": "86bf6d46"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Meeting with Dr. Gebre Notes.docx",
+        "size": 564937,
+        "compressed": 565027,
+        "crc": "c19c92c8"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Meeting with Richard Gui Notes.docx",
+        "size": 875554,
+        "compressed": 875689,
+        "crc": "92b1a570"
+      },
+      {
+        "name": "Honeywell 2026 Fall /REQUIREMENTS/Requirements Doc.docx",
+        "size": 8009,
+        "compressed": 8014,
+        "crc": "5b7fe8ac"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Weekly Meetings /Weekly Meetings /Weekly Meeting Outline - TEMPLATE.docx",
+        "size": 8189,
+        "compressed": 8194,
+        "crc": "3ccb3ea3"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Tyson/URS-FRS-DDS.docx",
+        "size": 140031,
+        "compressed": 140056,
+        "crc": "e9b2919e"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Notes_NTGN/UpToPDR/RVTM - Trade Study Requirement Verification Test Matrix_.xlsx",
+        "size": 6774,
+        "compressed": 5750,
+        "crc": "bb09908b"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Resources/TextBooks/Suggested Reading.docx",
+        "size": 567636,
+        "compressed": 567726,
+        "crc": "8a5b6189"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Notes_NTGN/Iridium_Decode_Figures/5Min/DecodeComparision.pdf",
+        "size": 233221,
+        "compressed": 188372,
+        "crc": "c0c763ca"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Weekly Meetings /Weekly Meetings with Joe/Week 6_ 10_15 - 10_19.pptx",
+        "size": 189242,
+        "compressed": 189272,
+        "crc": "91c8d342"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Weekly Meetings /Weekly Meetings with Joe/Week 9_ 11_02 - 11_06.pptx",
+        "size": 225642,
+        "compressed": 225677,
+        "crc": "18a73cdd"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Notes_NTGN/UpToPDR/Notes&Questions_prePDR.docx",
+        "size": 571968,
+        "compressed": 572058,
+        "crc": "783e027f"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Weekly Meetings /Weekly Meetings with Joe/Week 10_ 11_9 - 11_13.pptx",
+        "size": 682479,
+        "compressed": 682584,
+        "crc": "10b98fde"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Weekly Meetings /Weekly Meetings with Joe/Week 5_ 10_09- 10_13.pptx",
+        "size": 189470,
+        "compressed": 189500,
+        "crc": "ad49472a"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Weekly Meetings /Weekly Meetings with Joe/Week 10_ 10_19 - 10_23.pptx",
+        "size": 302848,
+        "compressed": 302898,
+        "crc": "853a671e"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Weekly Meetings /Weekly Meetings with Joe/Week 2_ 09_21 - 09_25.pptx",
+        "size": 558516,
+        "compressed": 558606,
+        "crc": "15b2b279"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Tyson/Data/Decoded Signal Results.pptx",
+        "size": 5323934,
+        "compressed": 5324749,
+        "crc": "a824d33b"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Trade Study 2/Receiver architectures for positioning with low earth orbit satellite signals.pdf",
+        "size": 1542238,
+        "compressed": 1219103,
+        "crc": "77d9fc32"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Trade Study 2/Joint Doppler and Azimuth DOA Tracking for Positioning with Iridium LEO Satellites.pdf",
+        "size": 3726384,
+        "compressed": 3700305,
+        "crc": "0a091506"
+      },
+      {
+        "name": "Honeywell 2026 Fall /PDR/Pre Instructor - PDR 2 (Last Updated 10_08).pptx",
+        "size": 10918222,
+        "compressed": 10919892,
+        "crc": "d466ca26"
+      },
+      {
+        "name": "Honeywell 2026 Fall /PDR/Pre Instructor - PDR (Last Updated 10_06).pptx",
+        "size": 11540656,
+        "compressed": 11542421,
+        "crc": "5d8225df"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Trade Study 2/Multi-Constellation Software-Defined Receiver for Doppler Positioning with LEO Satellites.pdf",
+        "size": 8826133,
+        "compressed": 8077788,
+        "crc": "6ebb0bb7"
+      },
+      {
+        "name": "Honeywell 2026 Fall /PDR/CONOPS Preliminary Design_.jpg",
+        "size": 114327,
+        "compressed": 114347,
+        "crc": "93d60840"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Tyson/Data/capture_ira.iq",
+        "size": 144000000,
+        "compressed": 35841802,
+        "crc": "c44ff818"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Resources/TextBooks/Fundamentals_of_Astrodynamics_and_Applications_Vallado_Wertz .pdf",
+        "size": 16525584,
+        "compressed": 15678677,
+        "crc": "5a1170f3"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Resources/TextBooks/Understanding_GPS_GNSS_ Principles_and_Applications_Kaplan&Hegarty.pdf",
+        "size": 43807162,
+        "compressed": 20188491,
+        "crc": "8aab9ddc"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Resources/TextBooks/Principles_of_GNSS_inertial_and_multi-sensor_integrated_Groves.pdf",
+        "size": 32584477,
+        "compressed": 16691653,
+        "crc": "74690db1"
+      }
+    ]
+  },
+  {
+    "path": "Honeywell 2026 Fall -20261115T004107Z-1-003.zip",
+    "members": [
+      {
+        "name": "Honeywell 2026 Fall /Tyson/Data/capture_ira_5min.iq",
+        "size": 1440000000,
+        "compressed": 347296683,
+        "crc": "b44c26b0"
+      },
+      {
+        "name": "Honeywell 2026 Fall /gr_iridium/10min_--harder_frequency_vs_time.png",
+        "size": 151636,
+        "compressed": 151661,
+        "crc": "de3d9e1d"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Notes_NTGN/Iridium_Decode_Figures/5Min/doppler_vs_tle_sat_norad_43931.pdf",
+        "size": 42217,
+        "compressed": 36970,
+        "crc": "8a852434"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Notes_NTGN/Iridium_Decode_Figures/5Min/the_whole_pass_norad_43931.pdf",
+        "size": 57138,
+        "compressed": 52295,
+        "crc": "2c905811"
+      },
+      {
+        "name": "Honeywell 2026 Fall /gr_iridium/5min_--harder_frequency_vs_time.png",
+        "size": 156129,
+        "compressed": 156154,
+        "crc": "b70499ec"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Notes_NTGN/AllanVariance_Files/ism330_allan_logger.ino",
+        "size": 4152,
+        "compressed": 1701,
+        "crc": "8248906c"
+      },
+      {
+        "name": "Honeywell 2026 Fall /gr_iridium/10min.parsed",
+        "size": 266637,
+        "compressed": 65011,
+        "crc": "0a48c35e"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Notes_NTGN/UpToPDR/TradeStudy01/Weight_sensitivity_PLACEHOLDER.pdf",
+        "size": 307079,
+        "compressed": 222101,
+        "crc": "938de927"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Notes_NTGN/Iridium_Notes/Parked_vs_Active_Iridium105&166.pdf",
+        "size": 367666,
+        "compressed": 260479,
+        "crc": "3c7abaa3"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Tasks/week 10_19.docx",
+        "size": 7175,
+        "compressed": 7180,
+        "crc": "7d3b6583"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Tyson/10_30_2026_NewCapture/predicted_SAT_overhead_10-30-2026.pdf",
+        "size": 534531,
+        "compressed": 524826,
+        "crc": "61fb4389"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Honeywell email draft.docx",
+        "size": 7095,
+        "compressed": 7100,
+        "crc": "e87ec9ce"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Trade Study 2/Trade Study 2 Ideas.docx",
+        "size": 7604,
+        "compressed": 7609,
+        "crc": "08f28b57"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Resources/Kalman_and_Extended_Kalman_Filters_Conce.pdf",
+        "size": 710583,
+        "compressed": 598590,
+        "crc": "908e241a"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Weekly Meetings /Discussion/Weekly Meeting Outline - TEMPLATE.docx",
+        "size": 8653,
+        "compressed": 8658,
+        "crc": "51cb13d7"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Tyson/Iridium140.pdf",
+        "size": 262106,
+        "compressed": 246135,
+        "crc": "0f9a9a02"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Tyson/Honeywell meeting questions.docx",
+        "size": 9283,
+        "compressed": 9288,
+        "crc": "3de1b73d"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Weekly Meetings /Discussion/Weekly Meeting Outline - 09_23.docx",
+        "size": 9173,
+        "compressed": 9178,
+        "crc": "d6018b23"
+      },
+      {
+        "name": "Honeywell 2026 Fall /FMEA Analysis/Preliminary FMEA Outline.docx",
+        "size": 566315,
+        "compressed": 566405,
+        "crc": "169199f0"
+      },
+      {
+        "name": "Honeywell 2026 Fall /PDR/Systems Diagram Draft 3.jpg",
+        "size": 93189,
+        "compressed": 93204,
+        "crc": "8c09cfd4"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Weekly Meetings /Discussion/9_28 to 10_2 Weekly Meeting Outline.docx",
+        "size": 11735,
+        "compressed": 11740,
+        "crc": "af6c421d"
+      },
+      {
+        "name": "Honeywell 2026 Fall /PDR/Systems Diagram Draft 4.jpg",
+        "size": 102063,
+        "compressed": 102083,
+        "crc": "f8b25315"
+      },
+      {
+        "name": "Honeywell 2026 Fall /PDR/Systems Diagram Draft 2.jpg",
+        "size": 71057,
+        "compressed": 71072,
+        "crc": "f81a531f"
+      },
+      {
+        "name": "Honeywell 2026 Fall /PDR/Systems Diagram Draft 1.jpg",
+        "size": 45134,
+        "compressed": 45144,
+        "crc": "0ee73e70"
+      },
+      {
+        "name": "Honeywell 2026 Fall /PDR/RAM.jpg",
+        "size": 62380,
+        "compressed": 62390,
+        "crc": "90af58fc"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Notes_NTGN/Iridium_Notes/RecoveringRawIQ_25-2026/RawBreakUp1_3.mat",
+        "size": 22990500,
+        "compressed": 22996578,
+        "crc": "beb64bd1"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Weekly Meetings /Weekly Meetings with Joe/Week 3_ 09_25- 09_30.pptx",
+        "size": 622907,
+        "compressed": 623007,
+        "crc": "5775c05d"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Weekly Meetings /Weekly Meetings with Joe/Week 8_ 10_26 - 10_30.pptx",
+        "size": 180989,
+        "compressed": 181019,
+        "crc": "10057227"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Notes_NTGN/Iridium_Notes/RecoveringRawIQ_25-2026/RawBreakup1_1.mat",
+        "size": 23097977,
+        "compressed": 23104101,
+        "crc": "29678247"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Notes_NTGN/UpToPDR/General_Structure.pdf",
+        "size": 3199850,
+        "compressed": 3196042,
+        "crc": "580b4fab"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Weekly Meetings /Weekly Meetings with Joe/Week 4_ 10_03 - 10_07.pptx",
+        "size": 622914,
+        "compressed": 623014,
+        "crc": "0e915516"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Weekly Meetings /Weekly Meetings with Joe/Week 7_ 10_19 - 10_23.pptx",
+        "size": 239359,
+        "compressed": 239399,
+        "crc": "cd00c69f"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Resources/621.full.pdf",
+        "size": 1543762,
+        "compressed": 1283262,
+        "crc": "9ad05cb4"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Notes_NTGN/Iridium_Notes/RecoveringRawIQ_25-2026/RawBreakUp1_2.mat",
+        "size": 22920644,
+        "compressed": 22926462,
+        "crc": "37fc3d1c"
+      },
+      {
+        "name": "Honeywell 2026 Fall /PDR/CONOPS Final Design_.jpg",
+        "size": 51616,
+        "compressed": 51626,
+        "crc": "eaf27132"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Notes_NTGN/UpToPDR/10_6_BrianMtg_NTGN.pdf",
+        "size": 5671864,
+        "compressed": 5664234,
+        "crc": "8b3ef783"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Notes_NTGN/UpToPDR/preTS1_NTGN.pdf",
+        "size": 8080330,
+        "compressed": 8063582,
+        "crc": "60461b71"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Resources/Papers/GROUND STATION.pdf",
+        "size": 3051903,
+        "compressed": 2544890,
+        "crc": "3769b745"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Resources/TextBooks/Strapdown_Inertial_Navigation_Technology_Titterton&Weston.pdf",
+        "size": 22613166,
+        "compressed": 20425183,
+        "crc": "91e449e8"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Resources/adafruit-9-dof-orientation-imu-fusion-breakout-bno085.pdf",
+        "size": 6784761,
+        "compressed": 6660405,
+        "crc": "df8064d5"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Resources/TextBooks/Global_Positioning_System_Signals_Measurements_and_Performance_Misra_Enge.pdf",
+        "size": 31997168,
+        "compressed": 30938808,
+        "crc": "4ad3a86f"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Resources/TextBooks/Aided_Navigation_GPS_with_High_Rate_Sensors_Farrell.pdf",
+        "size": 6574662,
+        "compressed": 4388315,
+        "crc": "ff89e1fd"
+      },
+      {
+        "name": "Honeywell 2026 Fall /Resources/SDR4Engineers (1).pdf",
+        "size": 18147267,
+        "compressed": 17470702,
+        "crc": "6efda347"
+      }
+    ]
+  },
+  {
+    "path": "Honeywell-20261117T090616Z-1-002.zip",
+    "members": [
+      {
+        "name": "Honeywell/Subsystems/OLD_subsystem_graph.pdf",
+        "size": 19543,
+        "compressed": 15420,
+        "crc": "6c836d0b"
+      },
+      {
+        "name": "Honeywell/Documentation/Pictures/Subsystem_Arrow.HEIC",
+        "size": 1514782,
+        "compressed": 1515017,
+        "crc": "d06cc623"
+      },
+      {
+        "name": "Honeywell/Documentation/Pictures/Subsystem_Tasks.HEIC",
+        "size": 1555023,
+        "compressed": 1555263,
+        "crc": "8415998c"
+      },
+      {
+        "name": "Honeywell/Infomation Page.docx",
+        "size": 167468,
+        "compressed": 167498,
+        "crc": "2779bb5b"
+      },
+      {
+        "name": "Honeywell/Subsystems/SDR/orbcomm-rozhrani_02_06_2010.pdf",
+        "size": 774551,
+        "compressed": 703204,
+        "crc": "f6f8d385"
+      },
+      {
+        "name": "Honeywell/AEM4333-Build-Test-Proposal.docx",
+        "size": 18262,
+        "compressed": 18267,
+        "crc": "dc9e9446"
+      },
+      {
+        "name": "Honeywell/Notes/Charlie Tripp.docx",
+        "size": 8949,
+        "compressed": 8954,
+        "crc": "574964c4"
+      },
+      {
+        "name": "Honeywell/Subsystems/SDR/MATLAB Documentation.docx",
+        "size": 7209,
+        "compressed": 7214,
+        "crc": "7d273857"
+      },
+      {
+        "name": "Honeywell/Meeting Minutes 4_26.docx",
+        "size": 7327,
+        "compressed": 7332,
+        "crc": "aae802c8"
+      },
+      {
+        "name": "Honeywell/Subsystems/SDR/Wav2CI16.m",
+        "size": 816,
+        "compressed": 452,
+        "crc": "92b272aa"
+      },
+      {
+        "name": "Honeywell/Documentation/Potential Reading_Literature/kassas_uav_navigation_with_starlink.pdf",
+        "size": 1318501,
+        "compressed": 1225278,
+        "crc": "cd4ae322"
+      },
+      {
+        "name": "Honeywell/Meetings/First Meeting with Sponser.docx",
+        "size": 7484,
+        "compressed": 7489,
+        "crc": "0d3f2a91"
+      },
+      {
+        "name": "Honeywell/Systems/Derived System Requirements.xlsx",
+        "size": 7272,
+        "compressed": 6297,
+        "crc": "89d45d77"
+      },
+      {
+        "name": "Honeywell/SPRING_ Honeywell SoOP Gantt Chart.xlsx",
+        "size": 170352,
+        "compressed": 35421,
+        "crc": "a24d0207"
+      },
+      {
+        "name": "Honeywell/Fall Semester/FALL_Honeywell Gantt chart.xlsx",
+        "size": 32807,
+        "compressed": 25428,
+        "crc": "0c433598"
+      },
+      {
+        "name": "Honeywell/Meetings/Honeywell Meetings/HoneyWell Meeting 9_19_25.pptx",
+        "size": 744516,
+        "compressed": 744631,
+        "crc": "00fb1950"
+      },
+      {
+        "name": "Honeywell/Final Report 2.docx",
+        "size": 236830,
+        "compressed": 236870,
+        "crc": "659cacfe"
+      },
+      {
+        "name": "Honeywell/Systems/Task Assignment Notes.docx",
+        "size": 6683,
+        "compressed": 6688,
+        "crc": "8595ebc8"
+      },
+      {
+        "name": "Honeywell/Notes/Richard Bui_.docx",
+        "size": 188555,
+        "compressed": 188585,
+        "crc": "5b186deb"
+      },
+      {
+        "name": "Honeywell/Meetings/Honeywell Meetings/Honeywell Presentation 11_3_25.pptx",
+        "size": 601434,
+        "compressed": 601529,
+        "crc": "71938f9f"
+      },
+      {
+        "name": "Honeywell/Subsystems/SDR/USRP_B200mini_Data_Sheet-1.pdf",
+        "size": 1494794,
+        "compressed": 1299034,
+        "crc": "6a88e849"
+      },
+      {
+        "name": "Honeywell/Meetings/Instructor Meetings/Instructor Tag Up.pptx",
+        "size": 896548,
+        "compressed": 896688,
+        "crc": "d6b71f28"
+      },
+      {
+        "name": "Honeywell/Meetings/Instructor Meetings/Instructor Meeting 11_14.pptx",
+        "size": 401880,
+        "compressed": 401945,
+        "crc": "3bce42b1"
+      },
+      {
+        "name": "Honeywell/Presentations/Individual CDR.pptx",
+        "size": 4279078,
+        "compressed": 4279733,
+        "crc": "dc175156"
+      },
+      {
+        "name": "Honeywell/Meetings/Instructor Meetings/Instructor Tag Up 11_21.pptx",
+        "size": 1499140,
+        "compressed": 1499370,
+        "crc": "b977de58"
+      },
+      {
+        "name": "Honeywell/Subsystems/RawBreakup1_1.mat",
+        "size": 23097977,
+        "compressed": 23104101,
+        "crc": "29678247"
+      },
+      {
+        "name": "Honeywell/Presentations/Pre-PDR.pptx",
+        "size": 2016439,
+        "compressed": 2016749,
+        "crc": "197dfdd0"
+      },
+      {
+        "name": "Honeywell/Documentation/Potential Reading_Literature/Iridium - SoP.pdf",
+        "size": 2802913,
+        "compressed": 2189314,
+        "crc": "ea9fb447"
+      },
+      {
+        "name": "Honeywell/Systems/FMEA.xlsx",
+        "size": 34730,
+        "compressed": 13872,
+        "crc": "dda3f782"
+      },
+      {
+        "name": "Honeywell/Subsystems/SDR/Spring Signals/Iridium/4_5_2026_ci16/SpringSignal_1626Mhz_13_47.40.ci16",
+        "size": 49741824,
+        "compressed": 48411540,
+        "crc": "c194a57f"
+      },
+      {
+        "name": "Honeywell/Honeywell SoOP Final Report.docx",
+        "size": 3918836,
+        "compressed": 3919436,
+        "crc": "55c0d34a"
+      },
+      {
+        "name": "Honeywell/Honeywell SoOP Build Slides.pptx",
+        "size": 15696452,
+        "compressed": 15698852,
+        "crc": "2ab4ed53"
+      },
+      {
+        "name": "Honeywell/Documentation/Potential Reading_Literature/Navigation_with_Multi-Constellation_LEO_Satellite_Signals_of_Opportunity_Starlink_OneWeb_Orbcomm_and_Iridium.pdf",
+        "size": 5955187,
+        "compressed": 5848741,
+        "crc": "275f1430"
+      },
+      {
+        "name": "Honeywell/Subsystems/SDR/Spring Signals/Iridium/4_5_2026_ci16/SpringSignal_1626Mhz_14_41.59.ci16",
+        "size": 107479040,
+        "compressed": 95266986,
+        "crc": "a236b590"
+      },
+      {
+        "name": "Honeywell/Subsystems/SDR/Spring Signals/Iridium/4_5_2026_ci16/SpringSignal_1626Mhz_13_58.32.ci16",
+        "size": 105840640,
+        "compressed": 103472349,
+        "crc": "d4a9d926"
+      },
+      {
+        "name": "Honeywell/Subsystems/SDR/Spring Signals/Iridium/4_5_2026_Wav/14-46-28_1626000000Hz.wav",
+        "size": 106692688,
+        "compressed": 94630338,
+        "crc": "d58fd498"
+      },
+      {
+        "name": "Honeywell/Subsystems/SDR/Spring Signals/Iridium/4_5_2026_Wav/14-42-34_1626000000Hz.wav",
+        "size": 107741264,
+        "compressed": 95664233,
+        "crc": "ebde733c"
+      },
+      {
+        "name": "Honeywell/Subsystems/SDR/Spring Signals/Iridium/4_5_2026_Wav/14-48-07_1626000000Hz.wav",
+        "size": 107216976,
+        "compressed": 95125167,
+        "crc": "db20f316"
+      },
+      {
+        "name": "Honeywell/Subsystems/SDR/Spring Signals/Iridium/4_5_2026_ci16/SpringSignal_1626Mhz_14_42.23.ci16",
+        "size": 106430464,
+        "compressed": 94370330,
+        "crc": "71e4b0b8"
+      },
+      {
+        "name": "Honeywell/Subsystems/SDR/Spring Signals/Iridium/4_5_2026_Wav/14-40-39_1625000000Hz.wav",
+        "size": 131465296,
+        "compressed": 116633652,
+        "crc": "628444b8"
+      },
+      {
+        "name": "Honeywell/Subsystems/SDR/Spring Signals/Iridium/4_5_2026_ci16/SpringSignal_1626Mhz_14_43.13.ci16",
+        "size": 108462080,
+        "compressed": 96149743,
+        "crc": "66de013e"
+      },
+      {
+        "name": "Honeywell/Documentation/EKF Papers/sensors-20-05866-v2.pdf",
+        "size": 8826133,
+        "compressed": 8077788,
+        "crc": "6ebb0bb7"
+      },
+      {
+        "name": "Honeywell/Subsystems/SDR/Spring Signals/Iridium/4_5_2026_ci16/SpringSignal_1626Mhz_14_42.11.ci16",
+        "size": 107544576,
+        "compressed": 95296791,
+        "crc": "ed5ff1cb"
+      },
+      {
+        "name": "Honeywell/Subsystems/SDR/Spring Signals/Iridium/4_5_2026_Wav/14-48-19_1626000000Hz.wav",
+        "size": 105775184,
+        "compressed": 94002824,
+        "crc": "bdcd4509"
+      },
+      {
+        "name": "Honeywell/Subsystems/SDR/Spring Signals/Iridium/4_5_2026_Wav/14-45-24_1626000000Hz.wav",
+        "size": 105250896,
+        "compressed": 93343506,
+        "crc": "aa4a72dd"
+      },
+      {
+        "name": "Honeywell/Subsystems/SDR/Spring Signals/Iridium/4_5_2026_ci16/SpringSignal_1626Mhz_14_46.28.ci16",
+        "size": 106692608,
+        "compressed": 94630187,
+        "crc": "00574b20"
+      },
+      {
+        "name": "Honeywell/Subsystems/SDR/Spring Signals/Iridium/4_5_2026_ci16/SpringSignal_1626Mhz_14_48.07.ci16",
+        "size": 107216896,
+        "compressed": 95125013,
+        "crc": "9c5e4905"
+      },
+      {
+        "name": "Honeywell/Subsystems/SDR/Spring Signals/Iridium/4_5_2026_ci16/SpringSignal_1626Mhz_14_43.27.ci16",
+        "size": 105512960,
+        "compressed": 93563039,
+        "crc": "7846ae2d"
+      },
+      {
+        "name": "Honeywell/Subsystems/SDR/Spring Signals/Iridium/4_5_2026_Wav/14-42-11_1626000000Hz.wav",
+        "size": 107544656,
+        "compressed": 95296884,
+        "crc": "53177ba3"
+      },
+      {
+        "name": "Honeywell/Subsystems/SDR/Spring Signals/Iridium/4_5_2026_ci16/SpringSignal_1626Mhz_14_45.24.ci16",
+        "size": 105250816,
+        "compressed": 93343234,
+        "crc": "d64c4b47"
+      }
+    ]
+  },
+  {
+    "path": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main.zip",
+    "members": [
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/Python_Parsing/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/Python_Parsing/InitialDemodSkeleton.py",
+        "size": 3835,
+        "compressed": 1566,
+        "crc": "aceff914"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/Python_Parsing/IridiumDuplex.py",
+        "size": 359,
+        "compressed": 233,
+        "crc": "b8a8ae88"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/Python_Parsing/Main-demodparse.py",
+        "size": 4818,
+        "compressed": 1965,
+        "crc": "292bb9db"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/Python_Parsing/diagnostics_satid_check.py",
+        "size": 4315,
+        "compressed": 1579,
+        "crc": "725edb55"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/Python_Parsing/doppler.py",
+        "size": 10881,
+        "compressed": 3572,
+        "crc": "ec4a1422"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/Python_Parsing/dopplershifts",
+        "size": 2221,
+        "compressed": 441,
+        "crc": "5648525e"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/Python_Parsing/dopplershiftsnew",
+        "size": 3803,
+        "compressed": 730,
+        "crc": "0f4d2ac2"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/Python_Parsing/parseiridiumframe.py",
+        "size": 828,
+        "compressed": 378,
+        "crc": "fba734ec"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/README.md",
+        "size": 180,
+        "compressed": 139,
+        "crc": "432355b9"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/C++/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/C++/prototyping.cpp",
+        "size": 12164,
+        "compressed": 3598,
+        "crc": "23e2ca0c"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/C++/sgp4.cpp",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/C++/sgp4.hpp",
+        "size": 49,
+        "compressed": 41,
+        "crc": "a2254f29"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/ISS.OEM_J2K_EPH.txt",
+        "size": 718587,
+        "compressed": 313637,
+        "crc": "a9191062"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/SLTrack.ini",
+        "size": 93,
+        "compressed": 92,
+        "crc": "f7ffd49f"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/TLEdl2.py",
+        "size": 8247,
+        "compressed": 2679,
+        "crc": "f6e8a7f7"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/TLEdownload.py",
+        "size": 6788,
+        "compressed": 2397,
+        "crc": "f3f34e1b"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/issErrorPlot.png",
+        "size": 66332,
+        "compressed": 61316,
+        "crc": "701085fa"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/issTest.py",
+        "size": 13765,
+        "compressed": 4134,
+        "crc": "136f5e39"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/iss_error_model.png",
+        "size": 131768,
+        "compressed": 121425,
+        "crc": "9b02045c"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/iss_validation.png",
+        "size": 112181,
+        "compressed": 101605,
+        "crc": "f5705e1e"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/SatIDmap.py",
+        "size": 1700,
+        "compressed": 581,
+        "crc": "25b8e70e"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/Satellite.py",
+        "size": 7849,
+        "compressed": 2525,
+        "crc": "beafafac"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile-2/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile-2/IridiumTLE-2.csv",
+        "size": 8883,
+        "compressed": 3210,
+        "crc": "2458c719"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile-2/IridiumTLE-2.json",
+        "size": 33718,
+        "compressed": 4121,
+        "crc": "cbf4028d"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile-2/IridiumTLE-2.mat",
+        "size": 71808,
+        "compressed": 6044,
+        "crc": "c4dea295"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile-2/OrbcommTLE-2.csv",
+        "size": 2046,
+        "compressed": 898,
+        "crc": "ba0f58d5"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile-2/OrbcommTLE-2.json",
+        "size": 7225,
+        "compressed": 1164,
+        "crc": "baf12389"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile-2/OrbcommTLE-2.mat",
+        "size": 15360,
+        "compressed": 1676,
+        "crc": "5f332169"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile-2/TLEs-2.csv",
+        "size": 10801,
+        "compressed": 3977,
+        "crc": "89a920aa"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile-2/TLEs-2.json",
+        "size": 40940,
+        "compressed": 5126,
+        "crc": "9f7d7c7c"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile-2/TLEs-2.mat",
+        "size": 87040,
+        "compressed": 7344,
+        "crc": "19fec020"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile/IridiumTLE-2.csv",
+        "size": 8844,
+        "compressed": 3152,
+        "crc": "96104091"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile/IridiumTLE-2.json",
+        "size": 33679,
+        "compressed": 4066,
+        "crc": "207f505f"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile/IridiumTLE-2.mat",
+        "size": 71808,
+        "compressed": 5957,
+        "crc": "c6d3033d"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile/IridiumTLE.csv",
+        "size": 8842,
+        "compressed": 3152,
+        "crc": "9f02979b"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile/IridiumTLE.json",
+        "size": 33677,
+        "compressed": 4068,
+        "crc": "5f3938dc"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile/IridiumTLE.mat",
+        "size": 71808,
+        "compressed": 5959,
+        "crc": "451cc94d"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile/OrbcommTLE-2.csv",
+        "size": 2044,
+        "compressed": 894,
+        "crc": "0ca7974e"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile/OrbcommTLE-2.json",
+        "size": 7223,
+        "compressed": 1141,
+        "crc": "42367209"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile/OrbcommTLE-2.mat",
+        "size": 15360,
+        "compressed": 1696,
+        "crc": "4dd46214"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile/OrbcommTLE.csv",
+        "size": 2043,
+        "compressed": 894,
+        "crc": "b3827a65"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile/OrbcommTLE.json",
+        "size": 7222,
+        "compressed": 1142,
+        "crc": "1dd1b751"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile/OrbcommTLE.mat",
+        "size": 15360,
+        "compressed": 1696,
+        "crc": "659ad2cd"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile/TLEs-2.csv",
+        "size": 10760,
+        "compressed": 3911,
+        "crc": "6c4e379d"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile/TLEs-2.json",
+        "size": 40899,
+        "compressed": 5069,
+        "crc": "0095571a"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile/TLEs-2.mat",
+        "size": 87040,
+        "compressed": 7273,
+        "crc": "cd8a3ece"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile/TLEs.csv",
+        "size": 10757,
+        "compressed": 3911,
+        "crc": "5b8a45ca"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile/TLEs.json",
+        "size": 40896,
+        "compressed": 5073,
+        "crc": "30c4cdb9"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile/TLEs.mat",
+        "size": 87040,
+        "compressed": 7269,
+        "crc": "4d33e728"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/__pycache__/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/__pycache__/SatIDmap.cpython-311.pyc",
+        "size": 2846,
+        "compressed": 1388,
+        "crc": "fe40710d"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/__pycache__/SatIDmap.cpython-314.pyc",
+        "size": 2554,
+        "compressed": 1298,
+        "crc": "de207f78"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/__pycache__/Satellite.cpython-311.pyc",
+        "size": 11654,
+        "compressed": 5581,
+        "crc": "0184f35e"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/__pycache__/Satellite.cpython-314.pyc",
+        "size": 11934,
+        "compressed": 5542,
+        "crc": "7bcb10dd"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/earth_texture.jpg",
+        "size": 238676,
+        "compressed": 222054,
+        "crc": "8b21e1cd"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/main_test_0.py",
+        "size": 2080,
+        "compressed": 958,
+        "crc": "b55a2d77"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/satVisVisualization.py",
+        "size": 15107,
+        "compressed": 4967,
+        "crc": "10f0008d"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/sat_visibility_globe.py",
+        "size": 14846,
+        "compressed": 4749,
+        "crc": "5be1f19c"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/satellite_visibility.gif",
+        "size": 2403566,
+        "compressed": 2399813,
+        "crc": "7ea2bc8a"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/test.py",
+        "size": 2346,
+        "compressed": 1102,
+        "crc": "bf76807c"
+      }
+    ]
+  },
+  {
+    "path": "docs\\stage85_v1\\inputs\\Honeywell_V5_Team_Package.zip",
+    "members": [
+      {
+        "name": "HoneywellV5_20261117_005329.csv",
+        "size": 26577620,
+        "compressed": 2839364,
+        "crc": "3c60593d"
+      },
+      {
+        "name": "Honeywell_V5_Static_Test_Report.pdf",
+        "size": 237210,
+        "compressed": 185700,
+        "crc": "693ffab3"
+      },
+      {
+        "name": "Honeywell_V5_Time_Series.png",
+        "size": 215192,
+        "compressed": 202556,
+        "crc": "47bc38fe"
+      }
+    ]
+  },
+  {
+    "path": "libraries\\Adafruit_BNO055\\OBJLoader\\OBJLoader.zip",
+    "members": [
+      {
+        "name": "OBJLoader/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "OBJLoader/.DS_Store",
+        "size": 6148,
+        "compressed": 178,
+        "crc": "6d88006a"
+      },
+      {
+        "name": "__MACOSX/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/._.DS_Store",
+        "size": 82,
+        "compressed": 40,
+        "crc": "21f8c5f2"
+      },
+      {
+        "name": "OBJLoader/examples/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_BoundingBox/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_BoundingBox/applet/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_BoundingBox/applet/core.jar",
+        "size": 296656,
+        "compressed": 290820,
+        "crc": "0d06618c"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_BoundingBox/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_BoundingBox/applet/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_BoundingBox/applet/._core.jar",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_BoundingBox/applet/index.html",
+        "size": 4609,
+        "compressed": 1313,
+        "crc": "4ee10306"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_BoundingBox/applet/._index.html",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_BoundingBox/applet/loading.gif",
+        "size": 1884,
+        "compressed": 1889,
+        "crc": "5893c3bb"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_BoundingBox/applet/._loading.gif",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_BoundingBox/applet/OBJLoader.jar",
+        "size": 24128,
+        "compressed": 22779,
+        "crc": "f6b3cb38"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_BoundingBox/applet/._OBJLoader.jar",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_BoundingBox/applet/OBJLoader_BoundingBox.jar",
+        "size": 11967,
+        "compressed": 11515,
+        "crc": "66715f27"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_BoundingBox/applet/._OBJLoader_BoundingBox.jar",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_BoundingBox/applet/OBJLoader_BoundingBox.java",
+        "size": 1343,
+        "compressed": 612,
+        "crc": "a251988b"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_BoundingBox/applet/._OBJLoader_BoundingBox.java",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_BoundingBox/applet/OBjLoader_BoundingBox.pde",
+        "size": 742,
+        "compressed": 424,
+        "crc": "6e76c869"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_BoundingBox/applet/._OBjLoader_BoundingBox.pde",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_BoundingBox/applet/opengl.jar",
+        "size": 18957,
+        "compressed": 18415,
+        "crc": "957a0cbb"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_BoundingBox/applet/._opengl.jar",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_BoundingBox/._applet",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_BoundingBox/data/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_BoundingBox/data/map_ground_empty.mtl",
+        "size": 164,
+        "compressed": 88,
+        "crc": "3cab51dc"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_BoundingBox/data/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_BoundingBox/data/._map_ground_empty.mtl",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_BoundingBox/data/map_ground_empty.obj",
+        "size": 764,
+        "compressed": 327,
+        "crc": "9833f897"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_BoundingBox/data/._map_ground_empty.obj",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_BoundingBox/data/map_ground_home.mtl",
+        "size": 310,
+        "compressed": 109,
+        "crc": "d237e26b"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_BoundingBox/data/._map_ground_home.mtl",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_BoundingBox/data/map_ground_home.obj",
+        "size": 5030,
+        "compressed": 981,
+        "crc": "217cf243"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_BoundingBox/data/._map_ground_home.obj",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_BoundingBox/data/map_ground_path_s.mtl",
+        "size": 164,
+        "compressed": 88,
+        "crc": "3cab51dc"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_BoundingBox/data/._map_ground_path_s.mtl",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_BoundingBox/data/map_ground_path_s.obj",
+        "size": 20606,
+        "compressed": 4196,
+        "crc": "a33053bb"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_BoundingBox/data/._map_ground_path_s.obj",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_BoundingBox/data/mapping.jpg",
+        "size": 23529,
+        "compressed": 5882,
+        "crc": "3664836f"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_BoundingBox/data/._mapping.jpg",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_BoundingBox/._data",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_BoundingBox/OBjLoader_BoundingBox.pde",
+        "size": 742,
+        "compressed": 424,
+        "crc": "6e76c869"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_BoundingBox/._OBjLoader_BoundingBox.pde",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/._OBJLoader_BoundingBox",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_FaceDirection_MATTD/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_FaceDirection_MATTD/applet/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_FaceDirection_MATTD/applet/core.jar",
+        "size": 296656,
+        "compressed": 290820,
+        "crc": "0d06618c"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_FaceDirection_MATTD/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_FaceDirection_MATTD/applet/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_FaceDirection_MATTD/applet/._core.jar",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_FaceDirection_MATTD/applet/index.html",
+        "size": 4272,
+        "compressed": 1497,
+        "crc": "cd3a675e"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_FaceDirection_MATTD/applet/._index.html",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_FaceDirection_MATTD/applet/loading.gif",
+        "size": 1884,
+        "compressed": 1889,
+        "crc": "5893c3bb"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_FaceDirection_MATTD/applet/._loading.gif",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_FaceDirection_MATTD/applet/OBJLoader.jar",
+        "size": 24130,
+        "compressed": 22785,
+        "crc": "ddd042e3"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_FaceDirection_MATTD/applet/._OBJLoader.jar",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_FaceDirection_MATTD/applet/OBJLoader_FaceDirection_MATTD.jar",
+        "size": 27120,
+        "compressed": 25743,
+        "crc": "d2b532bb"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_FaceDirection_MATTD/applet/._OBJLoader_FaceDirection_MATTD.jar",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_FaceDirection_MATTD/applet/OBJLoader_FaceDirection_MATTD.java",
+        "size": 3064,
+        "compressed": 1160,
+        "crc": "9d1fe1bb"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_FaceDirection_MATTD/applet/._OBJLoader_FaceDirection_MATTD.java",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_FaceDirection_MATTD/applet/OBJLoader_FaceDirection_MATTD.pde",
+        "size": 2418,
+        "compressed": 951,
+        "crc": "bdc7973f"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_FaceDirection_MATTD/applet/._OBJLoader_FaceDirection_MATTD.pde",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_FaceDirection_MATTD/._applet",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_FaceDirection_MATTD/data/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_FaceDirection_MATTD/data/cube_sphere_test.mtl",
+        "size": 198,
+        "compressed": 153,
+        "crc": "dd97019a"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_FaceDirection_MATTD/data/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_FaceDirection_MATTD/data/._cube_sphere_test.mtl",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_FaceDirection_MATTD/data/cube_sphere_test.obj",
+        "size": 18661,
+        "compressed": 3144,
+        "crc": "f65b5c17"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_FaceDirection_MATTD/data/._cube_sphere_test.obj",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_FaceDirection_MATTD/data/cubic_sphere.mtl",
+        "size": 97,
+        "compressed": 67,
+        "crc": "0f705e03"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_FaceDirection_MATTD/data/._cubic_sphere.mtl",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_FaceDirection_MATTD/data/cubic_sphere.obj",
+        "size": 81804,
+        "compressed": 15783,
+        "crc": "a0d06e45"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_FaceDirection_MATTD/data/._cubic_sphere.obj",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_FaceDirection_MATTD/data/UVTest.png",
+        "size": 5124,
+        "compressed": 5081,
+        "crc": "25191499"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_FaceDirection_MATTD/data/._UVTest.png",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_FaceDirection_MATTD/._data",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_FaceDirection_MATTD/OBJLoader_FaceDirection_MATTD.pde",
+        "size": 2418,
+        "compressed": 951,
+        "crc": "bdc7973f"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_FaceDirection_MATTD/._OBJLoader_FaceDirection_MATTD.pde",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/._OBJLoader_FaceDirection_MATTD",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_FaceLocation_MATTD/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_FaceLocation_MATTD/AABB.pde",
+        "size": 2126,
+        "compressed": 634,
+        "crc": "a5a85555"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_FaceLocation_MATTD/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_FaceLocation_MATTD/._AABB.pde",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_FaceLocation_MATTD/applet/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_FaceLocation_MATTD/applet/AABB.pde",
+        "size": 2126,
+        "compressed": 634,
+        "crc": "a5a85555"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_FaceLocation_MATTD/applet/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_FaceLocation_MATTD/applet/._AABB.pde",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_FaceLocation_MATTD/applet/core.jar",
+        "size": 296656,
+        "compressed": 290820,
+        "crc": "0d06618c"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_FaceLocation_MATTD/applet/._core.jar",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_FaceLocation_MATTD/applet/index.html",
+        "size": 4289,
+        "compressed": 1506,
+        "crc": "88bc23f4"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_FaceLocation_MATTD/applet/._index.html",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_FaceLocation_MATTD/applet/loading.gif",
+        "size": 1884,
+        "compressed": 1889,
+        "crc": "5893c3bb"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_FaceLocation_MATTD/applet/._loading.gif",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_FaceLocation_MATTD/applet/OBJLoader.jar",
+        "size": 24130,
+        "compressed": 22785,
+        "crc": "ddd042e3"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_FaceLocation_MATTD/applet/._OBJLoader.jar",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_FaceLocation_MATTD/applet/OBJLoader_FaceLocation_MATTD.jar",
+        "size": 28399,
+        "compressed": 26893,
+        "crc": "d865888c"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_FaceLocation_MATTD/applet/._OBJLoader_FaceLocation_MATTD.jar",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_FaceLocation_MATTD/applet/OBJLoader_FaceLocation_MATTD.java",
+        "size": 4256,
+        "compressed": 1420,
+        "crc": "4e6fca75"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_FaceLocation_MATTD/applet/._OBJLoader_FaceLocation_MATTD.java",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_FaceLocation_MATTD/applet/OBJLoader_FaceLocation_MATTD.pde",
+        "size": 1459,
+        "compressed": 651,
+        "crc": "ecd8863f"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_FaceLocation_MATTD/applet/._OBJLoader_FaceLocation_MATTD.pde",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_FaceLocation_MATTD/._applet",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_FaceLocation_MATTD/data/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_FaceLocation_MATTD/data/cube_sphere_test.mtl",
+        "size": 198,
+        "compressed": 153,
+        "crc": "dd97019a"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_FaceLocation_MATTD/data/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_FaceLocation_MATTD/data/._cube_sphere_test.mtl",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_FaceLocation_MATTD/data/cube_sphere_test.obj",
+        "size": 18661,
+        "compressed": 3144,
+        "crc": "f65b5c17"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_FaceLocation_MATTD/data/._cube_sphere_test.obj",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_FaceLocation_MATTD/data/cubic_sphere.mtl",
+        "size": 97,
+        "compressed": 67,
+        "crc": "0f705e03"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_FaceLocation_MATTD/data/._cubic_sphere.mtl",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_FaceLocation_MATTD/data/cubic_sphere.obj",
+        "size": 81804,
+        "compressed": 15783,
+        "crc": "a0d06e45"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_FaceLocation_MATTD/data/._cubic_sphere.obj",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_FaceLocation_MATTD/data/UVTest.png",
+        "size": 5124,
+        "compressed": 5081,
+        "crc": "25191499"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_FaceLocation_MATTD/data/._UVTest.png",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_FaceLocation_MATTD/._data",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_FaceLocation_MATTD/OBJLoader_FaceLocation_MATTD.pde",
+        "size": 1459,
+        "compressed": 651,
+        "crc": "ecd8863f"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_FaceLocation_MATTD/._OBJLoader_FaceLocation_MATTD.pde",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/._OBJLoader_FaceLocation_MATTD",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Multi_Models_MATTD/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Multi_Models_MATTD/applet/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Multi_Models_MATTD/applet/core.jar",
+        "size": 296656,
+        "compressed": 290820,
+        "crc": "0d06618c"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Multi_Models_MATTD/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Multi_Models_MATTD/applet/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Multi_Models_MATTD/applet/._core.jar",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Multi_Models_MATTD/applet/index.html",
+        "size": 4261,
+        "compressed": 1499,
+        "crc": "0870b420"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Multi_Models_MATTD/applet/._index.html",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Multi_Models_MATTD/applet/loading.gif",
+        "size": 1884,
+        "compressed": 1889,
+        "crc": "5893c3bb"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Multi_Models_MATTD/applet/._loading.gif",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Multi_Models_MATTD/applet/OBJLoader.jar",
+        "size": 24126,
+        "compressed": 22786,
+        "crc": "8364418f"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Multi_Models_MATTD/applet/._OBJLoader.jar",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Multi_Models_MATTD/applet/OBJLoader_Multi_Models_MATTD.jar",
+        "size": 879658,
+        "compressed": 778445,
+        "crc": "aa98fde1"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Multi_Models_MATTD/applet/._OBJLoader_Multi_Models_MATTD.jar",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Multi_Models_MATTD/applet/OBJLoader_Multi_Models_MATTD.java",
+        "size": 3228,
+        "compressed": 1110,
+        "crc": "9113c50a"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Multi_Models_MATTD/applet/._OBJLoader_Multi_Models_MATTD.java",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Multi_Models_MATTD/applet/OBJLoader_Multi_Models_MATTD.pde",
+        "size": 2599,
+        "compressed": 908,
+        "crc": "b3406c6b"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Multi_Models_MATTD/applet/._OBJLoader_Multi_Models_MATTD.pde",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Multi_Models_MATTD/._applet",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Multi_Models_MATTD/data/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Multi_Models_MATTD/data/cassini.mtl",
+        "size": 1362,
+        "compressed": 260,
+        "crc": "3e47708e"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Multi_Models_MATTD/data/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Multi_Models_MATTD/data/._cassini.mtl",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Multi_Models_MATTD/data/cassini.obj",
+        "size": 3222336,
+        "compressed": 518208,
+        "crc": "7c3606de"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Multi_Models_MATTD/data/._cassini.obj",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Multi_Models_MATTD/data/cube_sphere_test.mtl",
+        "size": 198,
+        "compressed": 153,
+        "crc": "dd97019a"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Multi_Models_MATTD/data/._cube_sphere_test.mtl",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Multi_Models_MATTD/data/cube_sphere_test.obj",
+        "size": 18661,
+        "compressed": 3144,
+        "crc": "f65b5c17"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Multi_Models_MATTD/data/._cube_sphere_test.obj",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Multi_Models_MATTD/data/grid_test.mtl",
+        "size": 163,
+        "compressed": 92,
+        "crc": "13b86b7c"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Multi_Models_MATTD/data/._grid_test.mtl",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Multi_Models_MATTD/data/grid_test.obj",
+        "size": 2240,
+        "compressed": 448,
+        "crc": "d41c7262"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Multi_Models_MATTD/data/._grid_test.obj",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Multi_Models_MATTD/data/modo.mtl",
+        "size": 165,
+        "compressed": 94,
+        "crc": "02098ef9"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Multi_Models_MATTD/data/._modo.mtl",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Multi_Models_MATTD/data/modo.obj",
+        "size": 961,
+        "compressed": 420,
+        "crc": "88bcfa53"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Multi_Models_MATTD/data/._modo.obj",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Multi_Models_MATTD/data/phobos.jpg",
+        "size": 102218,
+        "compressed": 101580,
+        "crc": "e28f1c4b"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Multi_Models_MATTD/data/._phobos.jpg",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Multi_Models_MATTD/data/phobos.mtl",
+        "size": 936,
+        "compressed": 481,
+        "crc": "4d2c7726"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Multi_Models_MATTD/data/._phobos.mtl",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Multi_Models_MATTD/data/phobos.obj",
+        "size": 443696,
+        "compressed": 117022,
+        "crc": "18919c45"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Multi_Models_MATTD/data/._phobos.obj",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Multi_Models_MATTD/data/phobos2.mtl",
+        "size": 69,
+        "compressed": 63,
+        "crc": "4bf4a43f"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Multi_Models_MATTD/data/._phobos2.mtl",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Multi_Models_MATTD/data/phobos2.obj",
+        "size": 448269,
+        "compressed": 118354,
+        "crc": "7c2544f6"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Multi_Models_MATTD/data/._phobos2.obj",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Multi_Models_MATTD/data/UVSwap.jpg",
+        "size": 29320,
+        "compressed": 10611,
+        "crc": "75b9130f"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Multi_Models_MATTD/data/._UVSwap.jpg",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Multi_Models_MATTD/data/UVTest.png",
+        "size": 5108,
+        "compressed": 5066,
+        "crc": "308d2579"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Multi_Models_MATTD/data/._UVTest.png",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Multi_Models_MATTD/._data",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Multi_Models_MATTD/OBJLoader_Multi_Models_MATTD.pde",
+        "size": 2599,
+        "compressed": 908,
+        "crc": "b3406c6b"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Multi_Models_MATTD/._OBJLoader_Multi_Models_MATTD.pde",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/._OBJLoader_Multi_Models_MATTD",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Normals_MATTD/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Normals_MATTD/applet/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Normals_MATTD/applet/core.jar",
+        "size": 296656,
+        "compressed": 290820,
+        "crc": "0d06618c"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Normals_MATTD/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Normals_MATTD/applet/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Normals_MATTD/applet/._core.jar",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Normals_MATTD/applet/index.html",
+        "size": 4206,
+        "compressed": 1492,
+        "crc": "2a2fc245"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Normals_MATTD/applet/._index.html",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Normals_MATTD/applet/loading.gif",
+        "size": 1884,
+        "compressed": 1889,
+        "crc": "5893c3bb"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Normals_MATTD/applet/._loading.gif",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Normals_MATTD/applet/OBJLoader.jar",
+        "size": 24151,
+        "compressed": 22837,
+        "crc": "a36c851a"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Normals_MATTD/applet/._OBJLoader.jar",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Normals_MATTD/applet/OBJLoader_Normals_MATTD.jar",
+        "size": 28600,
+        "compressed": 27169,
+        "crc": "b13c6a0b"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Normals_MATTD/applet/._OBJLoader_Normals_MATTD.jar",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Normals_MATTD/applet/OBJLoader_Normals_MATTD.java",
+        "size": 2553,
+        "compressed": 993,
+        "crc": "18478feb"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Normals_MATTD/applet/._OBJLoader_Normals_MATTD.java",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Normals_MATTD/applet/OBJLoader_Normals_MATTD.pde",
+        "size": 1941,
+        "compressed": 794,
+        "crc": "34feaaf6"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Normals_MATTD/applet/._OBJLoader_Normals_MATTD.pde",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Normals_MATTD/._applet",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Normals_MATTD/data/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Normals_MATTD/data/cubic_sphere.mtl",
+        "size": 97,
+        "compressed": 67,
+        "crc": "0f705e03"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Normals_MATTD/data/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Normals_MATTD/data/._cubic_sphere.mtl",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Normals_MATTD/data/cubic_sphere.obj",
+        "size": 81804,
+        "compressed": 15783,
+        "crc": "a0d06e45"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Normals_MATTD/data/._cubic_sphere.obj",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Normals_MATTD/data/map_ground_path_s.mtl",
+        "size": 164,
+        "compressed": 88,
+        "crc": "3cab51dc"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Normals_MATTD/data/._map_ground_path_s.mtl",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Normals_MATTD/data/map_ground_path_s.obj",
+        "size": 20606,
+        "compressed": 4196,
+        "crc": "a33053bb"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Normals_MATTD/data/._map_ground_path_s.obj",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Normals_MATTD/data/mapping.jpg",
+        "size": 23529,
+        "compressed": 5882,
+        "crc": "3664836f"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Normals_MATTD/data/._mapping.jpg",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Normals_MATTD/._data",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Normals_MATTD/OBJLoader_Normals_MATTD.pde",
+        "size": 1941,
+        "compressed": 794,
+        "crc": "34feaaf6"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Normals_MATTD/._OBJLoader_Normals_MATTD.pde",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/._OBJLoader_Normals_MATTD",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_OOP_integration/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_OOP_integration/applet/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_OOP_integration/applet/core.jar",
+        "size": 296656,
+        "compressed": 290820,
+        "crc": "0d06618c"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_OOP_integration/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_OOP_integration/applet/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_OOP_integration/applet/._core.jar",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_OOP_integration/applet/index.html",
+        "size": 4270,
+        "compressed": 1510,
+        "crc": "f8901877"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_OOP_integration/applet/._index.html",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_OOP_integration/applet/loading.gif",
+        "size": 1884,
+        "compressed": 1889,
+        "crc": "5893c3bb"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_OOP_integration/applet/._loading.gif",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_OOP_integration/applet/OBJLoader.jar",
+        "size": 24151,
+        "compressed": 22837,
+        "crc": "a36c851a"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_OOP_integration/applet/._OBJLoader.jar",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_OOP_integration/applet/OBJLoader_OOP_integration.jar",
+        "size": 14418,
+        "compressed": 13252,
+        "crc": "3d5410cb"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_OOP_integration/applet/._OBJLoader_OOP_integration.jar",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_OOP_integration/applet/OBJLoader_OOP_integration.java",
+        "size": 1265,
+        "compressed": 569,
+        "crc": "1bd38175"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_OOP_integration/applet/._OBJLoader_OOP_integration.java",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_OOP_integration/applet/OBjLoader_OOP_integration.pde",
+        "size": 281,
+        "compressed": 199,
+        "crc": "3786b804"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_OOP_integration/applet/._OBjLoader_OOP_integration.pde",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_OOP_integration/applet/simpleClass.pde",
+        "size": 370,
+        "compressed": 228,
+        "crc": "19ed77f1"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_OOP_integration/applet/._simpleClass.pde",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_OOP_integration/._applet",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_OOP_integration/data/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_OOP_integration/data/map_ground_empty.mtl",
+        "size": 164,
+        "compressed": 88,
+        "crc": "3cab51dc"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_OOP_integration/data/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_OOP_integration/data/._map_ground_empty.mtl",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_OOP_integration/data/map_ground_empty.obj",
+        "size": 764,
+        "compressed": 327,
+        "crc": "9833f897"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_OOP_integration/data/._map_ground_empty.obj",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_OOP_integration/data/map_ground_home.mtl",
+        "size": 310,
+        "compressed": 109,
+        "crc": "d237e26b"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_OOP_integration/data/._map_ground_home.mtl",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_OOP_integration/data/map_ground_home.obj",
+        "size": 5030,
+        "compressed": 981,
+        "crc": "217cf243"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_OOP_integration/data/._map_ground_home.obj",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_OOP_integration/data/map_ground_path_s.mtl",
+        "size": 164,
+        "compressed": 88,
+        "crc": "3cab51dc"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_OOP_integration/data/._map_ground_path_s.mtl",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_OOP_integration/data/map_ground_path_s.obj",
+        "size": 20606,
+        "compressed": 4196,
+        "crc": "a33053bb"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_OOP_integration/data/._map_ground_path_s.obj",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_OOP_integration/data/mapping.jpg",
+        "size": 23529,
+        "compressed": 5882,
+        "crc": "3664836f"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_OOP_integration/data/._mapping.jpg",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_OOP_integration/._data",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_OOP_integration/OBjLoader_OOP_integration.pde",
+        "size": 281,
+        "compressed": 199,
+        "crc": "3786b804"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_OOP_integration/._OBjLoader_OOP_integration.pde",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_OOP_integration/simpleClass.pde",
+        "size": 370,
+        "compressed": 228,
+        "crc": "19ed77f1"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_OOP_integration/._simpleClass.pde",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/._OBJLoader_OOP_integration",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Sample_SAITO/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Sample_SAITO/applet/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Sample_SAITO/applet/core.jar",
+        "size": 296656,
+        "compressed": 290820,
+        "crc": "0d06618c"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Sample_SAITO/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Sample_SAITO/applet/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Sample_SAITO/applet/._core.jar",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Sample_SAITO/applet/index.html",
+        "size": 4195,
+        "compressed": 1499,
+        "crc": "c7eee7b4"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Sample_SAITO/applet/._index.html",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Sample_SAITO/applet/loading.gif",
+        "size": 1884,
+        "compressed": 1889,
+        "crc": "5893c3bb"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Sample_SAITO/applet/._loading.gif",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Sample_SAITO/applet/OBJLoader.jar",
+        "size": 24151,
+        "compressed": 22837,
+        "crc": "a36c851a"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Sample_SAITO/applet/._OBJLoader.jar",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Sample_SAITO/applet/OBJLoader_Sample_SAITO.jar",
+        "size": 216203,
+        "compressed": 211533,
+        "crc": "2eb2741d"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Sample_SAITO/applet/._OBJLoader_Sample_SAITO.jar",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Sample_SAITO/applet/OBJLoader_Sample_SAITO.java",
+        "size": 1860,
+        "compressed": 697,
+        "crc": "7635a56a"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Sample_SAITO/applet/._OBJLoader_Sample_SAITO.java",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Sample_SAITO/applet/ObjLoader_Sample_SAITO.pde",
+        "size": 1243,
+        "compressed": 491,
+        "crc": "a0cf594d"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Sample_SAITO/applet/._ObjLoader_Sample_SAITO.pde",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Sample_SAITO/._applet",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Sample_SAITO/data/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Sample_SAITO/data/dma.mtl",
+        "size": 581,
+        "compressed": 136,
+        "crc": "4abf3592"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Sample_SAITO/data/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Sample_SAITO/data/._dma.mtl",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Sample_SAITO/data/dma.obj",
+        "size": 146225,
+        "compressed": 25425,
+        "crc": "dfa29a7e"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Sample_SAITO/data/._dma.obj",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Sample_SAITO/data/dma3.mtl",
+        "size": 207,
+        "compressed": 100,
+        "crc": "2c9eabbf"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Sample_SAITO/data/._dma3.mtl",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Sample_SAITO/data/dma3.obj",
+        "size": 146427,
+        "compressed": 25377,
+        "crc": "c41dafa4"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Sample_SAITO/data/._dma3.obj",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Sample_SAITO/data/dmatexture.jpg",
+        "size": 30598,
+        "compressed": 22024,
+        "crc": "b962533b"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Sample_SAITO/data/._dmatexture.jpg",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Sample_SAITO/data/dmatexture2.jpg",
+        "size": 47474,
+        "compressed": 37854,
+        "crc": "80592888"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Sample_SAITO/data/._dmatexture2.jpg",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Sample_SAITO/data/dmatexture3.jpg",
+        "size": 113716,
+        "compressed": 102822,
+        "crc": "a7314e99"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Sample_SAITO/data/._dmatexture3.jpg",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Sample_SAITO/._data",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/OBJLoader_Sample_SAITO/ObjLoader_Sample_SAITO.pde",
+        "size": 1243,
+        "compressed": 491,
+        "crc": "a0cf594d"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/OBJLoader_Sample_SAITO/._ObjLoader_Sample_SAITO.pde",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/._OBJLoader_Sample_SAITO",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/ObJLoader_Transform_SAITO/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "OBJLoader/examples/ObJLoader_Transform_SAITO/applet/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "OBJLoader/examples/ObJLoader_Transform_SAITO/applet/core.jar",
+        "size": 296656,
+        "compressed": 290820,
+        "crc": "0d06618c"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/ObJLoader_Transform_SAITO/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/ObJLoader_Transform_SAITO/applet/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/ObJLoader_Transform_SAITO/applet/._core.jar",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/ObJLoader_Transform_SAITO/applet/index.html",
+        "size": 4228,
+        "compressed": 1497,
+        "crc": "d40dd03f"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/ObJLoader_Transform_SAITO/applet/._index.html",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/ObJLoader_Transform_SAITO/applet/loading.gif",
+        "size": 1884,
+        "compressed": 1889,
+        "crc": "5893c3bb"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/ObJLoader_Transform_SAITO/applet/._loading.gif",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/ObJLoader_Transform_SAITO/applet/OBJLoader.jar",
+        "size": 24151,
+        "compressed": 22837,
+        "crc": "a36c851a"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/ObJLoader_Transform_SAITO/applet/._OBJLoader.jar",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/ObJLoader_Transform_SAITO/applet/ObJLoader_Transform_SAITO.jar",
+        "size": 216274,
+        "compressed": 211600,
+        "crc": "41b43394"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/ObJLoader_Transform_SAITO/applet/._ObJLoader_Transform_SAITO.jar",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/ObJLoader_Transform_SAITO/applet/ObJLoader_Transform_SAITO.java",
+        "size": 1763,
+        "compressed": 749,
+        "crc": "59e4d6fd"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/ObJLoader_Transform_SAITO/applet/._ObJLoader_Transform_SAITO.java",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/ObJLoader_Transform_SAITO/applet/ObJLoader_Transform_SAITO.pde",
+        "size": 1128,
+        "compressed": 526,
+        "crc": "9966cf63"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/ObJLoader_Transform_SAITO/applet/._ObJLoader_Transform_SAITO.pde",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/ObJLoader_Transform_SAITO/._applet",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/ObJLoader_Transform_SAITO/data/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "OBJLoader/examples/ObJLoader_Transform_SAITO/data/dma.mtl",
+        "size": 581,
+        "compressed": 136,
+        "crc": "4abf3592"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/ObJLoader_Transform_SAITO/data/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/ObJLoader_Transform_SAITO/data/._dma.mtl",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/ObJLoader_Transform_SAITO/data/dma.obj",
+        "size": 146225,
+        "compressed": 25425,
+        "crc": "dfa29a7e"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/ObJLoader_Transform_SAITO/data/._dma.obj",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/ObJLoader_Transform_SAITO/data/dma3.mtl",
+        "size": 207,
+        "compressed": 100,
+        "crc": "2c9eabbf"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/ObJLoader_Transform_SAITO/data/._dma3.mtl",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/ObJLoader_Transform_SAITO/data/dma3.obj",
+        "size": 146427,
+        "compressed": 25377,
+        "crc": "c41dafa4"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/ObJLoader_Transform_SAITO/data/._dma3.obj",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/ObJLoader_Transform_SAITO/data/dmatexture.jpg",
+        "size": 30598,
+        "compressed": 22024,
+        "crc": "b962533b"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/ObJLoader_Transform_SAITO/data/._dmatexture.jpg",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/ObJLoader_Transform_SAITO/data/dmatexture2.jpg",
+        "size": 47474,
+        "compressed": 37854,
+        "crc": "80592888"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/ObJLoader_Transform_SAITO/data/._dmatexture2.jpg",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/ObJLoader_Transform_SAITO/data/dmatexture3.jpg",
+        "size": 113716,
+        "compressed": 102822,
+        "crc": "a7314e99"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/ObJLoader_Transform_SAITO/data/._dmatexture3.jpg",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/ObJLoader_Transform_SAITO/._data",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/ObJLoader_Transform_SAITO/ObJLoader_Transform_SAITO.pde",
+        "size": 1128,
+        "compressed": 526,
+        "crc": "9966cf63"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/ObJLoader_Transform_SAITO/._ObJLoader_Transform_SAITO.pde",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/._ObJLoader_Transform_SAITO",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/ObJLoader_UV_MATTD/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "OBJLoader/examples/ObJLoader_UV_MATTD/applet/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "OBJLoader/examples/ObJLoader_UV_MATTD/applet/core.jar",
+        "size": 296656,
+        "compressed": 290820,
+        "crc": "0d06618c"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/ObJLoader_UV_MATTD/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/ObJLoader_UV_MATTD/applet/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/ObJLoader_UV_MATTD/applet/._core.jar",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/ObJLoader_UV_MATTD/applet/index.html",
+        "size": 4151,
+        "compressed": 1491,
+        "crc": "cdf1971a"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/ObJLoader_UV_MATTD/applet/._index.html",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/ObJLoader_UV_MATTD/applet/loading.gif",
+        "size": 1884,
+        "compressed": 1889,
+        "crc": "5893c3bb"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/ObJLoader_UV_MATTD/applet/._loading.gif",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/ObJLoader_UV_MATTD/applet/OBJLoader.jar",
+        "size": 24151,
+        "compressed": 22837,
+        "crc": "a36c851a"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/ObJLoader_UV_MATTD/applet/._OBJLoader.jar",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/ObJLoader_UV_MATTD/applet/ObJLoader_UV_MATTD.jar",
+        "size": 10207,
+        "compressed": 9815,
+        "crc": "07018828"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/ObJLoader_UV_MATTD/applet/._ObJLoader_UV_MATTD.jar",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/ObJLoader_UV_MATTD/applet/ObJLoader_UV_MATTD.java",
+        "size": 1611,
+        "compressed": 740,
+        "crc": "d979c5ba"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/ObJLoader_UV_MATTD/applet/._ObJLoader_UV_MATTD.java",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/ObJLoader_UV_MATTD/applet/ObJLoader_UV_MATTD.pde",
+        "size": 1009,
+        "compressed": 527,
+        "crc": "ee03771e"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/ObJLoader_UV_MATTD/applet/._ObJLoader_UV_MATTD.pde",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/ObJLoader_UV_MATTD/._applet",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/ObJLoader_UV_MATTD/data/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "OBJLoader/examples/ObJLoader_UV_MATTD/data/cube_sphere_test.mtl",
+        "size": 156,
+        "compressed": 122,
+        "crc": "34ef416f"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/ObJLoader_UV_MATTD/data/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/ObJLoader_UV_MATTD/data/._cube_sphere_test.mtl",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/ObJLoader_UV_MATTD/data/cube_sphere_test.obj",
+        "size": 18659,
+        "compressed": 3143,
+        "crc": "613a7ddd"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/ObJLoader_UV_MATTD/data/._cube_sphere_test.obj",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/ObJLoader_UV_MATTD/data/UVTest.png",
+        "size": 5124,
+        "compressed": 5081,
+        "crc": "25191499"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/ObJLoader_UV_MATTD/data/._UVTest.png",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/ObJLoader_UV_MATTD/._data",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/examples/ObJLoader_UV_MATTD/ObJLoader_UV_MATTD.pde",
+        "size": 1009,
+        "compressed": 527,
+        "crc": "ee03771e"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/ObJLoader_UV_MATTD/._ObJLoader_UV_MATTD.pde",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/examples/._ObJLoader_UV_MATTD",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/._examples",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/library/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "OBJLoader/library/OBJLoader.jar",
+        "size": 22232,
+        "compressed": 21079,
+        "crc": "6ecfc133"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/library/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/library/._OBJLoader.jar",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/._library",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/library.properties",
+        "size": 2122,
+        "compressed": 1066,
+        "crc": "d23f310f"
+      },
+      {
+        "name": "OBJLoader/reference/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "OBJLoader/reference/allclasses-frame.html",
+        "size": 1382,
+        "compressed": 560,
+        "crc": "475648fb"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/reference/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/reference/._allclasses-frame.html",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/reference/allclasses-noframe.html",
+        "size": 1242,
+        "compressed": 549,
+        "crc": "00011632"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/reference/._allclasses-noframe.html",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/reference/constant-values.html",
+        "size": 4892,
+        "compressed": 1202,
+        "crc": "4b044cf4"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/reference/._constant-values.html",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/reference/deprecated-list.html",
+        "size": 4828,
+        "compressed": 1204,
+        "crc": "4ced0fd6"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/reference/._deprecated-list.html",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/reference/help-doc.html",
+        "size": 8648,
+        "compressed": 2583,
+        "crc": "f2e9256d"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/reference/._help-doc.html",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/reference/index-all.html",
+        "size": 42531,
+        "compressed": 5877,
+        "crc": "9f1fa440"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/reference/._index-all.html",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/reference/index.html",
+        "size": 1278,
+        "compressed": 665,
+        "crc": "a7b301ba"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/reference/._index.html",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/reference/overview-tree.html",
+        "size": 5887,
+        "compressed": 1398,
+        "crc": "e2b5326e"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/reference/._overview-tree.html",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/reference/package-list",
+        "size": 16,
+        "compressed": 18,
+        "crc": "320af7dc"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/reference/._package-list",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/reference/resources/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "OBJLoader/reference/resources/inherit.gif",
+        "size": 57,
+        "compressed": 57,
+        "crc": "83fc4d1b"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/reference/resources/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/reference/resources/._inherit.gif",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/reference/._resources",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/reference/saito/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "OBJLoader/reference/saito/objloader/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "OBJLoader/reference/saito/objloader/BoundingBox.html",
+        "size": 10936,
+        "compressed": 2029,
+        "crc": "30607bf1"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/reference/saito/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/reference/saito/objloader/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/reference/saito/objloader/._BoundingBox.html",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/reference/saito/objloader/Debug.html",
+        "size": 12595,
+        "compressed": 2125,
+        "crc": "e142e1f4"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/reference/saito/objloader/._Debug.html",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/reference/saito/objloader/Face.html",
+        "size": 27319,
+        "compressed": 3794,
+        "crc": "38874f1d"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/reference/saito/objloader/._Face.html",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/reference/saito/objloader/Group.html",
+        "size": 10883,
+        "compressed": 2057,
+        "crc": "7d73590f"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/reference/saito/objloader/._Group.html",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/reference/saito/objloader/Material.html",
+        "size": 14155,
+        "compressed": 2402,
+        "crc": "d5da6780"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/reference/saito/objloader/._Material.html",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/reference/saito/objloader/OBJModel.html",
+        "size": 54104,
+        "compressed": 7895,
+        "crc": "9d604a84"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/reference/saito/objloader/._OBJModel.html",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/reference/saito/objloader/package-frame.html",
+        "size": 1410,
+        "compressed": 592,
+        "crc": "be1a419c"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/reference/saito/objloader/._package-frame.html",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/reference/saito/objloader/package-summary.html",
+        "size": 6488,
+        "compressed": 1377,
+        "crc": "2c991c01"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/reference/saito/objloader/._package-summary.html",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/reference/saito/objloader/package-tree.html",
+        "size": 5977,
+        "compressed": 1375,
+        "crc": "9a48e5ef"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/reference/saito/objloader/._package-tree.html",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/reference/saito/objloader/Segment.html",
+        "size": 18347,
+        "compressed": 2719,
+        "crc": "c0238b61"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/reference/saito/objloader/._Segment.html",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/reference/saito/._objloader",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/reference/._saito",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/reference/stylesheet.css",
+        "size": 3569,
+        "compressed": 1100,
+        "crc": "2c50cc0c"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/reference/._stylesheet.css",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/._reference",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/src/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "OBJLoader/src/saito/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "OBJLoader/src/saito/objloader/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "OBJLoader/src/saito/objloader/BoundingBox.java",
+        "size": 1639,
+        "compressed": 647,
+        "crc": "7f656631"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/src/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/src/saito/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/src/saito/objloader/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/src/saito/objloader/._BoundingBox.java",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/src/saito/objloader/Debug.java",
+        "size": 846,
+        "compressed": 285,
+        "crc": "18a84ae2"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/src/saito/objloader/._Debug.java",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/src/saito/objloader/Face.java",
+        "size": 6929,
+        "compressed": 2004,
+        "crc": "0889fe85"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/src/saito/objloader/._Face.java",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/src/saito/objloader/Group.java",
+        "size": 501,
+        "compressed": 277,
+        "crc": "dedd48e7"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/src/saito/objloader/._Group.java",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/src/saito/objloader/Material.java",
+        "size": 2847,
+        "compressed": 1051,
+        "crc": "ac47c806"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/src/saito/objloader/._Material.java",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/src/saito/objloader/OBJModel.java",
+        "size": 40499,
+        "compressed": 9634,
+        "crc": "cdc2ffc2"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/src/saito/objloader/._OBJModel.java",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "OBJLoader/src/saito/objloader/Segment.java",
+        "size": 5694,
+        "compressed": 1995,
+        "crc": "1dd740a2"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/src/saito/objloader/._Segment.java",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/src/saito/._objloader",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/src/._saito",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "__MACOSX/OBJLoader/._src",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      },
+      {
+        "name": "__MACOSX/._OBJLoader",
+        "size": 229,
+        "compressed": 137,
+        "crc": "2e8b369b"
+      }
+    ]
+  },
+  {
+    "path": "Previous_Team\\Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main.zip",
+    "members": [
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/Python_Parsing/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/Python_Parsing/InitialDemodSkeleton.py",
+        "size": 3835,
+        "compressed": 1566,
+        "crc": "aceff914"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/Python_Parsing/IridiumDuplex.py",
+        "size": 359,
+        "compressed": 233,
+        "crc": "b8a8ae88"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/Python_Parsing/Main-demodparse.py",
+        "size": 4818,
+        "compressed": 1965,
+        "crc": "292bb9db"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/Python_Parsing/diagnostics_satid_check.py",
+        "size": 4315,
+        "compressed": 1579,
+        "crc": "725edb55"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/Python_Parsing/doppler.py",
+        "size": 10881,
+        "compressed": 3572,
+        "crc": "ec4a1422"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/Python_Parsing/dopplershifts",
+        "size": 2221,
+        "compressed": 441,
+        "crc": "5648525e"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/Python_Parsing/dopplershiftsnew",
+        "size": 3803,
+        "compressed": 730,
+        "crc": "0f4d2ac2"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/Python_Parsing/parseiridiumframe.py",
+        "size": 828,
+        "compressed": 378,
+        "crc": "fba734ec"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/README.md",
+        "size": 180,
+        "compressed": 139,
+        "crc": "432355b9"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/C++/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/C++/prototyping.cpp",
+        "size": 12164,
+        "compressed": 3598,
+        "crc": "23e2ca0c"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/C++/sgp4.cpp",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/C++/sgp4.hpp",
+        "size": 49,
+        "compressed": 41,
+        "crc": "a2254f29"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/ISS.OEM_J2K_EPH.txt",
+        "size": 718587,
+        "compressed": 313637,
+        "crc": "a9191062"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/SLTrack.ini",
+        "size": 93,
+        "compressed": 92,
+        "crc": "f7ffd49f"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/TLEdl2.py",
+        "size": 8247,
+        "compressed": 2679,
+        "crc": "f6e8a7f7"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/TLEdownload.py",
+        "size": 6788,
+        "compressed": 2397,
+        "crc": "f3f34e1b"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/issErrorPlot.png",
+        "size": 66332,
+        "compressed": 61316,
+        "crc": "701085fa"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/issTest.py",
+        "size": 13765,
+        "compressed": 4134,
+        "crc": "136f5e39"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/iss_error_model.png",
+        "size": 131768,
+        "compressed": 121425,
+        "crc": "9b02045c"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/iss_validation.png",
+        "size": 112181,
+        "compressed": 101605,
+        "crc": "f5705e1e"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/SatIDmap.py",
+        "size": 1700,
+        "compressed": 581,
+        "crc": "25b8e70e"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/Satellite.py",
+        "size": 7849,
+        "compressed": 2525,
+        "crc": "beafafac"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile-2/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile-2/IridiumTLE-2.csv",
+        "size": 8883,
+        "compressed": 3210,
+        "crc": "2458c719"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile-2/IridiumTLE-2.json",
+        "size": 33718,
+        "compressed": 4121,
+        "crc": "cbf4028d"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile-2/IridiumTLE-2.mat",
+        "size": 71808,
+        "compressed": 6044,
+        "crc": "c4dea295"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile-2/OrbcommTLE-2.csv",
+        "size": 2046,
+        "compressed": 898,
+        "crc": "ba0f58d5"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile-2/OrbcommTLE-2.json",
+        "size": 7225,
+        "compressed": 1164,
+        "crc": "baf12389"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile-2/OrbcommTLE-2.mat",
+        "size": 15360,
+        "compressed": 1676,
+        "crc": "5f332169"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile-2/TLEs-2.csv",
+        "size": 10801,
+        "compressed": 3977,
+        "crc": "89a920aa"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile-2/TLEs-2.json",
+        "size": 40940,
+        "compressed": 5126,
+        "crc": "9f7d7c7c"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile-2/TLEs-2.mat",
+        "size": 87040,
+        "compressed": 7344,
+        "crc": "19fec020"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile/IridiumTLE-2.csv",
+        "size": 8844,
+        "compressed": 3152,
+        "crc": "96104091"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile/IridiumTLE-2.json",
+        "size": 33679,
+        "compressed": 4066,
+        "crc": "207f505f"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile/IridiumTLE-2.mat",
+        "size": 71808,
+        "compressed": 5957,
+        "crc": "c6d3033d"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile/IridiumTLE.csv",
+        "size": 8842,
+        "compressed": 3152,
+        "crc": "9f02979b"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile/IridiumTLE.json",
+        "size": 33677,
+        "compressed": 4068,
+        "crc": "5f3938dc"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile/IridiumTLE.mat",
+        "size": 71808,
+        "compressed": 5959,
+        "crc": "451cc94d"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile/OrbcommTLE-2.csv",
+        "size": 2044,
+        "compressed": 894,
+        "crc": "0ca7974e"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile/OrbcommTLE-2.json",
+        "size": 7223,
+        "compressed": 1141,
+        "crc": "42367209"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile/OrbcommTLE-2.mat",
+        "size": 15360,
+        "compressed": 1696,
+        "crc": "4dd46214"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile/OrbcommTLE.csv",
+        "size": 2043,
+        "compressed": 894,
+        "crc": "b3827a65"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile/OrbcommTLE.json",
+        "size": 7222,
+        "compressed": 1142,
+        "crc": "1dd1b751"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile/OrbcommTLE.mat",
+        "size": 15360,
+        "compressed": 1696,
+        "crc": "659ad2cd"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile/TLEs-2.csv",
+        "size": 10760,
+        "compressed": 3911,
+        "crc": "6c4e379d"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile/TLEs-2.json",
+        "size": 40899,
+        "compressed": 5069,
+        "crc": "0095571a"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile/TLEs-2.mat",
+        "size": 87040,
+        "compressed": 7273,
+        "crc": "cd8a3ece"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile/TLEs.csv",
+        "size": 10757,
+        "compressed": 3911,
+        "crc": "5b8a45ca"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile/TLEs.json",
+        "size": 40896,
+        "compressed": 5073,
+        "crc": "30c4cdb9"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/TLEfile/TLEs.mat",
+        "size": 87040,
+        "compressed": 7269,
+        "crc": "4d33e728"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/__pycache__/",
+        "size": 0,
+        "compressed": 0,
+        "crc": "00000000"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/__pycache__/SatIDmap.cpython-311.pyc",
+        "size": 2846,
+        "compressed": 1388,
+        "crc": "fe40710d"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/__pycache__/SatIDmap.cpython-314.pyc",
+        "size": 2554,
+        "compressed": 1298,
+        "crc": "de207f78"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/__pycache__/Satellite.cpython-311.pyc",
+        "size": 11654,
+        "compressed": 5581,
+        "crc": "0184f35e"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/__pycache__/Satellite.cpython-314.pyc",
+        "size": 11934,
+        "compressed": 5542,
+        "crc": "7bcb10dd"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/earth_texture.jpg",
+        "size": 238676,
+        "compressed": 222054,
+        "crc": "8b21e1cd"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/main_test_0.py",
+        "size": 2080,
+        "compressed": 958,
+        "crc": "b55a2d77"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/satVisVisualization.py",
+        "size": 15107,
+        "compressed": 4967,
+        "crc": "10f0008d"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/sat_visibility_globe.py",
+        "size": 14846,
+        "compressed": 4749,
+        "crc": "5be1f19c"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/satellite_visibility.gif",
+        "size": 2403566,
+        "compressed": 2399813,
+        "crc": "7ea2bc8a"
+      },
+      {
+        "name": "Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main/projProp/srcProp/test.py",
+        "size": 2346,
+        "compressed": 1102,
+        "crc": "bf76807c"
+      }
+    ]
+  },
+  {
+    "path": "Previous_Team\\Investigation-of-Low-Earth-Orbit-Satellite-Signals-Design-Project-2-main\\Honeywell-20261117T090616Z-1-002.zip",
+    "members": [
+      {
+        "name": "Honeywell/Subsystems/OLD_subsystem_graph.pdf",
+        "size": 19543,
+        "compressed": 15420,
+        "crc": "6c836d0b"
+      },
+      {
+        "name": "Honeywell/Documentation/Pictures/Subsystem_Arrow.HEIC",
+        "size": 1514782,
+        "compressed": 1515017,
+        "crc": "d06cc623"
+      },
+      {
+        "name": "Honeywell/Documentation/Pictures/Subsystem_Tasks.HEIC",
+        "size": 1555023,
+        "compressed": 1555263,
+        "crc": "8415998c"
+      },
+      {
+        "name": "Honeywell/Infomation Page.docx",
+        "size": 167468,
+        "compressed": 167498,
+        "crc": "2779bb5b"
+      },
+      {
+        "name": "Honeywell/Subsystems/SDR/orbcomm-rozhrani_02_06_2010.pdf",
+        "size": 774551,
+        "compressed": 703204,
+        "crc": "f6f8d385"
+      },
+      {
+        "name": "Honeywell/AEM4333-Build-Test-Proposal.docx",
+        "size": 18262,
+        "compressed": 18267,
+        "crc": "dc9e9446"
+      },
+      {
+        "name": "Honeywell/Notes/Charlie Tripp.docx",
+        "size": 8949,
+        "compressed": 8954,
+        "crc": "574964c4"
+      },
+      {
+        "name": "Honeywell/Subsystems/SDR/MATLAB Documentation.docx",
+        "size": 7209,
+        "compressed": 7214,
+        "crc": "7d273857"
+      },
+      {
+        "name": "Honeywell/Meeting Minutes 4_26.docx",
+        "size": 7327,
+        "compressed": 7332,
+        "crc": "aae802c8"
+      },
+      {
+        "name": "Honeywell/Subsystems/SDR/Wav2CI16.m",
+        "size": 816,
+        "compressed": 452,
+        "crc": "92b272aa"
+      },
+      {
+        "name": "Honeywell/Documentation/Potential Reading_Literature/kassas_uav_navigation_with_starlink.pdf",
+        "size": 1318501,
+        "compressed": 1225278,
+        "crc": "cd4ae322"
+      },
+      {
+        "name": "Honeywell/Meetings/First Meeting with Sponser.docx",
+        "size": 7484,
+        "compressed": 7489,
+        "crc": "0d3f2a91"
+      },
+      {
+        "name": "Honeywell/Systems/Derived System Requirements.xlsx",
+        "size": 7272,
+        "compressed": 6297,
+        "crc": "89d45d77"
+      },
+      {
+        "name": "Honeywell/SPRING_ Honeywell SoOP Gantt Chart.xlsx",
+        "size": 170352,
+        "compressed": 35421,
+        "crc": "a24d0207"
+      },
+      {
+        "name": "Honeywell/Fall Semester/FALL_Honeywell Gantt chart.xlsx",
+        "size": 32807,
+        "compressed": 25428,
+        "crc": "0c433598"
+      },
+      {
+        "name": "Honeywell/Meetings/Honeywell Meetings/HoneyWell Meeting 9_19_25.pptx",
+        "size": 744516,
+        "compressed": 744631,
+        "crc": "00fb1950"
+      },
+      {
+        "name": "Honeywell/Final Report 2.docx",
+        "size": 236830,
+        "compressed": 236870,
+        "crc": "659cacfe"
+      },
+      {
+        "name": "Honeywell/Systems/Task Assignment Notes.docx",
+        "size": 6683,
+        "compressed": 6688,
+        "crc": "8595ebc8"
+      },
+      {
+        "name": "Honeywell/Notes/Richard Bui_.docx",
+        "size": 188555,
+        "compressed": 188585,
+        "crc": "5b186deb"
+      },
+      {
+        "name": "Honeywell/Meetings/Honeywell Meetings/Honeywell Presentation 11_3_25.pptx",
+        "size": 601434,
+        "compressed": 601529,
+        "crc": "71938f9f"
+      },
+      {
+        "name": "Honeywell/Subsystems/SDR/USRP_B200mini_Data_Sheet-1.pdf",
+        "size": 1494794,
+        "compressed": 1299034,
+        "crc": "6a88e849"
+      },
+      {
+        "name": "Honeywell/Meetings/Instructor Meetings/Instructor Tag Up.pptx",
+        "size": 896548,
+        "compressed": 896688,
+        "crc": "d6b71f28"
+      },
+      {
+        "name": "Honeywell/Meetings/Instructor Meetings/Instructor Meeting 11_14.pptx",
+        "size": 401880,
+        "compressed": 401945,
+        "crc": "3bce42b1"
+      },
+      {
+        "name": "Honeywell/Presentations/Individual CDR.pptx",
+        "size": 4279078,
+        "compressed": 4279733,
+        "crc": "dc175156"
+      },
+      {
+        "name": "Honeywell/Meetings/Instructor Meetings/Instructor Tag Up 11_21.pptx",
+        "size": 1499140,
+        "compressed": 1499370,
+        "crc": "b977de58"
+      },
+      {
+        "name": "Honeywell/Subsystems/RawBreakup1_1.mat",
+        "size": 23097977,
+        "compressed": 23104101,
+        "crc": "29678247"
+      },
+      {
+        "name": "Honeywell/Presentations/Pre-PDR.pptx",
+        "size": 2016439,
+        "compressed": 2016749,
+        "crc": "197dfdd0"
+      },
+      {
+        "name": "Honeywell/Documentation/Potential Reading_Literature/Iridium - SoP.pdf",
+        "size": 2802913,
+        "compressed": 2189314,
+        "crc": "ea9fb447"
+      },
+      {
+        "name": "Honeywell/Systems/FMEA.xlsx",
+        "size": 34730,
+        "compressed": 13872,
+        "crc": "dda3f782"
+      },
+      {
+        "name": "Honeywell/Subsystems/SDR/Spring Signals/Iridium/4_5_2026_ci16/SpringSignal_1626Mhz_13_47.40.ci16",
+        "size": 49741824,
+        "compressed": 48411540,
+        "crc": "c194a57f"
+      },
+      {
+        "name": "Honeywell/Honeywell SoOP Final Report.docx",
+        "size": 3918836,
+        "compressed": 3919436,
+        "crc": "55c0d34a"
+      },
+      {
+        "name": "Honeywell/Honeywell SoOP Build Slides.pptx",
+        "size": 15696452,
+        "compressed": 15698852,
+        "crc": "2ab4ed53"
+      },
+      {
+        "name": "Honeywell/Documentation/Potential Reading_Literature/Navigation_with_Multi-Constellation_LEO_Satellite_Signals_of_Opportunity_Starlink_OneWeb_Orbcomm_and_Iridium.pdf",
+        "size": 5955187,
+        "compressed": 5848741,
+        "crc": "275f1430"
+      },
+      {
+        "name": "Honeywell/Subsystems/SDR/Spring Signals/Iridium/4_5_2026_ci16/SpringSignal_1626Mhz_14_41.59.ci16",
+        "size": 107479040,
+        "compressed": 95266986,
+        "crc": "a236b590"
+      },
+      {
+        "name": "Honeywell/Subsystems/SDR/Spring Signals/Iridium/4_5_2026_ci16/SpringSignal_1626Mhz_13_58.32.ci16",
+        "size": 105840640,
+        "compressed": 103472349,
+        "crc": "d4a9d926"
+      },
+      {
+        "name": "Honeywell/Subsystems/SDR/Spring Signals/Iridium/4_5_2026_Wav/14-46-28_1626000000Hz.wav",
+        "size": 106692688,
+        "compressed": 94630338,
+        "crc": "d58fd498"
+      },
+      {
+        "name": "Honeywell/Subsystems/SDR/Spring Signals/Iridium/4_5_2026_Wav/14-42-34_1626000000Hz.wav",
+        "size": 107741264,
+        "compressed": 95664233,
+        "crc": "ebde733c"
+      },
+      {
+        "name": "Honeywell/Subsystems/SDR/Spring Signals/Iridium/4_5_2026_Wav/14-48-07_1626000000Hz.wav",
+        "size": 107216976,
+        "compressed": 95125167,
+        "crc": "db20f316"
+      },
+      {
+        "name": "Honeywell/Subsystems/SDR/Spring Signals/Iridium/4_5_2026_ci16/SpringSignal_1626Mhz_14_42.23.ci16",
+        "size": 106430464,
+        "compressed": 94370330,
+        "crc": "71e4b0b8"
+      },
+      {
+        "name": "Honeywell/Subsystems/SDR/Spring Signals/Iridium/4_5_2026_Wav/14-40-39_1625000000Hz.wav",
+        "size": 131465296,
+        "compressed": 116633652,
+        "crc": "628444b8"
+      },
+      {
+        "name": "Honeywell/Subsystems/SDR/Spring Signals/Iridium/4_5_2026_ci16/SpringSignal_1626Mhz_14_43.13.ci16",
+        "size": 108462080,
+        "compressed": 96149743,
+        "crc": "66de013e"
+      },
+      {
+        "name": "Honeywell/Documentation/EKF Papers/sensors-20-05866-v2.pdf",
+        "size": 8826133,
+        "compressed": 8077788,
+        "crc": "6ebb0bb7"
+      },
+      {
+        "name": "Honeywell/Subsystems/SDR/Spring Signals/Iridium/4_5_2026_ci16/SpringSignal_1626Mhz_14_42.11.ci16",
+        "size": 107544576,
+        "compressed": 95296791,
+        "crc": "ed5ff1cb"
+      },
+      {
+        "name": "Honeywell/Subsystems/SDR/Spring Signals/Iridium/4_5_2026_Wav/14-48-19_1626000000Hz.wav",
+        "size": 105775184,
+        "compressed": 94002824,
+        "crc": "bdcd4509"
+      },
+      {
+        "name": "Honeywell/Subsystems/SDR/Spring Signals/Iridium/4_5_2026_Wav/14-45-24_1626000000Hz.wav",
+        "size": 105250896,
+        "compressed": 93343506,
+        "crc": "aa4a72dd"
+      },
+      {
+        "name": "Honeywell/Subsystems/SDR/Spring Signals/Iridium/4_5_2026_ci16/SpringSignal_1626Mhz_14_46.28.ci16",
+        "size": 106692608,
+        "compressed": 94630187,
+        "crc": "00574b20"
+      },
+      {
+        "name": "Honeywell/Subsystems/SDR/Spring Signals/Iridium/4_5_2026_ci16/SpringSignal_1626Mhz_14_48.07.ci16",
+        "size": 107216896,
+        "compressed": 95125013,
+        "crc": "9c5e4905"
+      },
+      {
+        "name": "Honeywell/Subsystems/SDR/Spring Signals/Iridium/4_5_2026_ci16/SpringSignal_1626Mhz_14_43.27.ci16",
+        "size": 105512960,
+        "compressed": 93563039,
+        "crc": "7846ae2d"
+      },
+      {
+        "name": "Honeywell/Subsystems/SDR/Spring Signals/Iridium/4_5_2026_Wav/14-42-11_1626000000Hz.wav",
+        "size": 107544656,
+        "compressed": 95296884,
+        "crc": "53177ba3"
+      },
+      {
+        "name": "Honeywell/Subsystems/SDR/Spring Signals/Iridium/4_5_2026_ci16/SpringSignal_1626Mhz_14_45.24.ci16",
+        "size": 105250816,
+        "compressed": 93343234,
+        "crc": "d64c4b47"
+      }
+    ]
+  }
+]

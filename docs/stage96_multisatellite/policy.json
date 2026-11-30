@@ -1,0 +1,22 @@
+{
+  "blind": true,
+  "receiver_reference_read": "after both blind session outputs are frozen",
+  "chronological_train_fraction": "first floor(2N/3) observations; last remainder held out",
+  "offsets": "persistent unconstrained per-satellite combined TX/RX intercepts, shared receiver drift",
+  "UTC": "one unknown +/-60s shift per session, no primary SV timing constraint",
+  "altitude_envelope_m": [
+    -1000,
+    10000
+  ],
+  "independent_height_evidence": null,
+  "globe_points": 48,
+  "lag_initializations": [
+    -50,
+    0,
+    50
+  ],
+  "satellite_associations": "orbit-derived unique within supplied catalog and timing search",
+  "sessions_linked": false,
+  "calibrated_measurement_covariance": null,
+  "production_admitted": 0
+}

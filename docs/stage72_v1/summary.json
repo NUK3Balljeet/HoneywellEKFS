@@ -1,0 +1,223 @@
+{
+  "small": {
+    "trials": 50,
+    "accepted": 48,
+    "reasons": {
+      "accepted": 48,
+      "nonstationary_variation": 2
+    },
+    "first_order_accepted": 50,
+    "mean_attitude_error_deg": 1.2997495621983766,
+    "mean_heading_error_deg": 0.04245328795815361,
+    "mean_accel_bias_error_mps2": 0.03553137120348179,
+    "mean_gyro_bias_error_radps": 6.55796785446578e-05,
+    "mean_nees17": 13.682327230751069,
+    "mean_nees_attitude": 2.8686646219749705,
+    "mean_heldout_nis9": 8.88258284268196,
+    "mean_joint_95": 1.0,
+    "mean_attitude_95": 0.9583333333333334,
+    "mean_heading_95": 0.9166666666666666,
+    "mean_fit_statistic": 5.6387707829193126,
+    "first_order_mean_attitude_error_deg": 1.2646169131271687,
+    "mean_nees17_reference95": [
+      15.390256799925778,
+      18.68865869032386
+    ]
+  },
+  "large": {
+    "trials": 50,
+    "accepted": 50,
+    "reasons": {
+      "accepted": 50
+    },
+    "first_order_accepted": 0,
+    "mean_attitude_error_deg": 1.30490979827886,
+    "mean_heading_error_deg": -0.3719986104419693,
+    "mean_accel_bias_error_mps2": 0.039832847462649944,
+    "mean_gyro_bias_error_radps": 6.586406334895873e-05,
+    "mean_nees17": 15.34352396799744,
+    "mean_nees_attitude": 3.3094438851865613,
+    "mean_heldout_nis9": 9.212771564807415,
+    "mean_joint_95": 0.96,
+    "mean_attitude_95": 0.94,
+    "mean_heading_95": 0.96,
+    "mean_fit_statistic": 5.3340116569299445,
+    "first_order_mean_attitude_error_deg": null,
+    "mean_nees17_reference95": [
+      15.421985494320184,
+      18.6537739113531
+    ]
+  },
+  "moving": {
+    "trials": 50,
+    "accepted": 0,
+    "reasons": {
+      "nonstationary_variation": 50
+    },
+    "first_order_accepted": 0,
+    "mean_attitude_error_deg": null,
+    "mean_heading_error_deg": null,
+    "mean_accel_bias_error_mps2": null,
+    "mean_gyro_bias_error_radps": null,
+    "mean_nees17": null,
+    "mean_nees_attitude": null,
+    "mean_heldout_nis9": null,
+    "mean_joint_95": null,
+    "mean_attitude_95": null,
+    "mean_heading_95": null,
+    "mean_fit_statistic": null,
+    "first_order_mean_attitude_error_deg": null
+  },
+  "unconfirmed_rest": {
+    "trials": 50,
+    "accepted": 0,
+    "reasons": {
+      "rest_not_independently_confirmed": 50
+    },
+    "first_order_accepted": 0,
+    "mean_attitude_error_deg": null,
+    "mean_heading_error_deg": null,
+    "mean_accel_bias_error_mps2": null,
+    "mean_gyro_bias_error_radps": null,
+    "mean_nees17": null,
+    "mean_nees_attitude": null,
+    "mean_heldout_nis9": null,
+    "mean_joint_95": null,
+    "mean_attitude_95": null,
+    "mean_heading_95": null,
+    "mean_fit_statistic": null,
+    "first_order_mean_attitude_error_deg": null
+  },
+  "poor_geometry": {
+    "trials": 50,
+    "accepted": 0,
+    "reasons": {
+      "ambiguous_field_geometry": 49,
+      "nonstationary_variation": 1
+    },
+    "first_order_accepted": 1,
+    "mean_attitude_error_deg": null,
+    "mean_heading_error_deg": null,
+    "mean_accel_bias_error_mps2": null,
+    "mean_gyro_bias_error_radps": null,
+    "mean_nees17": null,
+    "mean_nees_attitude": null,
+    "mean_heldout_nis9": null,
+    "mean_joint_95": null,
+    "mean_attitude_95": null,
+    "mean_heading_95": null,
+    "mean_fit_statistic": null,
+    "first_order_mean_attitude_error_deg": 111.5781652311234
+  },
+  "norm_interference": {
+    "trials": 50,
+    "accepted": 0,
+    "reasons": {
+      "invalid_magnetic: magnetic_magnitude_out_of_bounds": 50
+    },
+    "first_order_accepted": 0,
+    "mean_attitude_error_deg": null,
+    "mean_heading_error_deg": null,
+    "mean_accel_bias_error_mps2": null,
+    "mean_gyro_bias_error_radps": null,
+    "mean_nees17": null,
+    "mean_nees_attitude": null,
+    "mean_heldout_nis9": null,
+    "mean_joint_95": null,
+    "mean_attitude_95": null,
+    "mean_heading_95": null,
+    "mean_fit_statistic": null,
+    "first_order_mean_attitude_error_deg": null
+  },
+  "flagged_interference": {
+    "trials": 50,
+    "accepted": 0,
+    "reasons": {
+      "invalid_magnetic: external_magnetic_interference": 49,
+      "nonstationary_variation": 1
+    },
+    "first_order_accepted": 0,
+    "mean_attitude_error_deg": null,
+    "mean_heading_error_deg": null,
+    "mean_accel_bias_error_mps2": null,
+    "mean_gyro_bias_error_radps": null,
+    "mean_nees17": null,
+    "mean_nees_attitude": null,
+    "mean_heldout_nis9": null,
+    "mean_joint_95": null,
+    "mean_attitude_95": null,
+    "mean_heading_95": null,
+    "mean_fit_statistic": null,
+    "first_order_mean_attitude_error_deg": null
+  },
+  "wrong_mounting": {
+    "trials": 50,
+    "accepted": 48,
+    "reasons": {
+      "accepted": 48,
+      "static_vector_model_rejected": 2
+    },
+    "first_order_accepted": 0,
+    "mean_attitude_error_deg": 25.066114888964226,
+    "mean_heading_error_deg": 25.05409390982066,
+    "mean_accel_bias_error_mps2": 0.03984644829438116,
+    "mean_gyro_bias_error_radps": 7.596035053489358e-05,
+    "mean_nees17": 329.99668424598144,
+    "mean_nees_attitude": 312.7887892386074,
+    "mean_heldout_nis9": 165.75066180624353,
+    "mean_joint_95": 0.0,
+    "mean_attitude_95": 0.0,
+    "mean_heading_95": 0.0,
+    "mean_fit_statistic": 5.804958514833042,
+    "first_order_mean_attitude_error_deg": null,
+    "mean_nees17_reference95": [
+      15.390256799925778,
+      18.68865869032386
+    ]
+  },
+  "direction_interference": {
+    "trials": 50,
+    "accepted": 49,
+    "reasons": {
+      "accepted": 49,
+      "static_vector_model_rejected": 1
+    },
+    "first_order_accepted": 0,
+    "mean_attitude_error_deg": 25.054085049822536,
+    "mean_heading_error_deg": 25.047802335095415,
+    "mean_accel_bias_error_mps2": 0.036110669135303426,
+    "mean_gyro_bias_error_radps": 7.09114681950944e-05,
+    "mean_nees17": 327.1185346628784,
+    "mean_nees_attitude": 311.7344663391822,
+    "mean_heldout_nis9": 164.14021386520275,
+    "mean_joint_95": 0.0,
+    "mean_attitude_95": 0.0,
+    "mean_heading_95": 0.0,
+    "mean_fit_statistic": 6.668699954650841,
+    "first_order_mean_attitude_error_deg": null,
+    "mean_nees17_reference95": [
+      15.40635984969441,
+      18.670945398898127
+    ]
+  },
+  "false_stationary": {
+    "trials": 50,
+    "accepted": 0,
+    "reasons": {
+      "static_vector_model_rejected": 50
+    },
+    "first_order_accepted": 0,
+    "mean_attitude_error_deg": null,
+    "mean_heading_error_deg": null,
+    "mean_accel_bias_error_mps2": null,
+    "mean_gyro_bias_error_radps": null,
+    "mean_nees17": null,
+    "mean_nees_attitude": null,
+    "mean_heldout_nis9": null,
+    "mean_joint_95": null,
+    "mean_attitude_95": null,
+    "mean_heading_95": null,
+    "mean_fit_statistic": null,
+    "first_order_mean_attitude_error_deg": null
+  }
+}

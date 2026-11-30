@@ -1,0 +1,31 @@
+{
+  "benchmark": {
+    "eop_sha256": "f7c0e9e5033b92ecd2488cf20cdf015c8aa2229f3153eceafd17d862b19fc961",
+    "leap_sha256": "6cb6f5d4b819f2e568e25db4b0b26d89dedf031fdffb18bc94d40f4e94e268d7",
+    "polar_motion_x_rad": 5.95760535044725e-07,
+    "polar_motion_y_rad": 1.557375883713958e-06,
+    "predictive_eop": true,
+    "ut1_minus_utc_s": -0.06721952789560533
+  },
+  "common_utc": "2026-11-14T21:31:10.921728000Z",
+  "historical_EOP_coverage_only": {
+    "2026-10-30T23:59:00Z": {
+      "eop_sha256": "f7c0e9e5033b92ecd2488cf20cdf015c8aa2229f3153eceafd17d862b19fc961",
+      "leap_sha256": "6cb6f5d4b819f2e568e25db4b0b26d89dedf031fdffb18bc94d40f4e94e268d7",
+      "polar_motion_x_rad": 6.790201434826934e-07,
+      "polar_motion_y_rad": 1.5412911183114847e-06,
+      "predictive_eop": true,
+      "ut1_minus_utc_s": -0.053830688541666664
+    },
+    "2026-10-31T00:41:06.203Z": {
+      "eop_sha256": "f7c0e9e5033b92ecd2488cf20cdf015c8aa2229f3153eceafd17d862b19fc961",
+      "leap_sha256": "6cb6f5d4b819f2e568e25db4b0b26d89dedf031fdffb18bc94d40f4e94e268d7",
+      "polar_motion_x_rad": 6.788372570907293e-07,
+      "polar_motion_y_rad": 1.5412877984566562e-06,
+      "predictive_eop": true,
+      "ut1_minus_utc_s": -0.053851157880186344
+    }
+  },
+  "historical_EOP_probe_meaning": "generic frame vector only, NOT a satellite trajectory",
+  "leap_expiry_utc": "2027-06-28"
+}

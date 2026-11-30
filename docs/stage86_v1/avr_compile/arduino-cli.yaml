@@ -1,0 +1,6 @@
+directories:
+  data: "C:\\Users\\vardh\\AppData\\Local\\Arduino15"
+  downloads: "C:\\Users\\vardh\\OneDrive\\Documents\\HoneywellEKFS\\docs\\stage86_v1\\avr_compile\\downloads"
+  user: "C:\\Users\\vardh\\OneDrive\\Documents\\HoneywellEKFS\\docs\\stage86_v1\\avr_compile\\user"
+build_cache:
+  path: "C:\\Users\\vardh\\OneDrive\\Documents\\HoneywellEKFS\\docs\\stage86_v1\\avr_compile\\cache"

@@ -1,0 +1,21 @@
+[
+  {
+    "key": "mirror_fork_first_rows",
+    "url": "https://datasets-server.huggingface.co/first-rows?dataset=oxzoid%2Fspace-track-tle-history&config=default&split=train",
+    "attempted_utc": "2026-11-15T04:02:30.291166+00:00",
+    "status": 200,
+    "bytes": 38915,
+    "truncated": false,
+    "response_file": "mirror_fork_first_rows.txt"
+  },
+  {
+    "key": "mirror_fork_readme",
+    "url": "https://huggingface.co/datasets/oxzoid/space-track-tle-history/raw/main/README.md",
+    "attempted_utc": "2026-11-15T04:02:30.493148+00:00",
+    "status": 200,
+    "bytes": 9159,
+    "truncated": false,
+    "response_file": "mirror_fork_readme.txt",
+    "error": "'charmap' codec can't encode character '\\u2190' in position 1701: character maps to <undefined>"
+  }
+]

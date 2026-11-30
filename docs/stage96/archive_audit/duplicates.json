@@ -1,0 +1,23 @@
+[
+  {
+    "new_path": "SattliteRAWDATA\\SATDATA\\10_30_2026_NewCapture\\predicted_SAT_overhead_10-30-2026.pdf",
+    "existing_source": "Honeywell 2026 Fall -20261115T004107Z-1-003.zip!Honeywell 2026 Fall /Tyson/10_30_2026_NewCapture/predicted_SAT_overhead_10-30-2026.pdf",
+    "bytes": 534531,
+    "sha256": "6e4f06a5b4f777e89c4f2a8dd456fff7986ef3174e9281083c80aefc1bf3e796",
+    "relationship": "byte_identical"
+  },
+  {
+    "new_path": "SattliteRAWDATA\\SATDATA\\Data\\capture_ira.iq",
+    "existing_source": "Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /Tyson/Data/capture_ira.iq",
+    "bytes": 144000000,
+    "sha256": "a6bd57e580e1e873231b6ad522197c21dfa7972609681f816f7e667eae4ea4a3",
+    "relationship": "byte_identical"
+  },
+  {
+    "new_path": "SattliteRAWDATA\\SATDATA\\Iridium140.pdf",
+    "existing_source": "Honeywell 2026 Fall -20261115T004107Z-1-003.zip!Honeywell 2026 Fall /Tyson/Iridium140.pdf",
+    "bytes": 262106,
+    "sha256": "103990798f648077a9b83b804132f0e10d219f097e9b5492bb54dc9185a2567e",
+    "relationship": "byte_identical"
+  }
+]

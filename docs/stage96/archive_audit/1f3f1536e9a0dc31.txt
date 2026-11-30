@@ -1,0 +1,50 @@
+PAGE 1
+Predicted SAT 10/30/2026 
+6:30 – 7:02 pm 
+Location: UMN 
+ 
+Narum 1 
+ 
+Time: 6 pm 
+Iridium SAT: 172 
+ 
+ 
+
+PAGE 2
+Predicted SAT 10/30/2026 
+6:30 – 7:02 pm 
+Location: UMN 
+ 
+Narum 2 
+ 
+Time: 6:30 pm 
+Iridium SAT: 118 
+ 
+ 
+
+PAGE 3
+Predicted SAT 10/30/2026 
+6:30 – 7:02 pm 
+Location: UMN 
+ 
+Narum 3 
+ 
+Time: 6:59:30 pm 
+Iridium SAT: 126, 167 
+ 
+ 
+
+PAGE 4
+Predicted SAT 10/30/2026 
+6:30 – 7:02 pm 
+Location: UMN 
+ 
+Narum 4 
+ 
+Time: 7:00:25 pm 
+Iridium SAT: 126, 167, 132 
+ 
+ 
+This is the last second that you should be able to have 3 satellites in view.  
+ 
+If you start at 6:59 pm and end at 7:01 pm you should see 3 satellites in your capture. 

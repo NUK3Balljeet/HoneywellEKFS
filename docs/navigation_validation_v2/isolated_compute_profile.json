@@ -1,0 +1,256 @@
+{
+  "scope": "synthetic preloaded inputs; no competing matrix/test process; ordinary OS background uncontrolled",
+  "physical_latency_measured": false,
+  "SGP4_measured_in_this_profile": false,
+  "processor": "Intel64 Family 6 Model 204 Stepping 2, GenuineIntel",
+  "python": "3.14.7",
+  "synthetic_parameters": {
+    "duration_s": 20,
+    "dt_s": 0.1,
+    "raw_imu_hz": 100,
+    "magnetic_hz": 2.0,
+    "pressure_hz": 2.0,
+    "doppler_hz": 1.0,
+    "accel_density_mps2_per_sqrt_hz": 0.01,
+    "gyro_density_radps_per_sqrt_hz": 0.0001,
+    "accel_bias_rw_mps2_per_sqrt_s": 0.0001,
+    "gyro_bias_rw_radps_per_sqrt_s": 2e-06,
+    "magnetic_sigma_t": 5e-07,
+    "pressure_sigma_pa": 2.0,
+    "reference_sigma_pa": 10.0,
+    "barometric_bias_sigma_m": 1.0,
+    "barometric_bias_rw_m_per_sqrt_s": 0.01,
+    "doppler_sigma_hz": 1.0,
+    "synthetic_carrier_hz": 1000000000.0,
+    "transmitter_sigma_fractional": 2e-10,
+    "oscillator_sigma_fractional": 2e-07,
+    "oscillator_drift_sigma_per_s": 1e-09,
+    "oscillator_rw_per_sqrt_s": 1e-10,
+    "oscillator_drift_rw_per_s_per_sqrt_s": 1e-12,
+    "horizontal_prior_sigma_m": 1000.0,
+    "vertical_prior_sigma_m": 30.0,
+    "velocity_prior_sigma_mps": 0.5,
+    "accel_bias_prior_sigma_mps2": 0.03,
+    "gyro_bias_prior_sigma_radps": 0.0003,
+    "gate_probability": 0.99,
+    "minimum_elevation_deg": 5.0
+  },
+  "runs": [
+    {
+      "configuration": "imu",
+      "repeat": 0,
+      "wall_compute_s": 1.4741855000029318,
+      "timing": {
+        "prediction": {
+          "calls": 200,
+          "mean_ms": 7.098495499999999,
+          "p95_ms": 8.991605,
+          "max_ms": 10.8429
+        }
+      },
+      "failure": null
+    },
+    {
+      "configuration": "imu",
+      "repeat": 1,
+      "wall_compute_s": 1.6915956000157166,
+      "timing": {
+        "prediction": {
+          "calls": 200,
+          "mean_ms": 8.182261500000001,
+          "p95_ms": 11.295194999999994,
+          "max_ms": 17.9861
+        }
+      },
+      "failure": null
+    },
+    {
+      "configuration": "imu",
+      "repeat": 2,
+      "wall_compute_s": 1.5420983999792952,
+      "timing": {
+        "prediction": {
+          "calls": 200,
+          "mean_ms": 7.4100935,
+          "p95_ms": 10.477654999999988,
+          "max_ms": 18.497
+        }
+      },
+      "failure": null
+    },
+    {
+      "configuration": "mag_baro",
+      "repeat": 0,
+      "wall_compute_s": 1.8192118000006303,
+      "timing": {
+        "prediction": {
+          "calls": 200,
+          "mean_ms": 7.280121999999999,
+          "p95_ms": 11.900164999999996,
+          "max_ms": 18.8961
+        },
+        "magnetic": {
+          "calls": 40,
+          "mean_ms": 4.452465,
+          "p95_ms": 5.6362,
+          "max_ms": 14.3842
+        },
+        "pressure": {
+          "calls": 40,
+          "mean_ms": 3.0010424999999996,
+          "p95_ms": 5.283499999999999,
+          "max_ms": 5.7405
+        }
+      },
+      "failure": null
+    },
+    {
+      "configuration": "mag_baro",
+      "repeat": 1,
+      "wall_compute_s": 1.6723589000175707,
+      "timing": {
+        "prediction": {
+          "calls": 200,
+          "mean_ms": 6.615975,
+          "p95_ms": 8.715659999999998,
+          "max_ms": 9.8301
+        },
+        "magnetic": {
+          "calls": 40,
+          "mean_ms": 4.265735,
+          "p95_ms": 5.732294999999995,
+          "max_ms": 10.3118
+        },
+        "pressure": {
+          "calls": 40,
+          "mean_ms": 2.7860375,
+          "p95_ms": 4.302609999999998,
+          "max_ms": 5.298
+        }
+      },
+      "failure": null
+    },
+    {
+      "configuration": "mag_baro",
+      "repeat": 2,
+      "wall_compute_s": 1.6775152999907732,
+      "timing": {
+        "prediction": {
+          "calls": 200,
+          "mean_ms": 6.708202000000001,
+          "p95_ms": 8.29121,
+          "max_ms": 9.1397
+        },
+        "magnetic": {
+          "calls": 40,
+          "mean_ms": 4.16614,
+          "p95_ms": 5.4009,
+          "max_ms": 5.5296
+        },
+        "pressure": {
+          "calls": 40,
+          "mean_ms": 2.682105,
+          "p95_ms": 4.128324999999999,
+          "max_ms": 4.5949
+        }
+      },
+      "failure": null
+    },
+    {
+      "configuration": "full",
+      "repeat": 0,
+      "wall_compute_s": 1.8608632999821566,
+      "timing": {
+        "prediction": {
+          "calls": 200,
+          "mean_ms": 6.870718500000001,
+          "p95_ms": 8.313669999999998,
+          "max_ms": 9.9168
+        },
+        "magnetic": {
+          "calls": 40,
+          "mean_ms": 4.420375,
+          "p95_ms": 5.6259749999999995,
+          "max_ms": 5.9677
+        },
+        "pressure": {
+          "calls": 40,
+          "mean_ms": 2.8700425000000003,
+          "p95_ms": 4.280065,
+          "max_ms": 6.2123
+        },
+        "doppler": {
+          "calls": 20,
+          "mean_ms": 6.378365,
+          "p95_ms": 7.627460000000001,
+          "max_ms": 8.8465
+        }
+      },
+      "failure": null
+    },
+    {
+      "configuration": "full",
+      "repeat": 1,
+      "wall_compute_s": 1.83598690002691,
+      "timing": {
+        "prediction": {
+          "calls": 200,
+          "mean_ms": 6.800452499999999,
+          "p95_ms": 8.32687,
+          "max_ms": 9.5508
+        },
+        "magnetic": {
+          "calls": 40,
+          "mean_ms": 4.244854999999999,
+          "p95_ms": 5.230849999999999,
+          "max_ms": 5.7913
+        },
+        "pressure": {
+          "calls": 40,
+          "mean_ms": 2.877275,
+          "p95_ms": 3.9618700000000002,
+          "max_ms": 4.7945
+        },
+        "doppler": {
+          "calls": 20,
+          "mean_ms": 6.0559449999999995,
+          "p95_ms": 6.834550000000002,
+          "max_ms": 8.6386
+        }
+      },
+      "failure": null
+    },
+    {
+      "configuration": "full",
+      "repeat": 2,
+      "wall_compute_s": 1.8665786999918055,
+      "timing": {
+        "prediction": {
+          "calls": 200,
+          "mean_ms": 6.9282115,
+          "p95_ms": 8.27107,
+          "max_ms": 10.445
+        },
+        "magnetic": {
+          "calls": 40,
+          "mean_ms": 4.3837425,
+          "p95_ms": 5.261594999999998,
+          "max_ms": 7.2095
+        },
+        "pressure": {
+          "calls": 40,
+          "mean_ms": 2.852245,
+          "p95_ms": 4.14781,
+          "max_ms": 4.3738
+        },
+        "doppler": {
+          "calls": 20,
+          "mean_ms": 5.9651499999999995,
+          "p95_ms": 6.778275,
+          "max_ms": 6.8082
+        }
+      },
+      "failure": null
+    }
+  ]
+}

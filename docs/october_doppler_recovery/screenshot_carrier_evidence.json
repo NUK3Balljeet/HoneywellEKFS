@@ -1,0 +1,16 @@
+[
+  {
+    "source": "Honeywell 2026 Fall -20261115T004107Z-1-001.zip!Honeywell 2026 Fall /Tyson/Data/Decoded Signal Results.pptx!ppt/media/image8.png",
+    "kind": "manual screenshot reading; not original CSV",
+    "row": 2,
+    "received_rf_hz": 1626236738,
+    "printed_nominal_channel7_offset_hz": -34095.333333333336,
+    "implied_nominal_hz": 1626270833.3333333
+  },
+  {
+    "row": 6,
+    "received_rf_hz": 1626302948,
+    "printed_nominal_channel7_offset_hz": 32114.666666666664,
+    "implied_nominal_hz": 1626270833.3333333
+  }
+]

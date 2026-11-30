@@ -1,0 +1,25 @@
+{
+  "source": "SYNTHETIC_CPU_BENCHMARK_NO_REAL_RECORDING",
+  "samples": 50,
+  "warmups": 5,
+  "state_dimension": 17,
+  "input_interval_s": 0.05,
+  "internal_max_step_s": 0.01,
+  "mean_runtime_ms": 5.713264000000001,
+  "median_runtime_ms": 5.6024,
+  "p95_runtime_ms": 6.294599999999999,
+  "maximum_runtime_ms": 6.8261,
+  "hardware_noise_parameters": false,
+  "synthetic_noise_amplitudes": [
+    0.003,
+    0.0001,
+    1e-05,
+    1e-07,
+    1e-09,
+    1e-11
+  ],
+  "synthetic_covariance": "identity17 for workload only, not a navigation prior",
+  "physical_sensor_to_navigation_latency_measured": false,
+  "navigation_admitted": false,
+  "limitation": "Existing nominal+covariance prediction only, no initialization/corrections/IO, single host workload; not an end-to-end real-time guarantee."
+}

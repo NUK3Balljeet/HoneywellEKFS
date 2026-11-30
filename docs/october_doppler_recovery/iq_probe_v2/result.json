@@ -1,0 +1,1990 @@
+{
+  "schema": "honeywell.october-iq-probe/1",
+  "source_archive": "Honeywell 2026 Fall -20261115T004107Z-1-003.zip",
+  "member": "Honeywell 2026 Fall /Tyson/Data/capture_ira_5min.iq",
+  "full_iq_fingerprint": {
+    "size": 1440000000,
+    "sha256": "d83e4c53ecc22b7cf01d401c806841eb5ecbd55bc036f38d00ad462dad91add1",
+    "first_144MB_sha256": "2bb673d6a4c272b8b87aaaabf1e1b03d0d2ed53d8d3317d98b461d429c00000f"
+  },
+  "analyzed_complex_samples": 2764800,
+  "probes": [
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 62974320,
+      "fft_peak_baseband_hz": 503906.25,
+      "tone_rf_hypothesis_hz": 1626303922.541138,
+      "signed_carrier_relative_hypothesis_hz": 33089.20780467987,
+      "fit_center_file_time_hypothesis_s": 26.24378,
+      "phase_linearity_rms_rad": 0.12867977927287746,
+      "window_sha256": "f165b6c568cdec783a15c10d4b3f9b711c8aa94f1704d2fd8fa872c05c0272d3",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626303894.1952267,
+          "signed_carrier_relative_hypothesis_hz": 33060.86189341545,
+          "phase_linearity_rms_rad": 0.191502506738785
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626303905.8868675,
+          "signed_carrier_relative_hypothesis_hz": 33072.55353426933,
+          "phase_linearity_rms_rad": 0.19376826633013022
+        }
+      ],
+      "figure_index": 0,
+      "figure_time_s": 26.24329994160259,
+      "figure_frequency_relative_hz": 33067.39441103373,
+      "tone_minus_figure_hypothesis_hz": 21.813393646138138
+    },
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 173346876,
+      "fft_peak_baseband_hz": 502734.375,
+      "tone_rf_hypothesis_hz": 1626302413.0677173,
+      "signed_carrier_relative_hypothesis_hz": 31579.734384059906,
+      "fit_center_file_time_hypothesis_s": 72.234265,
+      "phase_linearity_rms_rad": 0.23298009781306722,
+      "window_sha256": "54df0a996b86404779d836213936c2dda0b61c5a97b6e56536e48aea28cb2ea8",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626302291.9756436,
+          "signed_carrier_relative_hypothesis_hz": 31458.642310380936,
+          "phase_linearity_rms_rad": 0.30236471824829075
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626302301.9820504,
+          "signed_carrier_relative_hypothesis_hz": 31468.648717164993,
+          "phase_linearity_rms_rad": 0.29352154593433444
+        }
+      ],
+      "figure_index": 1,
+      "figure_time_s": 72.23186494744589,
+      "figure_frequency_relative_hz": 31477.379505430687,
+      "tone_minus_figure_hypothesis_hz": 102.35487862921946
+    },
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 183716292,
+      "fft_peak_baseband_hz": 501562.5,
+      "tone_rf_hypothesis_hz": 1626302150.9868543,
+      "signed_carrier_relative_hypothesis_hz": 31317.653521060944,
+      "fit_center_file_time_hypothesis_s": 76.55400166666666,
+      "phase_linearity_rms_rad": 0.14336263368584545,
+      "window_sha256": "2129a83e829e95ba168f4dede1776cada92b5b936643745b77102f6058f1d140",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626302140.6577551,
+          "signed_carrier_relative_hypothesis_hz": 31307.32442188263,
+          "phase_linearity_rms_rad": 0.1920084471591217
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626302137.2996004,
+          "signed_carrier_relative_hypothesis_hz": 31303.966267108917,
+          "phase_linearity_rms_rad": 0.18487951945653242
+        }
+      ],
+      "figure_index": 2,
+      "figure_time_s": 76.55245482877082,
+      "figure_frequency_relative_hz": 31293.860143517937,
+      "tone_minus_figure_hypothesis_hz": 23.7933775430065
+    },
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 194084175,
+      "fft_peak_baseband_hz": 501562.5,
+      "tone_rf_hypothesis_hz": 1626301836.7948048,
+      "signed_carrier_relative_hypothesis_hz": 31003.461471557617,
+      "fit_center_file_time_hypothesis_s": 80.87416625,
+      "phase_linearity_rms_rad": 0.1055930298547506,
+      "window_sha256": "2fb2bce17442fbe998234ab4ddecd3d29d3064e573c59f479282704d565cd976",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626301925.733915,
+          "signed_carrier_relative_hypothesis_hz": 31092.4005818367,
+          "phase_linearity_rms_rad": 0.12461278821230828
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626301917.432212,
+          "signed_carrier_relative_hypothesis_hz": 31084.098878860474,
+          "phase_linearity_rms_rad": 0.1267802613189982
+        }
+      ],
+      "figure_index": 3,
+      "figure_time_s": 80.87240619321564,
+      "figure_frequency_relative_hz": 31094.23366353925,
+      "tone_minus_figure_hypothesis_hz": -90.7721919816322
+    },
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 204451135,
+      "fft_peak_baseband_hz": 501562.5,
+      "tone_rf_hypothesis_hz": 1626301766.800925,
+      "signed_carrier_relative_hypothesis_hz": 30933.467591762543,
+      "fit_center_file_time_hypothesis_s": 85.19373291666666,
+      "phase_linearity_rms_rad": 0.12836363018263178,
+      "window_sha256": "24de654e16df214f54ce7528700dfbdfedd90957fe33382d0b8e9f7a996e0f1d",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626301713.3414152,
+          "signed_carrier_relative_hypothesis_hz": 30880.008081912994,
+          "phase_linearity_rms_rad": 0.134856078659415
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626301715.339294,
+          "signed_carrier_relative_hypothesis_hz": 30882.005960702896,
+          "phase_linearity_rms_rad": 0.12872903332757776
+        }
+      ],
+      "figure_index": 4,
+      "figure_time_s": 85.19197272091374,
+      "figure_frequency_relative_hz": 30888.26077387056,
+      "tone_minus_figure_hypothesis_hz": 45.20681789198352
+    },
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 214818580,
+      "fft_peak_baseband_hz": 501562.5,
+      "tone_rf_hypothesis_hz": 1626301483.7545536,
+      "signed_carrier_relative_hypothesis_hz": 30650.42122030258,
+      "fit_center_file_time_hypothesis_s": 89.51350166666667,
+      "phase_linearity_rms_rad": 0.1074489162189369,
+      "window_sha256": "51d078bf54a5472292fae6104389e5e80225e7c1dcdd0d3c118a1a24a7126574",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626301489.4250226,
+          "signed_carrier_relative_hypothesis_hz": 30656.09168934822,
+          "phase_linearity_rms_rad": 0.15699796652055878
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626301493.1383638,
+          "signed_carrier_relative_hypothesis_hz": 30659.805030584335,
+          "phase_linearity_rms_rad": 0.149279340129553
+        }
+      ],
+      "figure_index": 5,
+      "figure_time_s": 89.511741794268,
+      "figure_frequency_relative_hz": 30666.349849273167,
+      "tone_minus_figure_hypothesis_hz": -15.928628970585123
+    },
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 225186391,
+      "fft_peak_baseband_hz": 501562.5,
+      "tone_rf_hypothesis_hz": 1626301307.8619,
+      "signed_carrier_relative_hypothesis_hz": 30474.52856683731,
+      "fit_center_file_time_hypothesis_s": 93.83384958333333,
+      "phase_linearity_rms_rad": 0.07073627752399159,
+      "window_sha256": "fcbc2e3f9711f41e7b97be09bbdb8a3db142e9b543aecd7603e70433edc3d764",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626301250.54528,
+          "signed_carrier_relative_hypothesis_hz": 30417.211946725845,
+          "phase_linearity_rms_rad": 0.16977590247097576
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626301244.9902322,
+          "signed_carrier_relative_hypothesis_hz": 30411.656898975372,
+          "phase_linearity_rms_rad": 0.16185262923035929
+        }
+      ],
+      "figure_index": 6,
+      "figure_time_s": 93.83166294288543,
+      "figure_frequency_relative_hz": 30426.29133626024,
+      "tone_minus_figure_hypothesis_hz": 48.23723057706957
+    },
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 235555150,
+      "fft_peak_baseband_hz": 501562.5,
+      "tone_rf_hypothesis_hz": 1626301018.924664,
+      "signed_carrier_relative_hypothesis_hz": 30185.591330766678,
+      "fit_center_file_time_hypothesis_s": 98.1520325,
+      "phase_linearity_rms_rad": 0.1501716990368189,
+      "window_sha256": "d76b30b68e16103f05e2b061334373ae3ee6f9d10dd89d0f23f67944b3a4c0af",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626301044.8998263,
+          "signed_carrier_relative_hypothesis_hz": 30211.566493034363,
+          "phase_linearity_rms_rad": 0.20980661073741397
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626301041.9780357,
+          "signed_carrier_relative_hypothesis_hz": 30208.64470243454,
+          "phase_linearity_rms_rad": 0.20878196889747275
+        }
+      ],
+      "figure_index": 7,
+      "figure_time_s": 98.15197922155347,
+      "figure_frequency_relative_hz": 30213.921133743635,
+      "tone_minus_figure_hypothesis_hz": -28.32980297695758
+    },
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 245923009,
+      "fft_peak_baseband_hz": 500390.625,
+      "tone_rf_hypothesis_hz": 1626300714.646368,
+      "signed_carrier_relative_hypothesis_hz": 29881.313034772873,
+      "fit_center_file_time_hypothesis_s": 102.47218708333334,
+      "phase_linearity_rms_rad": 0.1285661528504799,
+      "window_sha256": "6d543627be824cbc16297c64c30ebc3d546b718ccc6a47e972b73b896685ecc3",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626300770.5939984,
+          "signed_carrier_relative_hypothesis_hz": 29937.2606651783,
+          "phase_linearity_rms_rad": 0.16780881228872116
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626300777.1048553,
+          "signed_carrier_relative_hypothesis_hz": 29943.771522045135,
+          "phase_linearity_rms_rad": 0.1589871330628632
+        }
+      ],
+      "figure_index": 8,
+      "figure_time_s": 102.47192062473653,
+      "figure_frequency_relative_hz": 29940.806199091265,
+      "tone_minus_figure_hypothesis_hz": -59.49316431839179
+    },
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 256289142,
+      "fft_peak_baseband_hz": 500390.625,
+      "tone_rf_hypothesis_hz": 1626300482.5730927,
+      "signed_carrier_relative_hypothesis_hz": 29649.23975944519,
+      "fit_center_file_time_hypothesis_s": 106.7935425,
+      "phase_linearity_rms_rad": 0.09665699847797334,
+      "window_sha256": "049129d1245de9722b312ff064852ecd19cc815ac924b3148571ec097dce0aac",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626300469.2006676,
+          "signed_carrier_relative_hypothesis_hz": 29635.867334365845,
+          "phase_linearity_rms_rad": 0.3399222364442972
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626300478.410897,
+          "signed_carrier_relative_hypothesis_hz": 29645.077563762665,
+          "phase_linearity_rms_rad": 0.3214674242353511
+        }
+      ],
+      "figure_index": 9,
+      "figure_time_s": 106.79114249277704,
+      "figure_frequency_relative_hz": 29672.83504525366,
+      "tone_minus_figure_hypothesis_hz": -23.59528580847109
+    },
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 266657536,
+      "fft_peak_baseband_hz": 500390.625,
+      "tone_rf_hypothesis_hz": 1626300233.5558202,
+      "signed_carrier_relative_hypothesis_hz": 29400.22248697281,
+      "fit_center_file_time_hypothesis_s": 111.11221333333333,
+      "phase_linearity_rms_rad": 0.23473384445872428,
+      "window_sha256": "745049f8254e0ff64caf21b2c8af49d1fdd2f4162ba6d0b32339569e75b17a08",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626300226.7510686,
+          "signed_carrier_relative_hypothesis_hz": 29393.41773533821,
+          "phase_linearity_rms_rad": 0.20228683849921
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626300226.1572795,
+          "signed_carrier_relative_hypothesis_hz": 29392.823946237564,
+          "phase_linearity_rms_rad": 0.19573052883901926
+        }
+      ],
+      "figure_index": 10,
+      "figure_time_s": 111.11130686220297,
+      "figure_frequency_relative_hz": 29395.235620359108,
+      "tone_minus_figure_hypothesis_hz": 4.98686661370084
+    },
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 277025323,
+      "fft_peak_baseband_hz": 500390.625,
+      "tone_rf_hypothesis_hz": 1626300064.7811658,
+      "signed_carrier_relative_hypothesis_hz": 29231.44783258438,
+      "fit_center_file_time_hypothesis_s": 115.43169791666666,
+      "phase_linearity_rms_rad": 0.14207067266001064,
+      "window_sha256": "037f74b0f02c2bc46fe7fdef8b5d997a549573ee97d809f851ee74fe1494b95f",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626299950.6089482,
+          "signed_carrier_relative_hypothesis_hz": 29117.275614976883,
+          "phase_linearity_rms_rad": 0.18148659172353274
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626299940.2005439,
+          "signed_carrier_relative_hypothesis_hz": 29106.867210626602,
+          "phase_linearity_rms_rad": 0.1849155050888618
+        }
+      ],
+      "figure_index": 11,
+      "figure_time_s": 115.43121771751655,
+      "figure_frequency_relative_hz": 29092.676606111574,
+      "tone_minus_figure_hypothesis_hz": 138.77122647280703
+    },
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 319144582,
+      "fft_peak_baseband_hz": 498046.875,
+      "tone_rf_hypothesis_hz": 1626298374.4160223,
+      "signed_carrier_relative_hypothesis_hz": 27541.08268904686,
+      "fit_center_file_time_hypothesis_s": 132.98202916666668,
+      "phase_linearity_rms_rad": 0.20215012293089868,
+      "window_sha256": "fa71706e4ff7122c31e34b98e2058e3f1ffe64460c28bb4b68b1aadd1c95753a",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626298584.835038,
+          "signed_carrier_relative_hypothesis_hz": 27751.50170469284,
+          "phase_linearity_rms_rad": 0.20449942291158887
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626298584.4026504,
+          "signed_carrier_relative_hypothesis_hz": 27751.069317102432,
+          "phase_linearity_rms_rad": 0.23008888596629884
+        }
+      ],
+      "figure_index": 12,
+      "figure_time_s": 132.98090928540745,
+      "figure_frequency_relative_hz": 27731.930158639618,
+      "tone_minus_figure_hypothesis_hz": -190.847469592758
+    },
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 383727920,
+      "fft_peak_baseband_hz": 495703.125,
+      "tone_rf_hypothesis_hz": 1626295885.7297018,
+      "signed_carrier_relative_hypothesis_hz": 25052.39636850357,
+      "fit_center_file_time_hypothesis_s": 159.89196666666666,
+      "phase_linearity_rms_rad": 0.1521141772871746,
+      "window_sha256": "89548562518fbd0d901f2f63fdba922326132b0384f9f75124961084239b6fcf",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626295927.468421,
+          "signed_carrier_relative_hypothesis_hz": 25094.1350877285,
+          "phase_linearity_rms_rad": 0.17618895055625636
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626295929.4930375,
+          "signed_carrier_relative_hypothesis_hz": 25096.159704208374,
+          "phase_linearity_rms_rad": 0.16950002274632472
+        }
+      ],
+      "figure_index": 13,
+      "figure_time_s": 159.89063341206767,
+      "figure_frequency_relative_hz": 25106.750716654078,
+      "tone_minus_figure_hypothesis_hz": -54.354348150507576
+    },
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 394096972,
+      "fft_peak_baseband_hz": 495703.125,
+      "tone_rf_hypothesis_hz": 1626295441.7448027,
+      "signed_carrier_relative_hypothesis_hz": 24608.411469459534,
+      "fit_center_file_time_hypothesis_s": 164.212405,
+      "phase_linearity_rms_rad": 0.10877241055465169,
+      "window_sha256": "eecaf5a00f0187e6781cc02e2ec839ad734e8132cfbfdc86adf4a278027f63a8",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626295430.4616218,
+          "signed_carrier_relative_hypothesis_hz": 24597.12828850746,
+          "phase_linearity_rms_rad": 0.14235435655492343
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626295430.4924612,
+          "signed_carrier_relative_hypothesis_hz": 24597.15912795067,
+          "phase_linearity_rms_rad": 0.13765544309775662
+        }
+      ],
+      "figure_index": 14,
+      "figure_time_s": 164.2110717161925,
+      "figure_frequency_relative_hz": 24598.17893674107,
+      "tone_minus_figure_hypothesis_hz": 10.232532718462608
+    },
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 456303104,
+      "fft_peak_baseband_hz": 492187.5,
+      "tone_rf_hypothesis_hz": 1626292029.288637,
+      "signed_carrier_relative_hypothesis_hz": 21195.955303668976,
+      "fit_center_file_time_hypothesis_s": 190.13248,
+      "phase_linearity_rms_rad": 0.13453581140337406,
+      "window_sha256": "66250e28b24e42ed6cbf7d80b9732a6479e55f67372db41fb6aa8a3fadc1e769",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626291880.327389,
+          "signed_carrier_relative_hypothesis_hz": 21046.994055747986,
+          "phase_linearity_rms_rad": 0.13626475769092403
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626291875.3917804,
+          "signed_carrier_relative_hypothesis_hz": 21042.058447122574,
+          "phase_linearity_rms_rad": 0.14253518892043013
+        }
+      ],
+      "figure_index": 15,
+      "figure_time_s": 190.13029312920258,
+      "figure_frequency_relative_hz": 21049.087797588538,
+      "tone_minus_figure_hypothesis_hz": 146.86750608043803
+    },
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 458679701,
+      "fft_peak_baseband_hz": 492187.5,
+      "tone_rf_hypothesis_hz": 1626291815.6836872,
+      "signed_carrier_relative_hypothesis_hz": 20982.350353956223,
+      "fit_center_file_time_hypothesis_s": 191.12166208333332,
+      "phase_linearity_rms_rad": 0.21591740386603425,
+      "window_sha256": "6cd93bf8296411bc1473c6d5a76f9e2091520b26c06b8b1fa280093e87c8bd3c",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626291742.4980013,
+          "signed_carrier_relative_hypothesis_hz": 20909.16466808319,
+          "phase_linearity_rms_rad": 0.18175125676478301
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626291733.075724,
+          "signed_carrier_relative_hypothesis_hz": 20899.74239063263,
+          "phase_linearity_rms_rad": 0.1802689826468123
+        }
+      ],
+      "figure_index": 16,
+      "figure_time_s": 191.1205421627194,
+      "figure_frequency_relative_hz": 20884.44337118358,
+      "tone_minus_figure_hypothesis_hz": 97.90698277264164
+    },
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 466670550,
+      "fft_peak_baseband_hz": 491015.625,
+      "tone_rf_hypothesis_hz": 1626291231.405731,
+      "signed_carrier_relative_hypothesis_hz": 20398.072397708893,
+      "fit_center_file_time_hypothesis_s": 194.4518225,
+      "phase_linearity_rms_rad": 0.14027313652554552,
+      "window_sha256": "c275f28d1854d366d47e07e1ff14bb5df000da0e7e0993b148b53a62511f2ad0",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626291190.9161801,
+          "signed_carrier_relative_hypothesis_hz": 20357.58284687996,
+          "phase_linearity_rms_rad": 0.1587739614821058
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626291182.616684,
+          "signed_carrier_relative_hypothesis_hz": 20349.2833507061,
+          "phase_linearity_rms_rad": 0.1591842829578584
+        }
+      ],
+      "figure_index": 17,
+      "figure_time_s": 194.4500623685779,
+      "figure_frequency_relative_hz": 20357.350972929748,
+      "tone_minus_figure_hypothesis_hz": 40.72142477914531
+    },
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 500151869,
+      "fft_peak_baseband_hz": 488671.875,
+      "tone_rf_hypothesis_hz": 1626288778.265938,
+      "signed_carrier_relative_hypothesis_hz": 17944.932604789734,
+      "fit_center_file_time_hypothesis_s": 208.40130541666667,
+      "phase_linearity_rms_rad": 0.09188828638471036,
+      "window_sha256": "b1395fe88b116aa6b9f5239d525e021bc80f5b76ddfe074eeffebc1f750e4d1e",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626288742.46903,
+          "signed_carrier_relative_hypothesis_hz": 17909.13569664955,
+          "phase_linearity_rms_rad": 0.16667831788877605
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626288643.54799,
+          "signed_carrier_relative_hypothesis_hz": 17810.214656829834,
+          "phase_linearity_rms_rad": 0.6314954386540649
+        }
+      ],
+      "figure_index": 18,
+      "figure_time_s": 208.400611925978,
+      "figure_frequency_relative_hz": 17897.261165056323,
+      "tone_minus_figure_hypothesis_hz": 47.67143973341081
+    },
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 520887247,
+      "fft_peak_baseband_hz": 487500.0,
+      "tone_rf_hypothesis_hz": 1626286967.532505,
+      "signed_carrier_relative_hypothesis_hz": 16134.19917178154,
+      "fit_center_file_time_hypothesis_s": 217.04104625,
+      "phase_linearity_rms_rad": 0.17907031691418493,
+      "window_sha256": "ebb24fc9378d2bc32ea370ac291e8d87e0ece0027c71339e89e7cad7df6c2d1f",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626287049.3289025,
+          "signed_carrier_relative_hypothesis_hz": 16215.995569229126,
+          "phase_linearity_rms_rad": 0.20222108182696488
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626287045.7917364,
+          "signed_carrier_relative_hypothesis_hz": 16212.458403110504,
+          "phase_linearity_rms_rad": 0.19054482415899185
+        }
+      ],
+      "figure_index": 19,
+      "figure_time_s": 217.04035295038477,
+      "figure_frequency_relative_hz": 16193.783866750895,
+      "tone_minus_figure_hypothesis_hz": -59.58469496935504
+    },
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 531253916,
+      "fft_peak_baseband_hz": 486328.125,
+      "tone_rf_hypothesis_hz": 1626286171.1761227,
+      "signed_carrier_relative_hypothesis_hz": 15337.842789411545,
+      "fit_center_file_time_hypothesis_s": 221.360705,
+      "phase_linearity_rms_rad": 0.10865410620347295,
+      "window_sha256": "ec98656d4a166bac641ce1cfaf376f576a3413d94d0af09601a94755aea46afc",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626286163.4937766,
+          "signed_carrier_relative_hypothesis_hz": 15330.16044330597,
+          "phase_linearity_rms_rad": 0.13467246206544187
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626286148.7999368,
+          "signed_carrier_relative_hypothesis_hz": 15315.466603517532,
+          "phase_linearity_rms_rad": 0.15448603990635335
+        }
+      ],
+      "figure_index": 20,
+      "figure_time_s": 221.35979844875226,
+      "figure_frequency_relative_hz": 15314.021135614908,
+      "tone_minus_figure_hypothesis_hz": 23.821653796636383
+    },
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 541621215,
+      "fft_peak_baseband_hz": 485156.25,
+      "tone_rf_hypothesis_hz": 1626285303.0433235,
+      "signed_carrier_relative_hypothesis_hz": 14469.709990262985,
+      "fit_center_file_time_hypothesis_s": 225.68105291666666,
+      "phase_linearity_rms_rad": 0.13392973428723742,
+      "window_sha256": "a341817fe0ca853924dc8f3611686db2d281631d02b2f3f081cea3519956388e",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626285189.888207,
+          "signed_carrier_relative_hypothesis_hz": 14356.55487370491,
+          "phase_linearity_rms_rad": 0.13982042149651563
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626285200.1141217,
+          "signed_carrier_relative_hypothesis_hz": 14366.78078842163,
+          "phase_linearity_rms_rad": 0.14918035015496306
+        }
+      ],
+      "figure_index": 21,
+      "figure_time_s": 225.67950626034653,
+      "figure_frequency_relative_hz": 14386.485957857072,
+      "tone_minus_figure_hypothesis_hz": 83.22403240591302
+    },
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 551990267,
+      "fft_peak_baseband_hz": 483984.375,
+      "tone_rf_hypothesis_hz": 1626284404.7357454,
+      "signed_carrier_relative_hypothesis_hz": 13571.402412176132,
+      "fit_center_file_time_hypothesis_s": 230.00127791666668,
+      "phase_linearity_rms_rad": 0.22707339610978575,
+      "window_sha256": "7f19b8c40f9373e425c0c5e849a9bae9bb10d8e11da8543bd7fc99eed767add6",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626284277.008616,
+          "signed_carrier_relative_hypothesis_hz": 13443.675282716751,
+          "phase_linearity_rms_rad": 0.22973257805217442
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626284272.2799158,
+          "signed_carrier_relative_hypothesis_hz": 13438.94658255577,
+          "phase_linearity_rms_rad": 0.22200189630854913
+        }
+      ],
+      "figure_index": 22,
+      "figure_time_s": 229.99994456447143,
+      "figure_frequency_relative_hz": 13441.17455082696,
+      "tone_minus_figure_hypothesis_hz": 130.2278613491726
+    },
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 562357175,
+      "fft_peak_baseband_hz": 482812.5,
+      "tone_rf_hypothesis_hz": 1626283165.73232,
+      "signed_carrier_relative_hypothesis_hz": 12332.398986816406,
+      "fit_center_file_time_hypothesis_s": 234.32039625,
+      "phase_linearity_rms_rad": 0.07699319128737171,
+      "window_sha256": "95693e64d1f9eb414d9be3531efc24f5288e7fc03b4d80ff54b98dc78fcd2fc1",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626283269.4536006,
+          "signed_carrier_relative_hypothesis_hz": 12436.120267391205,
+          "phase_linearity_rms_rad": 0.12332571927361828
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626283274.1617508,
+          "signed_carrier_relative_hypothesis_hz": 12440.828417539597,
+          "phase_linearity_rms_rad": 0.12101790104831822
+        }
+      ],
+      "figure_index": 23,
+      "figure_time_s": 234.31948967545665,
+      "figure_frequency_relative_hz": 12448.488343288223,
+      "tone_minus_figure_hypothesis_hz": -116.08935647181715
+    },
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 572726227,
+      "fft_peak_baseband_hz": 482812.5,
+      "tone_rf_hypothesis_hz": 1626282273.730888,
+      "signed_carrier_relative_hypothesis_hz": 11440.397554636002,
+      "fit_center_file_time_hypothesis_s": 238.64126125,
+      "phase_linearity_rms_rad": 0.1933223167171704,
+      "window_sha256": "f4a811320b15e7b1daeef314c2cd7fd6174eb960f92f7ca46d071569533141f8",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626282271.54414,
+          "signed_carrier_relative_hypothesis_hz": 11438.210806846619,
+          "phase_linearity_rms_rad": 0.22383487406988523
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626282260.9317007,
+          "signed_carrier_relative_hypothesis_hz": 11427.598367452621,
+          "phase_linearity_rms_rad": 0.24278428910891212
+        }
+      ],
+      "figure_index": 24,
+      "figure_time_s": 238.6399279795815,
+      "figure_frequency_relative_hz": 11431.745882524861,
+      "tone_minus_figure_hypothesis_hz": 8.651672111140215
+    },
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 583093869,
+      "fft_peak_baseband_hz": 481640.625,
+      "tone_rf_hypothesis_hz": 1626281235.7317226,
+      "signed_carrier_relative_hypothesis_hz": 10402.398389339447,
+      "fit_center_file_time_hypothesis_s": 242.96004541666667,
+      "phase_linearity_rms_rad": 0.10481692272643889,
+      "window_sha256": "075b3bcd23118975c30920788811280fea7a586c4596d66c9033e5b57c1f086c",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626281223.2449093,
+          "signed_carrier_relative_hypothesis_hz": 10389.911576032639,
+          "phase_linearity_rms_rad": 0.09156838182196206
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626281229.23536,
+          "signed_carrier_relative_hypothesis_hz": 10395.90202665329,
+          "phase_linearity_rms_rad": 0.09158048004817318
+        }
+      ],
+      "figure_index": 25,
+      "figure_time_s": 242.95977856926132,
+      "figure_frequency_relative_hz": 10394.7406233487,
+      "tone_minus_figure_hypothesis_hz": 7.657765990747066
+    },
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 593461753,
+      "fft_peak_baseband_hz": 480468.75,
+      "tone_rf_hypothesis_hz": 1626280252.5573876,
+      "signed_carrier_relative_hypothesis_hz": 9419.224054336548,
+      "fit_center_file_time_hypothesis_s": 247.28127708333332,
+      "phase_linearity_rms_rad": 0.10165308127156543,
+      "window_sha256": "3dffa94c8a859f055169b65067f87a606d7ad9f7d2bba83ab0d2cf86d0106118",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626280158.405718,
+          "signed_carrier_relative_hypothesis_hz": 9325.07238483429,
+          "phase_linearity_rms_rad": 0.14195821191151817
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626280166.2352817,
+          "signed_carrier_relative_hypothesis_hz": 9332.901948451996,
+          "phase_linearity_rms_rad": 0.14095881035236565
+        }
+      ],
+      "figure_index": 26,
+      "figure_time_s": 247.27973043176925,
+      "figure_frequency_relative_hz": 9336.238748954085,
+      "tone_minus_figure_hypothesis_hz": 82.98530538246268
+    },
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 603829247,
+      "fft_peak_baseband_hz": 479296.875,
+      "tone_rf_hypothesis_hz": 1626278969.0161297,
+      "signed_carrier_relative_hypothesis_hz": 8135.6827964782715,
+      "fit_center_file_time_hypothesis_s": 251.60127958333334,
+      "phase_linearity_rms_rad": 0.13549353201301464,
+      "window_sha256": "9858868d9d3d4d49754e4528339850ea5ca78f729710c4bae185a05c52122be5",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626279084.0804546,
+          "signed_carrier_relative_hypothesis_hz": 8250.747121334076,
+          "phase_linearity_rms_rad": 0.15984466213769524
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626279078.350345,
+          "signed_carrier_relative_hypothesis_hz": 8245.017011642456,
+          "phase_linearity_rms_rad": 0.15174344099944675
+        }
+      ],
+      "figure_index": 27,
+      "figure_time_s": 251.59951959366813,
+      "figure_frequency_relative_hz": 8240.692296313846,
+      "tone_minus_figure_hypothesis_hz": -105.00949983557439
+    },
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 614197422,
+      "fft_peak_baseband_hz": 478125.0,
+      "tone_rf_hypothesis_hz": 1626277993.6065712,
+      "signed_carrier_relative_hypothesis_hz": 7160.273237943649,
+      "fit_center_file_time_hypothesis_s": 255.92156583333335,
+      "phase_linearity_rms_rad": 0.0860591929750446,
+      "window_sha256": "36005808e6412d5e699818db616d9e5bf42f8dd2d9ae87340a3887ac7a5e846b",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626277951.292925,
+          "signed_carrier_relative_hypothesis_hz": 7117.959591627121,
+          "phase_linearity_rms_rad": 0.10006027011966909
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626277951.7761667,
+          "signed_carrier_relative_hypothesis_hz": 7118.4428334236145,
+          "phase_linearity_rms_rad": 0.09606972880293405
+        }
+      ],
+      "figure_index": 28,
+      "figure_time_s": 255.9195926515277,
+      "figure_frequency_relative_hz": 7126.837637416242,
+      "tone_minus_figure_hypothesis_hz": 33.43560052740759
+    },
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 621541908,
+      "fft_peak_baseband_hz": 476953.125,
+      "tone_rf_hypothesis_hz": 1626277031.4476156,
+      "signed_carrier_relative_hypothesis_hz": 6198.114282369614,
+      "fit_center_file_time_hypothesis_s": 258.98112833333334,
+      "phase_linearity_rms_rad": 0.18184269793398092,
+      "window_sha256": "e2ace3aede2ad55798121f4c32f265684072e682677104922273caf6a95877a7",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626277187.0686781,
+          "signed_carrier_relative_hypothesis_hz": 6353.73534488678,
+          "phase_linearity_rms_rad": 0.19661452705867066
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626277184.2443318,
+          "signed_carrier_relative_hypothesis_hz": 6350.91099858284,
+          "phase_linearity_rms_rad": 0.19034598768624786
+        }
+      ],
+      "figure_index": 29,
+      "figure_time_s": 258.9797952032802,
+      "figure_frequency_relative_hz": 6350.939736898618,
+      "tone_minus_figure_hypothesis_hz": -152.82545452900467
+    },
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 624566618,
+      "fft_peak_baseband_hz": 476953.125,
+      "tone_rf_hypothesis_hz": 1626276887.946215,
+      "signed_carrier_relative_hypothesis_hz": 6054.612881660461,
+      "fit_center_file_time_hypothesis_s": 260.24121083333335,
+      "phase_linearity_rms_rad": 0.21748878742317737,
+      "window_sha256": "7581233683849a5b3786333820c838c81ab5b124f20430fe1942943198c17d97",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626276849.9847977,
+          "signed_carrier_relative_hypothesis_hz": 6016.65146446228,
+          "phase_linearity_rms_rad": 0.24288523214658614
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626276833.7236872,
+          "signed_carrier_relative_hypothesis_hz": 6000.390353918076,
+          "phase_linearity_rms_rad": 0.24560646683444914
+        }
+      ],
+      "figure_index": 30,
+      "figure_time_s": 260.2400907232232,
+      "figure_frequency_relative_hz": 5984.504388141807,
+      "tone_minus_figure_hypothesis_hz": 70.10849351865454
+    },
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 631909060,
+      "fft_peak_baseband_hz": 475781.25,
+      "tone_rf_hypothesis_hz": 1626275879.835176,
+      "signed_carrier_relative_hypothesis_hz": 5046.501842737198,
+      "fit_center_file_time_hypothesis_s": 263.30098833333335,
+      "phase_linearity_rms_rad": 0.0887588856779179,
+      "window_sha256": "028289aa6090410bfd168435d71ab3f1aea8927501cdf66c425995154368f46d",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626276012.6999753,
+          "signed_carrier_relative_hypothesis_hz": 5179.366641998291,
+          "phase_linearity_rms_rad": 0.1314991652625187
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626276016.1569018,
+          "signed_carrier_relative_hypothesis_hz": 5182.823568582535,
+          "phase_linearity_rms_rad": 0.12627092580103788
+        }
+      ],
+      "figure_index": 31,
+      "figure_time_s": 263.29944158709355,
+      "figure_frequency_relative_hz": 5186.899019718793,
+      "tone_minus_figure_hypothesis_hz": -140.3971769815953
+    },
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 634933383,
+      "fft_peak_baseband_hz": 475781.25,
+      "tone_rf_hypothesis_hz": 1626275645.540719,
+      "signed_carrier_relative_hypothesis_hz": 4812.207385778427,
+      "fit_center_file_time_hypothesis_s": 264.56069625,
+      "phase_linearity_rms_rad": 0.07813219141418107,
+      "window_sha256": "b8341b3512d98428ba55a69d91a123a29c53590c2b148cf6758206869f739211",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626275680.1295817,
+          "signed_carrier_relative_hypothesis_hz": 4846.796248435974,
+          "phase_linearity_rms_rad": 0.10117193685809063
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626275683.137083,
+          "signed_carrier_relative_hypothesis_hz": 4849.803749799728,
+          "phase_linearity_rms_rad": 0.10093137594706118
+        }
+      ],
+      "figure_index": 32,
+      "figure_time_s": 264.55957606663776,
+      "figure_frequency_relative_hz": 4842.8338823894155,
+      "tone_minus_figure_hypothesis_hz": -30.626496610988397
+    },
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 642060988,
+      "fft_peak_baseband_hz": 474609.375,
+      "tone_rf_hypothesis_hz": 1626274951.4188697,
+      "signed_carrier_relative_hypothesis_hz": 4118.08553647995,
+      "fit_center_file_time_hypothesis_s": 267.53095833333333,
+      "phase_linearity_rms_rad": 0.10117603245634817,
+      "window_sha256": "d40bd64f4ac4248ae322331599c358e5d829e943155f18e7dd1806ab38f3e778",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626274881.289229,
+          "signed_carrier_relative_hypothesis_hz": 4047.9558956623077,
+          "phase_linearity_rms_rad": 0.1229894278178212
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626274881.290543,
+          "signed_carrier_relative_hypothesis_hz": 4047.9572098255157,
+          "phase_linearity_rms_rad": 0.11643604254246054
+        }
+      ],
+      "figure_index": 33,
+      "figure_time_s": 267.52941171173546,
+      "figure_frequency_relative_hz": 4053.4173506476845,
+      "tone_minus_figure_hypothesis_hz": 64.66818583226541
+    },
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 642276701,
+      "fft_peak_baseband_hz": 474609.375,
+      "tone_rf_hypothesis_hz": 1626274823.029043,
+      "signed_carrier_relative_hypothesis_hz": 3989.695709705353,
+      "fit_center_file_time_hypothesis_s": 267.62169208333336,
+      "phase_linearity_rms_rad": 0.09662180451482703,
+      "window_sha256": "8bc042fc506c669f5d7bcbaa48dde45502377b421d8cfc0b684c000324535b4a",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626274850.587619,
+          "signed_carrier_relative_hypothesis_hz": 4017.254285812378,
+          "phase_linearity_rms_rad": 0.057586748713244484
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626274850.206956,
+          "signed_carrier_relative_hypothesis_hz": 4016.8736226558685,
+          "phase_linearity_rms_rad": 0.05585579000346826
+        }
+      ],
+      "figure_index": 34,
+      "figure_time_s": 267.6192921767734,
+      "figure_frequency_relative_hz": 4020.468750139236,
+      "tone_minus_figure_hypothesis_hz": -30.773040433883125
+    },
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 645301219,
+      "fft_peak_baseband_hz": 474609.375,
+      "tone_rf_hypothesis_hz": 1626274493.1482146,
+      "signed_carrier_relative_hypothesis_hz": 3659.814881324768,
+      "fit_center_file_time_hypothesis_s": 268.8810545833333,
+      "phase_linearity_rms_rad": 0.03863962636142822,
+      "window_sha256": "adc5c9d68a09cd39fe778726a1503c46ee676854aa84fdbd238dd0f685b6c724",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626274504.50471,
+          "signed_carrier_relative_hypothesis_hz": 3671.1713767051697,
+          "phase_linearity_rms_rad": 0.09116806264904256
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626274509.7585313,
+          "signed_carrier_relative_hypothesis_hz": 3676.4251980781555,
+          "phase_linearity_rms_rad": 0.09952630629886666
+        }
+      ],
+      "figure_index": 35,
+      "figure_time_s": 268.87950800662213,
+      "figure_frequency_relative_hz": 3677.117482260746,
+      "tone_minus_figure_hypothesis_hz": -17.302600935977807
+    },
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 652646383,
+      "fft_peak_baseband_hz": 473437.5,
+      "tone_rf_hypothesis_hz": 1626273722.1026325,
+      "signed_carrier_relative_hypothesis_hz": 2888.7692992687225,
+      "fit_center_file_time_hypothesis_s": 271.93983291666666,
+      "phase_linearity_rms_rad": 0.08783980763412792,
+      "window_sha256": "64f1385c9a42aa34a6fe0bd4ce434ccaac1e808e851481966d4381ac1c90b886",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626273666.9470103,
+          "signed_carrier_relative_hypothesis_hz": 2833.6136770248413,
+          "phase_linearity_rms_rad": 0.1385362435962373
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626273677.6804543,
+          "signed_carrier_relative_hypothesis_hz": 2844.34712100029,
+          "phase_linearity_rms_rad": 0.14307387575511546
+        }
+      ],
+      "figure_index": 36,
+      "figure_time_s": 271.93999279412503,
+      "figure_frequency_relative_hz": 2853.2124459446322,
+      "tone_minus_figure_hypothesis_hz": 35.5568533240903
+    },
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 655669976,
+      "fft_peak_baseband_hz": 473437.5,
+      "tone_rf_hypothesis_hz": 1626273406.4230812,
+      "signed_carrier_relative_hypothesis_hz": 2573.089747905731,
+      "fit_center_file_time_hypothesis_s": 273.20137,
+      "phase_linearity_rms_rad": 0.16729650722244446,
+      "window_sha256": "8d2c0359652ffdacbf89e6941d3ec19dbab224b5d08be6d690e836bfa0a54f53",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626273337.522857,
+          "signed_carrier_relative_hypothesis_hz": 2504.1895236968994,
+          "phase_linearity_rms_rad": 0.15908363777450418
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626273340.1729894,
+          "signed_carrier_relative_hypothesis_hz": 2506.8396561145782,
+          "phase_linearity_rms_rad": 0.15811266604392787
+        }
+      ],
+      "figure_index": 37,
+      "figure_time_s": 273.1998234551851,
+      "figure_frequency_relative_hz": 2510.9862826571034,
+      "tone_minus_figure_hypothesis_hz": 62.1034652486278
+    },
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 663012956,
+      "fft_peak_baseband_hz": 472265.625,
+      "tone_rf_hypothesis_hz": 1626272437.0115237,
+      "signed_carrier_relative_hypothesis_hz": 1603.6781904697418,
+      "fit_center_file_time_hypothesis_s": 276.2607316666667,
+      "phase_linearity_rms_rad": 0.11292550098431954,
+      "window_sha256": "6a7e78440dbdd6d1425f4f0d8c5fb6117e77b754079a92556dfa3e2d36eaf98e",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626272513.9798584,
+          "signed_carrier_relative_hypothesis_hz": 1680.646525144577,
+          "phase_linearity_rms_rad": 0.17792474020834353
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626272504.8864636,
+          "signed_carrier_relative_hypothesis_hz": 1671.55313038826,
+          "phase_linearity_rms_rad": 0.16969215862233514
+        }
+      ],
+      "figure_index": 38,
+      "figure_time_s": 276.2593984474454,
+      "figure_frequency_relative_hz": 1670.0443937912808,
+      "tone_minus_figure_hypothesis_hz": -66.36620332153893
+    },
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 666037179,
+      "fft_peak_baseband_hz": 472265.625,
+      "tone_rf_hypothesis_hz": 1626272214.740063,
+      "signed_carrier_relative_hypothesis_hz": 1381.4067296981812,
+      "fit_center_file_time_hypothesis_s": 277.51997125,
+      "phase_linearity_rms_rad": 0.033333986908983544,
+      "window_sha256": "b43a1743c15ca63cf9aea37a8cf2b9569781c68965a8347fe948a27a464fff1f",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626272166.9399786,
+          "signed_carrier_relative_hypothesis_hz": 1333.6066453456879,
+          "phase_linearity_rms_rad": 0.07950954823503603
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626272165.2071445,
+          "signed_carrier_relative_hypothesis_hz": 1331.8738112449646,
+          "phase_linearity_rms_rad": 0.0816149292574125
+        }
+      ],
+      "figure_index": 39,
+      "figure_time_s": 277.5194914217323,
+      "figure_frequency_relative_hz": 1329.04870574544,
+      "tone_minus_figure_hypothesis_hz": 52.35802395274118
+    },
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 673381132,
+      "fft_peak_baseband_hz": 471093.75,
+      "tone_rf_hypothesis_hz": 1626271366.385492,
+      "signed_carrier_relative_hypothesis_hz": 533.05215883255,
+      "fit_center_file_time_hypothesis_s": 280.58165833333334,
+      "phase_linearity_rms_rad": 0.04421814796508785,
+      "window_sha256": "81381ef588dfad7910988b2b1885bb6121f5462ed756df74252aab7d19df31f1",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626271332.611883,
+          "signed_carrier_relative_hypothesis_hz": 499.2785496711731,
+          "phase_linearity_rms_rad": 0.10677410165061615
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626271327.423095,
+          "signed_carrier_relative_hypothesis_hz": 494.0897617340088,
+          "phase_linearity_rms_rad": 0.1064930055469495
+        }
+      ],
+      "figure_index": 40,
+      "figure_time_s": 280.579471505305,
+      "figure_frequency_relative_hz": 490.78875612731866,
+      "tone_minus_figure_hypothesis_hz": 42.263402705231385
+    },
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 676404869,
+      "fft_peak_baseband_hz": 471093.75,
+      "tone_rf_hypothesis_hz": 1626271038.2994478,
+      "signed_carrier_relative_hypothesis_hz": 204.9661145210266,
+      "fit_center_file_time_hypothesis_s": 281.84005541666664,
+      "phase_linearity_rms_rad": 0.09809990012417993,
+      "window_sha256": "f052172405013cd1bff59e7c858464fb50512e9478b8ea71010a05ceec54adbb",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626270964.0604827,
+          "signed_carrier_relative_hypothesis_hz": 130.72714948654175,
+          "phase_linearity_rms_rad": 0.12179258980274071
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626270964.1523118,
+          "signed_carrier_relative_hypothesis_hz": 130.81897854804993,
+          "phase_linearity_rms_rad": 0.11564859263214662
+        }
+      ],
+      "figure_index": 41,
+      "figure_time_s": 281.83936193393566,
+      "figure_frequency_relative_hz": 144.0280905234101,
+      "tone_minus_figure_hypothesis_hz": 60.93802399761651
+    },
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 683749064,
+      "fft_peak_baseband_hz": 469921.875,
+      "tone_rf_hypothesis_hz": 1626270120.2505312,
+      "signed_carrier_relative_hypothesis_hz": -713.0828020572662,
+      "fit_center_file_time_hypothesis_s": 284.89992333333333,
+      "phase_linearity_rms_rad": 0.03136389224926566,
+      "window_sha256": "83a64b6ec73e6fd282ceb5c2bbb70bcda12f2cff118430071f77510dbdede22f",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626270128.9120193,
+          "signed_carrier_relative_hypothesis_hz": -704.4213140010834,
+          "phase_linearity_rms_rad": 0.06336689798373411
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626270122.2170796,
+          "signed_carrier_relative_hypothesis_hz": -711.1162536144257,
+          "phase_linearity_rms_rad": 0.07110580649274412
+        }
+      ],
+      "figure_index": 42,
+      "figure_time_s": 284.8994432903365,
+      "figure_frequency_relative_hz": -701.9275923185002,
+      "tone_minus_figure_hypothesis_hz": -11.155209738766075
+    },
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 686773530,
+      "fft_peak_baseband_hz": 469921.875,
+      "tone_rf_hypothesis_hz": 1626269868.204023,
+      "signed_carrier_relative_hypothesis_hz": -965.1293103694916,
+      "fit_center_file_time_hypothesis_s": 286.1616108333333,
+      "phase_linearity_rms_rad": 0.08486502119065266,
+      "window_sha256": "05cda22ba425b35e676d0b0ba2c5d21bdf65000e9a5f392e9985652fd140d01e",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626269781.6232731,
+          "signed_carrier_relative_hypothesis_hz": -1051.710060119629,
+          "phase_linearity_rms_rad": 0.24400176724768424
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626269766.024444,
+          "signed_carrier_relative_hypothesis_hz": -1067.3088891506195,
+          "phase_linearity_rms_rad": 0.23880425593670337
+        }
+      ],
+      "figure_index": 43,
+      "figure_time_s": 286.1596375374515,
+      "figure_frequency_relative_hz": -1060.9934558811046,
+      "tone_minus_figure_hypothesis_hz": 95.86414551161306
+    },
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 694117092,
+      "fft_peak_baseband_hz": 468750.0,
+      "tone_rf_hypothesis_hz": 1626268917.4001374,
+      "signed_carrier_relative_hypothesis_hz": -1915.9331958293915,
+      "fit_center_file_time_hypothesis_s": 289.221215,
+      "phase_linearity_rms_rad": 0.10123445833349111,
+      "window_sha256": "0dd5e8f712305dfc6b5333890f29024b25dbaa9e8806a1fc7558d2188f595dc9",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626268954.21412,
+          "signed_carrier_relative_hypothesis_hz": -1879.1192133426666,
+          "phase_linearity_rms_rad": 0.08510858981250016
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626268950.027817,
+          "signed_carrier_relative_hypothesis_hz": -1883.305516242981,
+          "phase_linearity_rms_rad": 0.08689447339219082
+        }
+      ],
+      "figure_index": 44,
+      "figure_time_s": 289.21945492041516,
+      "figure_frequency_relative_hz": -1876.920619588338,
+      "tone_minus_figure_hypothesis_hz": -39.012576241053466
+    },
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 704485267,
+      "fft_peak_baseband_hz": 467578.125,
+      "tone_rf_hypothesis_hz": 1626267795.0547552,
+      "signed_carrier_relative_hypothesis_hz": -3038.278578042984,
+      "fit_center_file_time_hypothesis_s": 293.5417145833333,
+      "phase_linearity_rms_rad": 0.07370617055054324,
+      "window_sha256": "ae7bd0d4d3a2dd89ac1098acbd4a20ad09125826404015dd8021e0f330a3ab88",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626267782.4707415,
+          "signed_carrier_relative_hypothesis_hz": -3050.8625917434692,
+          "phase_linearity_rms_rad": 0.080441506329252
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626267783.322663,
+          "signed_carrier_relative_hypothesis_hz": -3050.010670185089,
+          "phase_linearity_rms_rad": 0.07816233787266008
+        }
+      ],
+      "figure_index": 45,
+      "figure_time_s": 293.5395279782747,
+      "figure_frequency_relative_hz": -3052.715733598045,
+      "tone_minus_figure_hypothesis_hz": 14.437155555061054
+    },
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 714852956,
+      "fft_peak_baseband_hz": 466406.25,
+      "tone_rf_hypothesis_hz": 1626266622.3132217,
+      "signed_carrier_relative_hypothesis_hz": -4211.0201115608215,
+      "fit_center_file_time_hypothesis_s": 297.861585,
+      "phase_linearity_rms_rad": 0.07044282596909357,
+      "window_sha256": "dff11dd1ea202ef5a36b0449bd75291ba153e5af77bbc1412e433f46673ab240",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626266607.3115046,
+          "signed_carrier_relative_hypothesis_hz": -4226.021828651428,
+          "phase_linearity_rms_rad": 0.05547956092054336
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626266614.27467,
+          "signed_carrier_relative_hypothesis_hz": -4219.058663368225,
+          "phase_linearity_rms_rad": 0.060944347184042395
+        }
+      ],
+      "figure_index": 46,
+      "figure_time_s": 297.8593984904781,
+      "figure_frequency_relative_hz": -4219.802063571699,
+      "tone_minus_figure_hypothesis_hz": 8.78195201087783
+    },
+    {
+      "status": "unassociated_tone_hypothesis_NOT_verified_carrier_or_Doppler",
+      "sample_rate_hypothesis_hz": 2400000,
+      "tuner_hypothesis_hz": 1625800000,
+      "nominal_hypothesis_hz": 1626270833.3333333,
+      "start_complex_sample": 717229992,
+      "fft_peak_baseband_hz": 466406.25,
+      "tone_rf_hypothesis_hz": 1626266642.6719222,
+      "signed_carrier_relative_hypothesis_hz": -4190.661411046982,
+      "fit_center_file_time_hypothesis_s": 298.8498833333333,
+      "phase_linearity_rms_rad": 0.11473145895686408,
+      "window_sha256": "80ef3e5d0bf05d99c3b0e7a7328c33c3deb5c16016a8eb8d9155266127a56aba",
+      "navigation_admissible": false,
+      "norad_id": null,
+      "utc": null,
+      "covariance_hz2": null,
+      "prefix_phase_hypotheses": [
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.00175
+          ],
+          "tone_rf_hypothesis_hz": 1626266366.0835114,
+          "signed_carrier_relative_hypothesis_hz": -4467.249821901321,
+          "phase_linearity_rms_rad": 0.1946247287594974
+        },
+        {
+          "interval_from_figure_time_s": [
+            0.00025,
+            0.002
+          ],
+          "tone_rf_hypothesis_hz": 1626266357.3405275,
+          "signed_carrier_relative_hypothesis_hz": -4475.992805719376,
+          "phase_linearity_rms_rad": 0.1870704226682708
+        }
+      ],
+      "figure_index": 47,
+      "figure_time_s": 298.84983014712753,
+      "figure_frequency_relative_hz": -4479.386560140575,
+      "tone_minus_figure_hypothesis_hz": 288.72514909359325
+    }
+  ],
+  "ekf_admitted_observations": 0,
+  "warning": "Figure-selected windows and unverified RF settings; not an independent validation of the historical Doppler fit",
+  "prefix_comparison": {
+    "count": 48,
+    "rms_difference_to_figure_hz": 13.38079642581984,
+    "maximum_absolute_difference_hz": 36.96771088781679,
+    "interval_change_rms_hz": 15.935741817163134,
+    "meaning": "RF estimator sensitivity/correspondence only; not residual against satellite prediction or calibrated measurement sigma"
+  }
+}

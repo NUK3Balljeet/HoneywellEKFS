@@ -1,0 +1,22 @@
+Lag-1 repeat excess over the lag-2/3 baseline (gap-free slot runs only; exploratory screen):
+  ax: lag-1 200,977/425,180 (47.27%), lag-2 198,269/425,179, lag-3 199,201/425,178, baseline 46.74%, lag-1 repeat excess +0.53 pp; whole-run sum(p^2) 40.15% (excess +7.12 pp, drift-sensitive)
+    even-slot 100,662/212,590 (47.35%, excess +0.61 pp), odd-slot 100,315/212,590 (47.19%, excess +0.45 pp)
+    runs: longest 22 identical gap-free readings, 47.00% of samples in runs of 3+ (held readings or quantization of a quiet stationary sensor)
+  ay: lag-1 246,442/425,180 (57.96%), lag-2 244,546/425,179, lag-3 244,793/425,178, baseline 57.55%, lag-1 repeat excess +0.42 pp; whole-run sum(p^2) 47.16% (excess +10.80 pp, drift-sensitive)
+    even-slot 123,191/212,590 (57.95%, excess +0.40 pp), odd-slot 123,251/212,590 (57.98%, excess +0.43 pp)
+    runs: longest 58 identical gap-free readings, 61.30% of samples in runs of 3+ (held readings or quantization of a quiet stationary sensor)
+  az: lag-1 134,520/425,180 (31.64%), lag-2 146,648/425,179, lag-3 144,259/425,178, baseline 34.21%, lag-1 repeat excess -2.57 pp; whole-run sum(p^2) 32.19% (excess -0.55 pp, drift-sensitive)
+    even-slot 67,168/212,590 (31.60%, excess -2.61 pp), odd-slot 67,352/212,590 (31.68%, excess -2.53 pp)
+    runs: longest 18 identical gap-free readings, 26.52% of samples in runs of 3+ (held readings or quantization of a quiet stationary sensor)
+  gx: lag-1 158,641/425,180 (37.31%), lag-2 194,623/425,179, lag-3 185,547/425,178, baseline 44.71%, lag-1 repeat excess -7.40 pp; whole-run sum(p^2) 44.01% (excess -6.70 pp, drift-sensitive)
+    even-slot 79,204/212,590 (37.26%, excess -7.45 pp), odd-slot 79,437/212,590 (37.37%, excess -7.34 pp)
+    runs: longest 18 identical gap-free readings, 33.86% of samples in runs of 3+ (held readings or quantization of a quiet stationary sensor)
+  gy: lag-1 130,935/425,180 (30.80%), lag-2 135,518/425,179, lag-3 136,996/425,178, baseline 32.05%, lag-1 repeat excess -1.25 pp; whole-run sum(p^2) 32.15% (excess -1.36 pp, drift-sensitive)
+    even-slot 65,518/212,590 (30.82%, excess -1.23 pp), odd-slot 65,417/212,590 (30.77%, excess -1.28 pp)
+    runs: longest 15 identical gap-free readings, 24.30% of samples in runs of 3+ (held readings or quantization of a quiet stationary sensor)
+  gz: lag-1 148,380/425,180 (34.90%), lag-2 159,162/425,179, lag-3 159,031/425,178, baseline 37.42%, lag-1 repeat excess -2.52 pp; whole-run sum(p^2) 37.37% (excess -2.47 pp, drift-sensitive)
+    even-slot 74,142/212,590 (34.88%, excess -2.54 pp), odd-slot 74,238/212,590 (34.92%, excess -2.50 pp)
+    runs: longest 17 identical gap-free readings, 30.36% of samples in runs of 3+ (held readings or quantization of a quiet stationary sensor)
+425,181 samples, 0 missed slots (0.000000%), largest gap 0.040004 s
+Using longest contiguous segment without interpolation: slots 1–425181, 425,181 of 425,181 samples, 17007.200 s
+Allan results written to C:\Users\vardh\OneDrive\Documents\HoneywellEKFS\allan_run3_final_4.72h\full_4.72h\imu_20261122T040935_409562Z_allan_20261122T195449_696887Z.csv

@@ -1,0 +1,71 @@
+{
+  "RF_carrier_hz": null,
+  "RF_measurements_used": 0,
+  "meaning": "November geometry example ONLY; not a sensitivity estimate for the missing October pass",
+  "sensitivity": {
+    "ecef_velocity_fd_max_component_discrepancy_mps": 0.00442231260240078,
+    "elevation_rad": 0.4968984744363851,
+    "epoch_utc": "2026-11-14T21:31:10.921728000Z",
+    "geometric_fractional_frequency_shift": -1.2214760141865677e-05,
+    "geometric_fractional_shift_time_derivative_per_s": -8.444712333175574e-08,
+    "meaning": "local stationary-receiver geometry sensitivity; no RF identity, carrier or covariance",
+    "norad_id": 43925,
+    "range_m": 1416915.179741677,
+    "range_rate_mps": 3661.89296681034,
+    "range_rate_time_derivative_mps2": 25.316610674656204,
+    "stationary_receiver_e_m": [
+      -254950.86239322138,
+      -4511530.082023538,
+      4486564.538237018
+    ],
+    "step_s": 0.1
+  },
+  "site_note": "coordinates from five-minute notes; h=250m ellipsoid is ONLY a validation assumption, not surveyed antenna datum",
+  "sweep": [
+    {
+      "elevation_deg": 34.58045320285753,
+      "range_rate_mps": 1778.9991141571368,
+      "time_offset_s": -60
+    },
+    {
+      "elevation_deg": 29.192680251912638,
+      "range_rate_mps": 3500.979039511826,
+      "time_offset_s": -6.203
+    },
+    {
+      "elevation_deg": 28.5872022867127,
+      "range_rate_mps": 3636.476187644951,
+      "time_offset_s": -1
+    },
+    {
+      "elevation_deg": 28.481895242287997,
+      "range_rate_mps": 3659.3603051217156,
+      "time_offset_s": -0.1
+    },
+    {
+      "elevation_deg": 28.47018543169409,
+      "range_rate_mps": 3661.89296681034,
+      "time_offset_s": 0
+    },
+    {
+      "elevation_deg": 28.458473864019595,
+      "range_rate_mps": 3664.423627256647,
+      "time_offset_s": 0.1
+    },
+    {
+      "elevation_deg": 28.35299284949898,
+      "range_rate_mps": 3687.1096320923957,
+      "time_offset_s": 1
+    },
+    {
+      "elevation_deg": 27.74089965686098,
+      "range_rate_mps": 3815.1103237027305,
+      "time_offset_s": 6.203
+    },
+    {
+      "elevation_deg": 21.481132010401186,
+      "range_rate_mps": 4854.552895621531,
+      "time_offset_s": 60
+    }
+  ]
+}

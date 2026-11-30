@@ -1,0 +1,22 @@
+{
+  "status": "PREPARED_NOT_ADMITTED",
+  "wire_adapter": "honeywell_nav.acquisition_hwa2",
+  "verified_adaptation_API": "honeywell_nav.recorded_sensors.adapt(recording, SensorContract)",
+  "initialization_API": "honeywell_nav.sensor_replay.initialize_static",
+  "replay_API": "honeywell_nav.sensor_replay.replay",
+  "state_dimension": 17,
+  "barometer_augmented_joint_covariance_dimension": 19,
+  "required_independent_evidence": [
+    "source/build/asset/configuration",
+    "true per-sensor conversion identity and sample support",
+    "sensor-to-body proper rotation",
+    "scale/calibration and residual process noise with shared uncertainty",
+    "independent rest and magnetic/pressure reference",
+    "initial ECEF state/full joint covariance and oscillator priors",
+    "measurement-consumption/Schmidt cross-correlations"
+  ],
+  "auto_generated_contract": null,
+  "physical_timestamps_generated": false,
+  "upload_approved": false,
+  "independent_human_review": "PENDING"
+}

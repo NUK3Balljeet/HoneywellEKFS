@@ -1,0 +1,57 @@
+{
+  "sessions": {
+    "five_minute": {
+      "estimator": {
+        "conditional_phase_sigma_hz": {
+          "median": 5.663859635643366,
+          "maximum_absolute": 12.49861264152603
+        },
+        "ML_minus_phase_hz": {
+          "median": -0.016523464811228905,
+          "maximum_absolute": 1.6748413596985472
+        },
+        "autocorrelation_minus_phase_hz": {
+          "median": 1.2969017031099952,
+          "maximum_absolute": 47.374881545558196
+        },
+        "maximum_trim_difference_hz": {
+          "median": 8.30344265745839,
+          "maximum_absolute": 42.35114760213662
+        }
+      },
+      "cross_satellite_pairs_within_5s": 0,
+      "cross_satellite_descriptive_correlation": null,
+      "total_frequency_covariance": null,
+      "independent_receiver_or_transmitter_calibration": false
+    },
+    "ten_minute": {
+      "estimator": {
+        "conditional_phase_sigma_hz": {
+          "median": 6.401778281070667,
+          "maximum_absolute": 12.167116730281617
+        },
+        "ML_minus_phase_hz": {
+          "median": 0.12897893354892176,
+          "maximum_absolute": 2.9398154112152213
+        },
+        "autocorrelation_minus_phase_hz": {
+          "median": -1.941504930522683,
+          "maximum_absolute": 46.78932104886292
+        },
+        "maximum_trim_difference_hz": {
+          "median": 10.857632805401863,
+          "maximum_absolute": 42.121350345546944
+        }
+      },
+      "cross_satellite_pairs_within_5s": 6,
+      "cross_satellite_descriptive_correlation": 0.3457668274556315,
+      "total_frequency_covariance": null,
+      "independent_receiver_or_transmitter_calibration": false
+    }
+  },
+  "blind_sha256_before": "d75bc8ea6bce18f76c8ab611b0cb345c8be32e70d4b9d0c10bde2c0306a8f68e",
+  "blind_sha256_after": "d75bc8ea6bce18f76c8ab611b0cb345c8be32e70d4b9d0c10bde2c0306a8f68e",
+  "thermal_model": "NOT_RUN: no concurrent SDR temperature/reference data",
+  "channel_model": "Decoded nominal channel preserved; +/-one-channel carrier perturbation diagnostic only",
+  "production_admitted": 0
+}

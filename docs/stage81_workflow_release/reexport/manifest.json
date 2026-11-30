@@ -1,0 +1,36 @@
+{
+  "boot_metadata": {
+    "1": {
+      "bno_freshness": "unknown_poll_not_conversion",
+      "board_profile": "arduino_avr_uno",
+      "build": "SYNTHETIC_TEST",
+      "firmware": "8.1.0",
+      "metadata_end": "1",
+      "time_semantics": "MCU_observation_bounds_not_conversion_epochs"
+    }
+  },
+  "counts": {
+    "accepted_packets": 105,
+    "bytes": 19245,
+    "corrupt_packets": 1,
+    "data_rows": 99,
+    "repeated_packets": 1
+  },
+  "files": {
+    "events.jsonl": "abb729b49d496c4ba9b42cbc3f8afd2198518d9fd45cf75d0ee045aa7b1e2b33",
+    "receipts.jsonl": "3de1e5a3acd03f6d22f90fa45cba6078a587423b91f1c2ed3c6bd3020c8c874b",
+    "telemetry.bin": "ab3f6ede6efadf454767513b4feb6d4bfcdb5f788e1cf03500f62b9959be0350",
+    "telemetry.csv": "c98198d0ca1ce3af24e002b81d4511f3cf986f9bcb51707dd48b6d6d9407e702"
+  },
+  "missing_evidence": [
+    "physical identity/mounting/calibration verification",
+    "BNO per-sensor conversion freshness",
+    "physical acquisition epoch/interval and cross-sensor timing",
+    "independent rest and noise/prior/reference evidence"
+  ],
+  "navigation_admitted": false,
+  "operator_asset_description": "SYNTHETIC simulated responses; no hardware",
+  "physical_verification_performed": false,
+  "protocol": "HWA1",
+  "session_uuid": "SYNTHETIC_STAGE81"
+}

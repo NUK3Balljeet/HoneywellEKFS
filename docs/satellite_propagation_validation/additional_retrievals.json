@@ -1,0 +1,35 @@
+[
+  {
+    "key": "public_mirror_readme",
+    "url": "https://huggingface.co/datasets/juliensimon/space-track-tle-history/raw/main/README.md",
+    "attempted_utc": "2026-11-15T03:59:36.472172+00:00",
+    "purpose": "access_check",
+    "error": "HTTP Error 401: Unauthorized"
+  },
+  {
+    "key": "public_mirror_data_index",
+    "url": "https://huggingface.co/api/datasets/juliensimon/space-track-tle-history/tree/main/data",
+    "attempted_utc": "2026-11-15T03:59:36.627471+00:00",
+    "purpose": "access_check",
+    "status": 200,
+    "effective_url": "https://huggingface.co/api/datasets/juliensimon/space-track-tle-history/tree/main/data",
+    "content_type": "application/json; charset=utf-8",
+    "truncated": false,
+    "path": "public_mirror_data_index.txt",
+    "bytes": 20699,
+    "sha256": "3d1e83c53747798baa991332ab249d399d408ebd5965c5a1214d7b94a51b0984"
+  },
+  {
+    "key": "additional_iridium_snapshot",
+    "url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=iridium-NEXT&FORMAT=tle",
+    "attempted_utc": "2026-11-15T03:59:36.724250+00:00",
+    "purpose": "NONHISTORICAL cross-epoch consistency only; never October substitute",
+    "status": 200,
+    "effective_url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=iridium-NEXT&FORMAT=tle",
+    "content_type": "text/plain; charset=UTF-8",
+    "truncated": false,
+    "path": "additional_iridium_snapshot.tle",
+    "bytes": 13440,
+    "sha256": "5eb15e81c2318c8592728b30c7636224bc1c39c51f0c607c0c22f6858b64c9b9"
+  }
+]

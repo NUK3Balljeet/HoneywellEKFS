@@ -1,0 +1,1 @@
+Use ../validated_analysis for final figures and statistics. This is an intermediate diagnostic result. In particular, the old timing time-series display stride can alias periodic status pauses; final timing plots show every point. Original data and numeric timing summaries were not changed.

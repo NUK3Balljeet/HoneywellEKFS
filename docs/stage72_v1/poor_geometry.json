@@ -1,0 +1,453 @@
+[
+  {
+    "seed": 724000,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 97.89813162224956,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724001,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 111.37196225777043,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724002,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 133.55592285361016,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724003,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 115.31358277816857,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724004,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 143.70375831568296,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724005,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 106.2356381759507,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724006,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 93.96604188092735,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724007,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 147.21794324746384,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724008,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 88.08426131156764,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724009,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 142.14403284075124,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724010,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 124.89364895071867,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724011,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 98.81980963601337,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724012,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 138.3338691934066,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724013,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 120.3334520345243,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724014,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 112.64886081782308,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724015,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 123.21888601878648,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724016,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 130.72068827883126,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724017,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 120.1501870077475,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724018,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 122.1981389876755,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724019,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 129.56038442621082,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724020,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 106.73678732056553,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724021,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 89.57673310969959,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724022,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 116.19031962064088,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724023,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 117.2764891801933,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724024,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 129.47615018062223,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724025,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 123.30530290478801,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724026,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 114.65647426512312,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724027,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 118.48000416556165,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724028,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 131.06686421986853,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724029,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 115.15060572753865,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724030,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 110.44662150927121,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724031,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 126.49104893538646,
+    "stationary_dof": 120,
+    "first_order_accepted": true,
+    "first_order_attitude_error_deg": 111.5781652311234
+  },
+  {
+    "seed": 724032,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 161.81568976255974,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724033,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 133.12157626335554,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724034,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 131.62649990629652,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724035,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 105.42694949250041,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724036,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 120.67552851081604,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724037,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 124.24698695656116,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724038,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 127.284496548704,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724039,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 140.43328589156545,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724040,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 119.16551928974775,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724041,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 105.7998681106772,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724042,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 125.17629459300711,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724043,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 121.93000272633435,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724044,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 96.47970033484954,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724045,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 111.14608955586948,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724046,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 122.09655055446066,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724047,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 121.93133990640473,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724048,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 116.61827829749188,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 724049,
+    "scenario": "poor_geometry",
+    "accepted": false,
+    "reason": "ambiguous_field_geometry",
+    "stationary_nis": 100.78112084181434,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  }
+]

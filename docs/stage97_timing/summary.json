@@ -1,0 +1,7 @@
+{
+  "status": "completed",
+  "actual_sample_rate_hz": null,
+  "independent_UTC": false,
+  "source_coordinate_sha256": "692b13ccbb2c3b389035764c5783bec927e5438aa85d8c3e5a7d7faea2745175",
+  "script_sha256": "11f5be6a9c5165f935eab698a7a3889807ca1f95cc3b70ea350bee5ba28b5d09"
+}

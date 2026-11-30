@@ -1,0 +1,1222 @@
+[
+  {
+    "configuration": "mag_baro",
+    "trajectory": "stationary",
+    "profile": "baseline",
+    "seed": 7007,
+    "initial_horizontal_error_m": 500,
+    "filter_horizontal_prior_sigma_m": 1000.0,
+    "duration_completed_s": 180.0,
+    "failure": null,
+    "final_position_error_m": 9321.070345677843,
+    "final_horizontal_error_m": 9321.070331717205,
+    "final_velocity_error_mps": 104.62680549726427,
+    "final_heading_error_deg": 9.203491283249209,
+    "final_nees_15": 462.88383927068867,
+    "final_nees_17": 463.905658961162,
+    "position_500m_sustained30s_entry_s": null,
+    "position_100m_velocity_1mps_sustained30s_entry_s": null,
+    "final_horizontal_95_ellipse_major_m": 7318.51005871934,
+    "time_fraction_horizontal_in_95_ellipse": 0.56353591160221,
+    "counts": {
+      "magnetic:accepted": 358,
+      "pressure:accepted": 359,
+      "pressure:nis_rejected": 1,
+      "magnetic:nis_rejected": 2
+    },
+    "timing": {
+      "prediction": {
+        "calls": 1800,
+        "mean_ms": 6.409920333333333,
+        "p95_ms": 7.710335,
+        "max_ms": 14.6213
+      },
+      "magnetic": {
+        "calls": 360,
+        "mean_ms": 4.096532222222223,
+        "p95_ms": 5.1191450000000005,
+        "max_ms": 8.2362
+      },
+      "pressure": {
+        "calls": 360,
+        "mean_ms": 2.5663419444444444,
+        "p95_ms": 3.56263,
+        "max_ms": 5.0986
+      }
+    },
+    "roundoff_warnings": {},
+    "minimum_reported_scaled_negative_eigenvalue": 0,
+    "unexpected_warnings": [],
+    "observability": {
+      "dimension": 19,
+      "scaled_singular_values": [
+        119807.7090461444,
+        27958.014440450228,
+        1457.8659842485106,
+        189.22360591559473,
+        121.17847749653532,
+        82.1132959998209,
+        9.765022276588983,
+        8.759273350709357,
+        3.8918273866050455,
+        0.09627830434640498,
+        0.02536859502467449,
+        0.002925063076163983,
+        0.00037466677697313406,
+        0.00016355303260186962,
+        5.426320444418586e-05,
+        2.60128619161504e-05,
+        7.754821136965606e-08,
+        1.0334033004368728e-22,
+        7.006514228823328e-26
+      ],
+      "ranks_by_relative_threshold": {
+        "1e-05": 9,
+        "1e-07": 11,
+        "1e-09": 14
+      },
+      "state_scales": [
+        1000.0,
+        1000.0,
+        1000.0,
+        1.0,
+        1.0,
+        1.0,
+        0.1,
+        0.1,
+        0.1,
+        0.01,
+        0.01,
+        0.01,
+        0.0001,
+        0.0001,
+        0.0001,
+        1e-07,
+        1e-09,
+        10.0,
+        1.0
+      ],
+      "rows": 1440,
+      "interpretation": "local acquired-valid measurement history; includes static nuisance columns and reset coordinates, no prior information; gates not used to select rank rows"
+    },
+    "physical_acquisition_latency_measured": false,
+    "all_measurements_synthetic": true,
+    "decomposition": {
+      "joint_nees15": 462.88383927068867,
+      "marginal_nees": {
+        "position": 10.140795187547809,
+        "velocity": 11.297955778707902,
+        "attitude": 15.571083865171758,
+        "accelerometer_bias": 2.7385972364431668,
+        "gyroscope_bias": 11.751227345184365
+      },
+      "additive_Shapley_conditional_allocations": {
+        "position": 8.948835450215281,
+        "velocity": 99.33845237598399,
+        "attitude": 72.48621293598347,
+        "accelerometer_bias": 259.4238852597835,
+        "gyroscope_bias": 22.686453248722415
+      },
+      "sum_allocations": 462.88383927068867
+    },
+    "isolation": {
+      "attitude_error_deg": [
+        2,
+        -1,
+        10
+      ],
+      "sensors": null,
+      "max_step_s": 0.1
+    }
+  },
+  {
+    "configuration": "mag_baro",
+    "trajectory": "moving",
+    "profile": "baseline",
+    "seed": 7007,
+    "initial_horizontal_error_m": 500,
+    "filter_horizontal_prior_sigma_m": 1000.0,
+    "duration_completed_s": 180.0,
+    "failure": null,
+    "final_position_error_m": 9058.859340534618,
+    "final_horizontal_error_m": 9058.859326357555,
+    "final_velocity_error_mps": 103.71975995531153,
+    "final_heading_error_deg": 9.618470422104636,
+    "final_nees_15": 510.0671469056866,
+    "final_nees_17": 511.08896659615823,
+    "position_500m_sustained30s_entry_s": null,
+    "position_100m_velocity_1mps_sustained30s_entry_s": null,
+    "final_horizontal_95_ellipse_major_m": 7672.012154955238,
+    "time_fraction_horizontal_in_95_ellipse": 0.56353591160221,
+    "counts": {
+      "magnetic:accepted": 358,
+      "pressure:accepted": 358,
+      "pressure:nis_rejected": 2,
+      "magnetic:nis_rejected": 2
+    },
+    "timing": {
+      "prediction": {
+        "calls": 1800,
+        "mean_ms": 6.1765825,
+        "p95_ms": 7.709175,
+        "max_ms": 20.9948
+      },
+      "magnetic": {
+        "calls": 360,
+        "mean_ms": 3.9568961111111105,
+        "p95_ms": 5.08951,
+        "max_ms": 11.2499
+      },
+      "pressure": {
+        "calls": 360,
+        "mean_ms": 2.4733286111111115,
+        "p95_ms": 3.484905,
+        "max_ms": 5.4525
+      }
+    },
+    "roundoff_warnings": {},
+    "minimum_reported_scaled_negative_eigenvalue": 0,
+    "unexpected_warnings": [],
+    "observability": {
+      "dimension": 19,
+      "scaled_singular_values": [
+        120094.68934772516,
+        28565.90578975573,
+        1450.087574122565,
+        213.30557098047734,
+        114.3118283273555,
+        80.39872740548577,
+        12.451199490840281,
+        6.774672256776789,
+        3.917857014935782,
+        0.6238860684836921,
+        0.08357578625745839,
+        0.002132148360233029,
+        0.00048087360101523117,
+        0.00017540313835451133,
+        9.836263743124705e-05,
+        9.967792815945457e-06,
+        4.391414931703315e-07,
+        4.851574856219401e-23,
+        5.745052010212156e-26
+      ],
+      "ranks_by_relative_threshold": {
+        "1e-05": 9,
+        "1e-07": 11,
+        "1e-09": 14
+      },
+      "state_scales": [
+        1000.0,
+        1000.0,
+        1000.0,
+        1.0,
+        1.0,
+        1.0,
+        0.1,
+        0.1,
+        0.1,
+        0.01,
+        0.01,
+        0.01,
+        0.0001,
+        0.0001,
+        0.0001,
+        1e-07,
+        1e-09,
+        10.0,
+        1.0
+      ],
+      "rows": 1440,
+      "interpretation": "local acquired-valid measurement history; includes static nuisance columns and reset coordinates, no prior information; gates not used to select rank rows"
+    },
+    "physical_acquisition_latency_measured": false,
+    "all_measurements_synthetic": true,
+    "decomposition": {
+      "joint_nees15": 510.0671469056866,
+      "marginal_nees": {
+        "position": 9.275385980930736,
+        "velocity": 12.291606883388823,
+        "attitude": 14.220487709011067,
+        "accelerometer_bias": 2.184853411254265,
+        "gyroscope_bias": 18.868336389251105
+      },
+      "additive_Shapley_conditional_allocations": {
+        "position": 8.898776705780639,
+        "velocity": 108.05362830475858,
+        "attitude": 83.8292087567075,
+        "accelerometer_bias": 279.9041248888527,
+        "gyroscope_bias": 29.381408249587235
+      },
+      "sum_allocations": 510.0671469056867
+    },
+    "isolation": {
+      "attitude_error_deg": [
+        2,
+        -1,
+        10
+      ],
+      "sensors": null,
+      "max_step_s": 0.1
+    }
+  },
+  {
+    "configuration": "imu",
+    "trajectory": "stationary",
+    "profile": "baseline",
+    "seed": 7007,
+    "initial_horizontal_error_m": 500,
+    "filter_horizontal_prior_sigma_m": 1000.0,
+    "duration_completed_s": 180.0,
+    "failure": null,
+    "final_position_error_m": 5913.70638436016,
+    "final_horizontal_error_m": 5913.290309068687,
+    "final_velocity_error_mps": 58.50221169345213,
+    "final_heading_error_deg": 11.226513831982244,
+    "final_nees_15": 18.585967739608733,
+    "final_nees_17": 19.607787430081313,
+    "position_500m_sustained30s_entry_s": null,
+    "position_100m_velocity_1mps_sustained30s_entry_s": null,
+    "final_horizontal_95_ellipse_major_m": 34630.46948982549,
+    "time_fraction_horizontal_in_95_ellipse": 1.0,
+    "counts": {},
+    "timing": {
+      "prediction": {
+        "calls": 1800,
+        "mean_ms": 6.028160277777778,
+        "p95_ms": 7.569045,
+        "max_ms": 14.3679
+      }
+    },
+    "roundoff_warnings": {},
+    "minimum_reported_scaled_negative_eigenvalue": 0,
+    "unexpected_warnings": [],
+    "observability": {},
+    "physical_acquisition_latency_measured": false,
+    "all_measurements_synthetic": true,
+    "decomposition": {
+      "joint_nees15": 18.585967739608733,
+      "marginal_nees": {
+        "position": 0.21252295742421184,
+        "velocity": 0.15539262601504916,
+        "attitude": 0.41287878689904917,
+        "accelerometer_bias": 0.9682953524651804,
+        "gyroscope_bias": 0.26471936287605646
+      },
+      "additive_Shapley_conditional_allocations": {
+        "position": 2.684182785018173,
+        "velocity": 5.374038523465712,
+        "attitude": 1.9591340320674624,
+        "accelerometer_bias": 6.823709069638038,
+        "gyroscope_bias": 1.7449033294193494
+      },
+      "sum_allocations": 18.585967739608733
+    },
+    "isolation": {
+      "attitude_error_deg": [
+        2,
+        -1,
+        10
+      ],
+      "sensors": null,
+      "max_step_s": 0.1
+    }
+  },
+  {
+    "configuration": "mag_baro",
+    "trajectory": "stationary",
+    "profile": "baseline",
+    "seed": 7007,
+    "initial_horizontal_error_m": 500,
+    "filter_horizontal_prior_sigma_m": 1000.0,
+    "duration_completed_s": 180.0,
+    "failure": null,
+    "final_position_error_m": 11759.302849867458,
+    "final_horizontal_error_m": 11753.852853205246,
+    "final_velocity_error_mps": 127.99441900372194,
+    "final_heading_error_deg": 10.131750919678506,
+    "final_nees_15": 233.86610436165637,
+    "final_nees_17": 234.8879240521286,
+    "position_500m_sustained30s_entry_s": null,
+    "position_100m_velocity_1mps_sustained30s_entry_s": null,
+    "final_horizontal_95_ellipse_major_m": 25413.245405130223,
+    "time_fraction_horizontal_in_95_ellipse": 1.0,
+    "counts": {
+      "magnetic:accepted": 358,
+      "magnetic:nis_rejected": 2
+    },
+    "timing": {
+      "prediction": {
+        "calls": 1800,
+        "mean_ms": 6.052447000000001,
+        "p95_ms": 7.470940000000001,
+        "max_ms": 12.5958
+      },
+      "magnetic": {
+        "calls": 360,
+        "mean_ms": 3.831484166666667,
+        "p95_ms": 4.8316050000000015,
+        "max_ms": 5.7772
+      }
+    },
+    "roundoff_warnings": {},
+    "minimum_reported_scaled_negative_eigenvalue": 0,
+    "unexpected_warnings": [],
+    "observability": {
+      "dimension": 19,
+      "scaled_singular_values": [
+        187.72659712141163,
+        187.71111128233014,
+        9.68623760167982,
+        9.678415674786216,
+        0.31529362632699637,
+        0.018946978811717693,
+        3.4294193568816314e-15,
+        2.839039184300828e-15,
+        1.933523542970756e-15,
+        5.334127581982386e-17,
+        2.158998871170538e-17,
+        1.8310224155476913e-31,
+        2.041062467475167e-33,
+        2.061680022452286e-34,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ranks_by_relative_threshold": {
+        "1e-05": 6,
+        "1e-07": 6,
+        "1e-09": 6
+      },
+      "state_scales": [
+        1000.0,
+        1000.0,
+        1000.0,
+        1.0,
+        1.0,
+        1.0,
+        0.1,
+        0.1,
+        0.1,
+        0.01,
+        0.01,
+        0.01,
+        0.0001,
+        0.0001,
+        0.0001,
+        1e-07,
+        1e-09,
+        10.0,
+        1.0
+      ],
+      "rows": 1080,
+      "interpretation": "local acquired-valid measurement history; includes static nuisance columns and reset coordinates, no prior information; gates not used to select rank rows"
+    },
+    "physical_acquisition_latency_measured": false,
+    "all_measurements_synthetic": true,
+    "decomposition": {
+      "joint_nees15": 233.86610436165637,
+      "marginal_nees": {
+        "position": 2.300254346815802,
+        "velocity": 2.232216723460221,
+        "attitude": 3.0493345293524783,
+        "accelerometer_bias": 0.9682953524651804,
+        "gyroscope_bias": 1.1283445182765883
+      },
+      "additive_Shapley_conditional_allocations": {
+        "position": 32.480944799550855,
+        "velocity": 89.70716055207947,
+        "attitude": 10.50488551902353,
+        "accelerometer_bias": 96.30125644781533,
+        "gyroscope_bias": 4.871857043187196
+      },
+      "sum_allocations": 233.8661043616564
+    },
+    "isolation": {
+      "attitude_error_deg": [
+        2,
+        -1,
+        10
+      ],
+      "sensors": [
+        "magnetic"
+      ],
+      "max_step_s": 0.1
+    }
+  },
+  {
+    "configuration": "mag_baro",
+    "trajectory": "stationary",
+    "profile": "baseline",
+    "seed": 7007,
+    "initial_horizontal_error_m": 500,
+    "filter_horizontal_prior_sigma_m": 1000.0,
+    "duration_completed_s": 180.0,
+    "failure": null,
+    "final_position_error_m": 10223.809949727758,
+    "final_horizontal_error_m": 10223.80993702079,
+    "final_velocity_error_mps": 108.0804030855062,
+    "final_heading_error_deg": 12.726279750892749,
+    "final_nees_15": 260.6433487563107,
+    "final_nees_17": 261.66516844678165,
+    "position_500m_sustained30s_entry_s": null,
+    "position_100m_velocity_1mps_sustained30s_entry_s": null,
+    "final_horizontal_95_ellipse_major_m": 6410.088641859879,
+    "time_fraction_horizontal_in_95_ellipse": 0.569060773480663,
+    "counts": {
+      "pressure:accepted": 356,
+      "pressure:nis_rejected": 4
+    },
+    "timing": {
+      "prediction": {
+        "calls": 1800,
+        "mean_ms": 5.860079666666666,
+        "p95_ms": 7.578385,
+        "max_ms": 13.6155
+      },
+      "pressure": {
+        "calls": 360,
+        "mean_ms": 2.4730258333333333,
+        "p95_ms": 3.3845300000000003,
+        "max_ms": 6.2548
+      }
+    },
+    "roundoff_warnings": {},
+    "minimum_reported_scaled_negative_eigenvalue": 0,
+    "unexpected_warnings": [],
+    "observability": {
+      "dimension": 19,
+      "scaled_singular_values": [
+        116638.53645437254,
+        18541.40063385661,
+        1712.170634189485,
+        379.80507390815586,
+        61.28965156319256,
+        24.990331922218008,
+        2.6338967129922866,
+        0.06425297229264489,
+        0.02212640975792216,
+        0.008537067838298556,
+        0.006386003590438731,
+        0.0016661725097980274,
+        0.0003712582412797401,
+        0.00012331750365484495,
+        2.5723419641728306e-05,
+        1.4504173891031732e-05,
+        3.449727798647602e-07,
+        1.9667750467881428e-22,
+        1.968103119089306e-24
+      ],
+      "ranks_by_relative_threshold": {
+        "1e-05": 7,
+        "1e-07": 9,
+        "1e-09": 14
+      },
+      "state_scales": [
+        1000.0,
+        1000.0,
+        1000.0,
+        1.0,
+        1.0,
+        1.0,
+        0.1,
+        0.1,
+        0.1,
+        0.01,
+        0.01,
+        0.01,
+        0.0001,
+        0.0001,
+        0.0001,
+        1e-07,
+        1e-09,
+        10.0,
+        1.0
+      ],
+      "rows": 360,
+      "interpretation": "local acquired-valid measurement history; includes static nuisance columns and reset coordinates, no prior information; gates not used to select rank rows"
+    },
+    "physical_acquisition_latency_measured": false,
+    "all_measurements_synthetic": true,
+    "decomposition": {
+      "joint_nees15": 260.6433487563107,
+      "marginal_nees": {
+        "position": 15.633005516826643,
+        "velocity": 18.674859795706112,
+        "attitude": 40.15266838486583,
+        "accelerometer_bias": 4.89613858213102,
+        "gyroscope_bias": 0.45614040640388553
+      },
+      "additive_Shapley_conditional_allocations": {
+        "position": 9.115256127631016,
+        "velocity": 45.28906924166763,
+        "attitude": 73.91865612835839,
+        "accelerometer_bias": 111.52556450748811,
+        "gyroscope_bias": 20.794802751165502
+      },
+      "sum_allocations": 260.6433487563107
+    },
+    "isolation": {
+      "attitude_error_deg": [
+        2,
+        -1,
+        10
+      ],
+      "sensors": [
+        "pressure"
+      ],
+      "max_step_s": 0.1
+    }
+  },
+  {
+    "configuration": "mag_baro",
+    "trajectory": "stationary",
+    "profile": "baseline",
+    "seed": 7007,
+    "initial_horizontal_error_m": 500,
+    "filter_horizontal_prior_sigma_m": 1000.0,
+    "duration_completed_s": 180.0,
+    "failure": null,
+    "final_position_error_m": 740.0623219379878,
+    "final_horizontal_error_m": 740.0621461166751,
+    "final_velocity_error_mps": 8.254238241652732,
+    "final_heading_error_deg": 1.4748808794113217,
+    "final_nees_15": 5.658422838189557,
+    "final_nees_17": 6.6802425286621885,
+    "position_500m_sustained30s_entry_s": 43.0,
+    "position_100m_velocity_1mps_sustained30s_entry_s": null,
+    "final_horizontal_95_ellipse_major_m": 5357.477770281311,
+    "time_fraction_horizontal_in_95_ellipse": 1.0,
+    "counts": {
+      "magnetic:accepted": 358,
+      "pressure:accepted": 358,
+      "pressure:nis_rejected": 2,
+      "magnetic:nis_rejected": 2
+    },
+    "timing": {
+      "prediction": {
+        "calls": 1800,
+        "mean_ms": 6.199460111111112,
+        "p95_ms": 8.57716,
+        "max_ms": 13.2297
+      },
+      "magnetic": {
+        "calls": 360,
+        "mean_ms": 4.119131944444445,
+        "p95_ms": 5.706185,
+        "max_ms": 16.0525
+      },
+      "pressure": {
+        "calls": 360,
+        "mean_ms": 2.637541111111111,
+        "p95_ms": 3.9941850000000008,
+        "max_ms": 13.186
+      }
+    },
+    "roundoff_warnings": {},
+    "minimum_reported_scaled_negative_eigenvalue": 0,
+    "unexpected_warnings": [],
+    "observability": {
+      "dimension": 19,
+      "scaled_singular_values": [
+        115057.99394545698,
+        8710.171091297365,
+        1318.6873302344204,
+        188.7056526164819,
+        144.16093652821002,
+        28.697588097894602,
+        12.415094880101394,
+        9.676755185751361,
+        0.5938002684229274,
+        0.1814639841067272,
+        0.05628413505822496,
+        0.02149024182187353,
+        0.001725551568339112,
+        0.00037240324050780095,
+        5.934509138305144e-06,
+        4.655193942281713e-06,
+        3.8102645107653584e-07,
+        1.4587726885878972e-22,
+        1.0457990833260797e-27
+      ],
+      "ranks_by_relative_threshold": {
+        "1e-05": 8,
+        "1e-07": 12,
+        "1e-09": 14
+      },
+      "state_scales": [
+        1000.0,
+        1000.0,
+        1000.0,
+        1.0,
+        1.0,
+        1.0,
+        0.1,
+        0.1,
+        0.1,
+        0.01,
+        0.01,
+        0.01,
+        0.0001,
+        0.0001,
+        0.0001,
+        1e-07,
+        1e-09,
+        10.0,
+        1.0
+      ],
+      "rows": 1440,
+      "interpretation": "local acquired-valid measurement history; includes static nuisance columns and reset coordinates, no prior information; gates not used to select rank rows"
+    },
+    "physical_acquisition_latency_measured": false,
+    "all_measurements_synthetic": true,
+    "decomposition": {
+      "joint_nees15": 5.658422838189557,
+      "marginal_nees": {
+        "position": 0.26392249739567397,
+        "velocity": 0.7595965184513354,
+        "attitude": 1.9579270819267176,
+        "accelerometer_bias": 1.564263508903837,
+        "gyroscope_bias": 1.834829165545894
+      },
+      "additive_Shapley_conditional_allocations": {
+        "position": 0.3969420365389747,
+        "velocity": 0.7759207558267923,
+        "attitude": 1.5102426098156263,
+        "accelerometer_bias": 1.6370373363991177,
+        "gyroscope_bias": 1.3382800996090463
+      },
+      "sum_allocations": 5.658422838189558
+    },
+    "isolation": {
+      "attitude_error_deg": [
+        0,
+        0,
+        0
+      ],
+      "sensors": null,
+      "max_step_s": 0.1
+    }
+  },
+  {
+    "configuration": "mag_baro",
+    "trajectory": "stationary",
+    "profile": "baseline",
+    "seed": 7007,
+    "initial_horizontal_error_m": 500,
+    "filter_horizontal_prior_sigma_m": 1000.0,
+    "duration_completed_s": 180.0,
+    "failure": null,
+    "final_position_error_m": 1420.3549206824464,
+    "final_horizontal_error_m": 1420.3548283319356,
+    "final_velocity_error_mps": 15.029258917117446,
+    "final_heading_error_deg": 1.986129241100756,
+    "final_nees_15": 6.041625714256564,
+    "final_nees_17": 7.063445404729184,
+    "position_500m_sustained30s_entry_s": null,
+    "position_100m_velocity_1mps_sustained30s_entry_s": null,
+    "final_horizontal_95_ellipse_major_m": 6441.14242395016,
+    "time_fraction_horizontal_in_95_ellipse": 1.0,
+    "counts": {
+      "magnetic:accepted": 358,
+      "pressure:accepted": 358,
+      "pressure:nis_rejected": 2,
+      "magnetic:nis_rejected": 2
+    },
+    "timing": {
+      "prediction": {
+        "calls": 1800,
+        "mean_ms": 6.885271944444446,
+        "p95_ms": 12.69411,
+        "max_ms": 80.5384
+      },
+      "magnetic": {
+        "calls": 360,
+        "mean_ms": 4.455312222222223,
+        "p95_ms": 7.844150000000003,
+        "max_ms": 24.5421
+      },
+      "pressure": {
+        "calls": 360,
+        "mean_ms": 2.7638558333333334,
+        "p95_ms": 4.706915000000005,
+        "max_ms": 12.449
+      }
+    },
+    "roundoff_warnings": {},
+    "minimum_reported_scaled_negative_eigenvalue": 0,
+    "unexpected_warnings": [],
+    "observability": {
+      "dimension": 19,
+      "scaled_singular_values": [
+        115026.05276430034,
+        8225.364564528025,
+        1181.8215670418176,
+        188.25469894368496,
+        159.59766388744214,
+        23.31634035117084,
+        13.140677824347991,
+        9.602702565767311,
+        2.164174847649375,
+        0.08165121214826045,
+        0.023948799355739358,
+        0.016939338136745138,
+        0.0020507506101672427,
+        0.000372691407230433,
+        1.271497119231789e-05,
+        5.400071269952667e-06,
+        1.8016167712286087e-07,
+        4.464027063688723e-23,
+        1.0689402282401577e-25
+      ],
+      "ranks_by_relative_threshold": {
+        "1e-05": 9,
+        "1e-07": 12,
+        "1e-09": 14
+      },
+      "state_scales": [
+        1000.0,
+        1000.0,
+        1000.0,
+        1.0,
+        1.0,
+        1.0,
+        0.1,
+        0.1,
+        0.1,
+        0.01,
+        0.01,
+        0.01,
+        0.0001,
+        0.0001,
+        0.0001,
+        1e-07,
+        1e-09,
+        10.0,
+        1.0
+      ],
+      "rows": 1440,
+      "interpretation": "local acquired-valid measurement history; includes static nuisance columns and reset coordinates, no prior information; gates not used to select rank rows"
+    },
+    "physical_acquisition_latency_measured": false,
+    "all_measurements_synthetic": true,
+    "decomposition": {
+      "joint_nees15": 6.041625714256564,
+      "marginal_nees": {
+        "position": 0.44185664416729864,
+        "velocity": 0.8794283184975171,
+        "attitude": 2.093118925585733,
+        "accelerometer_bias": 1.9674615790346364,
+        "gyroscope_bias": 1.77884774556246
+      },
+      "additive_Shapley_conditional_allocations": {
+        "position": 0.4461315410224241,
+        "velocity": 0.7662182110737026,
+        "attitude": 1.5299701011828166,
+        "accelerometer_bias": 2.001991186444238,
+        "gyroscope_bias": 1.2973146745333826
+      },
+      "sum_allocations": 6.041625714256564
+    },
+    "isolation": {
+      "attitude_error_deg": [
+        0.2,
+        -0.1,
+        1
+      ],
+      "sensors": null,
+      "max_step_s": 0.1
+    }
+  },
+  {
+    "configuration": "mag_baro",
+    "trajectory": "stationary",
+    "profile": "baseline",
+    "seed": 7007,
+    "initial_horizontal_error_m": 500,
+    "filter_horizontal_prior_sigma_m": 1000.0,
+    "duration_completed_s": 180.0,
+    "failure": null,
+    "final_position_error_m": 8122.71021847624,
+    "final_horizontal_error_m": 8122.710202429364,
+    "final_velocity_error_mps": 91.28424619546944,
+    "final_heading_error_deg": 8.203512846682278,
+    "final_nees_15": 289.5582650364021,
+    "final_nees_17": 290.58008472687413,
+    "position_500m_sustained30s_entry_s": null,
+    "position_100m_velocity_1mps_sustained30s_entry_s": null,
+    "final_horizontal_95_ellipse_major_m": 7148.516341187824,
+    "time_fraction_horizontal_in_95_ellipse": 0.6298342541436464,
+    "counts": {
+      "magnetic:accepted": 358,
+      "pressure:accepted": 359,
+      "pressure:nis_rejected": 1,
+      "magnetic:nis_rejected": 2
+    },
+    "timing": {
+      "prediction": {
+        "calls": 1800,
+        "mean_ms": 1.893482277777778,
+        "p95_ms": 3.103955,
+        "max_ms": 4.7611
+      },
+      "magnetic": {
+        "calls": 360,
+        "mean_ms": 1.2035055555555556,
+        "p95_ms": 2.000525,
+        "max_ms": 2.5237
+      },
+      "pressure": {
+        "calls": 360,
+        "mean_ms": 0.7556780555555555,
+        "p95_ms": 1.23513,
+        "max_ms": 1.5523
+      }
+    },
+    "roundoff_warnings": {},
+    "minimum_reported_scaled_negative_eigenvalue": 0,
+    "unexpected_warnings": [],
+    "observability": {
+      "dimension": 19,
+      "scaled_singular_values": [
+        118377.71814318086,
+        24334.52080106402,
+        1455.2709520449812,
+        189.0828083482861,
+        108.39224874176794,
+        83.64885291428773,
+        10.313082922497756,
+        9.618984189619596,
+        3.878951282338377,
+        0.08384157171020788,
+        0.02711388363900583,
+        0.003554701689097818,
+        0.000375421071772948,
+        0.00021742734599062001,
+        5.641332321448538e-05,
+        1.9546417478093842e-05,
+        8.187672532179438e-08,
+        2.9342725061476203e-23,
+        3.3952454351250016e-27
+      ],
+      "ranks_by_relative_threshold": {
+        "1e-05": 9,
+        "1e-07": 11,
+        "1e-09": 14
+      },
+      "state_scales": [
+        1000.0,
+        1000.0,
+        1000.0,
+        1.0,
+        1.0,
+        1.0,
+        0.1,
+        0.1,
+        0.1,
+        0.01,
+        0.01,
+        0.01,
+        0.0001,
+        0.0001,
+        0.0001,
+        1e-07,
+        1e-09,
+        10.0,
+        1.0
+      ],
+      "rows": 1440,
+      "interpretation": "local acquired-valid measurement history; includes static nuisance columns and reset coordinates, no prior information; gates not used to select rank rows"
+    },
+    "physical_acquisition_latency_measured": false,
+    "all_measurements_synthetic": true,
+    "decomposition": {
+      "joint_nees15": 289.5582650364021,
+      "marginal_nees": {
+        "position": 8.026689886944808,
+        "velocity": 8.89180918908491,
+        "attitude": 13.027182834956356,
+        "accelerometer_bias": 2.2534520740920314,
+        "gyroscope_bias": 9.439632369327894
+      },
+      "additive_Shapley_conditional_allocations": {
+        "position": 6.682883446214712,
+        "velocity": 59.6952933286771,
+        "attitude": 46.7044010892372,
+        "accelerometer_bias": 161.55914219075717,
+        "gyroscope_bias": 14.916544981515878
+      },
+      "sum_allocations": 289.5582650364021
+    },
+    "isolation": {
+      "attitude_error_deg": [
+        0,
+        0,
+        10
+      ],
+      "sensors": null,
+      "max_step_s": 0.1
+    }
+  },
+  {
+    "configuration": "mag_baro",
+    "trajectory": "stationary",
+    "profile": "baseline",
+    "seed": 7007,
+    "initial_horizontal_error_m": 500,
+    "filter_horizontal_prior_sigma_m": 1000.0,
+    "duration_completed_s": 180.0,
+    "failure": null,
+    "final_position_error_m": 4638.2311060555185,
+    "final_horizontal_error_m": 4638.231078079846,
+    "final_velocity_error_mps": 51.785522853088786,
+    "final_heading_error_deg": 5.075038675670571,
+    "final_nees_15": 36.578793268174394,
+    "final_nees_17": 37.60061295864699,
+    "position_500m_sustained30s_entry_s": null,
+    "position_100m_velocity_1mps_sustained30s_entry_s": null,
+    "final_horizontal_95_ellipse_major_m": 5949.511128418676,
+    "time_fraction_horizontal_in_95_ellipse": 1.0,
+    "counts": {
+      "magnetic:accepted": 358,
+      "pressure:accepted": 358,
+      "pressure:nis_rejected": 2,
+      "magnetic:nis_rejected": 2
+    },
+    "timing": {
+      "prediction": {
+        "calls": 1800,
+        "mean_ms": 1.7944161111111114,
+        "p95_ms": 2.52813,
+        "max_ms": 3.7734
+      },
+      "magnetic": {
+        "calls": 360,
+        "mean_ms": 1.1621869444444444,
+        "p95_ms": 1.8036100000000004,
+        "max_ms": 2.4694
+      },
+      "pressure": {
+        "calls": 360,
+        "mean_ms": 0.7314808333333334,
+        "p95_ms": 1.0927750000000003,
+        "max_ms": 1.8687
+      }
+    },
+    "roundoff_warnings": {},
+    "minimum_reported_scaled_negative_eigenvalue": 0,
+    "unexpected_warnings": [],
+    "observability": {
+      "dimension": 19,
+      "scaled_singular_values": [
+        115254.4263736047,
+        10010.012355420991,
+        1166.2273090287963,
+        205.39783562640108,
+        149.2239287137613,
+        58.575658334661036,
+        23.500907840685997,
+        9.727013160231204,
+        3.673260797872818,
+        0.23249404011483568,
+        0.019344808190919056,
+        0.010889631006112923,
+        0.000565914086197645,
+        0.00037171583806347886,
+        3.454225198242211e-05,
+        6.743469780326368e-06,
+        1.1256716328287765e-07,
+        2.483912630506193e-23,
+        1.3590844607101073e-25
+      ],
+      "ranks_by_relative_threshold": {
+        "1e-05": 9,
+        "1e-07": 11,
+        "1e-09": 14
+      },
+      "state_scales": [
+        1000.0,
+        1000.0,
+        1000.0,
+        1.0,
+        1.0,
+        1.0,
+        0.1,
+        0.1,
+        0.1,
+        0.01,
+        0.01,
+        0.01,
+        0.0001,
+        0.0001,
+        0.0001,
+        1e-07,
+        1e-09,
+        10.0,
+        1.0
+      ],
+      "rows": 1440,
+      "interpretation": "local acquired-valid measurement history; includes static nuisance columns and reset coordinates, no prior information; gates not used to select rank rows"
+    },
+    "physical_acquisition_latency_measured": false,
+    "all_measurements_synthetic": true,
+    "decomposition": {
+      "joint_nees15": 36.578793268174394,
+      "marginal_nees": {
+        "position": 3.791951931184144,
+        "velocity": 5.471171729740121,
+        "attitude": 11.283066634467666,
+        "accelerometer_bias": 1.11769687404113,
+        "gyroscope_bias": 2.9608862655380896
+      },
+      "additive_Shapley_conditional_allocations": {
+        "position": 2.5024669436655635,
+        "velocity": 6.153158654756644,
+        "attitude": 9.883989598110738,
+        "accelerometer_bias": 13.569701251938536,
+        "gyroscope_bias": 4.469476819702912
+      },
+      "sum_allocations": 36.578793268174394
+    },
+    "isolation": {
+      "attitude_error_deg": [
+        2,
+        -1,
+        0
+      ],
+      "sensors": null,
+      "max_step_s": 0.1
+    }
+  },
+  {
+    "configuration": "mag_baro",
+    "trajectory": "stationary",
+    "profile": "baseline",
+    "seed": 7007,
+    "initial_horizontal_error_m": 500,
+    "filter_horizontal_prior_sigma_m": 1000.0,
+    "duration_completed_s": 180.0,
+    "failure": null,
+    "final_position_error_m": 9321.070055200513,
+    "final_horizontal_error_m": 9321.070041239875,
+    "final_velocity_error_mps": 104.62680161839624,
+    "final_heading_error_deg": 9.20349084423147,
+    "final_nees_15": 462.88392929416466,
+    "final_nees_17": 463.90574898463694,
+    "position_500m_sustained30s_entry_s": null,
+    "position_100m_velocity_1mps_sustained30s_entry_s": null,
+    "final_horizontal_95_ellipse_major_m": 7318.499371130357,
+    "time_fraction_horizontal_in_95_ellipse": 0.56353591160221,
+    "counts": {
+      "magnetic:accepted": 358,
+      "pressure:accepted": 359,
+      "pressure:nis_rejected": 1,
+      "magnetic:nis_rejected": 2
+    },
+    "timing": {
+      "prediction": {
+        "calls": 1800,
+        "mean_ms": 3.225957777777778,
+        "p95_ms": 4.4982299999999995,
+        "max_ms": 7.2072
+      },
+      "magnetic": {
+        "calls": 360,
+        "mean_ms": 1.241724722222222,
+        "p95_ms": 1.93133,
+        "max_ms": 3.6644
+      },
+      "pressure": {
+        "calls": 360,
+        "mean_ms": 0.7628780555555555,
+        "p95_ms": 1.2025050000000002,
+        "max_ms": 1.8513
+      }
+    },
+    "roundoff_warnings": {},
+    "minimum_reported_scaled_negative_eigenvalue": 0,
+    "unexpected_warnings": [],
+    "observability": {
+      "dimension": 19,
+      "scaled_singular_values": [
+        119807.7101630258,
+        27958.018399307835,
+        1457.8661531723242,
+        189.22361602768865,
+        121.17848212285077,
+        82.11329274461407,
+        9.765025758471102,
+        8.759311554866857,
+        3.891827443593046,
+        0.09627901288200502,
+        0.02536850494136287,
+        0.002925021731175972,
+        0.0003746667682365743,
+        0.00016355149510022607,
+        5.426356162920544e-05,
+        2.601310302396956e-05,
+        7.754830959938762e-08,
+        9.996327468586622e-24,
+        4.190743699741366e-25
+      ],
+      "ranks_by_relative_threshold": {
+        "1e-05": 9,
+        "1e-07": 11,
+        "1e-09": 14
+      },
+      "state_scales": [
+        1000.0,
+        1000.0,
+        1000.0,
+        1.0,
+        1.0,
+        1.0,
+        0.1,
+        0.1,
+        0.1,
+        0.01,
+        0.01,
+        0.01,
+        0.0001,
+        0.0001,
+        0.0001,
+        1e-07,
+        1e-09,
+        10.0,
+        1.0
+      ],
+      "rows": 1440,
+      "interpretation": "local acquired-valid measurement history; includes static nuisance columns and reset coordinates, no prior information; gates not used to select rank rows"
+    },
+    "physical_acquisition_latency_measured": false,
+    "all_measurements_synthetic": true,
+    "decomposition": {
+      "joint_nees15": 462.88392929416466,
+      "marginal_nees": {
+        "position": 10.14082273269375,
+        "velocity": 11.29798956762832,
+        "attitude": 15.571121456594952,
+        "accelerometer_bias": 2.7386021177068596,
+        "gyroscope_bias": 11.751219872625382
+      },
+      "additive_Shapley_conditional_allocations": {
+        "position": 8.948843866754402,
+        "velocity": 99.33849992581469,
+        "attitude": 72.4862117635417,
+        "accelerometer_bias": 259.42392530567656,
+        "gyroscope_bias": 22.68644843237735
+      },
+      "sum_allocations": 462.8839292941647
+    },
+    "isolation": {
+      "attitude_error_deg": [
+        2,
+        -1,
+        10
+      ],
+      "sensors": null,
+      "max_step_s": 0.05
+    }
+  }
+]

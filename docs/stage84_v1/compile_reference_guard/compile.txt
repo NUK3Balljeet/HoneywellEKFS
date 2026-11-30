@@ -1,0 +1,6 @@
+Used platform Version Path
+arduino:avr   1.8.8   C:\Users\vardh\AppData\Local\Arduino15\packages\arduino\hardware\avr\1.8.8
+
+Error during build: fork/exec C:\Users\vardh\AppData\Local\Arduino15\packages\arduino\tools\avr-gcc\7.3.0-atmel3.6.1-arduino7/bin/avr-g++.exe: {Illegal System DLL Relocation}
+The system DLL %hs was relocated in memory. The application will not run properly.
+The relocation occurred because the DLL %hs occupied an address range reserved for Windows system DLLs. The vendor supplying the DLL should be contacted for a new DLL.

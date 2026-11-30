@@ -1,0 +1,106 @@
+{
+  "repository": "https://github.com/muccc/iridium-toolkit",
+  "commit": "7938ae032e2a4e0da554a611ebc7f12a23101e0f",
+  "retrieved_date": "2026-11-17",
+  "exact_retrieval_utc": null,
+  "manifest_created_utc": "2026-11-17T10:41:35.655968+00:00",
+  "purpose": "Independent protocol decoding of preserved October IQ; not previous-team source",
+  "files": [
+    {
+      "path": "tools\\vendor\\iridium_toolkit_7938ae032e2a\\bitsparser.py",
+      "sha256": "a30e2e8a485eaa7fb27544157408db03103ea58a52b1e0decdf66974ab210a11",
+      "git_blob_sha": "ec0b0ffc87b9d7420ea71e7bb04650937427d2d5",
+      "local_git_blob_sha": "ec0b0ffc87b9d7420ea71e7bb04650937427d2d5",
+      "matches_upstream_blob": true,
+      "bytes": 76913
+    },
+    {
+      "path": "tools\\vendor\\iridium_toolkit_7938ae032e2a\\bch.py",
+      "sha256": "ad9ac0595772c7726aeac753dba991c754908e1adb0edb6a73d95f05191a834e",
+      "git_blob_sha": "251e7c8cd89e7470a231494867bfc85c91caa7f0",
+      "local_git_blob_sha": "251e7c8cd89e7470a231494867bfc85c91caa7f0",
+      "matches_upstream_blob": true,
+      "bytes": 6979
+    },
+    {
+      "path": "tools\\vendor\\iridium_toolkit_7938ae032e2a\\rs.py",
+      "sha256": "e2df812b7a6bb7b62bfe3cda72f27cd9dfd379e1089d13e9e5358fe8e2295575",
+      "git_blob_sha": "0e9efd948d89276c92e84683eb6129e6fedfd9d1",
+      "local_git_blob_sha": "0e9efd948d89276c92e84683eb6129e6fedfd9d1",
+      "matches_upstream_blob": true,
+      "bytes": 895
+    },
+    {
+      "path": "tools\\vendor\\iridium_toolkit_7938ae032e2a\\rs6.py",
+      "sha256": "3ecee8ec1b9af60256f021c1ee1984455f211b5e3a9c6efa89ef17a6551f6142",
+      "git_blob_sha": "b1185840d8c9952c812374871eb3f5bb2324cd12",
+      "local_git_blob_sha": "b1185840d8c9952c812374871eb3f5bb2324cd12",
+      "matches_upstream_blob": true,
+      "bytes": 867
+    },
+    {
+      "path": "tools\\vendor\\iridium_toolkit_7938ae032e2a\\reedsolo.py",
+      "sha256": "ad443a9f307d3415d3d3b199b941766e32073252a24738ef2b89f6407a669da8",
+      "git_blob_sha": "d2e91f81e399de521172396b721ac433afeebed3",
+      "local_git_blob_sha": "d2e91f81e399de521172396b721ac433afeebed3",
+      "matches_upstream_blob": true,
+      "bytes": 59624
+    },
+    {
+      "path": "tools\\vendor\\iridium_toolkit_7938ae032e2a\\reedsolo6.py",
+      "sha256": "ad443a9f307d3415d3d3b199b941766e32073252a24738ef2b89f6407a669da8",
+      "git_blob_sha": "d2e91f81e399de521172396b721ac433afeebed3",
+      "local_git_blob_sha": "d2e91f81e399de521172396b721ac433afeebed3",
+      "matches_upstream_blob": true,
+      "bytes": 59624
+    },
+    {
+      "path": "tools\\vendor\\iridium_toolkit_7938ae032e2a\\util.py",
+      "sha256": "acc63c859d91e514c0b06df81f8f36e88d30fcf29d03a9f036771c282f8e7eb6",
+      "git_blob_sha": "f8296b04f8dc41a05a0ab1cb6dc65cc8577d7d53",
+      "local_git_blob_sha": "f8296b04f8dc41a05a0ab1cb6dc65cc8577d7d53",
+      "matches_upstream_blob": true,
+      "bytes": 8314
+    },
+    {
+      "path": "tools\\vendor\\iridium_toolkit_7938ae032e2a\\itl.py",
+      "sha256": "7242a431a1509e8c4a93ae0c2f5bff4e4bd4dce1fd1cd93e6291ee6b042b9104",
+      "git_blob_sha": "2eb0e88f0cc8749772c6f761c2e9dcf4ddec699e",
+      "local_git_blob_sha": "2eb0e88f0cc8749772c6f761c2e9dcf4ddec699e",
+      "matches_upstream_blob": true,
+      "bytes": 23945
+    },
+    {
+      "path": "tools\\vendor\\iridium_toolkit_7938ae032e2a\\fec.py",
+      "sha256": "adc6c70ca845a9f5715ff12c61e0e96beb99225b9ce6e9c08bc2d1f799b7b598",
+      "git_blob_sha": "59d0983df430e0b471ebabfc5e6ea4fa8fc09145",
+      "local_git_blob_sha": "59d0983df430e0b471ebabfc5e6ea4fa8fc09145",
+      "matches_upstream_blob": true,
+      "bytes": 1651
+    },
+    {
+      "path": "tools\\vendor\\iridium_toolkit_7938ae032e2a\\iridium-parser.py",
+      "sha256": "e0c1c64a35aee5717501a46cc8a78cc87d3a91e6b69fbaee760e8768ca33b9ac",
+      "git_blob_sha": "35509070c08faff40c41b7caea5e1167047b52a3",
+      "local_git_blob_sha": "35509070c08faff40c41b7caea5e1167047b52a3",
+      "matches_upstream_blob": true,
+      "bytes": 17975
+    },
+    {
+      "path": "tools\\vendor\\iridium_toolkit_7938ae032e2a\\README.md",
+      "sha256": "35ee8c27261b705c609b97515259521300d037d7f31d7adb575ce1471c4454b8",
+      "git_blob_sha": "4138a992063184024551b5e44ce0eb735a86c372",
+      "local_git_blob_sha": "4138a992063184024551b5e44ce0eb735a86c372",
+      "matches_upstream_blob": true,
+      "bytes": 9727
+    },
+    {
+      "path": "tools\\vendor\\iridium_toolkit_7938ae032e2a\\FORMAT.md",
+      "sha256": "9e7b3d33abdec5a621ef4c2e589c242bda40a4f023c8a66aa7f1a5d221ac8572",
+      "git_blob_sha": "5aea15df813d15ad78e96af3f9cbd631f5d14ed3",
+      "local_git_blob_sha": "5aea15df813d15ad78e96af3f9cbd631f5d14ed3",
+      "matches_upstream_blob": true,
+      "bytes": 10166
+    }
+  ]
+}

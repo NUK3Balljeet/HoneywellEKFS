@@ -1,0 +1,962 @@
+[
+  {
+    "observation_id": "sha256:d83e4c53ecc22b7cf01d401c806841eb5ecbd55bc036f38d00ad462dad91add1:samples:38144840-38149640",
+    "session": "five_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:d83e4c53ecc22b7cf01d401c806841eb5ecbd55bc036f38d00ad462dad91add1:samples:48512840-48517640",
+    "session": "five_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:d83e4c53ecc22b7cf01d401c806841eb5ecbd55bc036f38d00ad462dad91add1:samples:131886376-131890456",
+    "session": "five_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:d83e4c53ecc22b7cf01d401c806841eb5ecbd55bc036f38d00ad462dad91add1:samples:183725352-183730152",
+    "session": "five_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:d83e4c53ecc22b7cf01d401c806841eb5ecbd55bc036f38d00ad462dad91add1:samples:194093112-194097912",
+    "session": "five_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:d83e4c53ecc22b7cf01d401c806841eb5ecbd55bc036f38d00ad462dad91add1:samples:204460872-204465672",
+    "session": "five_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:d83e4c53ecc22b7cf01d401c806841eb5ecbd55bc036f38d00ad462dad91add1:samples:214828632-214833432",
+    "session": "five_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:d83e4c53ecc22b7cf01d401c806841eb5ecbd55bc036f38d00ad462dad91add1:samples:225196568-225201368",
+    "session": "five_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:d83e4c53ecc22b7cf01d401c806841eb5ecbd55bc036f38d00ad462dad91add1:samples:245932088-245936888",
+    "session": "five_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:d83e4c53ecc22b7cf01d401c806841eb5ecbd55bc036f38d00ad462dad91add1:samples:256299848-256304648",
+    "session": "five_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:d83e4c53ecc22b7cf01d401c806841eb5ecbd55bc036f38d00ad462dad91add1:samples:266667848-266672168",
+    "session": "five_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:d83e4c53ecc22b7cf01d401c806841eb5ecbd55bc036f38d00ad462dad91add1:samples:383737912-383741272",
+    "session": "five_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:d83e4c53ecc22b7cf01d401c806841eb5ecbd55bc036f38d00ad462dad91add1:samples:435578808-435582408",
+    "session": "five_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:d83e4c53ecc22b7cf01d401c806841eb5ecbd55bc036f38d00ad462dad91add1:samples:466680648-466685448",
+    "session": "five_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:d83e4c53ecc22b7cf01d401c806841eb5ecbd55bc036f38d00ad462dad91add1:samples:531263784-531268584",
+    "session": "five_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:d83e4c53ecc22b7cf01d401c806841eb5ecbd55bc036f38d00ad462dad91add1:samples:551999608-552003208",
+    "session": "five_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:d83e4c53ecc22b7cf01d401c806841eb5ecbd55bc036f38d00ad462dad91add1:samples:562367544-562372344",
+    "session": "five_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:d83e4c53ecc22b7cf01d401c806841eb5ecbd55bc036f38d00ad462dad91add1:samples:583103544-583108344",
+    "session": "five_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:d83e4c53ecc22b7cf01d401c806841eb5ecbd55bc036f38d00ad462dad91add1:samples:593471304-593476104",
+    "session": "five_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:d83e4c53ecc22b7cf01d401c806841eb5ecbd55bc036f38d00ad462dad91add1:samples:603839304-603844104",
+    "session": "five_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:d83e4c53ecc22b7cf01d401c806841eb5ecbd55bc036f38d00ad462dad91add1:samples:614207304-614212104",
+    "session": "five_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:d83e4c53ecc22b7cf01d401c806841eb5ecbd55bc036f38d00ad462dad91add1:samples:631919192-631923992",
+    "session": "five_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:d83e4c53ecc22b7cf01d401c806841eb5ecbd55bc036f38d00ad462dad91add1:samples:634943304-634948104",
+    "session": "five_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:d83e4c53ecc22b7cf01d401c806841eb5ecbd55bc036f38d00ad462dad91add1:samples:642071368-642076168",
+    "session": "five_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:d83e4c53ecc22b7cf01d401c806841eb5ecbd55bc036f38d00ad462dad91add1:samples:642287128-642291928",
+    "session": "five_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:d83e4c53ecc22b7cf01d401c806841eb5ecbd55bc036f38d00ad462dad91add1:samples:645311304-645316104",
+    "session": "five_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:d83e4c53ecc22b7cf01d401c806841eb5ecbd55bc036f38d00ad462dad91add1:samples:652655192-652659992",
+    "session": "five_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:d83e4c53ecc22b7cf01d401c806841eb5ecbd55bc036f38d00ad462dad91add1:samples:655679304-655684104",
+    "session": "five_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:d83e4c53ecc22b7cf01d401c806841eb5ecbd55bc036f38d00ad462dad91add1:samples:663025112-663028472",
+    "session": "five_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:d83e4c53ecc22b7cf01d401c806841eb5ecbd55bc036f38d00ad462dad91add1:samples:666046824-666051624",
+    "session": "five_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:d83e4c53ecc22b7cf01d401c806841eb5ecbd55bc036f38d00ad462dad91add1:samples:669936872-669940472",
+    "session": "five_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:d83e4c53ecc22b7cf01d401c806841eb5ecbd55bc036f38d00ad462dad91add1:samples:673391128-673395928",
+    "session": "five_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:d83e4c53ecc22b7cf01d401c806841eb5ecbd55bc036f38d00ad462dad91add1:samples:676415304-676420104",
+    "session": "five_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:d83e4c53ecc22b7cf01d401c806841eb5ecbd55bc036f38d00ad462dad91add1:samples:683759128-683763928",
+    "session": "five_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:d83e4c53ecc22b7cf01d401c806841eb5ecbd55bc036f38d00ad462dad91add1:samples:694127128-694131928",
+    "session": "five_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:d83e4c53ecc22b7cf01d401c806841eb5ecbd55bc036f38d00ad462dad91add1:samples:704495128-704499928",
+    "session": "five_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:d83e4c53ecc22b7cf01d401c806841eb5ecbd55bc036f38d00ad462dad91add1:samples:714863128-714867928",
+    "session": "five_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:48ff29015620003be79ddeab95d328bec38853bbff1a7c4bfcd6d95f4e85e6ae:samples:9967672-9972472",
+    "session": "ten_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:48ff29015620003be79ddeab95d328bec38853bbff1a7c4bfcd6d95f4e85e6ae:samples:316906728-316910568",
+    "session": "ten_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:48ff29015620003be79ddeab95d328bec38853bbff1a7c4bfcd6d95f4e85e6ae:samples:327273768-327277608",
+    "session": "ten_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:48ff29015620003be79ddeab95d328bec38853bbff1a7c4bfcd6d95f4e85e6ae:samples:354057576-354062376",
+    "session": "ten_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:48ff29015620003be79ddeab95d328bec38853bbff1a7c4bfcd6d95f4e85e6ae:samples:358377288-358382088",
+    "session": "ten_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:48ff29015620003be79ddeab95d328bec38853bbff1a7c4bfcd6d95f4e85e6ae:samples:364425576-364430376",
+    "session": "ten_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:48ff29015620003be79ddeab95d328bec38853bbff1a7c4bfcd6d95f4e85e6ae:samples:368745048-368749848",
+    "session": "ten_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:48ff29015620003be79ddeab95d328bec38853bbff1a7c4bfcd6d95f4e85e6ae:samples:374794056-374798856",
+    "session": "ten_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:48ff29015620003be79ddeab95d328bec38853bbff1a7c4bfcd6d95f4e85e6ae:samples:379112808-379117608",
+    "session": "ten_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:48ff29015620003be79ddeab95d328bec38853bbff1a7c4bfcd6d95f4e85e6ae:samples:385162056-385166856",
+    "session": "ten_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:48ff29015620003be79ddeab95d328bec38853bbff1a7c4bfcd6d95f4e85e6ae:samples:416267256-416271816",
+    "session": "ten_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:48ff29015620003be79ddeab95d328bec38853bbff1a7c4bfcd6d95f4e85e6ae:samples:426634536-426639336",
+    "session": "ten_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:48ff29015620003be79ddeab95d328bec38853bbff1a7c4bfcd6d95f4e85e6ae:samples:437002840-437007640",
+    "session": "ten_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:48ff29015620003be79ddeab95d328bec38853bbff1a7c4bfcd6d95f4e85e6ae:samples:478475560-478480360",
+    "session": "ten_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:48ff29015620003be79ddeab95d328bec38853bbff1a7c4bfcd6d95f4e85e6ae:samples:619950680-619955480",
+    "session": "ten_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:48ff29015620003be79ddeab95d328bec38853bbff1a7c4bfcd6d95f4e85e6ae:samples:630318920-630323720",
+    "session": "ten_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:48ff29015620003be79ddeab95d328bec38853bbff1a7c4bfcd6d95f4e85e6ae:samples:1167299512-1167302872",
+    "session": "ten_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:48ff29015620003be79ddeab95d328bec38853bbff1a7c4bfcd6d95f4e85e6ae:samples:1188033352-1188036712",
+    "session": "ten_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:48ff29015620003be79ddeab95d328bec38853bbff1a7c4bfcd6d95f4e85e6ae:samples:1198402072-1198406632",
+    "session": "ten_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:48ff29015620003be79ddeab95d328bec38853bbff1a7c4bfcd6d95f4e85e6ae:samples:1208769112-1208773912",
+    "session": "ten_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:48ff29015620003be79ddeab95d328bec38853bbff1a7c4bfcd6d95f4e85e6ae:samples:1219137112-1219140232",
+    "session": "ten_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:48ff29015620003be79ddeab95d328bec38853bbff1a7c4bfcd6d95f4e85e6ae:samples:1229505112-1229509912",
+    "session": "ten_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:48ff29015620003be79ddeab95d328bec38853bbff1a7c4bfcd6d95f4e85e6ae:samples:1233393000-1233396840",
+    "session": "ten_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:48ff29015620003be79ddeab95d328bec38853bbff1a7c4bfcd6d95f4e85e6ae:samples:1254128936-1254133736",
+    "session": "ten_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:48ff29015620003be79ddeab95d328bec38853bbff1a7c4bfcd6d95f4e85e6ae:samples:1264496936-1264501736",
+    "session": "ten_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:48ff29015620003be79ddeab95d328bec38853bbff1a7c4bfcd6d95f4e85e6ae:samples:1274864936-1274869736",
+    "session": "ten_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:48ff29015620003be79ddeab95d328bec38853bbff1a7c4bfcd6d95f4e85e6ae:samples:1285232936-1285237736",
+    "session": "ten_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:48ff29015620003be79ddeab95d328bec38853bbff1a7c4bfcd6d95f4e85e6ae:samples:1295600936-1295605736",
+    "session": "ten_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:48ff29015620003be79ddeab95d328bec38853bbff1a7c4bfcd6d95f4e85e6ae:samples:1305968936-1305973736",
+    "session": "ten_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:48ff29015620003be79ddeab95d328bec38853bbff1a7c4bfcd6d95f4e85e6ae:samples:1316336936-1316341736",
+    "session": "ten_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:48ff29015620003be79ddeab95d328bec38853bbff1a7c4bfcd6d95f4e85e6ae:samples:1326704936-1326709736",
+    "session": "ten_minute",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:a6bd57e580e1e873231b6ad522197c21dfa7972609681f816f7e667eae4ea4a3:samples:331112-335912",
+    "session": "unknown_short",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:a6bd57e580e1e873231b6ad522197c21dfa7972609681f816f7e667eae4ea4a3:samples:1627192-1631992",
+    "session": "unknown_short",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:a6bd57e580e1e873231b6ad522197c21dfa7972609681f816f7e667eae4ea4a3:samples:9403448-9408248",
+    "session": "unknown_short",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:a6bd57e580e1e873231b6ad522197c21dfa7972609681f816f7e667eae4ea4a3:samples:11995432-12000232",
+    "session": "unknown_short",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:a6bd57e580e1e873231b6ad522197c21dfa7972609681f816f7e667eae4ea4a3:samples:19771448-19776248",
+    "session": "unknown_short",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:a6bd57e580e1e873231b6ad522197c21dfa7972609681f816f7e667eae4ea4a3:samples:30139448-30144248",
+    "session": "unknown_short",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:a6bd57e580e1e873231b6ad522197c21dfa7972609681f816f7e667eae4ea4a3:samples:40507688-40512488",
+    "session": "unknown_short",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:a6bd57e580e1e873231b6ad522197c21dfa7972609681f816f7e667eae4ea4a3:samples:47635816-47640376",
+    "session": "unknown_short",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:a6bd57e580e1e873231b6ad522197c21dfa7972609681f816f7e667eae4ea4a3:samples:50875928-50880728",
+    "session": "unknown_short",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:a6bd57e580e1e873231b6ad522197c21dfa7972609681f816f7e667eae4ea4a3:samples:58005496-58009336",
+    "session": "unknown_short",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:a6bd57e580e1e873231b6ad522197c21dfa7972609681f816f7e667eae4ea4a3:samples:61243992-61248792",
+    "session": "unknown_short",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  },
+  {
+    "observation_id": "sha256:a6bd57e580e1e873231b6ad522197c21dfa7972609681f816f7e667eae4ea4a3:samples:71612232-71617032",
+    "session": "unknown_short",
+    "reasons": [
+      "missing_independently_dated_protocol_to_NORAD_mapping",
+      "missing_independently_recorded_capture_UTC_and_sample_clock",
+      "missing_applicable_identified_satellite_orbit_and_uncertainty",
+      "missing_calibrated_total_RF_shared_clock_covariance",
+      "missing_satellite_specific_transmitter_priors"
+    ],
+    "navigation_admissible": false
+  }
+]

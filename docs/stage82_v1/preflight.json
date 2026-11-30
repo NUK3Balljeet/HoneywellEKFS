@@ -1,0 +1,78 @@
+{
+  "release": {
+    "build_id": "30315e4fc4a27d11",
+    "build_identity_matches": true,
+    "compile_succeeded": true,
+    "source_hashes_match": true,
+    "library_hashes_match": true,
+    "firmware_commit": "1ddc6b8355d751e657ba02b4f82cb56f37dc49d9",
+    "tag_commit": "1ddc6b8355d751e657ba02b4f82cb56f37dc49d9",
+    "tag_matches": true,
+    "firmware_tree_clean": true,
+    "hex": {
+      "records": 955,
+      "data_bytes": 15256,
+      "lowest_address": 0,
+      "highest_address": 15255,
+      "sha256": "56869f5729f26a2fce169b7b738ed53641f186e169596c63a950a962a3852a08"
+    },
+    "within_UNO_application_flash": true,
+    "current_physical_firmware_known": false
+  },
+  "OS_serial_ports": [
+    {
+      "device": "COM3",
+      "description": "Standard Serial over Bluetooth link (COM3)",
+      "hwid": "BTHENUM\\{00001101-0000-1000-8000-00805F9B34FB}_VID&0001009E_PID&4066\\6&1B808DF2&0&E458BC5D65BD_C00000000",
+      "vid": null,
+      "pid": null,
+      "serial_number": null
+    },
+    {
+      "device": "COM4",
+      "description": "Standard Serial over Bluetooth link (COM4)",
+      "hwid": "BTHENUM\\{00001101-0000-1000-8000-00805F9B34FB}_LOCALMFG&0000\\6&1B808DF2&0&000000000000_00000000",
+      "vid": null,
+      "pid": null,
+      "serial_number": null
+    }
+  ],
+  "USB_serial_candidates": [],
+  "candidate_identity_verified": false,
+  "tools": {
+    "arduino_cli": {
+      "path": "C:\\Users\\vardh\\AppData\\Local\\Programs\\Arduino IDE\\resources\\app\\lib\\backend\\resources\\arduino-cli.exe",
+      "exists": true
+    },
+    "avrdude": {
+      "path": "C:\\Users\\vardh\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avrdude\\8.0.0-arduino1\\bin\\avrdude.exe",
+      "exists": true
+    },
+    "avrdude_configuration": {
+      "path": "C:\\Users\\vardh\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avrdude\\8.0.0-arduino1\\etc\\avrdude.conf",
+      "exists": true
+    },
+    "core": {
+      "path": "C:\\Users\\vardh\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8",
+      "exists": true
+    },
+    "deps_stage2": {
+      "path": "C:\\Users\\vardh\\AppData\\Local\\Temp\\honeywell-stage2-python-deps",
+      "exists": true
+    },
+    "deps_stage55": {
+      "path": "C:\\Users\\vardh\\AppData\\Local\\Temp\\honeywell-stage55-python-deps",
+      "exists": true
+    },
+    "deps_stage6": {
+      "path": "C:\\Users\\vardh\\AppData\\Local\\Temp\\honeywell-stage6-python-deps",
+      "exists": true
+    }
+  },
+  "software_only": true,
+  "serial_port_opened": false,
+  "upload_authorized": false,
+  "physical_checks": "PENDING",
+  "SensorContract_ready": false,
+  "limitation": "OS USB identity is not board/MCU/electrical verification. No candidate is selected automatically."
+}

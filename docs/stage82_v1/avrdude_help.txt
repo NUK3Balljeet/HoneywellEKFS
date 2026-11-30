@@ -1,0 +1,37 @@
+Usage: avrdude [options]
+Options:
+  -p <partno>            Specify AVR device; -p ? lists all known parts
+  -p <wildcard>/<flags>  Run developer options for matched AVR devices,
+                         e.g., -p ATmega328P/s or /S for part definition
+  -b <baudrate>          Override RS-232 baud rate
+  -B <bitclock>          Specify bit clock period (us)
+  -C <config-file>       Specify location of configuration file
+  -C +<config-file>      Specify additional config file, can be repeated
+  -N                     Do not load config file 
+  -c <programmer>        Specify programmer; -c ? and -c ?type list all
+  -c <wildcard>/<flags>  Run developer options for matched programmers,
+                         e.g., -c 'ur*'/s for programmer info/definition
+  -A                     Disable trailing-0xff removal for file/AVR read
+  -D                     Disable auto-erase for flash memory; implies -A
+  -i <delay>             ISP Clock Delay [in microseconds]
+  -P <port>              Connection; -P ?s or -P ?sa lists serial ones
+  -r                     Reconnect to -P port after "touching" it; wait
+                         400 ms for each -r; needed for some USB boards
+  -F                     Override invalid signature or initial checks
+  -e                     Perform a chip erase at the beginning
+  -O                     Perform RC oscillator calibration (see AVR053)
+  -t                     Run an interactive terminal when it is its turn
+  -T <terminal cmd line> Run terminal line when it is its turn
+  -U <memstr>:r|w|v:<filename>[:format]
+                         Carry out memory operation when it is its turn
+                         Multiple -t, -T and -U options can be specified
+  -n                     Do not write to the device whilst processing -U
+  -V                     Do not automatically verify during -U
+  -E <exitsp>[,<exitsp>] List programmer exit specifications
+  -x <extended_param>    Pass <extended_param> to programmer, see -x help
+  -v                     Verbose output; -v -v for more
+  -q                     Quell progress output; -q -q for less
+  -l logfile             Use logfile rather than stderr for diagnostics
+  -?                     Display this usage
+
+avrdude version 8.0-arduino.1, https://github.com/avrdudes/avrdude

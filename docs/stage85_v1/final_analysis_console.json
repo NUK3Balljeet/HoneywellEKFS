@@ -1,0 +1,155 @@
+{
+  "rows": 106467,
+  "timing": {
+    "rows": 106467,
+    "fields": 39,
+    "host_start": "2026-11-17T06:53:29.814Z",
+    "host_end": "2026-11-17T08:18:03.554Z",
+    "host_span_s": 5073.74,
+    "observation_span_s": 5071.831568,
+    "observed_rate_hz": 20.99162769357959,
+    "host_rate_hz": 20.98373192161995,
+    "observation_intervals_s": {
+      "n": 106466,
+      "mean": 0.047638040012774024,
+      "sd": 0.03741721239647071,
+      "minimum": 0.039984000000004016,
+      "maximum": 0.23328799999990224,
+      "p01": 0.03999599999951897,
+      "median": 0.03999999999996362,
+      "p95": 0.04000400000040827,
+      "p99": 0.2317959999999843
+    },
+    "host_intervals_s": {
+      "n": 106466,
+      "mean": 0.04765596528469183,
+      "sd": 0.04049442036906039,
+      "minimum": 0.010999999999967258,
+      "maximum": 0.2680000000000291,
+      "p01": 0.023999999999887223,
+      "median": 0.03999999999999204,
+      "p95": 0.05599999999958527,
+      "p99": 0.2460000000000946
+    },
+    "host_nonpositive": 0,
+    "sequence_start": 2332,
+    "sequence_end": 108800,
+    "gaps": [
+      {
+        "previous_seq": 23498,
+        "next_seq": 23501,
+        "missing": [
+          23499,
+          23500
+        ],
+        "previous_host": "2026-11-17T07:10:18.351Z",
+        "next_host": "2026-11-17T07:10:18.576Z",
+        "observation_interval_s": 0.12000399999999445,
+        "host_interval_s": 0.22499999999990905
+      }
+    ],
+    "wraps": [
+      {
+        "index": 87786,
+        "previous_raw_us": 4294963340,
+        "next_raw_us": 36044,
+        "previous_seq": 90119,
+        "next_seq": 90120,
+        "host": "2026-11-17T08:03:13.356Z",
+        "elapsed_s": 4181.967692,
+        "modular_interval_s": 0.03999999999996362
+      }
+    ],
+    "long_intervals": 4259,
+    "long_matching_status_calls": 4258,
+    "expected_status_calls": 4258,
+    "status_call_missing_intervals": 0,
+    "fitted_host_seconds_per_observation_second": 1.0003763638735015,
+    "relative_clock_fit_ppm": 376.363873501484,
+    "host_minus_observation_elapsed_change_s": 1.9084320000001753,
+    "host_minus_affine_observation_residual_s": {
+      "n": 106467,
+      "mean": 1.5011268423420464e-12,
+      "sd": 0.0401508958655451,
+      "minimum": -0.017434449418852083,
+      "maximum": 0.2176542055703976,
+      "p01": -0.014325654329636563,
+      "median": -0.008740354208384815,
+      "p95": 0.005425036742383317,
+      "p99": 0.1965702507347305
+    },
+    "clock_residual_status_rows_s": {
+      "n": 4258,
+      "mean": 0.19579963196680933,
+      "sd": 0.004046812956185568,
+      "minimum": 0.1878632057120022,
+      "maximum": 0.2176542055703976,
+      "p01": 0.19027558179267265,
+      "median": 0.19481136581930514,
+      "p95": 0.20493243680873544,
+      "p99": 0.21094900250799586
+    },
+    "clock_residual_other_rows_s": {
+      "n": 102209,
+      "mean": -0.00815696105778213,
+      "sd": 0.00385877774810451,
+      "minimum": -0.017434449418852083,
+      "maximum": 0.0925412542869708,
+      "p01": -0.014358758856060376,
+      "median": -0.00888853030937753,
+      "p95": -0.0004694411117611709,
+      "p99": 0.0055013270199924524
+    },
+    "latency_interpretation": "Only relative host/observation clock trend and residual jitter; physical acquisition-to-host delay and clock origin/scale are not identifiable separately."
+  },
+  "pressure": {
+    "new_rows": 59762,
+    "cached_rows": 46705,
+    "cached_pairs_changed": 0,
+    "new_pairs_identical": 1326,
+    "new_pressure_identical": 10273,
+    "limitation": "Numerical repetition is not conversion identity. Availability/read accepted flag lacks checked bus failures, exact epochs or skipped-conversion count.",
+    "new_observed_update_rate_hz": 11.783120002852588,
+    "new_interval_s": {
+      "n": 59761,
+      "mean": 0.08486858600090359,
+      "sd": 0.054017517783560905,
+      "minimum": 0.03999199999998382,
+      "maximum": 0.27329199999985576,
+      "p01": 0.03999599999997372,
+      "median": 0.07999999999992724,
+      "p95": 0.2704039999998713,
+      "p99": 0.2721559999999954
+    },
+    "new_only": {
+      "n": 59762,
+      "mean": 989.7092610856397,
+      "sd": 0.06239195889597201,
+      "minimum": 989.498,
+      "maximum": 989.832,
+      "p01": 989.558,
+      "median": 989.706,
+      "p95": 989.809,
+      "p99": 989.823,
+      "slope_per_hour": 0.010648665741273778,
+      "first_last_5min_delta": 0.07377966832507354,
+      "detrended_sd": 0.062241495347473766,
+      "unique": 320,
+      "lag1": 0.9990056873055665
+    },
+    "reference_unique": [
+      989.656
+    ],
+    "sea_level_unique": [
+      1024.38
+    ],
+    "invalid_current_rows": 0
+  },
+  "eligibility": {
+    "allan_computed": false,
+    "uniform_allan_eligible": false,
+    "maximum_relative_loop_jitter": 4.83220000000286,
+    "reason": "Periodic ~232 ms observation intervals, missing sequences and unverified per-sensor conversion freshness; no interpolation or physical Allan/noise-density inference.",
+    "prediction_experiment": "PREPARED_NOT_RUN: missing mounting, timing and independent state/prior; see separate plan"
+  }
+}

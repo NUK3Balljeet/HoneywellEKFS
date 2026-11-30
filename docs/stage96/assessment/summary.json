@@ -1,0 +1,99 @@
+{
+  "assessment": "INCONCLUSIVE",
+  "protocol_identity_recovery": "PASS",
+  "independently_identified_NORAD_count": 0,
+  "multi_satellite_positioning": "NOT_RUN_MISSING_IDENTITY_TIMING_ORBIT_CALIBRATION_EVIDENCE",
+  "position_estimate": null,
+  "position_error_m": null,
+  "position_covariance": null,
+  "position_Jacobian_rank": null,
+  "position_singular_values": null,
+  "blind_multistart_run": false,
+  "chronological_position_holdout_run": false,
+  "sessions_linked": false,
+  "strict_packet_count": 80,
+  "counts": [
+    {
+      "session": "five_minute",
+      "internal_id": 67,
+      "count": 35,
+      "first_relative_s": 54.95350666666667,
+      "last_relative_s": 297.86063666666666,
+      "received_rf_min_hz": 1626266616.5530868,
+      "received_rf_max_hz": 1626302973.6993585,
+      "verified_norad_id": null,
+      "verified_UTC": false,
+      "navigation_admitted": false
+    },
+    {
+      "session": "five_minute",
+      "internal_id": 71,
+      "count": 2,
+      "first_relative_s": 15.894683333333333,
+      "last_relative_s": 20.214683333333333,
+      "received_rf_min_hz": 1626236379.26259,
+      "received_rf_max_hz": 1626236438.946199,
+      "verified_norad_id": null,
+      "verified_UTC": false,
+      "navigation_admitted": false
+    },
+    {
+      "session": "ten_minute",
+      "internal_id": 65,
+      "count": 15,
+      "first_relative_s": 486.37549666666666,
+      "last_relative_s": 552.7947233333333,
+      "received_rf_min_hz": 1626272903.874252,
+      "received_rf_max_hz": 1626282352.38075,
+      "verified_norad_id": null,
+      "verified_UTC": false,
+      "navigation_admitted": false
+    },
+    {
+      "session": "ten_minute",
+      "internal_id": 72,
+      "count": 9,
+      "first_relative_s": 4.1541966666666665,
+      "last_relative_s": 199.36581666666666,
+      "received_rf_min_hz": 1626247057.184909,
+      "received_rf_max_hz": 1626272638.358889,
+      "verified_norad_id": null,
+      "verified_UTC": false,
+      "navigation_admitted": false
+    },
+    {
+      "session": "ten_minute",
+      "internal_id": 99,
+      "count": 7,
+      "first_relative_s": 132.04527,
+      "last_relative_s": 262.63388333333336,
+      "received_rf_min_hz": 1626275707.8871622,
+      "received_rf_max_hz": 1626294131.372067,
+      "verified_norad_id": null,
+      "verified_UTC": false,
+      "navigation_admitted": false
+    },
+    {
+      "session": "unknown_short",
+      "internal_id": 43,
+      "count": 12,
+      "first_relative_s": 0.13896333333333333,
+      "last_relative_s": 29.83943,
+      "received_rf_min_hz": 1626245068.6075273,
+      "received_rf_max_hz": 1626249510.6823711,
+      "verified_norad_id": null,
+      "verified_UTC": false,
+      "navigation_admitted": false
+    }
+  ],
+  "navigation_admitted_count": 0,
+  "preserved_navigation_and_firmware_files": 59,
+  "all_checked_source_hashes_preserved": true,
+  "source_observation_sha256": {
+    "five_minute": "3c7fb14d66dc051c4a523760e193927cbb19258926b41264badaec5b01e3dcaf",
+    "ten_minute": "102c78f1d732da2cbed094be6def3d08761310a10bc23bae9755107f491d4bf6",
+    "unknown_short": "747091c6e5ea67f1be5fbedf1c11abcf992a5fa0504cb89abbc8a8e1a06004ef"
+  },
+  "script_sha256": "5de9e8ba922652820227f2d43f1768360a34c0ab0a8928a7273ccc695be8a756",
+  "minimum_next_step": "Dated independent protocol-to-NORAD mapping for 71/65/72/99 (and verify 67), capture UTC/sample-clock evidence, historical elements for those identified objects on Oct29-31, calibrated frequency/shared-clock covariance and satellite-specific transmitter priors. Do not merge receiver locations or clocks across sessions."
+}

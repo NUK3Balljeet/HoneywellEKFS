@@ -1,0 +1,402 @@
+{
+  "ATTITUDE_INITIALIZATION.md": {
+    "bytes": 27809,
+    "sha256": "7c90c2e439733364f5d378aba6efec1b8e7269a4135ebb846768165bf612cc79"
+  },
+  "Blink\\Blink.ino": {
+    "bytes": 1320,
+    "sha256": "b403bd9ac681817799c21407d15a0bc8b238e473f0e294a2c8c5cebd24e54b00"
+  },
+  "capture_ira_10min-002.iq": {
+    "bytes": 2880000000,
+    "sha256": "48ff29015620003be79ddeab95d328bec38853bbff1a7c4bfcd6d95f4e85e6ae"
+  },
+  "DOPPLER_MODEL.md": {
+    "bytes": 28464,
+    "sha256": "e95fe33a01f13a01617da4925f90f249248721074057e62e12bde286afc12314"
+  },
+  "ENOCH\\ENOCH.ino": {
+    "bytes": 5763,
+    "sha256": "2c1ff3c27c1c056a7a6f5b07069d62c2487ff36883bb64ceae3ecd9aff8aa0de"
+  },
+  "ERROR_DYNAMICS.md": {
+    "bytes": 20858,
+    "sha256": "391d1257a834add5cf9ce97017521499fb7d0dd2985c3fdbceb9918a24b2e42f"
+  },
+  "Honeywell 2026 Fall -20261115T004107Z-1-001.zip": {
+    "bytes": 135919597,
+    "sha256": "c2c6f52e1c26a4c8cf82881018eb2f1369a8b701ddf9b1529413abdee37864b3"
+  },
+  "Honeywell 2026 Fall -20261115T004107Z-1-003.zip": {
+    "bytes": 522011150,
+    "sha256": "f733b6bf3c7ce0ff464111422f298a5cf0a788c82fa5aab70399251a7e9fea97"
+  },
+  "Honeywell_20261112_172731.csv": {
+    "bytes": 85807,
+    "sha256": "107e5a04f1141eaac0f03acc7ecbe542a76887f00cdcd157d49ad2ce16d0ff93"
+  },
+  "Honeywell_20261112_174423.csv": {
+    "bytes": 32562,
+    "sha256": "bdf3a6e4e2c20b05d1f1176afaf7e1712eb0544a1dcdeb470f401b08e1453afa"
+  },
+  "Honeywell_20261112_174455.csv": {
+    "bytes": 25407,
+    "sha256": "b5108936c7d146801f68d58ddc6a15cfd66f811dfcd0140d3bbd03f108769419"
+  },
+  "Honeywell_20261112_174523.csv": {
+    "bytes": 46410,
+    "sha256": "f34e5b12634cebc64a23871eb07badcb4c78398e874b4c42b9d7ca012ad5f33c"
+  },
+  "Honeywell_20261112_174604.csv": {
+    "bytes": 171,
+    "sha256": "16fd23a90599081b996f95dd03b9156cf83e1c08c616bf6beeeba1a4d0ced6fb"
+  },
+  "Honeywell_20261112_174839.csv": {
+    "bytes": 710277,
+    "sha256": "132475b3949c224137af8518e5e232e1b94d8a801e45ee8e06ac42203da81b47"
+  },
+  "Honeywell_20261112_175923.csv": {
+    "bytes": 869980,
+    "sha256": "c19f2dddd265ca9d4142ab016a53f254cc1154e3bec0df0dba2f4c0a2c6a15fc"
+  },
+  "honeywell_dashboard.py": {
+    "bytes": 16062,
+    "sha256": "1d69298db3df59b08ab75ee5a6400c5db381f013d90c6b39b7eafc633a86fd46"
+  },
+  "honeywell_dashboard_v2.py": {
+    "bytes": 15086,
+    "sha256": "fd2f644b280e1d0f2a15fb8c738bcc97cd26b138884b2f7153c3d33387ccd0c5"
+  },
+  "honeywell_dashboard_v3.py": {
+    "bytes": 17561,
+    "sha256": "23f05b6817a64164f5eb094b5bd5ce13ba97cf001e42fa101c2056362c8ad99a"
+  },
+  "honeywell_dashboard_v5.py": {
+    "bytes": 14905,
+    "sha256": "ad2526b1e8dd08524c40c07a11ef3de0515092dec904e4122d67609571ceac56"
+  },
+  "honeywell_logger.py": {
+    "bytes": 1719,
+    "sha256": "0011b6479a0a18c1afa8d0587238df1330c543b08c503fbf518c73b56502cd60"
+  },
+  "Honeywell_Static_RAW_20261112_223142.csv": {
+    "bytes": 604011,
+    "sha256": "2b94ecde804eecbadc68c9b203e535aaf8cb8b20cc4d568a9aaa437661dfdde9"
+  },
+  "Honeywell_Static_STATIONARY_20261112_223142.csv": {
+    "bytes": 604011,
+    "sha256": "2b94ecde804eecbadc68c9b203e535aaf8cb8b20cc4d568a9aaa437661dfdde9"
+  },
+  "Honeywell_Static_SUMMARY_20261112_202615.csv": {
+    "bytes": 381,
+    "sha256": "96e2e769af2087391ecf4d23c316826232b57b09a320af5d98ac2ee4ee4c6667"
+  },
+  "Honeywell_Static_SUMMARY_20261112_202719.csv": {
+    "bytes": 381,
+    "sha256": "96e2e769af2087391ecf4d23c316826232b57b09a320af5d98ac2ee4ee4c6667"
+  },
+  "Honeywell_Static_SUMMARY_20261112_202750.csv": {
+    "bytes": 381,
+    "sha256": "96e2e769af2087391ecf4d23c316826232b57b09a320af5d98ac2ee4ee4c6667"
+  },
+  "Honeywell_Static_SUMMARY_20261112_223142.csv": {
+    "bytes": 3877,
+    "sha256": "c49285717a78b3e888428900d4322c557a1d3c52273e9fdfb9ff6b5b07afa8e5"
+  },
+  "honeywell_stationary_capture.py": {
+    "bytes": 9122,
+    "sha256": "16b01ef4a0587fcf5de633d9efe6ff6a5851c44c8b2c2836f80e9f937d7e272e"
+  },
+  "HoneywellDashboard_20261112_182453.csv": {
+    "bytes": 74323,
+    "sha256": "54999ccb49077113e42d9f43032c2c954d02c354d37eb4c6592fee2f97b90ee0"
+  },
+  "HoneywellDashboard_20261112_185323.csv": {
+    "bytes": 36785,
+    "sha256": "e9cdd6d91799bb0195bc6b0a96daf00aed96691221647868faefa4fbe369acbb"
+  },
+  "HoneywellDashboard_20261112_185509.csv": {
+    "bytes": 236243,
+    "sha256": "2e71a38b434a56820571fa83c19691998be7930be4f5284a7a62c8a96fa3aff1"
+  },
+  "HoneywellDashboard_20261112_193640.csv": {
+    "bytes": 647391,
+    "sha256": "6e73b13d565e0257b2d35fc0c2db687d68c92bfd838986da3513d11112db01bc"
+  },
+  "libraries\\Adafruit_BNO055\\examples\\bunny\\bunny.ino": {
+    "bytes": 4301,
+    "sha256": "454a736a90aa940275700deb01810e15c3f6a71eeab535c43b03c02051db033c"
+  },
+  "libraries\\Adafruit_BNO055\\examples\\position\\position.ino": {
+    "bytes": 3226,
+    "sha256": "d2572ae5e513f7a1c88654bed633ecfaf2fba9751a47010470ba78ec21b13479"
+  },
+  "libraries\\Adafruit_BNO055\\examples\\rawdata\\rawdata.ino": {
+    "bytes": 3128,
+    "sha256": "112b06517bd29ec5f2cc285606187c2235ffa1e7862961c540ff6324c965156e"
+  },
+  "libraries\\Adafruit_BNO055\\examples\\read_all_data\\read_all_data.ino": {
+    "bytes": 4436,
+    "sha256": "cbc6c27b9c78cc7d08f67450226930b07ab4a4eee7ccd466da5262277221db06"
+  },
+  "libraries\\Adafruit_BNO055\\examples\\restore_offsets\\restore_offsets.ino": {
+    "bytes": 9458,
+    "sha256": "a362e824b86f4f4deb5d81c73d397c78ad4be4857ddab6c93fcfd3e4d5670c67"
+  },
+  "libraries\\Adafruit_BNO055\\examples\\sensorapi\\sensorapi.ino": {
+    "bytes": 5780,
+    "sha256": "99896789c70bb211cb6342ab1a873402ec130a283678b1f4336c2ae5d7807d8d"
+  },
+  "libraries\\Adafruit_BNO055\\examples\\webserial_3d\\webserial_3d.ino": {
+    "bytes": 4917,
+    "sha256": "08f52048901fbbec670041454e129f08f21f903fdc71b442a41e4951fb623a74"
+  },
+  "libraries\\Adafruit_BusIO\\examples\\genericdevice_uartregtest\\genericdevice_uartregtest.ino": {
+    "bytes": 6283,
+    "sha256": "fd481a405762d0126b24e43e7bd4a325d0b2d872e135b517a9b5066b740fa85a"
+  },
+  "libraries\\Adafruit_BusIO\\examples\\genericdevice_uarttest\\genericdevice_uarttest.ino": {
+    "bytes": 2676,
+    "sha256": "86e41d2c599b41c7fd211020bc9a6ee253a6d903af0a6ab029c84e6d351c44eb"
+  },
+  "libraries\\Adafruit_BusIO\\examples\\i2c_address_detect\\i2c_address_detect.ino": {
+    "bytes": 465,
+    "sha256": "89cf0ee48c931364bea41cf3dab036342ae4c835d02626f7635b576c130a4c12"
+  },
+  "libraries\\Adafruit_BusIO\\examples\\i2c_readwrite\\i2c_readwrite.ino": {
+    "bytes": 1086,
+    "sha256": "1cc8df8ea7c9c27c3d337b3d84993af3b1463699bc5fd198a81a6a869fff3a39"
+  },
+  "libraries\\Adafruit_BusIO\\examples\\i2c_registers\\i2c_registers.ino": {
+    "bytes": 1075,
+    "sha256": "a49021363dd14caed7250bd37414062614a22819364ae2cd2e4a5fb7ee7f29c9"
+  },
+  "libraries\\Adafruit_BusIO\\examples\\i2corspi_register\\i2corspi_register.ino": {
+    "bytes": 1039,
+    "sha256": "2f6f8a11ecb2cd0bda15aafe93a91ca92814fc4b3693d5978255b1c45d5c6912"
+  },
+  "libraries\\Adafruit_BusIO\\examples\\spi_modetest\\spi_modetest.ino": {
+    "bytes": 805,
+    "sha256": "acd3f3fe9c85a8cb022230e8cc1c3b66e7d363a9a0a456dc176adedf7c548c22"
+  },
+  "libraries\\Adafruit_BusIO\\examples\\spi_readwrite\\spi_readwrite.ino": {
+    "bytes": 963,
+    "sha256": "3a0955fa5c28452ecfe51fcb699ce15667b9556e32426cfe120d02ae1ea6aad1"
+  },
+  "libraries\\Adafruit_BusIO\\examples\\spi_register_bits\\spi_register_bits.ino": {
+    "bytes": 9090,
+    "sha256": "9149aa505c8b3239d27d7bb9fae6f50a86956234e8b6e10c49bedb823c6332d6"
+  },
+  "libraries\\Adafruit_BusIO\\examples\\spi_registers\\spi_registers.ino": {
+    "bytes": 991,
+    "sha256": "8b65414c766bf25a7b7aeda67f5bc00fe09c18bb443828068e2ad7a96931457a"
+  },
+  "libraries\\Adafruit_DPS310\\examples\\dps310_sensortest\\dps310_sensortest.ino": {
+    "bytes": 1254,
+    "sha256": "8f0ed04a87d1aa1399c0753bf11d33451bcbba207697b70886bf058e5406fb62"
+  },
+  "libraries\\Adafruit_DPS310\\examples\\dps310_simpletest\\dps310_simpletest.ino": {
+    "bytes": 1061,
+    "sha256": "4e85c3fa6badff97ff5af2ecb82d67d5a1c70da3a61c6fdaf0d9c69eca8ecd1c"
+  },
+  "libraries\\Adafruit_Unified_Sensor\\examples\\sensortest\\sensortest.ino": {
+    "bytes": 4174,
+    "sha256": "472213230418b04ae01bd884b631fb34af497061f8fe5e2e933ff08945b0c0d4"
+  },
+  "MEASUREMENT_UPDATE.md": {
+    "bytes": 19166,
+    "sha256": "93bd328fc5deac3c17a6bccdec239080be7a872b4df3e1719904a958655ac90d"
+  },
+  "NAVIGATION_VALIDATION.md": {
+    "bytes": 35360,
+    "sha256": "2dc4d8c3fda9868bce8aff463e450810b213950b992c55d383c116381fd3d039"
+  },
+  "PROJECT_AUDIT.md": {
+    "bytes": 52282,
+    "sha256": "15ee1c3e9b816af0b78d450937b2e3a281b2217a04880f69f9072985087efae5"
+  },
+  "README.md": {
+    "bytes": 728,
+    "sha256": "b29f547d46c3a33b5a1aae1d395b6a27532748bb6e7d969d75edad820f6c4941"
+  },
+  "REAL_IRIDIUM_DATA.md": {
+    "bytes": 25997,
+    "sha256": "1c60792410a356687efcda3a48e23d840f89a6345716fd666e24e43b350e243c"
+  },
+  "SATELLITE_DATA_AUDIT.md": {
+    "bytes": 35806,
+    "sha256": "f500e20983048b9773df88651ab269cd137af347e965ab31e8f033047dab110a"
+  },
+  "SATELLITE_PROPAGATION.md": {
+    "bytes": 30294,
+    "sha256": "4d90df919839a8c277fcd7ecd5ac35833c39a39854d32620ae743e50ca2d0913"
+  },
+  "SENSOR_MEASUREMENTS.md": {
+    "bytes": 24568,
+    "sha256": "fbc8d81d27e52a3b51429ce737ee226a43cdbcc9be3a55032ccd4f10a869c520"
+  },
+  "SENSORDATACOLV1\\SENSORDATACOLV1.ino": {
+    "bytes": 6180,
+    "sha256": "dab1451d15fa01405d92fe6fb79b380df04310d2aeccc2a5306defc6c1d7662b"
+  },
+  "sketch_nov12a\\sketch_nov12a.ino": {
+    "bytes": 621,
+    "sha256": "aa3f94a05a2f048407dd2e5d66e270ce38c181f2ca729789e49673f76174a000"
+  },
+  "src\\honeywell_nav\\__init__.py": {
+    "bytes": 279,
+    "sha256": "efc9b7237d2921474c71e3a6551c140cdf1da874bbf32f6ae7064a67be7894b2"
+  },
+  "src\\honeywell_nav\\_validation.py": {
+    "bytes": 520,
+    "sha256": "e2c177f8e3f9585524483bbe871de8cc15efd9634ca148c8234f0181b1974155"
+  },
+  "src\\honeywell_nav\\attitude_initialization.py": {
+    "bytes": 16920,
+    "sha256": "da69e62ec3de6d48d9a54bb1f3ffa07ef5c1d6f4979dc221afdb6145a33a7cf6"
+  },
+  "src\\honeywell_nav\\coarse_initialization.py": {
+    "bytes": 15283,
+    "sha256": "f8df49d22dc93c3493d63ee7f1bb1ee25c6e1fa6e76612a4b3c026b8b37bcd2f"
+  },
+  "src\\honeywell_nav\\covariance.py": {
+    "bytes": 5560,
+    "sha256": "bb0796f2a2acbda1251102ef62ac37cd315e65866583f9d74378e28fdeec962f"
+  },
+  "src\\honeywell_nav\\doppler.py": {
+    "bytes": 15188,
+    "sha256": "6708ccb58801c53a62551dd79155262e0f785e9451ae84fbdde3d7a9bf054b88"
+  },
+  "src\\honeywell_nav\\earth.py": {
+    "bytes": 1587,
+    "sha256": "37305af7a9f35d66938bd039f85adf9f748192fcc12d6ac388fd25100f399760"
+  },
+  "src\\honeywell_nav\\error_dynamics.py": {
+    "bytes": 2329,
+    "sha256": "e5ddbbeb321d8ae909da5b90ae6a1e1c41309390300448de6e5e15342f9d3d0c"
+  },
+  "src\\honeywell_nav\\frames.py": {
+    "bytes": 1557,
+    "sha256": "ec705178c5935e6677bc04d87dd4274fa1c7dfb2fc075211f7e79b4c852ac5e1"
+  },
+  "src\\honeywell_nav\\ins.py": {
+    "bytes": 3463,
+    "sha256": "d86708542c6c24eb877d3d4621c7751a7b5c0689de96943d8ff90c14ff851b44"
+  },
+  "src\\honeywell_nav\\measurement_update.py": {
+    "bytes": 14968,
+    "sha256": "96918c2a9e6823421c3dd9aad9e21f4b85c4464780cf43550a2ab4cb29de0eba"
+  },
+  "src\\honeywell_nav\\observability.py": {
+    "bytes": 2285,
+    "sha256": "65d487a884465180c98de4602c3f3fea90e7d9cd89dbfc78c54e6eea2f9f8828"
+  },
+  "src\\honeywell_nav\\orbits\\__init__.py": {
+    "bytes": 79,
+    "sha256": "3501e9932a69362255bc68e30ba5c4b7193d1ac19f74b44cfb73186da97dd288"
+  },
+  "src\\honeywell_nav\\orbits\\propagation.py": {
+    "bytes": 10312,
+    "sha256": "66a4a75847b5fb60bf13e29c58f34e331cdde615fb96dcd2a6204a9ab1a37b8a"
+  },
+  "src\\honeywell_nav\\orbits\\time_frames.py": {
+    "bytes": 12212,
+    "sha256": "fe2f5c251c8321801b26e8282d6b7c8c98217403039ea7e4e2dc59a728df3116"
+  },
+  "src\\honeywell_nav\\orbits\\tle.py": {
+    "bytes": 5364,
+    "sha256": "47b8dc84cc1982a33802756b2c9add518ec80f21bdd07eaef8294bafe2ab6c50"
+  },
+  "src\\honeywell_nav\\orbits\\validation.py": {
+    "bytes": 6227,
+    "sha256": "026a251c0a72f8e951a650ba701995a9189bb130649ef264e828c42bbfa2c19f"
+  },
+  "src\\honeywell_nav\\orbits\\visibility.py": {
+    "bytes": 1605,
+    "sha256": "5eee43db609247923ed719614a724e6481198e008077cc5efb1daa5e71276554"
+  },
+  "src\\honeywell_nav\\oscillator.py": {
+    "bytes": 2172,
+    "sha256": "9d4298f4ff9fd885d2496889a16c4ddf3e2774e70519b4a94aac05a55720d899"
+  },
+  "src\\honeywell_nav\\process_noise.py": {
+    "bytes": 2625,
+    "sha256": "4775ccc9d27d60582acd1214b16452aafeaf50592b23506409afb34d007b951c"
+  },
+  "src\\honeywell_nav\\quaternion.py": {
+    "bytes": 1686,
+    "sha256": "ea2d485a85f4f6453ed2cfb54cf222c96d53c8aaa6536cb8f13f09d9cf9932c5"
+  },
+  "src\\honeywell_nav\\recorded_iridium\\__init__.py": {
+    "bytes": 229,
+    "sha256": "16d908f7fe5759262f45c6c0e2054a7eea6f22988e43bfae81bf63c2f93982c5"
+  },
+  "src\\honeywell_nav\\recorded_iridium\\iq.py": {
+    "bytes": 7669,
+    "sha256": "3426653e58432ce8b59ddee626b8888f07d162c9c786a0beb1b2f9bda16f9582"
+  },
+  "src\\honeywell_nav\\recorded_iridium\\parsed.py": {
+    "bytes": 8440,
+    "sha256": "0dc7622d86057329d504f503d3201f8084a28d061d705bd6b3d9df097a48a574"
+  },
+  "src\\honeywell_nav\\recorded_iridium\\provenance.py": {
+    "bytes": 2135,
+    "sha256": "2f1f9438ea8c0eb093ab7054de38a5e37fcb9d5ad30b489a36dfba468dd68c40"
+  },
+  "src\\honeywell_nav\\sensor_measurements\\__init__.py": {
+    "bytes": 89,
+    "sha256": "75bceaaf1ca12fd56edfa124eb2c5ceccb9a846222951cf79ac30ace12406c78"
+  },
+  "src\\honeywell_nav\\sensor_measurements\\barometric.py": {
+    "bytes": 15247,
+    "sha256": "277894394143a90d8a1845799b7541c788742d0921de0c5847068301b20a5480"
+  },
+  "src\\honeywell_nav\\sensor_measurements\\common.py": {
+    "bytes": 1822,
+    "sha256": "c423d9dd5e842a17de2fe1dd81a52296fb10998c77352f51f469a12f6e4f91c9"
+  },
+  "src\\honeywell_nav\\sensor_measurements\\magnetic.py": {
+    "bytes": 7564,
+    "sha256": "b464592544d8833e2341bfd6b2ba5151dc15fcbb434689c66b12f2a7a20532b2"
+  },
+  "src\\honeywell_nav\\simulation\\__init__.py": {
+    "bytes": 81,
+    "sha256": "5ba646a371ecc49bd5e6bd23385a76ef3f7892aecbc25bb478a537ea8c9da484"
+  },
+  "src\\honeywell_nav\\simulation\\coarse_cases.py": {
+    "bytes": 4691,
+    "sha256": "511e2c0ffc54721e1d2a542468934f730c395f3b83e65513754d884e57ccd90b"
+  },
+  "src\\honeywell_nav\\simulation\\config.py": {
+    "bytes": 2953,
+    "sha256": "5cd8244fb69cf6354488769646bf68808fcbb277ad2d6f4c07245e9f01426348"
+  },
+  "src\\honeywell_nav\\simulation\\consistency.py": {
+    "bytes": 2804,
+    "sha256": "8b9fe31f566bbbdac785fbb4bbe2bf749252e7bbe46cfe211bac04276d836479"
+  },
+  "src\\honeywell_nav\\simulation\\experiment.py": {
+    "bytes": 18039,
+    "sha256": "efc704d32a2c069f5c6df7f877637041fb2f42602dbf0d1339e514d74164bc8f"
+  },
+  "src\\honeywell_nav\\simulation\\orbits.py": {
+    "bytes": 3743,
+    "sha256": "4a6fa6132d8401d4e9506386ad4745754f5c8923ffa338902a1802f83e71d897"
+  },
+  "src\\honeywell_nav\\simulation\\truth.py": {
+    "bytes": 6935,
+    "sha256": "ad6a0d208734ba2822db10bc41783b7757bda77437839ba6081f4d12c1b095dd"
+  },
+  "src\\honeywell_nav\\state.py": {
+    "bytes": 4929,
+    "sha256": "4cc3e5c009a1fffdbd712ff3abae39cd11dc542603f21780c9114a979a493390"
+  },
+  "src\\honeywell_nav\\synthetic_doppler.py": {
+    "bytes": 5733,
+    "sha256": "a2bc9bba11bb068051fd67dc387b282b8ea6e5f0914aa940bcdc385cc09a3795"
+  },
+  "STAGE7_FAILURE_ANALYSIS.md": {
+    "bytes": 38945,
+    "sha256": "f5bd4eb7afa49b7e5dd3cfd97deb435769e02c6be7ca090d151777788a4552f0"
+  }
+}

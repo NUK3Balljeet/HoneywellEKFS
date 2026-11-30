@@ -1,0 +1,3 @@
+const {app,BrowserWindow,Menu,shell}=require('electron');const path=require('path');
+function create(){const w=new BrowserWindow({width:1600,height:1000,title:'Iridium Pass Replay',backgroundColor:'#0d1319',webPreferences:{contextIsolation:true,nodeIntegration:false,sandbox:true}});w.loadFile(path.join(__dirname,'index.html'));w.webContents.setWindowOpenHandler(({url})=>{shell.openExternal(url);return{action:'deny'};});}
+Menu.setApplicationMenu(null);app.whenReady().then(create);app.on('window-all-closed',()=>app.quit());

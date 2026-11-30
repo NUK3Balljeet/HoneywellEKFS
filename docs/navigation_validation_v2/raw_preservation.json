@@ -1,0 +1,32 @@
+{
+  "all_hashes_match_Stage55": true,
+  "files": {
+    "A": {
+      "access": "read_only",
+      "hash_scope": "complete_file",
+      "mtime_ns": 1794703583261679700,
+      "path": "Honeywell 2026 Fall -20261115T004107Z-1-001.zip",
+      "sha256": "c2c6f52e1c26a4c8cf82881018eb2f1369a8b701ddf9b1529413abdee37864b3",
+      "size_bytes": 135919597,
+      "verified_absolute_path": "C:\\Users\\vardh\\OneDrive\\Documents\\HoneywellEKFS\\Honeywell 2026 Fall -20261115T004107Z-1-001.zip"
+    },
+    "B": {
+      "access": "read_only",
+      "hash_scope": "complete_file",
+      "mtime_ns": 1794703633694971400,
+      "path": "Honeywell 2026 Fall -20261115T004107Z-1-003.zip",
+      "sha256": "f733b6bf3c7ce0ff464111422f298a5cf0a788c82fa5aab70399251a7e9fea97",
+      "size_bytes": 522011150,
+      "verified_absolute_path": "C:\\Users\\vardh\\OneDrive\\Documents\\HoneywellEKFS\\Honeywell 2026 Fall -20261115T004107Z-1-003.zip"
+    },
+    "ten_minute_iq": {
+      "access": "read_only",
+      "hash_scope": "complete_file",
+      "mtime_ns": 1794703824309966200,
+      "path": "capture_ira_10min-002.iq",
+      "sha256": "48ff29015620003be79ddeab95d328bec38853bbff1a7c4bfcd6d95f4e85e6ae",
+      "size_bytes": 2880000000,
+      "verified_absolute_path": "C:\\Users\\vardh\\OneDrive\\Documents\\HoneywellEKFS\\capture_ira_10min-002.iq"
+    }
+  }
+}

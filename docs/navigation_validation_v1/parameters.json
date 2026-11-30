@@ -1,0 +1,73 @@
+{
+  "BLAS_environment": {
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "all_measurements_synthetic": true,
+  "clock_and_tx_priors": "profile-dependent declared synthetic priors; position prior fixed for ALL offsets",
+  "code_sha256": {
+    "src\\honeywell_nav\\simulation\\__init__.py": "5ba646a371ecc49bd5e6bd23385a76ef3f7892aecbc25bb478a537ea8c9da484",
+    "src\\honeywell_nav\\simulation\\config.py": "5cd8244fb69cf6354488769646bf68808fcbb277ad2d6f4c07245e9f01426348",
+    "src\\honeywell_nav\\simulation\\experiment.py": "6a8744e28fe3a65bd6478cb91fcf92fd46e7c629facd64d50708529d9bec3bc2",
+    "src\\honeywell_nav\\simulation\\orbits.py": "4a6fa6132d8401d4e9506386ad4745754f5c8923ffa338902a1802f83e71d897",
+    "src\\honeywell_nav\\simulation\\truth.py": "ad6a0d208734ba2822db10bc41783b7757bda77437839ba6081f4d12c1b095dd",
+    "tools\\run_navigation_validation.py": "93c1582c7ed68921e2b44a0c9263667b6598ac2a5723c3de3db3d95c44fefd8a"
+  },
+  "configurations": [
+    "imu",
+    "mag_baro",
+    "full"
+  ],
+  "epoch_utc": "2026-11-14T12:00:00Z",
+  "filter_uses_ground_truth": false,
+  "initial_offsets_m": [
+    100,
+    500,
+    1000,
+    5000,
+    20000
+  ],
+  "main_seed": 7007,
+  "parameters": {
+    "accel_bias_prior_sigma_mps2": 0.03,
+    "accel_bias_rw_mps2_per_sqrt_s": 0.0001,
+    "accel_density_mps2_per_sqrt_hz": 0.01,
+    "barometric_bias_rw_m_per_sqrt_s": 0.01,
+    "barometric_bias_sigma_m": 1.0,
+    "doppler_hz": 1.0,
+    "doppler_sigma_hz": 1.0,
+    "dt_s": 0.1,
+    "duration_s": 180.0,
+    "gate_probability": 0.99,
+    "gyro_bias_prior_sigma_radps": 0.0003,
+    "gyro_bias_rw_radps_per_sqrt_s": 2e-06,
+    "gyro_density_radps_per_sqrt_hz": 0.0001,
+    "horizontal_prior_sigma_m": 1000.0,
+    "magnetic_hz": 2.0,
+    "magnetic_sigma_t": 5e-07,
+    "minimum_elevation_deg": 5.0,
+    "oscillator_drift_rw_per_s_per_sqrt_s": 1e-12,
+    "oscillator_drift_sigma_per_s": 1e-09,
+    "oscillator_rw_per_sqrt_s": 1e-10,
+    "oscillator_sigma_fractional": 2e-07,
+    "pressure_hz": 2.0,
+    "pressure_sigma_pa": 2.0,
+    "raw_imu_hz": 100,
+    "reference_sigma_pa": 10.0,
+    "synthetic_carrier_hz": 1000000000.0,
+    "transmitter_sigma_fractional": 2e-10,
+    "velocity_prior_sigma_mps": 0.5,
+    "vertical_prior_sigma_m": 30.0
+  },
+  "profiles": [
+    "baseline",
+    "dropout",
+    "poor_geometry",
+    "clock_uncertainty",
+    "transmitter_uncertainty",
+    "imu_mismatch",
+    "magnetic_interference"
+  ],
+  "python": "3.14.7"
+}

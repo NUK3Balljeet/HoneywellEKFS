@@ -1,0 +1,73 @@
+{
+  "blind": true,
+  "reference_access": "only after blind_results.json is frozen",
+  "train_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+  ],
+  "heldout_indices": [
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34
+  ],
+  "globe_seed_points": 48,
+  "seed_lags_s": [
+    -50,
+    0,
+    50
+  ],
+  "selection": "smallest training RMS among converged training-visible candidates; no heldout or reference selection",
+  "latitude_bounds_deg": [
+    -89.999,
+    89.999
+  ],
+  "longitude_bounds_deg": [
+    -180,
+    180
+  ],
+  "primary_altitude_envelope_m": [
+    -1000,
+    10000
+  ],
+  "primary_time_envelope_s": [
+    -60,
+    60
+  ],
+  "altitude_evidence": null,
+  "altitude_interpretation": "Generic terrestrial envelope only; fixed heights below are hypothetical, not measured.",
+  "timing_interpretation": "Whole-minute capture-note hypothesis; +/-60 s exploration is not a calibrated prior.",
+  "nuisance": "Unconstrained combined frequency offset and linear drift. Separate receiver/transmitter constants are exactly degenerate.",
+  "weighting": "Identity numerical weights in Hz; NOT calibrated total frequency covariance",
+  "production_admission": false,
+  "satellites": "Single conditional candidate NORAD43931, protocol ID67; dated association unverified"
+}

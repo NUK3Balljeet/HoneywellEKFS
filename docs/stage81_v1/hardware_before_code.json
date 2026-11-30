@@ -1,0 +1,20 @@
+{
+  "board": "UNO R3 in saved sketch comments; not physically verified",
+  "installed_core": "arduino:avr 1.8.8",
+  "bno_address": "0x28 source-backed only",
+  "dps_address": "0x77 source-backed only",
+  "bno_library": "1.6.4",
+  "dps_library": "1.1.6",
+  "unverified": [
+    "physical board and breakout revision",
+    "wiring and voltage levels",
+    "sensor serial identities",
+    "external crystal",
+    "BNO interrupt wiring and reliable per-sensor conversion identity",
+    "sensor-to-body mounting",
+    "clock calibration and time offset",
+    "noise, bias, thermal calibration"
+  ],
+  "device_opened": false,
+  "firmware_flashed": false
+}

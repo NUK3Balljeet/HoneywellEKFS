@@ -1,0 +1,38 @@
+snapshot rows 730,200, duration 8.113 h
+tau range 0.04-2921 s; nonoverlapping blocks at longest tau: 9
+
+GYRO (ARW deg/sqrt(h) = ADEV(1 s) in deg/s x 60; bias instability deg/h = min ADEV / 0.664)
+gx: slope tau 0.2-2 s -0.499 (9 pts), tau 1-5 s -0.484 (6 pts)
+    white noise at tau=1 s: 0.4356 deg/sqrt(h) (ARW)
+    bias instability: 4.237 deg/h (min ADEV at tau 818 s, tail slope +0.07)
+    rate random walk: not visible (slope after minimum +0.05, below +0.3)
+gy: slope tau 0.2-2 s -0.476 (9 pts), tau 1-5 s -0.466 (6 pts)
+    white noise at tau=1 s: 0.6308 deg/sqrt(h) (ARW)
+    bias instability: 5.084 deg/h (min ADEV at tau 2921 s, tail slope -0.69) (UPPER BOUND: curve still falling at the longest tau; minimum not resolved)
+    rate random walk: not visible (no points beyond the minimum)
+gz: slope tau 0.2-2 s -0.501 (9 pts), tau 1-5 s -0.430 (6 pts)
+    white noise at tau=1 s: 0.5197 deg/sqrt(h) (ARW)
+    bias instability: 4.223 deg/h (min ADEV at tau 2921 s, tail slope -0.25) (UPPER BOUND: curve still falling at the longest tau; minimum not resolved)
+    rate random walk: not visible (no points beyond the minimum)
+
+ACCEL (VRW m/s/sqrt(h) = ADEV(1 s) in m/s^2 x 60; bias instability in ug = min ADEV / 0.664)
+ax: slope tau 0.2-2 s -0.503 (9 pts), tau 1-5 s -0.488 (6 pts)
+    white noise at tau=1 s: 0.06852 m/s/sqrt(h) (VRW)
+    bias instability: 31.48 ug (min ADEV at tau 83 s, tail slope +0.17)
+    rate random walk: not visible (slope after minimum +0.08, below +0.3)
+ay: slope tau 0.2-2 s -0.498 (9 pts), tau 1-5 s -0.478 (6 pts)
+    white noise at tau=1 s: 0.07191 m/s/sqrt(h) (VRW)
+    bias instability: 48.97 ug (min ADEV at tau 30 s, tail slope +0.25)
+    rate random walk: not visible (slope after minimum +0.16, below +0.3)
+az: slope tau 0.2-2 s -0.444 (9 pts), tau 1-5 s -0.436 (6 pts)
+    white noise at tau=1 s: 0.1013 m/s/sqrt(h) (VRW)
+    bias instability: 63.18 ug (min ADEV at tau 50 s, tail slope +0.11)
+    rate random walk: not visible (slope after minimum +0.19, below +0.3)
+
+per-sample std: accel (m/s^2) 0.0059, 0.0066, 0.0087; gyro (deg/s) 0.0408, 0.0561, 0.0475
+
+STATIONARITY: 4 equal blocks (mean / std per axis, mean temperature)
+  block 1 (0.00-2.03 h): accel mean -0.0113, -0.6701, +9.6288 std 0.0058, 0.0065, 0.0085 m/s^2 | gyro mean -0.0517, -0.0407, -0.0145 std 0.0407, 0.0561, 0.0476 deg/s | temp 27.63 C
+  block 2 (2.03-4.06 h): accel mean -0.0108, -0.6725, +9.6263 std 0.0057, 0.0063, 0.0085 m/s^2 | gyro mean -0.0522, -0.0431, -0.0146 std 0.0408, 0.0562, 0.0476 deg/s | temp 26.88 C
+  block 3 (4.06-6.08 h): accel mean -0.0102, -0.6754, +9.6249 std 0.0061, 0.0061, 0.0085 m/s^2 | gyro mean -0.0494, -0.0444, -0.0139 std 0.0408, 0.0561, 0.0476 deg/s | temp 26.36 C
+  block 4 (6.08-8.11 h): accel mean -0.0094, -0.6755, +9.6243 std 0.0057, 0.0057, 0.0086 m/s^2 | gyro mean -0.0497, -0.0448, -0.0139 std 0.0407, 0.0558, 0.0472 deg/s | temp 26.26 C

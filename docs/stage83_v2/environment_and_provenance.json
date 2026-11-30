@@ -1,0 +1,21 @@
+{
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2",
+  "sources": {
+    "tools\\analyze_real_180s.py": "4f00a90fb1f90c186bfdde1b8b298af16cd1faf59c3c0c8be417355535740387",
+    "tools\\analyze_v3_diagnostic.py": "d4a41adbe0bbca2dd5c7e667a9ab62e34de994f8038581f4c3c7d6e3c1ec0cdd",
+    "ENOCH\\ENOCH.ino": "2c1ff3c27c1c056a7a6f5b07069d62c2487ff36883bb64ceae3ecd9aff8aa0de",
+    "honeywell_dashboard_v3.py": "23f05b6817a64164f5eb094b5bd5ce13ba97cf001e42fa101c2056362c8ad99a"
+  },
+  "operator_clarification": {
+    "intent": "180 seconds stationary; actual cause of longer span unknown",
+    "instruction": "use full dataset without discarding samples",
+    "latitude_assumption_deg": 45,
+    "site": "Minneapolis area",
+    "elevation": "unverified",
+    "independent_rest": "not provided"
+  }
+}

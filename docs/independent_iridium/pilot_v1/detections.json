@@ -1,0 +1,842 @@
+[
+  {
+    "detection_start_sample": 128000,
+    "detection_end_sample": 141312,
+    "coarse_baseband_hz": 337500.0,
+    "frames": 12,
+    "maximum_peak_to_noise_ratio": 239.35830649313849
+  },
+  {
+    "detection_start_sample": 146432,
+    "detection_end_sample": 149504,
+    "coarse_baseband_hz": 343359.375,
+    "frames": 2,
+    "maximum_peak_to_noise_ratio": 56.27470133404317
+  },
+  {
+    "detection_start_sample": 159744,
+    "detection_end_sample": 163840,
+    "coarse_baseband_hz": 342187.5,
+    "frames": 2,
+    "maximum_peak_to_noise_ratio": 84.383097901599
+  },
+  {
+    "detection_start_sample": 778240,
+    "detection_end_sample": 783360,
+    "coarse_baseband_hz": 505078.125,
+    "frames": 3,
+    "maximum_peak_to_noise_ratio": 85.58729561626357
+  },
+  {
+    "detection_start_sample": 1648640,
+    "detection_end_sample": 1652736,
+    "coarse_baseband_hz": 310546.875,
+    "frames": 3,
+    "maximum_peak_to_noise_ratio": 72.10002560855823
+  },
+  {
+    "detection_start_sample": 3150848,
+    "detection_end_sample": 3159040,
+    "coarse_baseband_hz": 269531.25,
+    "frames": 7,
+    "maximum_peak_to_noise_ratio": 484.0920329836041
+  },
+  {
+    "detection_start_sample": 6176768,
+    "detection_end_sample": 6182912,
+    "coarse_baseband_hz": 337500.0,
+    "frames": 5,
+    "maximum_peak_to_noise_ratio": 86.9079789813366
+  },
+  {
+    "detection_start_sample": 6183936,
+    "detection_end_sample": 6188032,
+    "coarse_baseband_hz": 337500.0,
+    "frames": 3,
+    "maximum_peak_to_noise_ratio": 75.67424344183257
+  },
+  {
+    "detection_start_sample": 7038976,
+    "detection_end_sample": 7047168,
+    "coarse_baseband_hz": 437109.375,
+    "frames": 7,
+    "maximum_peak_to_noise_ratio": 236.9790526092594
+  },
+  {
+    "detection_start_sample": 7063552,
+    "detection_end_sample": 7067648,
+    "coarse_baseband_hz": 424218.75,
+    "frames": 3,
+    "maximum_peak_to_noise_ratio": 123.75333298605455
+  },
+  {
+    "detection_start_sample": 7063552,
+    "detection_end_sample": 7067648,
+    "coarse_baseband_hz": 448828.125,
+    "frames": 3,
+    "maximum_peak_to_noise_ratio": 105.46842121087577
+  },
+  {
+    "detection_start_sample": 7905280,
+    "detection_end_sample": 7917568,
+    "coarse_baseband_hz": 310546.875,
+    "frames": 10,
+    "maximum_peak_to_noise_ratio": 126.57730118410515
+  },
+  {
+    "detection_start_sample": 8335360,
+    "detection_end_sample": 8347648,
+    "coarse_baseband_hz": 269531.25,
+    "frames": 10,
+    "maximum_peak_to_noise_ratio": 612.4965897321439
+  },
+  {
+    "detection_start_sample": 8361984,
+    "detection_end_sample": 8366080,
+    "coarse_baseband_hz": 261328.125,
+    "frames": 2,
+    "maximum_peak_to_noise_ratio": 229.7828452328448
+  },
+  {
+    "detection_start_sample": 8374272,
+    "detection_end_sample": 8377344,
+    "coarse_baseband_hz": 261328.125,
+    "frames": 2,
+    "maximum_peak_to_noise_ratio": 238.63534437591755
+  },
+  {
+    "detection_start_sample": 8379392,
+    "detection_end_sample": 8385536,
+    "coarse_baseband_hz": 264843.75,
+    "frames": 3,
+    "maximum_peak_to_noise_ratio": 233.12378860371192
+  },
+  {
+    "detection_start_sample": 12009472,
+    "detection_end_sample": 12015616,
+    "coarse_baseband_hz": 310546.875,
+    "frames": 5,
+    "maximum_peak_to_noise_ratio": 110.63923086553193
+  },
+  {
+    "detection_start_sample": 12016640,
+    "detection_end_sample": 12021760,
+    "coarse_baseband_hz": 310546.875,
+    "frames": 4,
+    "maximum_peak_to_noise_ratio": 86.1016132931828
+  },
+  {
+    "detection_start_sample": 13518848,
+    "detection_end_sample": 13526016,
+    "coarse_baseband_hz": 269531.25,
+    "frames": 6,
+    "maximum_peak_to_noise_ratio": 375.8920408309994
+  },
+  {
+    "detection_start_sample": 13527040,
+    "detection_end_sample": 13532160,
+    "coarse_baseband_hz": 269531.25,
+    "frames": 4,
+    "maximum_peak_to_noise_ratio": 406.7398248630257
+  },
+  {
+    "detection_start_sample": 13531136,
+    "detection_end_sample": 13534208,
+    "coarse_baseband_hz": 277734.375,
+    "frames": 2,
+    "maximum_peak_to_noise_ratio": 174.7426748287895
+  },
+  {
+    "detection_start_sample": 13545472,
+    "detection_end_sample": 13551616,
+    "coarse_baseband_hz": 277734.375,
+    "frames": 3,
+    "maximum_peak_to_noise_ratio": 192.77169257205472
+  },
+  {
+    "detection_start_sample": 13551616,
+    "detection_end_sample": 13555712,
+    "coarse_baseband_hz": 266015.625,
+    "frames": 2,
+    "maximum_peak_to_noise_ratio": 126.27276619316714
+  },
+  {
+    "detection_start_sample": 13555712,
+    "detection_end_sample": 13559808,
+    "coarse_baseband_hz": 262500.0,
+    "frames": 2,
+    "maximum_peak_to_noise_ratio": 109.67501189256757
+  },
+  {
+    "detection_start_sample": 16976896,
+    "detection_end_sample": 16990208,
+    "coarse_baseband_hz": 310546.875,
+    "frames": 12,
+    "maximum_peak_to_noise_ratio": 410.9042421020637
+  },
+  {
+    "detection_start_sample": 17001472,
+    "detection_end_sample": 17004544,
+    "coarse_baseband_hz": 303515.625,
+    "frames": 2,
+    "maximum_peak_to_noise_ratio": 145.6131689663925
+  },
+  {
+    "detection_start_sample": 17004544,
+    "detection_end_sample": 17008640,
+    "coarse_baseband_hz": 321093.75,
+    "frames": 2,
+    "maximum_peak_to_noise_ratio": 114.94792608944017
+  },
+  {
+    "detection_start_sample": 17408000,
+    "detection_end_sample": 17414144,
+    "coarse_baseband_hz": 437109.375,
+    "frames": 5,
+    "maximum_peak_to_noise_ratio": 111.29003247954763
+  },
+  {
+    "detection_start_sample": 17425408,
+    "detection_end_sample": 17428480,
+    "coarse_baseband_hz": 435937.5,
+    "frames": 2,
+    "maximum_peak_to_noise_ratio": 61.50883461894008
+  },
+  {
+    "detection_start_sample": 17432576,
+    "detection_end_sample": 17435648,
+    "coarse_baseband_hz": 424218.75,
+    "frames": 2,
+    "maximum_peak_to_noise_ratio": 77.47662552565838
+  },
+  {
+    "detection_start_sample": 18273280,
+    "detection_end_sample": 18279424,
+    "coarse_baseband_hz": 476953.125,
+    "frames": 5,
+    "maximum_peak_to_noise_ratio": 108.54321779637124
+  },
+  {
+    "detection_start_sample": 18703360,
+    "detection_end_sample": 18716672,
+    "coarse_baseband_hz": 269531.25,
+    "frames": 11,
+    "maximum_peak_to_noise_ratio": 508.0251055883038
+  },
+  {
+    "detection_start_sample": 18731008,
+    "detection_end_sample": 18734080,
+    "coarse_baseband_hz": 268359.375,
+    "frames": 2,
+    "maximum_peak_to_noise_ratio": 140.21959484029506
+  },
+  {
+    "detection_start_sample": 22377472,
+    "detection_end_sample": 22383616,
+    "coarse_baseband_hz": 310546.875,
+    "frames": 5,
+    "maximum_peak_to_noise_ratio": 120.16194125342719
+  },
+  {
+    "detection_start_sample": 22384640,
+    "detection_end_sample": 22389760,
+    "coarse_baseband_hz": 310546.875,
+    "frames": 4,
+    "maximum_peak_to_noise_ratio": 96.45232752342481
+  },
+  {
+    "detection_start_sample": 23887872,
+    "detection_end_sample": 23900160,
+    "coarse_baseband_hz": 269531.25,
+    "frames": 10,
+    "maximum_peak_to_noise_ratio": 363.7197372833914
+  },
+  {
+    "detection_start_sample": 23926784,
+    "detection_end_sample": 23929856,
+    "coarse_baseband_hz": 262500.0,
+    "frames": 2,
+    "maximum_peak_to_noise_ratio": 157.96969275829147
+  },
+  {
+    "detection_start_sample": 27344896,
+    "detection_end_sample": 27357184,
+    "coarse_baseband_hz": 309375.0,
+    "frames": 10,
+    "maximum_peak_to_noise_ratio": 100.65479392159968
+  },
+  {
+    "detection_start_sample": 27776000,
+    "detection_end_sample": 27783168,
+    "coarse_baseband_hz": 435937.5,
+    "frames": 6,
+    "maximum_peak_to_noise_ratio": 153.1962969347432
+  },
+  {
+    "detection_start_sample": 27787264,
+    "detection_end_sample": 27791360,
+    "coarse_baseband_hz": 424218.75,
+    "frames": 3,
+    "maximum_peak_to_noise_ratio": 117.74457203346674
+  },
+  {
+    "detection_start_sample": 27788288,
+    "detection_end_sample": 27791360,
+    "coarse_baseband_hz": 448828.125,
+    "frames": 2,
+    "maximum_peak_to_noise_ratio": 112.3585903227045
+  },
+  {
+    "detection_start_sample": 28639232,
+    "detection_end_sample": 28646400,
+    "coarse_baseband_hz": 671484.375,
+    "frames": 6,
+    "maximum_peak_to_noise_ratio": 104.20415504811358
+  },
+  {
+    "detection_start_sample": 28641280,
+    "detection_end_sample": 28653568,
+    "coarse_baseband_hz": 309375.0,
+    "frames": 10,
+    "maximum_peak_to_noise_ratio": 129.194755969409
+  },
+  {
+    "detection_start_sample": 28651520,
+    "detection_end_sample": 28655616,
+    "coarse_baseband_hz": 671484.375,
+    "frames": 3,
+    "maximum_peak_to_noise_ratio": 111.0149915988128
+  },
+  {
+    "detection_start_sample": 28654592,
+    "detection_end_sample": 28658688,
+    "coarse_baseband_hz": 677343.75,
+    "frames": 3,
+    "maximum_peak_to_noise_ratio": 89.60591181011777
+  },
+  {
+    "detection_start_sample": 29071360,
+    "detection_end_sample": 29084672,
+    "coarse_baseband_hz": 269531.25,
+    "frames": 11,
+    "maximum_peak_to_noise_ratio": 700.4133493758185
+  },
+  {
+    "detection_start_sample": 29091840,
+    "detection_end_sample": 29094912,
+    "coarse_baseband_hz": 274218.75,
+    "frames": 2,
+    "maximum_peak_to_noise_ratio": 195.47621879665502
+  },
+  {
+    "detection_start_sample": 31232000,
+    "detection_end_sample": 31238144,
+    "coarse_baseband_hz": 337500.0,
+    "frames": 5,
+    "maximum_peak_to_noise_ratio": 144.64676979854633
+  },
+  {
+    "detection_start_sample": 31232000,
+    "detection_end_sample": 31239168,
+    "coarse_baseband_hz": 603515.625,
+    "frames": 6,
+    "maximum_peak_to_noise_ratio": 132.49567403178858
+  },
+  {
+    "detection_start_sample": 31239168,
+    "detection_end_sample": 31244288,
+    "coarse_baseband_hz": 337500.0,
+    "frames": 4,
+    "maximum_peak_to_noise_ratio": 151.97915442296733
+  },
+  {
+    "detection_start_sample": 31243264,
+    "detection_end_sample": 31247360,
+    "coarse_baseband_hz": 603515.625,
+    "frames": 3,
+    "maximum_peak_to_noise_ratio": 105.57150182812207
+  },
+  {
+    "detection_start_sample": 31879168,
+    "detection_end_sample": 31887360,
+    "coarse_baseband_hz": 603515.625,
+    "frames": 7,
+    "maximum_peak_to_noise_ratio": 1053.6150688842959
+  },
+  {
+    "detection_start_sample": 31891456,
+    "detection_end_sample": 31895552,
+    "coarse_baseband_hz": 603515.625,
+    "frames": 3,
+    "maximum_peak_to_noise_ratio": 1058.7383229974807
+  },
+  {
+    "detection_start_sample": 31894528,
+    "detection_end_sample": 31898624,
+    "coarse_baseband_hz": 596484.375,
+    "frames": 3,
+    "maximum_peak_to_noise_ratio": 463.580817108573
+  },
+  {
+    "detection_start_sample": 31894528,
+    "detection_end_sample": 31898624,
+    "coarse_baseband_hz": 609375.0,
+    "frames": 3,
+    "maximum_peak_to_noise_ratio": 600.1080348771937
+  },
+  {
+    "detection_start_sample": 32745472,
+    "detection_end_sample": 32757760,
+    "coarse_baseband_hz": 309375.0,
+    "frames": 10,
+    "maximum_peak_to_noise_ratio": 250.99538441260452
+  },
+  {
+    "detection_start_sample": 32960512,
+    "detection_end_sample": 32968704,
+    "coarse_baseband_hz": 643359.375,
+    "frames": 7,
+    "maximum_peak_to_noise_ratio": 846.981103206797
+  },
+  {
+    "detection_start_sample": 32972800,
+    "detection_end_sample": 32976896,
+    "coarse_baseband_hz": 643359.375,
+    "frames": 3,
+    "maximum_peak_to_noise_ratio": 827.5431751680055
+  },
+  {
+    "detection_start_sample": 32975872,
+    "detection_end_sample": 32979968,
+    "coarse_baseband_hz": 636328.125,
+    "frames": 3,
+    "maximum_peak_to_noise_ratio": 370.75326627389194
+  },
+  {
+    "detection_start_sample": 32975872,
+    "detection_end_sample": 32979968,
+    "coarse_baseband_hz": 649218.75,
+    "frames": 3,
+    "maximum_peak_to_noise_ratio": 516.6100756796425
+  },
+  {
+    "detection_start_sample": 34039808,
+    "detection_end_sample": 34046976,
+    "coarse_baseband_hz": 670312.5,
+    "frames": 6,
+    "maximum_peak_to_noise_ratio": 167.71352504275032
+  },
+  {
+    "detection_start_sample": 34050048,
+    "detection_end_sample": 34055168,
+    "coarse_baseband_hz": 671484.375,
+    "frames": 4,
+    "maximum_peak_to_noise_ratio": 161.01296454843853
+  },
+  {
+    "detection_start_sample": 34054144,
+    "detection_end_sample": 34058240,
+    "coarse_baseband_hz": 677343.75,
+    "frames": 2,
+    "maximum_peak_to_noise_ratio": 74.82617456629339
+  },
+  {
+    "detection_start_sample": 34055168,
+    "detection_end_sample": 34058240,
+    "coarse_baseband_hz": 664453.125,
+    "frames": 2,
+    "maximum_peak_to_noise_ratio": 112.33071641990448
+  },
+  {
+    "detection_start_sample": 34255872,
+    "detection_end_sample": 34269184,
+    "coarse_baseband_hz": 269531.25,
+    "frames": 11,
+    "maximum_peak_to_noise_ratio": 299.39904696609335
+  },
+  {
+    "detection_start_sample": 34283520,
+    "detection_end_sample": 34287616,
+    "coarse_baseband_hz": 263671.875,
+    "frames": 2,
+    "maximum_peak_to_noise_ratio": 116.43447487644778
+  },
+  {
+    "detection_start_sample": 37712896,
+    "detection_end_sample": 37726208,
+    "coarse_baseband_hz": 309375.0,
+    "frames": 11,
+    "maximum_peak_to_noise_ratio": 186.34839049357524
+  },
+  {
+    "detection_start_sample": 37748736,
+    "detection_end_sample": 37752832,
+    "coarse_baseband_hz": 317578.125,
+    "frames": 2,
+    "maximum_peak_to_noise_ratio": 69.09136930309529
+  },
+  {
+    "detection_start_sample": 37752832,
+    "detection_end_sample": 37755904,
+    "coarse_baseband_hz": 310546.875,
+    "frames": 2,
+    "maximum_peak_to_noise_ratio": 80.83495426884859
+  },
+  {
+    "detection_start_sample": 38144000,
+    "detection_end_sample": 38151168,
+    "coarse_baseband_hz": 435937.5,
+    "frames": 6,
+    "maximum_peak_to_noise_ratio": 229.712845248254
+  },
+  {
+    "detection_start_sample": 38159360,
+    "detection_end_sample": 38163456,
+    "coarse_baseband_hz": 424218.75,
+    "frames": 3,
+    "maximum_peak_to_noise_ratio": 94.48701481329192
+  },
+  {
+    "detection_start_sample": 38159360,
+    "detection_end_sample": 38163456,
+    "coarse_baseband_hz": 448828.125,
+    "frames": 3,
+    "maximum_peak_to_noise_ratio": 149.71517136956894
+  },
+  {
+    "detection_start_sample": 39439360,
+    "detection_end_sample": 39452672,
+    "coarse_baseband_hz": 269531.25,
+    "frames": 11,
+    "maximum_peak_to_noise_ratio": 1071.3843170622665
+  },
+  {
+    "detection_start_sample": 39472128,
+    "detection_end_sample": 39476224,
+    "coarse_baseband_hz": 263671.875,
+    "frames": 2,
+    "maximum_peak_to_noise_ratio": 403.0821204846124
+  },
+  {
+    "detection_start_sample": 40951808,
+    "detection_end_sample": 40958976,
+    "coarse_baseband_hz": 269531.25,
+    "frames": 6,
+    "maximum_peak_to_noise_ratio": 143.03260891175785
+  },
+  {
+    "detection_start_sample": 40960000,
+    "detection_end_sample": 40964096,
+    "coarse_baseband_hz": 269531.25,
+    "frames": 3,
+    "maximum_peak_to_noise_ratio": 130.61901098037006
+  },
+  {
+    "detection_start_sample": 41598976,
+    "detection_end_sample": 41612288,
+    "coarse_baseband_hz": 337500.0,
+    "frames": 11,
+    "maximum_peak_to_noise_ratio": 177.83513959766154
+  },
+  {
+    "detection_start_sample": 41612288,
+    "detection_end_sample": 41617408,
+    "coarse_baseband_hz": 329296.875,
+    "frames": 3,
+    "maximum_peak_to_noise_ratio": 54.87368740106795
+  },
+  {
+    "detection_start_sample": 41635840,
+    "detection_end_sample": 41638912,
+    "coarse_baseband_hz": 345703.125,
+    "frames": 2,
+    "maximum_peak_to_noise_ratio": 52.554246478199076
+  },
+  {
+    "detection_start_sample": 42249216,
+    "detection_end_sample": 42254336,
+    "coarse_baseband_hz": 503906.25,
+    "frames": 3,
+    "maximum_peak_to_noise_ratio": 57.325652011580594
+  },
+  {
+    "detection_start_sample": 43112448,
+    "detection_end_sample": 43119616,
+    "coarse_baseband_hz": 309375.0,
+    "frames": 6,
+    "maximum_peak_to_noise_ratio": 210.7583879880746
+  },
+  {
+    "detection_start_sample": 43120640,
+    "detection_end_sample": 43125760,
+    "coarse_baseband_hz": 309375.0,
+    "frames": 4,
+    "maximum_peak_to_noise_ratio": 184.62924209228663
+  },
+  {
+    "detection_start_sample": 44623872,
+    "detection_end_sample": 44637184,
+    "coarse_baseband_hz": 269531.25,
+    "frames": 11,
+    "maximum_peak_to_noise_ratio": 448.49484899455155
+  },
+  {
+    "detection_start_sample": 44648448,
+    "detection_end_sample": 44653568,
+    "coarse_baseband_hz": 263671.875,
+    "frames": 3,
+    "maximum_peak_to_noise_ratio": 132.95218659219105
+  },
+  {
+    "detection_start_sample": 44655616,
+    "detection_end_sample": 44658688,
+    "coarse_baseband_hz": 270703.125,
+    "frames": 2,
+    "maximum_peak_to_noise_ratio": 114.94071529459205
+  },
+  {
+    "detection_start_sample": 44666880,
+    "detection_end_sample": 44673024,
+    "coarse_baseband_hz": 266015.625,
+    "frames": 4,
+    "maximum_peak_to_noise_ratio": 173.46500178819164
+  },
+  {
+    "detection_start_sample": 46999552,
+    "detection_end_sample": 47011840,
+    "coarse_baseband_hz": 337500.0,
+    "frames": 10,
+    "maximum_peak_to_noise_ratio": 175.50828296436296
+  },
+  {
+    "detection_start_sample": 48080896,
+    "detection_end_sample": 48094208,
+    "coarse_baseband_hz": 309375.0,
+    "frames": 11,
+    "maximum_peak_to_noise_ratio": 298.13139679038915
+  },
+  {
+    "detection_start_sample": 48114688,
+    "detection_end_sample": 48118784,
+    "coarse_baseband_hz": 317578.125,
+    "frames": 2,
+    "maximum_peak_to_noise_ratio": 131.07645289675932
+  },
+  {
+    "detection_start_sample": 48123904,
+    "detection_end_sample": 48126976,
+    "coarse_baseband_hz": 298828.125,
+    "frames": 2,
+    "maximum_peak_to_noise_ratio": 91.57452597404918
+  },
+  {
+    "detection_start_sample": 48512000,
+    "detection_end_sample": 48519168,
+    "coarse_baseband_hz": 435937.5,
+    "frames": 6,
+    "maximum_peak_to_noise_ratio": 134.22634920586052
+  },
+  {
+    "detection_start_sample": 48524288,
+    "detection_end_sample": 48527360,
+    "coarse_baseband_hz": 448828.125,
+    "frames": 2,
+    "maximum_peak_to_noise_ratio": 62.59011020878643
+  },
+  {
+    "detection_start_sample": 48943104,
+    "detection_end_sample": 48950272,
+    "coarse_baseband_hz": 503906.25,
+    "frames": 6,
+    "maximum_peak_to_noise_ratio": 83.55465616480669
+  },
+  {
+    "detection_start_sample": 49808384,
+    "detection_end_sample": 49820672,
+    "coarse_baseband_hz": 269531.25,
+    "frames": 10,
+    "maximum_peak_to_noise_ratio": 530.4417647365741
+  },
+  {
+    "detection_start_sample": 51966976,
+    "detection_end_sample": 51979264,
+    "coarse_baseband_hz": 337500.0,
+    "frames": 10,
+    "maximum_peak_to_noise_ratio": 167.6452757988509
+  },
+  {
+    "detection_start_sample": 51996672,
+    "detection_end_sample": 52000768,
+    "coarse_baseband_hz": 344531.25,
+    "frames": 2,
+    "maximum_peak_to_noise_ratio": 84.67013804111674
+  },
+  {
+    "detection_start_sample": 53481472,
+    "detection_end_sample": 53487616,
+    "coarse_baseband_hz": 308203.125,
+    "frames": 5,
+    "maximum_peak_to_noise_ratio": 142.67301709606116
+  },
+  {
+    "detection_start_sample": 53488640,
+    "detection_end_sample": 53493760,
+    "coarse_baseband_hz": 308203.125,
+    "frames": 4,
+    "maximum_peak_to_noise_ratio": 154.3328983243915
+  },
+  {
+    "detection_start_sample": 54991872,
+    "detection_end_sample": 55005184,
+    "coarse_baseband_hz": 269531.25,
+    "frames": 12,
+    "maximum_peak_to_noise_ratio": 391.9004652393657
+  },
+  {
+    "detection_start_sample": 55010304,
+    "detection_end_sample": 55013376,
+    "coarse_baseband_hz": 273046.875,
+    "frames": 2,
+    "maximum_peak_to_noise_ratio": 126.4266492501331
+  },
+  {
+    "detection_start_sample": 55012352,
+    "detection_end_sample": 55015424,
+    "coarse_baseband_hz": 264843.75,
+    "frames": 2,
+    "maximum_peak_to_noise_ratio": 120.00660830107259
+  },
+  {
+    "detection_start_sample": 55014400,
+    "detection_end_sample": 55018496,
+    "coarse_baseband_hz": 258984.375,
+    "frames": 2,
+    "maximum_peak_to_noise_ratio": 125.101222529094
+  },
+  {
+    "detection_start_sample": 57366528,
+    "detection_end_sample": 57379840,
+    "coarse_baseband_hz": 337500.0,
+    "frames": 11,
+    "maximum_peak_to_noise_ratio": 217.7818051173018
+  },
+  {
+    "detection_start_sample": 58448896,
+    "detection_end_sample": 58462208,
+    "coarse_baseband_hz": 308203.125,
+    "frames": 11,
+    "maximum_peak_to_noise_ratio": 439.2788354779781
+  },
+  {
+    "detection_start_sample": 58881024,
+    "detection_end_sample": 58887168,
+    "coarse_baseband_hz": 435937.5,
+    "frames": 5,
+    "maximum_peak_to_noise_ratio": 85.2956685197339
+  },
+  {
+    "detection_start_sample": 59311104,
+    "detection_end_sample": 59317248,
+    "coarse_baseband_hz": 503906.25,
+    "frames": 5,
+    "maximum_peak_to_noise_ratio": 120.60426563616099
+  },
+  {
+    "detection_start_sample": 60176384,
+    "detection_end_sample": 60189696,
+    "coarse_baseband_hz": 269531.25,
+    "frames": 11,
+    "maximum_peak_to_noise_ratio": 341.83233000553906
+  },
+  {
+    "detection_start_sample": 60190720,
+    "detection_end_sample": 60193792,
+    "coarse_baseband_hz": 274218.75,
+    "frames": 2,
+    "maximum_peak_to_noise_ratio": 108.54059755185644
+  },
+  {
+    "detection_start_sample": 60200960,
+    "detection_end_sample": 60206080,
+    "coarse_baseband_hz": 275390.625,
+    "frames": 3,
+    "maximum_peak_to_noise_ratio": 125.67256485153521
+  },
+  {
+    "detection_start_sample": 60205056,
+    "detection_end_sample": 60208128,
+    "coarse_baseband_hz": 262500.0,
+    "frames": 2,
+    "maximum_peak_to_noise_ratio": 156.36432700741946
+  },
+  {
+    "detection_start_sample": 60223488,
+    "detection_end_sample": 60226560,
+    "coarse_baseband_hz": 274218.75,
+    "frames": 2,
+    "maximum_peak_to_noise_ratio": 124.13746911451142
+  },
+  {
+    "detection_start_sample": 62334976,
+    "detection_end_sample": 62347264,
+    "coarse_baseband_hz": 337500.0,
+    "frames": 10,
+    "maximum_peak_to_noise_ratio": 222.5618717372041
+  },
+  {
+    "detection_start_sample": 62374912,
+    "detection_end_sample": 62377984,
+    "coarse_baseband_hz": 326953.125,
+    "frames": 2,
+    "maximum_peak_to_noise_ratio": 85.50443802390862
+  },
+  {
+    "detection_start_sample": 62983168,
+    "detection_end_sample": 62989312,
+    "coarse_baseband_hz": 503906.25,
+    "frames": 5,
+    "maximum_peak_to_noise_ratio": 118.69033344201934
+  },
+  {
+    "detection_start_sample": 68816896,
+    "detection_end_sample": 68830208,
+    "coarse_baseband_hz": 308203.125,
+    "frames": 11,
+    "maximum_peak_to_noise_ratio": 363.13359818235944
+  },
+  {
+    "detection_start_sample": 68842496,
+    "detection_end_sample": 68845568,
+    "coarse_baseband_hz": 297656.25,
+    "frames": 2,
+    "maximum_peak_to_noise_ratio": 84.7210699445159
+  },
+  {
+    "detection_start_sample": 68846592,
+    "detection_end_sample": 68849664,
+    "coarse_baseband_hz": 300000.0,
+    "frames": 2,
+    "maximum_peak_to_noise_ratio": 109.34463944133314
+  },
+  {
+    "detection_start_sample": 68862976,
+    "detection_end_sample": 68866048,
+    "coarse_baseband_hz": 308203.125,
+    "frames": 2,
+    "maximum_peak_to_noise_ratio": 91.89862272087429
+  },
+  {
+    "detection_start_sample": 69679104,
+    "detection_end_sample": 69682176,
+    "coarse_baseband_hz": 503906.25,
+    "frames": 2,
+    "maximum_peak_to_noise_ratio": 82.66652114139372
+  },
+  {
+    "detection_start_sample": 70544384,
+    "detection_end_sample": 70556672,
+    "coarse_baseband_hz": 269531.25,
+    "frames": 10,
+    "maximum_peak_to_noise_ratio": 138.92882739391501
+  }
+]

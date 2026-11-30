@@ -1,0 +1,25 @@
+test_actual_sketch_default_has_no_status_pause (test_acquisition_timing86.Timing86Tests.test_actual_sketch_default_has_no_status_pause) ... ok
+test_cached_bounds_remain_bound_to_cached_values (test_acquisition_timing86.Timing86Tests.test_cached_bounds_remain_bound_to_cached_values) ... ok
+test_core_frame_overflow_is_atomic (test_acquisition_timing86.Timing86Tests.test_core_frame_overflow_is_atomic) ... ok
+test_core_irregular_schedule_no_catchup_burst (test_acquisition_timing86.Timing86Tests.test_core_irregular_schedule_no_catchup_burst) ... ok
+test_core_rollover (test_acquisition_timing86.Timing86Tests.test_core_rollover) ... ok
+test_crc_failure_preserves_original_bytes (test_acquisition_timing86.Timing86Tests.test_crc_failure_preserves_original_bytes) ... ok
+test_delayed_health_is_flagged (test_acquisition_timing86.Timing86Tests.test_delayed_health_is_flagged) ... ok
+test_health_failure_cannot_have_fake_registers (test_acquisition_timing86.Timing86Tests.test_health_failure_cannot_have_fake_registers) ... ok
+test_missing_conversion_disables_DPS_without_fake_new_values (test_acquisition_timing86.Timing86Tests.test_missing_conversion_disables_DPS_without_fake_new_values) ... ok
+test_missing_failed_vector_not_fabricated (test_acquisition_timing86.Timing86Tests.test_missing_failed_vector_not_fabricated) ... ok
+test_new_pressure_requires_commanded_pair_bounds (test_acquisition_timing86.Timing86Tests.test_new_pressure_requires_commanded_pair_bounds) ... ok
+test_observation_offsets_not_physical_timestamps (test_acquisition_timing86.Timing86Tests.test_observation_offsets_not_physical_timestamps) ... ok
+test_oversized_and_incomplete_serial_preserved (test_acquisition_timing86.Timing86Tests.test_oversized_and_incomplete_serial_preserved) ... ok
+test_protocol_version_separate_from_HWA1 (test_acquisition_timing86.Timing86Tests.test_protocol_version_separate_from_HWA1) ... ok
+test_raw_receipt_stamps_reexport_reproducible (test_acquisition_timing86.Timing86Tests.test_raw_receipt_stamps_reexport_reproducible) ... ok
+test_real_sketch_rollover_extension (test_acquisition_timing86.Timing86Tests.test_real_sketch_rollover_extension) ... ok
+test_repeated_DPS_completion_refused (test_acquisition_timing86.Timing86Tests.test_repeated_DPS_completion_refused) ... ok
+test_repeated_packet_not_second_observation (test_acquisition_timing86.Timing86Tests.test_repeated_packet_not_second_observation) ... ok
+test_sensor_dropouts_are_explicit (test_acquisition_timing86.Timing86Tests.test_sensor_dropouts_are_explicit) ... ok
+test_serial_backpressure_and_irregular_stall_counted (test_acquisition_timing86.Timing86Tests.test_serial_backpressure_and_irregular_stall_counted) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 4.271s
+
+OK

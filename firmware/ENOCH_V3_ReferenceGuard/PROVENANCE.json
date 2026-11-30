@@ -1,0 +1,8 @@
+{
+  "version": "V3-REFGUARD-0.1",
+  "parent": "ENOCH/ENOCH.ino",
+  "parent_sha256": "2c1ff3c27c1c056a7a6f5b07069d62c2487ff36883bb64ceae3ecd9aff8aa0de",
+  "uploaded": false,
+  "EEPROM_used": false,
+  "policy_is_hardware_calibration": false
+}

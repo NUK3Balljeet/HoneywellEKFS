@@ -1,0 +1,97 @@
+{
+  "columns": [
+    "x_m",
+    "y_m",
+    "z_m",
+    "UTC_shift_s",
+    "receiver_frequency_hz",
+    "transmitter_frequency_hz",
+    "common_drift_hz_per_s"
+  ],
+  "scales": [
+    1000.0,
+    1000.0,
+    1000.0,
+    1.0,
+    10.0,
+    10.0,
+    0.1
+  ],
+  "expanded_singular_values": [
+    898.6529983857653,
+    61.03417658231584,
+    12.138685957340403,
+    2.1063314787071925,
+    0.0247399554503961,
+    1.1539825580153112e-05,
+    5.959762177710964e-17
+  ],
+  "expanded_rank_at_1e7": 5,
+  "expanded_dimension": 7,
+  "merged_singular_values": [
+    897.695969418871,
+    56.18921092426421,
+    11.663178390852151,
+    1.6899365885002777,
+    0.02467618149204667,
+    1.1539823867520887e-05
+  ],
+  "merged_rank_by_relative_threshold": {
+    "1e-05": 5,
+    "1e-07": 5,
+    "1e-09": 6,
+    "1e-11": 6
+  },
+  "position_after_projecting_time_offset_drift_hz_per_km": [
+    11.270633296310612,
+    0.024810731106616846,
+    1.1669317677058341e-05
+  ],
+  "fixed_altitude_horizontal_profile_hz_per_km": [
+    6.48936326877161,
+    6.0260585316934897e-05
+  ],
+  "hypothetical_covariance_scenarios": [
+    {
+      "assumed_white_sigma_hz": 1,
+      "assumed_common_frequency_rw_hz_per_sqrt_s": 0,
+      "singular_values": [
+        897.695969418871,
+        56.18921092426421,
+        11.663178390852151,
+        1.6899365885002777,
+        0.02467618149204667,
+        1.1539823867520887e-05
+      ],
+      "calibrated": false
+    },
+    {
+      "assumed_white_sigma_hz": 10,
+      "assumed_common_frequency_rw_hz_per_sqrt_s": 0,
+      "singular_values": [
+        89.7695969418871,
+        5.618921092426422,
+        1.1663178390852147,
+        0.16899365885002784,
+        0.0024676181492047497,
+        1.1539823868372816e-06
+      ],
+      "calibrated": false
+    },
+    {
+      "assumed_white_sigma_hz": 10,
+      "assumed_common_frequency_rw_hz_per_sqrt_s": 1,
+      "singular_values": [
+        18.955170928409917,
+        3.5698152262531764,
+        0.8622194195840528,
+        0.1389975884818263,
+        0.0021430363143029713,
+        1.129406029726253e-06
+      ],
+      "calibrated": false
+    }
+  ],
+  "position_confidence_region": null,
+  "interpretation": "Local scaled sensitivities only; no calibrated noise, no positioning confidence interval. Exact receiver/transmitter constant-frequency null direction."
+}

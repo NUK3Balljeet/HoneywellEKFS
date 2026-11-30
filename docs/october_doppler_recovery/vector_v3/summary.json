@@ -1,0 +1,50 @@
+{
+  "schema": "honeywell.october-vector-recovery/1",
+  "source_archive": "Honeywell 2026 Fall -20261115T004107Z-1-003.zip",
+  "source_member": "Honeywell 2026 Fall /Notes_NTGN/Iridium_Decode_Figures/5Min/doppler_vs_tle_sat_norad_43931.pdf",
+  "source_sha256": "be7f0e0c054e3b6b024ac9f112f1b53861be8e7b9546f0983805847e8be5fbfa",
+  "observations": 48,
+  "figure_residual_rms_hz": 8.916674399949088,
+  "independently_interpolated_plot_rms_hz": 8.91597255309556,
+  "residual_reconstruction_max_difference_hz": 0.013969099123606554,
+  "time_range_s": [
+    26.24329994160259,
+    298.84983014712753
+  ],
+  "frequency_range_hz": [
+    -4479.386560140575,
+    33067.39441103373
+  ],
+  "content_operations": {
+    "residual": [
+      3576,
+      3624
+    ],
+    "prediction": [
+      861,
+      1162
+    ]
+  },
+  "tick_calibration_page_points": {
+    "x_0": 33.2500077,
+    "x_300": 1388.5000049999999,
+    "upper_zero": 406.5656285,
+    "upper_5000": 440.2324985,
+    "residual_zero": 155.02082825000002,
+    "residual_five": 186.1041725
+  },
+  "warning": "Approximate plotted coordinates, NOT original measurement table, TLE propagation, verified identity, covariance or exact fit reproduction",
+  "reported_frequency_offset_hz": -7,
+  "reported_lag_s": -0.1,
+  "fit_objective": null,
+  "fit_mask": null,
+  "lag_convention": null,
+  "ekf_admitted_observations": 0,
+  "classification_figure_match": {
+    "count": 48,
+    "max_time_difference_s": 2.865854679612312e-05,
+    "max_frequency_difference_hz": 0.012199837656226009,
+    "conclusion": "Same 48 points as the filled IRIDIUM167-decoded class; original decoder quality mask still absent"
+  },
+  "joint_log_candidate_count": 41
+}

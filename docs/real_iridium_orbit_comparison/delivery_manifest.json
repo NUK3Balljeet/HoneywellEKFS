@@ -1,0 +1,81 @@
+{
+  "created_utc": "2026-11-17T11:15:29.647908+00:00",
+  "files": [
+    {
+      "path": "docs\\real_iridium_orbit_comparison\\run_v2\\comparison.png",
+      "sha256": "ac8127ff83d75aac53256abbc364228d3d0703063fe044e007036eeb28e1c745"
+    },
+    {
+      "path": "docs\\real_iridium_orbit_comparison\\run_v2\\identity_selection_sensitivity.csv",
+      "sha256": "9f4b52350c05b361f6a78c8903aeb5976bc760dde70efcebd2916df5dc9b9a4f"
+    },
+    {
+      "path": "docs\\real_iridium_orbit_comparison\\run_v2\\neighbor_tles.csv",
+      "sha256": "a0bec4620d9d5b56be6ae56ea7a763b03831cd84e473cd382246bea9b50b8be4"
+    },
+    {
+      "path": "docs\\real_iridium_orbit_comparison\\run_v2\\observations.csv",
+      "sha256": "1f37f8fafd7062be5abc768030781bb245f870172816e24ccb3cfadcbd1e1e59"
+    },
+    {
+      "path": "docs\\real_iridium_orbit_comparison\\run_v2\\oscillator_sensitivity.csv",
+      "sha256": "e694bc0e9180ffe7c4bac447c1d2a4883e525daa033760e49d6a5ee888182c72"
+    },
+    {
+      "path": "docs\\real_iridium_orbit_comparison\\run_v2\\prediction_states.csv",
+      "sha256": "99dbeb1b548db64ee6d322a889b1b6eaaf0bce16b67e4b8919647ec22573daee"
+    },
+    {
+      "path": "docs\\real_iridium_orbit_comparison\\run_v2\\receiver_sensitivity.csv",
+      "sha256": "2590b6bfb87fe8c4703a3c6ad34b028750e9046345fb38a46063e989bd6e33b8"
+    },
+    {
+      "path": "docs\\real_iridium_orbit_comparison\\run_v2\\summary.json",
+      "sha256": "5f2ab5ada0903a1bcbb990e993834d32b7ffc74a805b320909ad174adfc1d5ea"
+    },
+    {
+      "path": "docs\\real_iridium_orbit_comparison\\run_v2\\timing_profile.csv",
+      "sha256": "efa1eb101c559a0d767a0f91b1dd95d501b60820ffb960bced895c5df232cf6e"
+    },
+    {
+      "path": "docs\\real_iridium_orbit_comparison\\run_v2\\timing_profile.png",
+      "sha256": "5a6b3240cd0b418831a0b9f726cff9daca993c9b51a689fd91d0019af90312cf"
+    },
+    {
+      "path": "docs\\real_iridium_orbit_comparison\\run_v2\\tle_inventory.csv",
+      "sha256": "57b54c15e5c34232562d2cb4250f0a567bcbd7ee53265d9e3f7a37f07150ba26"
+    },
+    {
+      "path": "docs\\real_iridium_orbit_comparison\\provenance.json",
+      "sha256": "2e99848d2550408e2a843e415d88eb7915b8269c7eda31af6479b013eedaef8c"
+    },
+    {
+      "path": "docs\\real_iridium_orbit_comparison\\preservation.json",
+      "sha256": "493dd77c6d0202417a5147c8fe90c2b477f9bc078ff23208060c36cffaaee086"
+    },
+    {
+      "path": "docs\\real_iridium_orbit_comparison\\tle_validation.json",
+      "sha256": "9acc87e092bf2b26f67d10ccbc9d0ec7f5a776eb40ef1a1c5bdb40e3f45a02cd"
+    },
+    {
+      "path": "docs\\real_iridium_orbit_comparison\\focused_tests.txt",
+      "sha256": "101d3bf720a2b41bf3e5e1ba873f0c81c656d281be077f8aab33320e74768289"
+    },
+    {
+      "path": "docs\\real_iridium_orbit_comparison\\regression_tests.txt",
+      "sha256": "c101d6b824cef13fa2c8f42bff987415b512504adacaa052d6803ca0c953ee7c"
+    },
+    {
+      "path": "REAL_IRIDIUM_ORBIT_COMPARISON.md",
+      "sha256": "1a2671be4a6dc048c5dd6c73adf90b28b79c2a35206fbc7ab9feec7cd00ca8e0"
+    },
+    {
+      "path": "tools\\compare_real_iridium_orbit.py",
+      "sha256": "3d4cb5374d84ab175cc72566abaf582f5e5548ed9a4ce0c246768638b24db6af"
+    },
+    {
+      "path": "tests\\test_real_iridium_orbit_comparison.py",
+      "sha256": "c42ce40cf01c7837c0534ce98d623af5158626c3951f8979aae229c6f5f8ea4b"
+    }
+  ]
+}

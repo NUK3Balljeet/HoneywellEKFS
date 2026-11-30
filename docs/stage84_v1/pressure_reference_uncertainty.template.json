@@ -1,0 +1,12 @@
+{
+  "status": "UNVERIFIED",
+  "navigation_admitted": false,
+  "baseline_pa": null,
+  "window_sample_variance_pa2": null,
+  "independent_reference_variance_pa2": null,
+  "correlated_window_mean_variance_pa2": null,
+  "environment_and_height_variance_pa2": null,
+  "shared_baseline_covariance": null,
+  "evidence": [],
+  "note": "No independence or effective sample count assumed; do not replace nulls with invented zeros."
+}

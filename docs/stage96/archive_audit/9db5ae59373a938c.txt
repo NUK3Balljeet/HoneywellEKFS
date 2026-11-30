@@ -1,0 +1,42 @@
+PAGE 1
+AEM 4331 
+Team 26-27 
+ 
+Narum 1 
+ 
+Tyson data results (NOT FINAL)  
+Date/Time data taken: Unknown 
+Burst was in Iridium range – CONFIRMED 
+Choosing a random evening time ~ in October with iridium_predict.m  
+ 
+
+PAGE 2
+AEM 4331 
+Team 26-27 
+ 
+Narum 2 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+We see that two satellites are in view around 5 pm.  
+Using Nils’ buggy decoder on 10/29 reported the following results. 
+ 
+ 
+On the next run we record date & time and rerun the decode and compare with our 
+iridium_predict.  
+ 
+Note: I’ll try to get the doppler predictions up and running to see if we can compare that too, we 
+would then have 3 independent assumptions being tested if all three agreed we know what / 
+which satellite we are listening to.  
+ 
+ 
+ 

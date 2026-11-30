@@ -1,0 +1,7 @@
+{
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.5.5",
+  "matplotlib": "3.11.2",
+  "inspection_script_sha256": "ba9fdf8d62c710dde0046889040eca2dc0200ab75b2f0e92b2a89a31499820eb",
+  "original_hash_verified_again_after_inspection": true
+}

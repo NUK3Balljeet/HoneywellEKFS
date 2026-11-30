@@ -1,0 +1,10 @@
+{
+  "schema": "unrecognized",
+  "data_rows": 106467,
+  "malformed_lines": [],
+  "authoritative_blockers": [
+    "unrecognized_schema_requires_explicit_mapping_and_provenance"
+  ],
+  "contract_generated": false,
+  "navigation_admitted": false
+}

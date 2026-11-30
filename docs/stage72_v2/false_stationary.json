@@ -1,0 +1,452 @@
+[
+  {
+    "seed": 729000,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 111.97932404135102,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729001,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 113.9327849028065,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729002,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 109.99613758802424,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729003,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 110.05204930637804,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729004,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 124.97173595524137,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729005,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 108.87571368908131,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729006,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 123.6777568547926,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729007,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 112.78781131059796,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729008,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 144.93707890674682,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729009,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 95.01914412587296,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729010,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 113.25154997568676,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729011,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 128.57702943922743,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729012,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 135.99654258233556,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729013,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 129.58845309954623,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729014,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 134.44843419069602,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729015,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 117.66400014576965,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729016,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 112.07463316947586,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729017,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 120.15593614086457,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729018,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 133.38169659384235,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729019,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 108.11851086781637,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729020,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 118.54177486687774,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729021,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 105.66503740240236,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729022,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 104.31867266686798,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729023,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 115.02381480103746,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729024,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 113.51947681843656,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729025,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 134.6717388903729,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729026,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 122.88491867901851,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729027,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 123.03502049397568,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729028,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 155.52583450859183,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729029,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 131.8678955859489,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729030,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 126.4860519860722,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729031,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 108.76124634699524,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729032,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 130.3104993572016,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729033,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 125.1646580588323,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729034,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 126.09864272537166,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729035,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 141.24798669186058,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729036,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 119.49747940808096,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729037,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 102.29471193855267,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729038,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 139.22559183216,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729039,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 125.96524827211616,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729040,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 129.6161380585241,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729041,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 109.99058231581316,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729042,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 138.4213043539874,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729043,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 103.56204873905325,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729044,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 110.4012311054449,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729045,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 99.77210126310746,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729046,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 120.02688164137608,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729047,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 110.38619580639823,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729048,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 112.13384812970173,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 729049,
+    "scenario": "false_stationary",
+    "accepted": false,
+    "reason": "static_vector_model_rejected",
+    "stationary_nis": 109.79030257809522,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "status": "NOT_RUN_TEMPLATE_NOT_EXECUTABLE",
+  "field_norm_ut": null,
+  "field_norm_sd_ut": null,
+  "sigma_ut": null,
+  "independent_reference": {
+    "path": null,
+    "sha256": null,
+    "description": null
+  },
+  "captures": []
+}

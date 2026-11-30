@@ -1,0 +1,452 @@
+[
+  {
+    "seed": 726000,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 135.4525065741009,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726001,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 103.32002955087522,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726002,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 109.19446537037082,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726003,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 131.67855918352808,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726004,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 133.9714735243138,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726005,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 105.1681146629423,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726006,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 139.81644259277877,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726007,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 139.25087822554173,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726008,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 131.13830560247658,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726009,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 152.61406992987003,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726010,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 132.06339896043883,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726011,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 116.61929754888526,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726012,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 136.87571743157176,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726013,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 120.11894743361074,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726014,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 104.1846990220747,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726015,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 124.94757071525129,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726016,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 113.40792273837553,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726017,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 108.53323152647496,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726018,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 127.5074024474968,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726019,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 141.62931948122431,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726020,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 125.93272391313845,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726021,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 121.8358589201941,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726022,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 136.74204862666525,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726023,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 106.90532055780228,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726024,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 132.5763788427721,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726025,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 116.79905309780946,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726026,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 118.297681909273,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726027,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 137.91821553070037,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726028,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 127.77876205451729,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726029,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 99.91773431048378,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726030,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 135.38477673762304,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726031,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 113.11298204797468,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726032,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 116.46842643180534,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726033,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "nonstationary_variation",
+    "stationary_nis": 171.1762388203243,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726034,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 134.77875525519727,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726035,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 140.8218330616949,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726036,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 101.58164157402979,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726037,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 118.82692238091673,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726038,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 127.93866220663942,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726039,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 118.64893210643376,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726040,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 128.26920458461575,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726041,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 119.44771845706752,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726042,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 105.1501699787173,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726043,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 133.02838629638586,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726044,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 126.49138989771525,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726045,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 113.40602788244792,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726046,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 149.55843429003426,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726047,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 122.18912591443234,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726048,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 122.89825714052773,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 726049,
+    "scenario": "flagged_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: external_magnetic_interference",
+    "stationary_nis": 118.12284105156456,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  }
+]

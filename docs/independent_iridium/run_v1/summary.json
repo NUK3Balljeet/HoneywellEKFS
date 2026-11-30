@@ -1,0 +1,40 @@
+{
+  "schema": "honeywell.independent-iridium/1",
+  "source_archive": "Honeywell 2026 Fall -20261115T004107Z-1-003.zip",
+  "member": "Honeywell 2026 Fall /Tyson/Data/capture_ira_5min.iq",
+  "settings": {
+    "sample_rate_hz": 2400000,
+    "tuner_hz": 1625800000,
+    "nfft": 2048,
+    "hop": 1024,
+    "peak_ratio": 50,
+    "concentration": 0.35,
+    "minimum_frames": 2
+  },
+  "input": {
+    "complex_samples": 720000000,
+    "sha256": "d83e4c53ecc22b7cf01d401c806841eb5ecbd55bc036f38d00ad462dad91add1",
+    "hash_scope": "full_member",
+    "spectral_peak_frames": 8232
+  },
+  "detector_uses_figures_or_logs": false,
+  "detected": 1269,
+  "valid_frequency_estimates": 394,
+  "decoded_packet_classes": {
+    "IridiumMessage": 80,
+    "none": 958,
+    "IridiumSTLMessage": 87,
+    "Message": 66,
+    "IridiumMSMessage": 35,
+    "IridiumRAMessage": 41,
+    "IridiumECCMessage": 2
+  },
+  "internal_id_counts": {
+    "None": 1228,
+    "71": 2,
+    "67": 39
+  },
+  "ekf_admitted": 0,
+  "toolkit_commit": "7938ae032e2a4e0da554a611ebc7f12a23101e0f",
+  "extraction_script_sha256": "5f579d18ce33ab83d28e364d079d6e946005dc3dcff3a1477d8ce9b98f6ddfc8"
+}

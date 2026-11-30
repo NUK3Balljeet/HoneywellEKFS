@@ -1,0 +1,26 @@
+{
+  "schema": "honeywell.iridium-timing-hypotheses/1",
+  "documented_local_start": "2026-10-30 18:59 America/Chicago (timezone inferred)",
+  "local_utc_offset_s": -18000,
+  "minute_start_utc_hypothesis": "2026-10-30T23:59:00+00:00",
+  "if_note_truncates_to_minute_anchor_interval": [
+    "2026-10-30T23:59:00+00:00",
+    "2026-10-31T00:00:00+00:00"
+  ],
+  "if_note_rounds_to_nearest_minute_anchor_interval": [
+    "2026-10-30T23:58:30+00:00",
+    "2026-10-30T23:59:30+00:00"
+  ],
+  "intervals_are_conditional": true,
+  "total_anchor_uncertainty_s": null,
+  "sample_clock_uncertainty_ppm": null,
+  "sample_time_resolution_s": 4.1666666666666667e-07,
+  "integration_epoch_selection_resolution_s": 0.0001,
+  "relative_time_error_s_at_300s_for_assumed_ppm": {
+    "1": 0.0003,
+    "10": 0.003,
+    "100": 0.03
+  },
+  "independently_decoded_absolute_time_packets": 0,
+  "warning": "No timing fit or authenticated UTC anchor; conditional intervals do not bound note/PC-clock/sample-loss errors"
+}

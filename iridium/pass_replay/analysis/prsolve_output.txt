@@ -1,0 +1,6 @@
+﻿run's initial guess is -827 m N, -205 m E of the true antenna
+All 3 satellites: 234 pseudoranges -> error vs true antenna: +277 m N, -189 m E (total 335 m); 1-sigma N 113 m, E 252 m; residual rms 1.85 us (555 m); drift -0.572 ppm
+Only NORAD 43249: 9 pseudoranges -> error vs true antenna: +1681 m N, -35465 m E (total 35505 m); 1-sigma N 3599 m, E 42605 m; residual rms 0.91 us (274 m); drift -0.577 ppm
+Only NORAD 43479: 131 pseudoranges -> error vs true antenna: -2553 m N, -4280 m E (total 4984 m); 1-sigma N 937 m, E 723 m; residual rms 1.63 us (489 m); drift -0.628 ppm
+Only NORAD 43480: 94 pseudoranges -> error vs true antenna: +4414 m N, -3721 m E (total 5773 m); 1-sigma N 1561 m, E 649 m; residual rms 1.39 us (416 m); drift -0.518 ppm
+All 3, started 4 km away: 234 pseudoranges -> error vs true antenna: +277 m N, -189 m E (total 335 m); 1-sigma N 113 m, E 252 m; residual rms 1.85 us (555 m); drift -0.572 ppm

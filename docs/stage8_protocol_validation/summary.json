@@ -1,0 +1,36 @@
+{
+  "external_async": {
+    "scenario_kind": "synthetic_test_fixture",
+    "status": "completed",
+    "identical_repeated_results": true,
+    "initial_time_s": 0.0,
+    "final_time_s": 4.0,
+    "samples": 101,
+    "innovations": 200,
+    "minimum_scaled_joint_eigenvalue": 3.7811608380940735e-08,
+    "maximum_covariance_asymmetry": 0.0,
+    "final_displacement_from_seed_m": 0.03509636915734303,
+    "final_speed_mps": 0.01748053445120051,
+    "final_accel_bias_norm_mps2": 0.0008249599304763178,
+    "final_gyro_bias_norm_radps": 3.302676815583748e-05,
+    "accepted_updates": 199,
+    "RF_used": false
+  },
+  "stage72_static": {
+    "scenario_kind": "synthetic_test_fixture",
+    "status": "completed",
+    "identical_repeated_results": true,
+    "initial_time_s": 2.0,
+    "final_time_s": 4.0,
+    "samples": 51,
+    "innovations": 100,
+    "minimum_scaled_joint_eigenvalue": 1.494442862081579e-07,
+    "maximum_covariance_asymmetry": 0.0,
+    "final_displacement_from_seed_m": 0.003820409333971123,
+    "final_speed_mps": 0.003303451214365472,
+    "final_accel_bias_norm_mps2": 7.406224061981263e-05,
+    "final_gyro_bias_norm_radps": 2.765114924988804e-07,
+    "accepted_updates": 98,
+    "RF_used": false
+  }
+}

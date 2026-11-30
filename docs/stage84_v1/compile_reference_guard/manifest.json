@@ -1,0 +1,23 @@
+{
+  "command": [
+    "C:/Users/vardh/AppData/Local/Programs/Arduino IDE/resources/app/lib/backend/resources/arduino-cli.exe",
+    "--config-file",
+    "C:\\Users\\vardh\\OneDrive\\Documents\\HoneywellEKFS\\docs\\stage84_v1\\compile_reference_guard\\arduino-cli.yaml",
+    "compile",
+    "--fqbn",
+    "arduino:avr:uno",
+    "--build-path",
+    "C:\\Users\\vardh\\OneDrive\\Documents\\HoneywellEKFS\\docs\\stage84_v1\\compile_reference_guard\\build",
+    "--libraries",
+    "C:\\Users\\vardh\\OneDrive\\Documents\\HoneywellEKFS\\libraries",
+    "C:\\Users\\vardh\\OneDrive\\Documents\\HoneywellEKFS\\firmware\\ENOCH_V3_ReferenceGuard"
+  ],
+  "returncode": 1,
+  "uploaded": false,
+  "physical_verification": false,
+  "sources": {
+    "ENOCH_V3_ReferenceGuard.ino": "5789c5152c72a77b5affab7e72972eaca56c65eef6d47b2ccb764b6d83529631",
+    "PressureReference.h": "c703d10e5ddfdbfc0b0a38d12a8c38450ae024d8e75a55a0da46a77b55cf4838",
+    "PROVENANCE.json": "7d0d5d6d2832c9aee28fff5ccb17a737d0c9c025f055dd15506dd7d2d5e79c83"
+  }
+}

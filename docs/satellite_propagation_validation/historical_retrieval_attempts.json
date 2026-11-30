@@ -1,0 +1,26 @@
+[
+  {
+    "key": "space_track_history",
+    "url": "https://www.space-track.org/basicspacedata/query/class/gp_history/NORAD_CAT_ID/43931/EPOCH/2026-10-28--2026-11-01/orderby/EPOCH%20asc/format/tle",
+    "attempted_utc": "2026-11-15T03:57:47.555665+00:00",
+    "error": "HTTP Error 401: Unauthorized"
+  },
+  {
+    "key": "public_mirror_metadata",
+    "url": "https://huggingface.co/api/datasets/juliensimon/space-track-tle-history/tree/main",
+    "attempted_utc": "2026-11-15T03:57:47.843508+00:00",
+    "status": 200,
+    "effective_url": "https://huggingface.co/api/datasets/juliensimon/space-track-tle-history/tree/main",
+    "content_type": "application/json; charset=utf-8",
+    "response_truncated": false,
+    "response_file": "public_mirror_metadata_response.txt",
+    "response_sha256": "b471f5d4709273d8053a20fc2cb7dab761d3eb38bc0bff6119d8034ac7e7feb3",
+    "response_bytes": 291
+  },
+  {
+    "key": "public_mirror_splits",
+    "url": "https://datasets-server.huggingface.co/splits?dataset=juliensimon/space-track-tle-history",
+    "attempted_utc": "2026-11-15T03:57:47.947943+00:00",
+    "error": "HTTP Error 401: Unauthorized"
+  }
+]

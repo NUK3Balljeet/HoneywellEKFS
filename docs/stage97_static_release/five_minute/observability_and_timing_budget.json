@@ -1,0 +1,222 @@
+{
+  "M0": {
+    "model": "M0",
+    "scaled_singular_values": [
+      852.2894172750682,
+      49.14905436530906,
+      15.241950448071671,
+      6.429453237548925,
+      0.06217678937879218,
+      0.0004398086643428252
+    ],
+    "rank_at_1e7": 6,
+    "dimension": 6,
+    "position_nuisance_projected_Hz_per_km": [
+      13.70213761625411,
+      0.06416424501904329,
+      0.0004449070502367933
+    ],
+    "time_fixed_position_Hz_per_km": [
+      66.95333790835268,
+      13.532935591307565,
+      0.06408358075029467
+    ],
+    "sample_clock_augmented_singular_values_10ppm_scale": [
+      852.472600719681,
+      50.18370217679108,
+      17.806735763534107,
+      6.4946614166603975,
+      0.06350940857096479,
+      0.006445389436014675,
+      0.00018222238415599833
+    ],
+    "UTC_500m_bias_allocations": [
+      {
+        "height_independently_fixed_hypothesis": false,
+        "position_rank": 3,
+        "dimension": 3,
+        "horizontal_UTC_bias_gain_m_per_s": 6549.871905084533,
+        "local_UTC_error_allocating_500m_s": 0.07633737075252725,
+        "warning": "Local single-error bias allocation, not sufficient accuracy specification or confidence bound"
+      },
+      {
+        "height_independently_fixed_hypothesis": true,
+        "position_rank": 2,
+        "dimension": 2,
+        "horizontal_UTC_bias_gain_m_per_s": 6543.870489614887,
+        "local_UTC_error_allocating_500m_s": 0.07640738012671541,
+        "warning": "Local single-error bias allocation, not sufficient accuracy specification or confidence bound"
+      }
+    ],
+    "worst_direction_500m_residual_norm_Hz": 0.00022245352511839666,
+    "warning": "Unit-Hz objective; no calibrated position confidence region, sample-rate estimate or 500m certification",
+    "position_covariance": null
+  },
+  "M1": {
+    "model": "M1",
+    "scaled_singular_values": [
+      854.9236960688434,
+      53.87203514415651,
+      30.131052006370332,
+      6.679163745557499,
+      1.4083473331440999,
+      0.030123346653086622,
+      2.285174406699807e-05
+    ],
+    "rank_at_1e7": 6,
+    "dimension": 7,
+    "position_nuisance_projected_Hz_per_km": [
+      10.637084968389358,
+      0.03137958192263721,
+      2.3114951385370152e-05
+    ],
+    "time_fixed_position_Hz_per_km": [
+      15.51962726607059,
+      5.189196039587323,
+      0.031346851580598446
+    ],
+    "sample_clock_augmented_singular_values_10ppm_scale": [
+      855.1063305898871,
+      55.25507498537946,
+      30.73221131630689,
+      6.679888729247963,
+      1.6132883480503974,
+      0.030227426584519823,
+      0.0046556336875061425,
+      1.2250312664709668e-05
+    ],
+    "UTC_500m_bias_allocations": [
+      {
+        "height_independently_fixed_hypothesis": false,
+        "position_rank": 3,
+        "dimension": 3,
+        "horizontal_UTC_bias_gain_m_per_s": 6568.444842024203,
+        "local_UTC_error_allocating_500m_s": 0.07612151917620649,
+        "warning": "Local single-error bias allocation, not sufficient accuracy specification or confidence bound"
+      },
+      {
+        "height_independently_fixed_hypothesis": true,
+        "position_rank": 2,
+        "dimension": 2,
+        "horizontal_UTC_bias_gain_m_per_s": 6563.386350854394,
+        "local_UTC_error_allocating_500m_s": 0.07618018706683512,
+        "warning": "Local single-error bias allocation, not sufficient accuracy specification or confidence bound"
+      }
+    ],
+    "worst_direction_500m_residual_norm_Hz": 1.1557475692685076e-05,
+    "warning": "Unit-Hz objective; no calibrated position confidence region, sample-rate estimate or 500m certification",
+    "position_covariance": null
+  },
+  "M2": {
+    "model": "M2",
+    "scaled_singular_values": [
+      855.7791935580107,
+      54.90925368749888,
+      26.187348939918234,
+      9.889315940162433,
+      1.7390506569939652,
+      0.17750210075626463,
+      0.02354204315929837,
+      8.762416425779093e-06
+    ],
+    "rank_at_1e7": 7,
+    "dimension": 8,
+    "position_nuisance_projected_Hz_per_km": [
+      10.309374683509226,
+      0.023953437294640147,
+      8.86108021618231e-06
+    ],
+    "time_fixed_position_Hz_per_km": [
+      15.173230410646319,
+      5.049177149115731,
+      0.023951229703102952
+    ],
+    "sample_clock_augmented_singular_values_10ppm_scale": [
+      855.9635919582435,
+      55.89843944250189,
+      27.57566901561663,
+      9.89237780340502,
+      1.855759981673053,
+      0.18559362112142624,
+      0.023898248110823826,
+      0.0002931081783588802,
+      8.581582146042854e-06
+    ],
+    "UTC_500m_bias_allocations": [
+      {
+        "height_independently_fixed_hypothesis": false,
+        "position_rank": 3,
+        "dimension": 3,
+        "horizontal_UTC_bias_gain_m_per_s": 6656.583214454863,
+        "local_UTC_error_allocating_500m_s": 0.07511361067555544,
+        "warning": "Local single-error bias allocation, not sufficient accuracy specification or confidence bound"
+      },
+      {
+        "height_independently_fixed_hypothesis": true,
+        "position_rank": 2,
+        "dimension": 2,
+        "horizontal_UTC_bias_gain_m_per_s": 6656.8361736563,
+        "local_UTC_error_allocating_500m_s": 0.07511075636481715,
+        "warning": "Local single-error bias allocation, not sufficient accuracy specification or confidence bound"
+      }
+    ],
+    "worst_direction_500m_residual_norm_Hz": 4.430540108091155e-06,
+    "warning": "Unit-Hz objective; no calibrated position confidence region, sample-rate estimate or 500m certification",
+    "position_covariance": null
+  },
+  "conditional_time_height": {
+    "model": "M1",
+    "scaled_singular_values": [
+      854.6844952391389,
+      54.008957212198595,
+      30.18238947282776,
+      6.6514620180028885,
+      1.4088746778320504,
+      0.028229330034863068,
+      0.000135494072522798
+    ],
+    "rank_at_1e7": 7,
+    "dimension": 7,
+    "position_nuisance_projected_Hz_per_km": [
+      10.690218619272107,
+      0.02926037027545418,
+      0.00013706126776416762
+    ],
+    "time_fixed_position_Hz_per_km": [
+      15.576424603429667,
+      5.20928331145496,
+      0.02922139488019435
+    ],
+    "sample_clock_augmented_singular_values_10ppm_scale": [
+      854.8672176539189,
+      55.38389346077185,
+      30.790293014139905,
+      6.652202036069681,
+      1.614406728730718,
+      0.028323337349522297,
+      0.004662966216049991,
+      2.298765333606993e-05
+    ],
+    "UTC_500m_bias_allocations": [
+      {
+        "height_independently_fixed_hypothesis": false,
+        "position_rank": 3,
+        "dimension": 3,
+        "horizontal_UTC_bias_gain_m_per_s": 6554.0603036767,
+        "local_UTC_error_allocating_500m_s": 0.07628858704878101,
+        "warning": "Local single-error bias allocation, not sufficient accuracy specification or confidence bound"
+      },
+      {
+        "height_independently_fixed_hypothesis": true,
+        "position_rank": 2,
+        "dimension": 2,
+        "horizontal_UTC_bias_gain_m_per_s": 6547.573454694992,
+        "local_UTC_error_allocating_500m_s": 0.0763641681089459,
+        "warning": "Local single-error bias allocation, not sufficient accuracy specification or confidence bound"
+      }
+    ],
+    "worst_direction_500m_residual_norm_Hz": 6.853063388208381e-05,
+    "warning": "Unit-Hz objective; no calibrated position confidence region, sample-rate estimate or 500m certification",
+    "position_covariance": null
+  }
+}

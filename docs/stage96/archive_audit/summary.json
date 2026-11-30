@@ -1,0 +1,24 @@
+{
+  "actual_folder": "SattliteRAWDATA\\SATDATA",
+  "new_folder_file_count": 4,
+  "archives": [
+    {
+      "path": "Honeywell 2026 Fall -20261115T004107Z-1-001.zip",
+      "bytes": 135919597,
+      "sha256": "c2c6f52e1c26a4c8cf82881018eb2f1369a8b701ddf9b1529413abdee37864b3",
+      "first_144MB_sha256": "c2c6f52e1c26a4c8cf82881018eb2f1369a8b701ddf9b1529413abdee37864b3"
+    },
+    {
+      "path": "Honeywell 2026 Fall -20261115T004107Z-1-003.zip",
+      "bytes": 522011150,
+      "sha256": "f733b6bf3c7ce0ff464111422f298a5cf0a788c82fa5aab70399251a7e9fea97",
+      "first_144MB_sha256": "dbdd153130da4e1d61ce1b76965be5b7d7fefcdcdea1f5be9a171132985569ed"
+    }
+  ],
+  "duplicate_count": 3,
+  "documents": 7,
+  "legacy_ring_alerts": 44,
+  "acquisition_timestamps_from_filesystem": false,
+  "recorded_UTC_verified": false,
+  "script_sha256": "de34f2e261d57e4bda078cd93e5a53de916113472b960ab0d61c4d79e7aeccff"
+}

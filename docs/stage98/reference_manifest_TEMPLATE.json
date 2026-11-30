@@ -1,0 +1,10 @@
+{
+  "independent_reference": false,
+  "reference_evidence": "",
+  "capture_sha256": null,
+  "center_hz": 1625800000,
+  "nominal_fs_hz": 2400000,
+  "driver_ppm_setting": 0,
+  "sample_continuity_verified": false,
+  "warning": "UNFILLED TEMPLATE: do not declare evidence without independent measurements"
+}

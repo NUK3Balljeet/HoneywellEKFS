@@ -1,0 +1,452 @@
+[
+  {
+    "seed": 725000,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 126.1555925374986,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725001,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 130.0339080739384,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725002,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 118.91998966154028,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725003,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 116.42517999182114,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725004,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 101.09099663961966,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725005,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 110.946594749897,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725006,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 142.67724784888293,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725007,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 128.0785056737082,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725008,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 116.95290716904572,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725009,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 119.9895878285986,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725010,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 114.04733559684882,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725011,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 88.86039349477294,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725012,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 114.93212478957464,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725013,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 121.92737171224879,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725014,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 113.74658364309536,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725015,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 106.13430748705163,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725016,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 107.89054178166025,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725017,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 110.59718820116879,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725018,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 104.35307092309682,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725019,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 125.51604076862485,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725020,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 111.16490001262108,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725021,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 118.49360984297294,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725022,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 112.6057990289069,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725023,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 133.00515518648976,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725024,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 114.40794879558725,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725025,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 116.45747195520718,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725026,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 121.29206080766699,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725027,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 122.35116804669997,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725028,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 134.74598740046838,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725029,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 109.47115660936862,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725030,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 124.29311422118104,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725031,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 100.62031472450595,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725032,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 125.17836735786128,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725033,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 117.97701639335133,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725034,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 107.68642887843096,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725035,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 115.6170576719896,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725036,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 123.76966492251051,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725037,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 110.0830174317699,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725038,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 120.36829877960922,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725039,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 133.65007826265364,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725040,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 110.99436511197543,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725041,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 106.07665787492382,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725042,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 126.12298064531196,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725043,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 125.35367414007959,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725044,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 117.00468536774794,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725045,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 102.61965595701663,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725046,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 111.51850918701848,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725047,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 109.52062046550014,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725048,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 142.3348471107992,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  },
+  {
+    "seed": 725049,
+    "scenario": "norm_interference",
+    "accepted": false,
+    "reason": "invalid_magnetic: magnetic_magnitude_out_of_bounds",
+    "stationary_nis": 99.586815818556,
+    "stationary_dof": 120,
+    "first_order_accepted": false
+  }
+]

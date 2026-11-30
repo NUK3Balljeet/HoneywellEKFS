@@ -1,0 +1,5 @@
+protocol_id,strict_crosschecks,n,offset_hz,demeaned_all_point_rms_hz,comment
+67,True,35,-6.641230679197355,10.225080629468819,Alternative association diagnostic; not independently identified NORAD
+67,False,37,-5.780695231969996,11.530863777414737,Alternative association diagnostic; not independently identified NORAD
+71,True,2,-67712.34809706811,23.48736740352615,Alternative association diagnostic; not independently identified NORAD
+71,False,2,-67712.34809706811,23.48736740352615,Alternative association diagnostic; not independently identified NORAD

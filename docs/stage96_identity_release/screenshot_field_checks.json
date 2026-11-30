@@ -1,0 +1,73 @@
+{
+  "method": "Representative manual integer transcription; no full CSV/OCR reconstruction claimed.",
+  "examples": [
+    {
+      "session": "five_minute",
+      "internal_id": 71,
+      "screenshot_relative_time_s_approx": 15.896,
+      "manually_read_units4km": [
+        -82,
+        -837,
+        1577
+      ],
+      "integer_coordinate_match": true,
+      "independently_redecoded_observation_id": "sha256:d83e4c53ecc22b7cf01d401c806841eb5ecbd55bc036f38d00ad462dad91add1:samples:38144840-38149640"
+    },
+    {
+      "session": "five_minute",
+      "internal_id": 67,
+      "screenshot_relative_time_s_approx": 76.552,
+      "manually_read_units4km": [
+        -271,
+        -1476,
+        972
+      ],
+      "integer_coordinate_match": true,
+      "independently_redecoded_observation_id": "sha256:d83e4c53ecc22b7cf01d401c806841eb5ecbd55bc036f38d00ad462dad91add1:samples:183725352-183730152"
+    },
+    {
+      "session": "ten_minute",
+      "internal_id": 72,
+      "screenshot_relative_time_s_approx": 4.156,
+      "manually_read_units4km": [
+        -406,
+        -1173,
+        1286
+      ],
+      "integer_coordinate_match": true,
+      "independently_redecoded_observation_id": "sha256:48ff29015620003be79ddeab95d328bec38853bbff1a7c4bfcd6d95f4e85e6ae:samples:9967672-9972472"
+    },
+    {
+      "session": "ten_minute",
+      "internal_id": 99,
+      "screenshot_relative_time_s_approx": 132.047,
+      "manually_read_units4km": [
+        275,
+        -1420,
+        1051
+      ],
+      "integer_coordinate_match": true,
+      "independently_redecoded_observation_id": "sha256:48ff29015620003be79ddeab95d328bec38853bbff1a7c4bfcd6d95f4e85e6ae:samples:316906728-316910568"
+    },
+    {
+      "session": "ten_minute",
+      "internal_id": 65,
+      "screenshot_relative_time_s_approx": 486.377,
+      "manually_read_units4km": [
+        -488,
+        -1234,
+        1198
+      ],
+      "integer_coordinate_match": true,
+      "independently_redecoded_observation_id": "sha256:48ff29015620003be79ddeab95d328bec38853bbff1a7c4bfcd6d95f4e85e6ae:samples:1167299512-1167302872"
+    }
+  ],
+  "visible_review_flags_retained": [
+    "HEADER_BCH_PARITY_OK",
+    "PARTIAL_BCH",
+    "INCOMPLETE_PAGES",
+    "PARITY_FAILURE",
+    "REVIEW_HEADER_PARITY_OR_END"
+  ],
+  "exact_original_CSV_generator_recovered": false
+}
