@@ -1,0 +1,7 @@
+parameter,value,reason
+SDR_frequency_driving_PSD,,No SDR reference-time series in sensor recording
+SDR_frequency_drift_driving_PSD,,No SDR reference-time series in sensor recording
+absolute_accelerometer_bias,,Gravity pose scale and calibration not independently known
+Earth_rate_corrected_gyro_bias,,Capture body-to-ECEF pose and mounting not independently known
+absolute_barometer_bias,,Relative altitude has no independently supplied ellipsoidal datum
+magnetic_hard_soft_iron,,Single static pose cannot establish calibration

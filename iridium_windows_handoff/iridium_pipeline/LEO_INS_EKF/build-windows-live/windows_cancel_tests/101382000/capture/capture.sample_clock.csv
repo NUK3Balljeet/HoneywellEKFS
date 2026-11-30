@@ -1,0 +1,2 @@
+first_sample_index,received_samples,callback_monotonic_ns,host_elapsed_s,nominal_elapsed_s,delivery_excess_s,persistent_disagreement_s,engineering_budget_s,status
+0,131072,101383611886700,0,0,0,0,0.10000000000000001,WARMUP

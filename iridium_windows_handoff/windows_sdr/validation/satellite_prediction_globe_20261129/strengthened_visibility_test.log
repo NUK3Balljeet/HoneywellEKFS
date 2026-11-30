@@ -1,0 +1,38 @@
+Start testing: Nov 29 12:08 Central Standard Time
+----------------------------------------------------------
+26/28 Testing: VisibilityPrediction
+26/28 Test: VisibilityPrediction
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/satellite_orbits/TestVisibilityPrediction.exe"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/satellite_orbits
+"VisibilityPrediction" start time: Nov 29 12:08 Central Standard Time
+Output:
+----------------------------------------------------------
+PASS strict settings, relative paths, BOM, invalid grids and duplicate keys
+PASS duration-weighted ranking, extra satellite tie, horizon clipping and separation
+Selected TLE tle11_29_26; 4 objects; computing72h at60s steps
+Computed 0 of72 hours
+Computed 6 of72 hours
+Computed 12 of72 hours
+Computed 18 of72 hours
+Computed 24 of72 hours
+Computed 30 of72 hours
+Computed 36 of72 hours
+Computed 42 of72 hours
+Computed 48 of72 hours
+Computed 54 of72 hours
+Computed 60 of72 hours
+Computed 66 of72 hours
+next_24_hours: 3 ranked recording windows
+next_3_days: 6 ranked recording windows
+C++ prediction complete. Geometry is not reception, identification or calibration.
+PASS real SGP4 export, dated TLE selection,72h/24h prefix and exact identity intervals
+3 checks passed; 0 failed
+<end of output>
+Test time =   2.87 sec
+----------------------------------------------------------
+Test Passed.
+"VisibilityPrediction" end time: Nov 29 12:08 Central Standard Time
+"VisibilityPrediction" time elapsed: 00:00:02
+----------------------------------------------------------
+
+End testing: Nov 29 12:08 Central Standard Time

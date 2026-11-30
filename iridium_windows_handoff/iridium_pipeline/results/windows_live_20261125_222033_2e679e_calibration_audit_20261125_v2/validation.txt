@@ -1,0 +1,4 @@
+PASS recorded freeze reproduced. PASS 30673 pre-freeze qualification/freeze comparisons against shared production calibrator.
+All saved causal usable observations are fixed; upstream quality, identity and association gates were not relaxed or rerun.
+Counterfactual observations after the original transition are used only for offline qualification diagnostics.
+Custom split-rule cases are analysis-only; production/defaults/configs and original recordings unchanged. No claim of calibrated physical TX bias or improved navigation accuracy.

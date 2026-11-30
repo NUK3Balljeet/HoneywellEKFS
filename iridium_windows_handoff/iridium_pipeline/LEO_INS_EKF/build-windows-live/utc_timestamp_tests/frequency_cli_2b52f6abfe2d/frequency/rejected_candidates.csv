@@ -1,0 +1,4 @@
+candidate_id,trigger_time_s,coarse_rf_hz,fft_frequency_hz,phase_frequency_hz,estimator_difference_hz,snr_db,phase_rms_rad,rejection_reason
+2,0.0055466666666666668,1626105859.375,,,,,,recording_ends_before_context
+3,0.012800000000000001,1626259960.9375,,,,,,recording_ends_before_context
+4,0.012800000000000001,1626285156.25,,,,,,recording_ends_before_context

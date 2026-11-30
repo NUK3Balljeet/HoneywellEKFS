@@ -1,0 +1,22 @@
+{
+  "note": "Host callback time, not ADC time",
+  "center_frequency_hz": 1626250000,
+  "nominal_sample_rate_sps": 2048000,
+  "sample_rate_measured_hz": null,
+  "gain_db": 40.2,
+  "requested_samples": 20480000,
+  "recorded_samples": 20480000,
+  "recorded_bytes": 40960000,
+  "host_block_count": 157,
+  "host_utc_before_async_ns": 1795243673016825362,
+  "host_utc_after_async_ns": 1795243683114034150,
+  "host_monotonic_raw_before_async_ns": 9718602083281,
+  "host_monotonic_raw_after_async_ns": 9728699435201,
+  "chrony_before": "Reference ID    : 4559CFC7 (ntp2.wiktel.com)\nStratum         : 2\nRef time (UTC)  : Sat Nov 21 06:36:02 2026\nSystem time     : 0.000108450 seconds slow of NTP time\nLast offset     : -0.000013808 seconds\nRMS offset      : 0.000505460 seconds\nFrequency       : 14.234 ppm fast\nResidual freq   : +0.001 ppm\nSkew            : 0.048 ppm\nRoot delay      : 0.015273200 seconds\nRoot dispersion : 0.001775659 seconds\nUpdate interval : 258.7 seconds\nLeap status     : Normal\n",
+  "chrony_after": "Reference ID    : 4559CFC7 (ntp2.wiktel.com)\nStratum         : 2\nRef time (UTC)  : Sat Nov 21 06:36:02 2026\nSystem time     : 0.000108157 seconds slow of NTP time\nLast offset     : -0.000013808 seconds\nRMS offset      : 0.000505460 seconds\nFrequency       : 14.234 ppm fast\nResidual freq   : +0.001 ppm\nSkew            : 0.048 ppm\nRoot delay      : 0.015273200 seconds\nRoot dispersion : 0.001786914 seconds\nUpdate interval : 258.7 seconds\nLeap status     : Normal\n",
+  "async_return_code": 0,
+  "utc_anchor_sample_index": null,
+  "utc_anchor_ns": null,
+  "utc_anchor_uncertainty_ns": null,
+  "sample_continuity_proven": false
+}

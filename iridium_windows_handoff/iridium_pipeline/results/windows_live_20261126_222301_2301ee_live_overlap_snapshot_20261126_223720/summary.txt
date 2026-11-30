@@ -1,0 +1,5 @@
+Snapshot cutoff 2026-11-26 22:37:29 CST relative_s=867.31585770750985
+30-second recent-reception convention; not continuous RF. Original UTC model unverified.
+usable_decoded_ID_IRA_or_C3 maximum=2 three_plus_intervals=0
+confirmed_NORAD_IRA_or_C3 maximum=2 three_plus_intervals=0
+confirmed_NORAD_C3 maximum=2 three_plus_intervals=0

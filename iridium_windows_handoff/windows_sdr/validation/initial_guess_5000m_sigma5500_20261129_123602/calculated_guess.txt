@@ -1,0 +1,5 @@
+initial_latitude_deg=44.9272929710444
+initial_longitude_deg=-93.218930
+WGS84_surface_distance_m=4999.99999999991
+bearing_deg=180
+height_m=382

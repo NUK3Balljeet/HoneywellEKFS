@@ -1,0 +1,9 @@
+quantity,value,units
+callback_blocks,65918,count
+index_discontinuities,0,count
+saved_samples,8640000000,count
+delivered_samples,8640004096,count
+endpoint_delivery_excess,-0.029450033322973468,s
+fitted_delivery_excess_slope,-8.1899132627715971,ppm
+monitor_error_rows,0,count
+max_persistent_disagreement,0.029528133333262652,s

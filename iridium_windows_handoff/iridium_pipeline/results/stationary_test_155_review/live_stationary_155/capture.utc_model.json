@@ -1,0 +1,20 @@
+{
+  "capture_id": "live_stationary_155",
+  "segment_id": "1795490432960170197",
+  "sample_zero_utc_estimate_ns": 1795490432981470480,
+  "nominal_sample_rate_sps": 2024000,
+  "epsilon_initial": 0,
+  "epsilon_dot_initial_per_s": 0,
+  "startup_window_width_ns": 42600566.7193675889328063241106719309,
+  "startup_window_uniform_sigma_ns": 12297724.3315287450064601166961386266,
+  "chrony_error_bound_conservative_ns": 39312712,
+  "initial_anchor_heuristic_plusminus_ns": 60612995.3596837944664031620553359687,
+  "epsilon_assumed_range_ppm": 3,
+  "epsilon_dot_provisional_sigma_per_s": 1e-08,
+  "sample_continuity_proven": false,
+  "timing_quality": "PROVISIONAL_SOFTWARE_ANCHOR;UNCALIBRATED_STARTUP_BOUNDS;USB_CONTINUITY_UNPROVEN;CAPTURE_FAILURE_OR_DISCONTINUITY",
+  "anchor_method": "startup_window_midpoint_assumed_bounds_not_hardware_calibrated",
+  "model_source": "results/live_stationary_155/capture.utc_model.json",
+  "recorded_samples": 12058624,
+  "discontinuities": []
+}

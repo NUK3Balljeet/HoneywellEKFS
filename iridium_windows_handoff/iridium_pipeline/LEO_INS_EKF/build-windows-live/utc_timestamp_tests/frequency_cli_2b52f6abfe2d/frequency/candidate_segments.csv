@@ -1,0 +1,5 @@
+candidate_id,accepted,trigger_sample,context_first_sample,context_stop_sample,burst_start_sample,burst_stop_sample,tone_first_sample,tone_stop_sample,raw_tone_samples,filtered_tone_samples,wide_fir_delay_samples,narrow_fir_delay_samples,translation_hz,original_bin_rf_hz,onset_contrast_db,post_contrast_db,tone_narrow_wide_ratio,post_narrow_wide_ratio,half_frequency_difference_hz,power_cv,channel_snr_db,raw_sinusoid_residual_db,narrow_baseline_power,narrow_tone_power,expected_burst_duration_match,fft_valid,phase_valid,quality_flag
+1,1,12288,2688,75936,11960,60896,12560,17504,4944,174,128,384,472851.5625,1626272851.5625,10.705878134706822,9.7319602771259763,0.9420771894337775,0.29584437043859169,11.963346769017624,0.14813870935057305,18.721165842329185,-7.8146364669230453,1.4159773717531069e-07,1.0689665165059496e-05,1,1,1,PASS_TONE_COHERENCE
+2,0,13312,3712,76960,,,,,,,128,384,305859.375,,0,0,0,0,,,,,,,0,0,0,recording_ends_before_context
+3,0,30720,21120,94368,,,,,,,128,384,459960.9375,,0,0,0,0,,,,,,,0,0,0,recording_ends_before_context
+4,0,30720,21120,94368,,,,,,,128,384,485156.25,,0,0,0,0,,,,,,,0,0,0,recording_ends_before_context

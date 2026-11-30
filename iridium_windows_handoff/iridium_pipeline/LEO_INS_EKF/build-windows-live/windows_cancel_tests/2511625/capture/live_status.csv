@@ -1,0 +1,2 @@
+received_time_s,processing_lag_s,queue_blocks,last_doppler_age_s,status
+0.064000000000000001,0.2624398,0,,WAITING_FOR_USABLE_DOPPLER IRA=0 NORAD_confirmed=0 PASS=0 Doppler_accepted=0

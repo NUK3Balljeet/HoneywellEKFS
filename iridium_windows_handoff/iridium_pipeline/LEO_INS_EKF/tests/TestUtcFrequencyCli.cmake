@@ -1,0 +1,25 @@
+string(RANDOM LENGTH 12 ALPHABET 0123456789abcdef suffix)
+set(folder "${OUTPUT}/frequency_cli_${suffix}")
+file(MAKE_DIRECTORY "${folder}")
+file(COPY_FILE "${IQ_FIXTURE}" "${folder}/timing_fixture.iq")
+file(SIZE "${IQ_FIXTURE}" byte_count)
+math(EXPR samples "${byte_count}/2")
+file(WRITE "${folder}/timing_fixture.utc_model.json" "{\"sample_zero_utc_estimate_ns\":1800000000000000001,\"nominal_sample_rate_sps\":2400000,\"initial_anchor_heuristic_plusminus_ns\":30000000,\"epsilon_assumed_range_ppm\":3,\"epsilon_dot_provisional_sigma_per_s\":1e-8,\"timing_quality\":\"TEST_FIXTURE_TIMESTAMP_NOT_REAL_CAPTURE_UTC\"}")
+file(WRITE "${folder}/timing_fixture.metadata.json" "{\"nominal_sample_rate_sps\":2400000,\"center_frequency_hz\":1625800000,\"recorded_samples\":${samples},\"recorded_bytes\":${byte_count}}")
+execute_process(COMMAND "${FREQUENCY_EXE}" --input "${folder}/timing_fixture.iq" --format u8 --sample-rate 2400000 --center 1625800000
+    --utc-model "${folder}/timing_fixture.utc_model.json" --out "${folder}/frequency"
+    RESULT_VARIABLE result OUTPUT_VARIABLE output ERROR_VARIABLE error)
+if(NOT result EQUAL 0)
+    message(FATAL_ERROR "Timestamped frequency CLI failed: ${output} ${error}")
+endif()
+execute_process(COMMAND "${TEST_EXE}" --verify-frequency-output "${folder}/frequency" RESULT_VARIABLE result)
+if(NOT result EQUAL 0)
+    message(FATAL_ERROR "Frequency sample interval/UTC verification failed")
+endif()
+execute_process(COMMAND "${FREQUENCY_EXE}" --input "${folder}/timing_fixture.iq" --format u8 --sample-rate 2048000 --center 1625800000
+    --utc-model "${folder}/timing_fixture.utc_model.json" --out "${folder}/invalid_rate"
+    RESULT_VARIABLE result OUTPUT_QUIET ERROR_QUIET)
+if(result EQUAL 0 OR EXISTS "${folder}/invalid_rate")
+    message(FATAL_ERROR "Conflicting capture sample-rate metadata was accepted")
+endif()
+message(STATUS "Production frequency CLI timestamps each estimator and refuses conflicting sample-rate metadata; fixture UTC explicitly synthetic")

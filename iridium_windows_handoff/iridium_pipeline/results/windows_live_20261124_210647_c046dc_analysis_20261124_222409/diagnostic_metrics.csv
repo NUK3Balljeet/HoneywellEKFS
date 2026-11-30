@@ -1,0 +1,42 @@
+metric,value,units
+callback_delivery_excess_at_end_s,1.7316043790513049,s
+callback_delivery_excess_slope_ppm,1874.2717233171584,ppm of host elapsed time; not RF oscillator calibration
+callback_delivery_excess_fit_rms_s,0.032684262363313558,s
+intercallback_excess_max_s,0.041703606719367597,s
+intercallback_excess_min_s,-0.033089793280632405,s
+intercallback_excess_median_s,3.3406719367592985e-05,s
+reference_common_affine_offset_rms_hz,260.1430850633302,Hz; fitted on these same observations
+reference_common_bias_at_first_hz,633.85711060443452,Hz
+reference_common_drift_hz_per_s,0.32012380998566864,Hz/s
+seed_reference_geometry_rms_after_common_affine_hz,10.81150937027674,Hz
+accepted_only_reference_affine_rms_hz,79.02760253751407,Hz; excludes only original gate rejections
+accepted_only_seed_reference_affine_rms_hz,10.777080683357354,Hz
+accepted_prior_residual_rms_after_first_hz,17.61731194128242,Hz
+reference_separate_satellite_affine_rms_hz,260.1430850633302,Hz; extra fitted parameters
+cross_satellite_pairs_within_one_second,0,pairs
+position_signature_strong_singular_hz_per_km,261.26424272177957,Hz/km
+position_signature_weak_singular_hz_per_km,62.379281659335838,Hz/km
+conditional_batch_weak_position_std_at_sigma100_m,1603.0963701396479,m; independent errors and affine RF bias assumed
+diagnostic_linear_batch_north_shift_from_reference_m,-7445.8475920016372,m; unvalidated reference-conditioned fit
+diagnostic_linear_batch_east_shift_from_reference_m,-2509.1714101436387,m; unvalidated reference-conditioned fit
+diagnostic_linear_batch_position_affine_rms_hz,241.53032055465434,Hz; same-data fit
+accepted_conditional_batch_weak_position_std_sigma100_m,1605.4053416078355,m; assumes affine RF bias and independent errors
+accepted_linear_batch_north_shift_from_reference_m,-5377.6548289783977,m; diagnostic fit only
+accepted_linear_batch_east_shift_from_reference_m,1283.9697165756027,m; diagnostic fit only
+accepted_linear_batch_affine_rms_hz,28.395939401009219,Hz; same-data fit
+diagnostic_constant_time_best_shift_s,1.1000000000000001,"s; same-data hypothesis fit, not calibrated UTC"
+diagnostic_constant_time_best_rms_hz,241.66922286248032,Hz
+diagnostic_constant_time_best_bias_hz,895.635266342313,Hz
+diagnostic_constant_time_best_drift_hz_per_s,-0.020551659384883146,Hz/s
+diagnostic_constant_time_best_at_scan_boundary,0,boolean
+diagnostic_constant_time_accepted_best_shift_s,0.85000000000000009,"s; diagnostic, not calibrated correction"
+diagnostic_constant_time_accepted_best_rms_hz,28.825859963770981,Hz
+diagnostic_constant_time_accepted_best_at_scan_boundary,0,boolean
+diagnostic_callback_time_best_shift_s,0,"s; same-data hypothesis fit, not calibrated UTC"
+diagnostic_callback_time_best_rms_hz,242.3029560595441,Hz
+diagnostic_callback_time_best_bias_hz,867.79125823527818,Hz
+diagnostic_callback_time_best_drift_hz_per_s,0.11290754710773807,Hz/s
+diagnostic_callback_time_best_at_scan_boundary,0,boolean
+diagnostic_callback_time_accepted_best_shift_s,-0.30000000000000004,"s; diagnostic, not calibrated correction"
+diagnostic_callback_time_accepted_best_rms_hz,29.675678746370412,Hz
+diagnostic_callback_time_accepted_best_at_scan_boundary,0,boolean

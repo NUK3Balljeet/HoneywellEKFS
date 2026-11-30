@@ -1,0 +1,1 @@
+candidate_id,time_s,utc_ns,norad_id,geometry_hz_at_prior_position,receiver_term_hz_at_prior,apparent_tx_plus_model_residual_hz,applied_offset_hz,independent_tx_residual_std_hz,tx_status,calibration_id,classification

@@ -1,0 +1,25 @@
+EXPERIMENTAL LIVE STATIONARY NO-IMU; NOT VALIDATED POSITION ACCURACY
+Receiver must remain stationary. Existing 19 nominal/18 error components retained.
+Orbit and software UTC assumed exact for test; TX error assumed zero.
+Approximate EOP (UT1=UTC, zero polar motion/LOD); newest dated TLE selected once per run.
+No clock calibration, RF error calibration or position-observability guarantee implied.
+Identity requires two consistent spacecraft positions and causal Channel 3 confirmation.
+IRA frequency anchor uses original decoder integer-Hz estimate; Channel 3 uses PASS phase regression.
+selected_tle=/home/seniordesign/Desktop/pi_live_stationary_sources_20261123_185725/iridium_pipeline/LEO_INS_EKF/satellite_orbits/tle_data/tle11_23_26
+assume_exact_orbits_for_test=true
+assume_input_utc_exact_for_test=true
+assume_zero_transmitter_error_for_test=true
+doppler_nis_gate=25
+doppler_standard_deviation_hz=100
+initial_ellipsoidal_height_m=279
+initial_latitude_deg=44.97995
+initial_longitude_deg=-93.23441
+initial_position_std_m=1000
+ACTIVE RTL-SDR Blog V3 oscillator: PROVISIONAL assumptions pending characterization
+epsilon_0=0 dimensionless
+epsilon_dot_0=0 1/s
+assumed_uniform_fractional_range=+/-3.0000000000000001e-06 (not +/-3 sigma)
+P_epsilon_0=3.0000000000000001e-12 dimensionless^2 P_epsilon_dot_0=1.0000000000000001e-16 1/s^2
+q_epsilon=3.3333333333333326e-16 1/s
+q_d=3.3333333333333337e-18 1/s^3
+Oscillator states represent frequency error/rate, not receiver clock time.

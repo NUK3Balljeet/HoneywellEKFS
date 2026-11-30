@@ -1,0 +1,27 @@
+# GitHub import: omit existing files at or above 100 MB (100,000,000 bytes).
+# New large files require the same size check before future commits.
+/iridium_pipeline/results/function_generator_5MHz_20261125_172202_22305d/capture.cu8
+/iridium_pipeline/results/function_generator_5MHz_20261125_175400_14b74f/capture.cu8
+/iridium_pipeline/results/stationary_test_162_review/live_stationary_162/capture.cu8
+/iridium_pipeline/results/timing_baseline_20261125_003116/capture.cu8
+/iridium_pipeline/results/timing_counter_parallel_replay_load_20261125_004311/USB_counter_NOT_RF.bin
+/iridium_pipeline/results/timing_counter_serial_replay_load_20261125_004311/USB_counter_NOT_RF.bin
+/iridium_pipeline/results/timing_rf_parallel_replay_load_20261125_004953/USB_RF_acquisition_only.cu8
+/iridium_pipeline/results/timing_rf_serial_replay_load_20261125_004953/USB_RF_acquisition_only.cu8
+/iridium_pipeline/results/timing_rf_validation_20261125_010453/capture.cu8
+/iridium_pipeline/results/windows_live_20261124_163416_029709/capture.cu8
+/iridium_pipeline/results/windows_live_20261124_204659_c99af5/capture.cu8
+/iridium_pipeline/results/windows_live_20261124_210647_c046dc/capture.cu8
+/iridium_pipeline/results/windows_live_20261125_215832_d728cb/capture.cu8
+/iridium_pipeline/results/windows_live_20261125_221205_84b42a/capture.cu8
+/iridium_pipeline/results/windows_live_20261125_222033_2e679e/capture.cu8
+/iridium_pipeline/results/windows_live_20261126_101850_9d3c8f/capture.cu8
+/iridium_pipeline/results/windows_live_20261126_215704_f31e04/capture.cu8
+/iridium_pipeline/results/windows_live_20261126_222301_2301ee/capture.cu8
+/iridium_pipeline/results/windows_live_20261127_211143_276b1d/capture.cu8
+/iridium_pipeline/results/windows_live_20261129_212524_19f522/capture.cu8
+/iridium_pipeline/results/windows_live_usb_sustained_20261124_135647/capture.cu8
+/iridium_pipeline/results/windows_raw_20261124_134752/capture.cu8
+
+# Temporary browser profiles contain machine-specific cookies/login state.
+/windows_sdr/validation/**/edge_*profile/

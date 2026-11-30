@@ -1,0 +1,2 @@
+kind,time_s,frequency_hz,demod_id,superframe_block,frame,group,declared_bch_pairs,bch_complete,body_valid,format,ric,sequence,text,bcd,checksum10_valid,checksum7,acq_counter,message_complete
+IMS,22.124475662999998,1626425246,I:00000000230,1,8,A,3,1,0,0,0,0,,,0,0,3428,0

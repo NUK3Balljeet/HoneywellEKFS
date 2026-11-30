@@ -1,0 +1,24 @@
+"TimeCreated","Id","Message"
+"11/24/2026 9:05:09 PM","566","The system session has transitioned from 5 to 6.
+
+Reason Unknown 
+
+BootId: 131"
+"11/24/2026 9:05:09 PM","507","The system is exiting Modern Standby 
+
+Reason: Power Button."
+"11/24/2026 9:05:09 PM","172","Connectivity state in standby: Connected, Reason: None"
+"11/24/2026 9:03:01 PM","172","Connectivity state in standby: Disconnected, Reason: Adaptive Connected Standby"
+"11/24/2026 9:02:55 PM","566","The system session has transitioned from 4 to 5.
+
+Reason SessionUnlock 
+
+BootId: 131"
+"11/24/2026 9:02:26 PM","506","The system is entering Modern Standby 
+
+Reason: Idle Timeout."
+"11/24/2026 9:02:26 PM","566","The system session has transitioned from 3 to 4.
+
+Reason SessionUnlock 
+
+BootId: 131"

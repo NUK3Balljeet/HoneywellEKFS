@@ -1,0 +1,2 @@
+received_time_s,processing_lag_s,queue_blocks,last_doppler_age_s,status
+0.064758893280632404,0.064758892999999998,1,,CALIBRATING_EFFECTIVE_OFFSETS qualified=0/2 IRA=0 NORAD_confirmed=0 PASS=0 Doppler_accepted=0

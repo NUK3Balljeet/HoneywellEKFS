@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>__TITLE__</title>
+<style>
+:root{color-scheme:dark;--bg:#091421;--panel:#102234;--text:#e7eef5;--muted:#a9bdcf;--line:#294257;--accent:#78c6ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px system-ui,sans-serif}
+main{max-width:1450px;margin:auto;padding:24px}h1{font-size:25px;margin:0 0 6px}p{margin:6px 0;color:var(--muted);line-height:1.5}
+.topline{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.tag{color:#f3cd82;font-size:13px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:20px;margin-top:18px}.scene{position:relative;min-width:0}
+canvas{display:block;width:100%;height:580px;touch-action:none;cursor:grab;border-radius:10px;background:radial-gradient(ellipse at 45% 45%,#142e44,#07111c 72%)}
+canvas:active{cursor:grabbing}.hint{font-size:12px;margin:8px 0}.panel{padding:16px;background:var(--panel);border-radius:10px}
+h2{font-size:15px;margin:0 0 12px}.receiver{padding-bottom:16px;border-bottom:1px solid var(--line)}.receiver strong{color:#ffd36d}
+.satellite{padding:16px 0;border-bottom:1px solid var(--line)}.sat-title{font-weight:650;display:flex;gap:8px;align-items:center}.swatch{width:11px;height:11px;border-radius:50%;display:inline-block;flex-shrink:0}
+.sub{font-size:12px;color:var(--muted);margin-top:4px}dl{display:grid;grid-template-columns:1fr auto;gap:6px;margin:12px 0 0;font-size:13px}dt{color:var(--muted)}dd{margin:0;font-variant-numeric:tabular-nums}
+.controls{margin-top:16px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}button,select{font:inherit;color:var(--text);background:#18364d;border:1px solid #456279;padding:9px 13px;border-radius:6px}button{cursor:pointer}button:hover{background:#23465f}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.time{font-variant-numeric:tabular-nums}.timeline{width:100%;accent-color:var(--accent);margin:14px 0 6px}.ticks{height:12px;position:relative;border-top:1px solid var(--line)}.tick{position:absolute;width:2px;height:8px;opacity:.9}
+.clock{margin-top:8px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:13px;color:var(--muted)}.note{margin-top:20px;padding-top:14px;border-top:1px solid var(--line);font-size:12px}.empty{color:#f3cd82;line-height:1.5}
+.forecast-panel{max-height:680px;overflow:auto}.overlap-bar{position:absolute;height:8px;background:#63d6ab;opacity:.8}.forecast-options{display:none}.forecast-counts{line-height:1.7;margin-top:12px;color:#a8ebcf}
+@media(max-width:950px){.layout{grid-template-columns:1fr}.panel{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.satellite{padding:0 0 12px}.receiver{padding:0 0 12px}canvas{height:500px}}
+@media(max-width:550px){main{padding:14px}h1{font-size:21px}canvas{height:400px}.controls{font-size:13px}.panel{grid-template-columns:1fr}}
+</style>
+</head>
+<body><main>
+<p id="template-warning" class="empty">This is an animation template, not a populated result. Run satellite_prediction/run_prediction.ps1 and open a generated globe animation from its report.</p>
+<div class="topline"><div><h1 id="title"></h1><p>Earth-fixed satellite motion and the supplied receiver location</p></div><div class="tag" id="timing"></div></div>
+<div class="layout">
+<div class="scene"><canvas id="globe" role="img" aria-label="Rotatable 3D Earth showing satellite trajectories and receiver position"></canvas>
+<p class="hint">Drag to rotate · Scroll or pinch to zoom · Solid link = satellite above the receiver's geometric horizon</p>
+<div class="controls"><button id="play" type="button">Pause</button><label>Speed <select id="speed"><option value="1">1×</option><option value="5">5×</option><option value="10" selected>10×</option><option value="20">20×</option><option value="60">60×</option></select></label><button id="reset" type="button">Receiver view</button><button id="restart" type="button">Restart</button><span class="time" id="elapsed"></span></div>
+<p class="forecast-options" id="forecast-options"><label><input type="checkbox" id="show-below"> Show satellites below the receiver's horizon</label><br><span id="counts" class="forecast-counts"></span></p>
+<label for="time" class="sub">Recording time</label><input id="time" class="timeline" type="range" min="0" step="0.1" value="0" aria-label="Recording time in seconds">
+<div id="ticks" class="ticks" aria-label="Confirmed-ID decoded packet times"></div>
+<div class="clock"><span id="utc"></span><span>Timeline ticks = ID-associated decoded packets</span></div>
+</div>
+<aside class="panel" id="panel"><section class="receiver"><h2><strong>◆ Receiver</strong></h2><div id="receiver"></div><p class="sub">Input location, not a navigation solution</p></section></aside>
+</div>
+<p class="note" id="note"></p>
+<p class="note" id="geometry-note">Geometry: WGS-84 ellipsoid; orbit positions and Doppler from the existing C++ SGP4 → TEME → ECEF outputs. Between exported states, motion and displayed quantities are linearly interpolated for playback only. Earth stays fixed in ECEF. Paths cover only this recording, not a complete orbit. Satellite/receiver markers are enlarged; orbital height is not exaggerated. Coastline: Natural Earth, public domain. No network access is needed.</p>
+</main>
+<script id="scene-data" type="application/json">__DATA__</script>
+<script>
+"use strict";
+const data=JSON.parse(document.getElementById('scene-data').textContent);
+document.getElementById('template-warning').hidden=true;
+const $=id=>document.getElementById(id), canvas=$('globe'),ctx=canvas.getContext('2d');
+const earth=document.createElement('canvas'),ec=earth.getContext('2d');
+const backdrop=document.createElement('canvas'),bc=backdrop.getContext('2d');
+const A=6378.137,Q=6356.752314245/A,DEG=Math.PI/180;
+const colors=['#71c5ff','#f8a96e','#a2df94','#d9a4fa','#ff8fba'];
+let width=0,height=0,dpr=1,scale=1,lon=data.receiver.lon*DEG,lat=data.receiver.lat*DEG,zoom=1;
+let right,up,view,playing=true,time=0,lastStamp=null,drag=null,lastPinch=null;
+let dirty=true;
+const pointers=new Map();
+const dot=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2];
+const mix=(a,b,u)=>a+(b-a)*u;
+// These are drawing coordinates in Earth-equatorial-radius units, not an orbit model.
+function surface(longitude,latitude,heightKm=0){
+ const l=longitude*DEG,p=latitude*DEG,e2=1-Q*Q,n=1/Math.sqrt(1-e2*Math.sin(p)**2),h=heightKm/A;
+ return [(n+h)*Math.cos(p)*Math.cos(l),(n+h)*Math.cos(p)*Math.sin(l),(n*(1-e2)+h)*Math.sin(p)];
+}
+const receiver=data.receiver.ecef_scaled||surface(data.receiver.lon,data.receiver.lat,data.receiver.height_m/1000);
+function camera(){
+ right=[-Math.sin(lon),Math.cos(lon),0];
+ up=[-Math.sin(lat)*Math.cos(lon),-Math.sin(lat)*Math.sin(lon),Math.cos(lat)];
+ view=[Math.cos(lat)*Math.cos(lon),Math.cos(lat)*Math.sin(lon),Math.sin(lat)];
+ scale=Math.min(width,height)*.385*zoom;
+}
+function project(p){return [width/2+scale*dot(p,right),height/2-scale*dot(p,up),dot(p,view)];}
+// Exact orthographic ray/ellipsoid intersection hides objects behind the globe.
+function visible(p){
+ const x=dot(p,right),y=dot(p,up),z=dot(p,view);
+ const base=right.map((r,i)=>x*r+y*up[i]);
+ const metric=(v,w)=>v[0]*w[0]+v[1]*w[1]+v[2]*w[2]/(Q*Q);
+ const aa=metric(view,view),bb=2*metric(base,view),cc=metric(base,base)-1;
+ const discriminant=bb*bb-4*aa*cc;
+ return discriminant<=0 || z>=(-bb+Math.sqrt(discriminant))/(2*aa)-.00002;
+}
+function path(context,points,color,lineWidth=1,dash=[]){
+ context.strokeStyle=color;context.lineWidth=lineWidth;context.setLineDash(dash);context.beginPath();
+ let previous=false;
+ for(const p of points){const shown=visible(p),s=project(p);if(shown){if(previous)context.lineTo(s[0],s[1]);else context.moveTo(s[0],s[1]);}previous=shown;}
+ context.stroke();context.setLineDash([]);
+}
+const mesh=[];
+for(let p=-90;p<90;p+=5)for(let l=-180;l<180;l+=5){
+ const points=[surface(l,p),surface(l+5,p),surface(l+5,p+5),surface(l,p+5)];
+ const center=points[0].map((_,i)=>points.reduce((s,v)=>s+v[i],0)/4);
+ mesh.push({points,center});
+}
+const graticule=[];
+for(let p=-60;p<=60;p+=30)graticule.push(Array.from({length:361},(_,i)=>surface(i-180,p,.5)));
+for(let l=-180;l<180;l+=30)graticule.push(Array.from({length:181},(_,i)=>surface(l,i-90,.5)));
+const coasts=data.coasts.map(line=>line.map(c=>surface(c[0],c[1],1)));
+function redrawBackdrop(){
+ camera();ec.clearRect(0,0,width,height);
+ // Front surface patches form an ellipsoid. Lighting is illustrative, not a day/night model.
+ const front=mesh.filter(m=>dot([m.center[0],m.center[1],m.center[2]/(Q*Q)],view)>-.025);
+ front.sort((a,b)=>dot(a.center,view)-dot(b.center,view));
+ ec.lineWidth=.5;
+ for(const m of front){
+  const normal=[m.center[0],m.center[1],m.center[2]/(Q*Q)];
+  const shade=Math.max(0,Math.min(1,.55+.30*dot(normal,view)+.18*dot(normal,up)-.12*dot(normal,right)));
+  ec.fillStyle=ec.strokeStyle=`rgb(${Math.round(14+13*shade)},${Math.round(46+31*shade)},${Math.round(68+41*shade)})`;
+  ec.beginPath();m.points.forEach((p,i)=>{const s=project(p);i?ec.lineTo(s[0],s[1]):ec.moveTo(s[0],s[1]);});ec.closePath();ec.fill();ec.stroke();
+ }
+ for(const line of graticule)path(ec,line,'rgba(170,209,230,.16)',.7);
+ for(const line of coasts)path(ec,line,'#83aeb7',1);
+ bc.clearRect(0,0,width,height);bc.drawImage(earth,0,0,width,height);
+ if(!data.forecast)for(const sat of data.satellites)path(bc,sat.rows.map(r=>[r[1],r[2],r[3]]),sat.color+'aa',1.5,sat.status==='tentative'?[5,5]:[]);
+ dirty=false;
+}
+function current(sat,t){
+ const rows=sat.rows;
+ // Binary search accommodates nonuniform exported timestamps.
+ let lo=0,hi=rows.length-1;
+ while(hi-lo>1){const mid=(lo+hi)>>1;if(rows[mid][0]<=t)lo=mid;else hi=mid;}
+ if(t<rows[0][0] || t>rows[rows.length-1][0])return null;
+ const a=rows[lo],b=rows[hi],u=b[0]===a[0]?0:(t-a[0])/(b[0]-a[0]);
+ return a.map((v,i)=>mix(v,b[i],u));
+}
+function firstRowAt(rows,t){let lo=0,hi=rows.length;while(lo<hi){const mid=(lo+hi)>>1;if(rows[mid][0]<t)lo=mid+1;else hi=mid;}return lo;}
+function trail(sat,first,last,limit=180){
+ const a=firstRowAt(sat.rows,first),b=firstRowAt(sat.rows,last),stride=Math.max(1,Math.ceil((b-a)/limit)),points=[];
+ for(let i=a;i<b;i+=stride)points.push(sat.rows[i].slice(1,4));
+ if(b>a)points.push(sat.rows[b-1].slice(1,4));return points;
+}
+function star(x,y,r){ctx.beginPath();for(let i=0;i<8;i++){const angle=-Math.PI/2+i*Math.PI/4,rr=i%2?r*.38:r;i?ctx.lineTo(x+Math.cos(angle)*rr,y+Math.sin(angle)*rr):ctx.moveTo(x+Math.cos(angle)*rr,y+Math.sin(angle)*rr);}ctx.closePath();ctx.fill();}
+function draw(){
+ if(dirty)redrawBackdrop();
+ ctx.clearRect(0,0,width,height);ctx.drawImage(backdrop,0,0,width,height);
+ const rx=project(receiver),rxVisible=visible(receiver);
+ for(const sat of data.satellites){
+  const r=current(sat,time);if(!r)continue;
+  if(data.forecast){const display=r[4]>0||$('show-below').checked;sat.nodes.section.hidden=!display;if(!display)continue;
+   path(ctx,trail(sat,time-3600,time+3600),sat.color+'77',1.1);
+  }
+  const p=r.slice(1,4),s=project(p),shown=visible(p);
+  const history=trail(sat,time-(data.forecast?600:60),time);history.push(p);
+  path(ctx,history,sat.color,2.2,sat.status==='tentative'?[5,5]:[]);
+  if(r[4]>0 && rxVisible && shown){
+   ctx.strokeStyle=sat.color+'99';ctx.lineWidth=1;ctx.setLineDash(sat.status==='tentative'?[4,4]:[]);ctx.beginPath();ctx.moveTo(rx[0],rx[1]);ctx.lineTo(s[0],s[1]);ctx.stroke();ctx.setLineDash([]);
+  }
+  if(shown){
+   ctx.fillStyle=sat.color;ctx.strokeStyle='#091421';ctx.lineWidth=2;ctx.beginPath();ctx.arc(s[0],s[1],6,0,2*Math.PI);ctx.fill();ctx.stroke();
+   const event=sat.events.some(t=>Math.abs(t-time)<1.5);
+   if(event){ctx.strokeStyle=sat.color;ctx.lineWidth=2;ctx.beginPath();ctx.arc(s[0],s[1],13,0,2*Math.PI);ctx.stroke();}
+   ctx.font='600 12px system-ui';ctx.lineWidth=4;ctx.strokeStyle='#091421';const label=`${sat.name}${sat.status==='tentative'?' ?':''}`;ctx.strokeText(label,s[0]+11,s[1]-8);ctx.fillText(label,s[0]+11,s[1]-8);
+  }
+  sat.nodes.elevation.textContent=r[4].toFixed(1)+'°'+(r[4]>0?' · above':' · below');
+  sat.nodes.range.textContent=r[5].toFixed(0)+' km';
+  sat.nodes.doppler.textContent=(r[6]>=0?'+':'')+r[6].toFixed(0)+' Hz';
+  sat.nodes.visibility.textContent=shown?'Visible in this view':'Behind globe';
+ }
+ if(rxVisible){ctx.fillStyle='#ffd36d';star(rx[0],rx[1],10);ctx.font='600 12px system-ui';ctx.strokeStyle='#091421';ctx.lineWidth=4;ctx.strokeText('Receiver',rx[0]+13,rx[1]+17);ctx.fillText('Receiver',rx[0]+13,rx[1]+17);}
+ $('elapsed').textContent=`${time.toFixed(1)} / ${data.duration.toFixed(0)} s`;
+ $('time').value=time;
+ $('utc').textContent=new Date((data.start_unix_s+time)*1000).toISOString().replace('T',' ').replace('Z',' UTC');
+ if(data.forecast){
+  const localTime=new Intl.DateTimeFormat('en-US',{timeZone:data.timezone,dateStyle:'medium',timeStyle:'long'}).format(new Date((data.start_unix_s+time)*1000));
+  $('elapsed').textContent=localTime;
+  const index=Math.max(0,firstRowAt(data.counts,time+1e-8)-1),row=data.counts[index];
+  $('counts').textContent=data.masks.map((m,i)=>`Above ${m}°: ${row[i+1]}`).join(' · ')+` · exported at +${row[0]} s`;
+ }
+}
+function resize(){
+ const rect=canvas.getBoundingClientRect();width=rect.width;height=rect.height;dpr=Math.min(window.devicePixelRatio||1,2);
+ for(const [c,x] of [[canvas,ctx],[earth,ec],[backdrop,bc]]){c.width=Math.round(width*dpr);c.height=Math.round(height*dpr);x.setTransform(dpr,0,0,dpr,0,0);}
+ dirty=true;draw();
+}
+function reset(){lon=data.receiver.lon*DEG;lat=data.receiver.lat*DEG;zoom=1;dirty=true;draw();}
+function setPlaying(value){playing=value;$('play').textContent=playing?'Pause':'Play';}
+function tick(stamp){
+ if(lastStamp!==null && playing){time=Math.min(data.duration,time+Math.min((stamp-lastStamp)/1000,.2)*Number($('speed').value));if(time===data.duration)setPlaying(false);draw();}
+ lastStamp=stamp;requestAnimationFrame(tick);
+}
+function distance(){const p=[...pointers.values()];return Math.hypot(p[0].x-p[1].x,p[0].y-p[1].y);}
+canvas.addEventListener('pointerdown',e=>{canvas.setPointerCapture(e.pointerId);pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});drag={x:e.clientX,y:e.clientY};if(pointers.size===2)lastPinch=distance();});
+canvas.addEventListener('pointermove',e=>{
+ if(!pointers.has(e.pointerId))return;pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});
+ if(pointers.size===2){const d=distance();if(lastPinch>0)zoom=Math.min(2.8,Math.max(.65,zoom*d/lastPinch));lastPinch=d;}
+ else if(drag){lon-=(e.clientX-drag.x)*.006;lat=Math.max(-1.5,Math.min(1.5,lat+(e.clientY-drag.y)*.006));}
+ drag={x:e.clientX,y:e.clientY};dirty=true;draw();
+});
+function release(e){pointers.delete(e.pointerId);lastPinch=null;const p=[...pointers.values()][0];drag=p?{...p}:null;}
+canvas.addEventListener('pointerup',release);canvas.addEventListener('pointercancel',release);
+canvas.addEventListener('wheel',e=>{e.preventDefault();zoom=Math.min(2.8,Math.max(.65,zoom*Math.exp(-e.deltaY*.001)));dirty=true;draw();},{passive:false});
+$('play').addEventListener('click',()=>{if(time>=data.duration)time=0;setPlaying(!playing);draw();});
+$('restart').addEventListener('click',()=>{time=0;setPlaying(true);draw();});
+$('reset').addEventListener('click',reset);
+$('time').max=data.duration;$('time').addEventListener('input',e=>{time=Number(e.target.value);setPlaying(false);draw();});
+$('title').textContent=data.title;
+$('timing').textContent=data.timing_label;
+$('receiver').textContent=`${data.receiver.lat.toFixed(6)}°, ${data.receiver.lon.toFixed(6)}° · ${data.receiver.height_m} m ellipsoidal`;
+$('note').textContent=data.note;
+if(data.forecast){
+ $('forecast-options').style.display='block';$('panel').classList.add('forecast-panel');
+ document.querySelector('label[for="time"]').textContent='Forecast time';$('time').setAttribute('aria-label','Forecast time in seconds');
+ document.querySelector('.clock span:last-child').textContent=`Green bars = ${data.minimum}+ satellites above ${data.ranking_mask}° (catalog prediction)`;
+ $('geometry-note').textContent='Geometry: WGS84 ellipsoid; all satellite positions, elevations, ranges and geometric Doppler come from the shared C++ SGP4/ECEF/Doppler outputs. Display positions interpolate between exported states only; count readouts use the preceding exported sample. Earth stays fixed in ECEF. Faint trails show up to one hour before/after the displayed time, clipped to exported data. Solid links indicate an interpolated elevation above the geometric horizon; no decoded identity or received signal is implied. Markers are enlarged, orbital heights are not exaggerated. Coastline: Natural Earth, public domain. No internet is needed.';
+ $('speed').replaceChildren();for(const speed of [...new Set([1,10,60,300,720,1440,3600,data.playback_speed])].sort((a,b)=>a-b)){const option=document.createElement('option');option.value=speed;option.textContent=speed+'×';$('speed').append(option);}$('speed').value=data.playback_speed;
+ $('show-below').addEventListener('change',draw);
+ for(const interval of data.intervals){const bar=document.createElement('span');bar.className='overlap-bar';bar.style.left=`${100*interval[0]/data.duration}%`;bar.style.width=`${100*(interval[1]-interval[0])/data.duration}%`;bar.title=`${interval[2]} satellites above ${data.ranking_mask}°`;$('ticks').append(bar);}
+}
+data.satellites.forEach((sat,i)=>{
+ sat.color=colors[i%colors.length];sat.nodes={};
+ const section=document.createElement('section');section.className='satellite';
+ sat.nodes.section=section;
+ const title=document.createElement('div');title.className='sat-title';const swatch=document.createElement('span');swatch.className='swatch';swatch.style.background=sat.color;title.append(swatch,document.createTextNode(sat.name));section.append(title);
+ const sub=document.createElement('div');sub.className='sub';sub.textContent=data.forecast?`NORAD ${sat.id} · catalog prediction; reception unverified`:`Decoded ID ${sat.decoded_ids.join(', ')} · NORAD ${sat.id} · ${sat.status}`;section.append(sub);
+ const dl=document.createElement('dl');
+ for(const [key,label] of [['elevation','Elevation'],['range','Slant range'],['doppler','Geometric Doppler'],['visibility','Globe visibility']]){const dt=document.createElement('dt');dt.textContent=label;const dd=document.createElement('dd');dl.append(dt,dd);sat.nodes[key]=dd;}
+ section.append(dl);$('panel').append(section);
+ for(const t of sat.events){if(t<0 || t>data.duration)continue;const marker=document.createElement('span');marker.className='tick';marker.style.left=`${100*t/data.duration}%`;marker.style.background=sat.color;$('ticks').append(marker);}
+});
+if(!data.satellites.length){const empty=document.createElement('p');empty.className='empty';empty.textContent='No satellite orbit passed the association requirements at this nominal UTC. Only the supplied receiver is shown.';$('panel').append(empty);}
+new ResizeObserver(resize).observe(canvas);resize();requestAnimationFrame(tick);
+// Expose read-only diagnostics for reproducible browser verification.
+window.orbitAnimation={get snapshot(){return {time,playing,satellites:data.satellites.length,forecast:!!data.forecast,lon,lat,zoom,width,height,positions:data.satellites.map(s=>({norad:s.id,values:current(s,time)}))};}};
+</script></body></html>

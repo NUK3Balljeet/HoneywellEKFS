@@ -1,0 +1,5 @@
+Found Rafael Micro R820T tuner
+[R82XX] PLL not locked!
+Enabled direct sampling mode, input 2
+USB backend libusb 1.0.30
+WinUSB RAW_IO enabled: endpoint=0x81 buffers=15 transfer_bytes=262144 maximum=2097152

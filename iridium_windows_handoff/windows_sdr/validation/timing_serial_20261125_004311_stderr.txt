@@ -1,0 +1,7 @@
+Found Rafael Micro R820T tuner
+Exact sample rate is: 2024000.001609 Hz
+[R82XX] PLL not locked!
+iridium-sniffer: using scalar kernels
+USB backend libusb 1.0.30
+DIAGNOSTIC ONLY: WinUSB RAW_IO disabled; not a navigation validation
+burst_detect: tagged 292 bursts total

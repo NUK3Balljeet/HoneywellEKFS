@@ -1,0 +1,15 @@
+Found Rafael Micro R820T tuner
+Exact sample rate is: 2024000.001609 Hz
+[R82XX] PLL not locked!
+iridium-sniffer: using scalar kernels
+burst_detect: tagged 43 bursts total
+Live stationary test failed: No Doppler accepted: no position estimate was obtained
+Live run returned 1. Inspect capture.log and recording files. A complete capture with no accepted Doppler also returns 
+1.
+At C:\Users\admiin\Desktop\Iridium_Windows_Handoff_20261124\iridium_windows_handoff\RUN_WINDOWS_LIVE.ps1:23 char:25
++ ... CODE -ne 0){throw ('Live run returned '+$LASTEXITCODE+'. Inspect capt ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (Live run return...also returns 1.:String) [], RuntimeException
+    + FullyQualifiedErrorId : Live run returned 1. Inspect capture.log and recording files. A complete capture with no 
+    accepted Doppler also returns 1.
+ 

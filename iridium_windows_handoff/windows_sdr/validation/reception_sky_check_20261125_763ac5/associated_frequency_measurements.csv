@@ -1,0 +1,1 @@
+candidate_id,time_s,utc,decoded_satellite_id,norad_id,status,quality_category,measured_phase_rf_hz,nominal_frequency_hz,measured_offset_hz,predicted_geometric_doppler_hz,measured_minus_predicted_hz,navigation_ready

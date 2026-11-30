@@ -1,0 +1,7 @@
+mask=15 deg 2026-11-29 21:31:11 CST -> 2026-11-29 21:35:54 CST duration=283s maximum=3
+mask=15 deg 2026-11-29 21:36:49 CST -> 2026-11-29 21:39:14 CST duration=145s maximum=3
+mask=15 deg 2026-11-29 21:40:30 CST -> 2026-11-29 21:44:58 CST duration=268s maximum=3
+mask=15 deg 2026-11-29 21:46:12 CST -> 2026-11-29 21:48:13 CST duration=121s maximum=3
+mask=15 deg 2026-11-29 21:58:36 CST -> 2026-11-29 22:02:54 CST duration=258s maximum=3
+mask=15 deg 2026-11-29 22:05:17 CST -> 2026-11-29 22:07:04 CST duration=107s maximum=3
+Catalog objects=80 max_element_age_days_at_start=2.64399 fixed triples >=30s=6

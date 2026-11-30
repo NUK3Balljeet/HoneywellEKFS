@@ -1,0 +1,25 @@
+{
+    "passed":  true,
+    "results":  [
+                    {
+                        "case":  "24-hour overview",
+                        "result":  "PASS",
+                        "satellites":  80
+                    },
+                    {
+                        "case":  "3-day overview",
+                        "result":  "PASS",
+                        "satellites":  80
+                    },
+                    {
+                        "case":  "Best window",
+                        "result":  "PASS",
+                        "satellites":  22
+                    },
+                    {
+                        "case":  "Legacy mode",
+                        "result":  "PASS",
+                        "satellites":  1
+                    }
+                ]
+}

@@ -1,0 +1,13 @@
+metric,value,units
+IRA_C3_nearby_pairs,8,pairs with reception separation <=2 seconds
+IRA_C3_median_absolute_offset_difference_hz,6.8128037221608793,Hz; decoder frequency not independent calibration
+IRA_C3_maximum_absolute_offset_difference_hz,49.360809698199091,Hz
+cadence_usable_repeat_pairs,17,pairs under nearest-cycle hypothesis
+cadence_sample_minus_nominal_median_ms,-11.412638999964031,ms
+cadence_host_minus_nominal_median_ms,0.0025854781640077817,ms
+cadence_sample_interval_fractional_discrepancy_ppm,-2256.0883515204077,"ppm; diagnostic, not calibrated physical rate"
+cadence_host_interval_fractional_discrepancy_ppm,-6.5932713207965827,ppm; callback jitter and propagation are included
+successful_processing_blocks,14697,blocks
+successful_blocks_worker_mean_ms,47.645738388786569,elapsed ms; no failing block
+successful_blocks_maximum_completion_lag_s,0.22672880000000001,s; excludes terminal failing block
+accepted_satellite_arc_overlap_s,105.95257312252966,"s; arc ranges, not simultaneous packets"

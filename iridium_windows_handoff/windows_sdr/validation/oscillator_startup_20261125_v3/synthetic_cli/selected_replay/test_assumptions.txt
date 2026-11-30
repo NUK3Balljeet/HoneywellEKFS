@@ -1,0 +1,45 @@
+EXPERIMENTAL STATIONARY NO-IMU REPLAY; NOT VALIDATED NAVIGATION ACCURACY
+Receiver velocity exactly zero; no IMU/barometer/magnetic observations.
+Existing 19 nominal/18 error components retained; only r,epsilon,d active.
+Orbit/UTC assumed exact and TX error assumed zero for this experiment.
+Input navigation_ready flags are NOT changed; uncertainty output is conditional on assumptions.
+Input=C:\Users\admiin\Desktop\Iridium_Windows_Handoff_20261124\iridium_windows_handoff\windows_sdr\validation\oscillator_startup_20261125_v3\synthetic_cli\doppler.csv
+assume_exact_orbits_for_test=true
+assume_input_utc_exact_for_test=true
+assume_zero_transmitter_error_for_test=true
+doppler_nis_gate=1000000
+doppler_standard_deviation_hz=1
+initial_ellipsoidal_height_m=926.894611408934
+initial_latitude_deg=40.104306064070585
+initial_longitude_deg=-68.746130372957154
+initial_position_std_m=2000
+oscillator_calibration_file=C:\Users\admiin\Desktop\Iridium_Windows_Handoff_20261124\iridium_windows_handoff\iridium_pipeline\LEO_INS_EKF\config\rtl_sdr_hf_provisional_20261125.ini
+ACTIVE RTL-SDR Blog V3 oscillator: PROVISIONAL HF-to-L-band transfer; startup prior revision 3
+epsilon_0=-5.2484590723438594e-06 dimensionless
+epsilon_dot_0=-1.0044365484823976e-11 1/s
+default_oscillator_source=function_generator_5MHz_20261125_175400_14b74f
+Startup uncertainties are engineering standard deviations, not measured absolute error bounds.
+P_epsilon_0=8.9999999999999996e-12 dimensionless^2 P_epsilon_dot_0=1.0000000000000001e-18 1/s^2 (explicit full P0)
+q_epsilon=3.1773129388971288e-19 1/s
+q_d=4.488073817207852e-22 1/s^3
+Oscillator states represent frequency error/rate, not receiver clock time.
+sigma_epsilon_0=3.0000000000000001e-06 fractional (3 ppm)
+sigma_epsilon_dot_0=1.0000000000000001e-09 1/s (0.001 ppm/s)
+Explicit oscillator profile=C:\Users\admiin\Desktop\Iridium_Windows_Handoff_20261124\iridium_windows_handoff\iridium_pipeline\LEO_INS_EKF\config\rtl_sdr_hf_provisional_20261125.ini
+oscillator_calibration.calibration_id=HF_REFERENCE_function_generator_5MHz_20261125_175400_14b74f_STARTUP_V3
+oscillator_calibration.covariance_epsilon_drift=0
+oscillator_calibration.drift0_s_inv=-1.0044365484823976e-11
+oscillator_calibration.epsilon0=-5.2484590723438594e-06
+oscillator_calibration.generator_accuracy_verified=false
+oscillator_calibration.hf_to_rf_transfer_verified=false
+oscillator_calibration.initialization_policy=FIRST_EKF_INITIALIZATION_NO_WALL_TIME_EXTRAPOLATION
+oscillator_calibration.q_drift_1_s3=4.488073817207852e-22
+oscillator_calibration.q_epsilon_1_s=3.1773129388971288e-19
+oscillator_calibration.source_capture=function_generator_5MHz_20261125_175400_14b74f
+oscillator_calibration.status=PROVISIONAL_HF_TO_LBAND_OPERATOR_ASSUMPTION
+oscillator_calibration.systematic_uncertainty_bounded=false
+oscillator_calibration.variance_drift=1e-18
+oscillator_calibration.variance_epsilon=9e-12
+HF reference and generator errors are inseparable here. HF-to-L-band transfer is an OPERATOR ASSUMPTION.
+P0 is an engineering startup/reuse prior; it is NOT a measured absolute error bound.
+No absolute-wall-time extrapolation, SDR PPM correction, resampling or UTC correction is applied.

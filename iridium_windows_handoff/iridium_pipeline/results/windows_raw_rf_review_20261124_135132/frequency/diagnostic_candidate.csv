@@ -1,0 +1,2 @@
+candidate_id,context_first_sample,context_stop_sample,burst_start_sample,burst_stop_sample,tone_first_sample,tone_stop_sample,translation_hz,fft_frequency_hz,phase_frequency_hz
+24,41669728,41731500,41677936,41719196,41678442,41682611,-157630.859375,1626092261.0268013,1626092255.4020691

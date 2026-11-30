@@ -1,0 +1,15 @@
+{
+  "source_sha256": "27f8b3c23054b8a6242cc70b0fc437d3db03e052cc70ac9b23ecbb776fd292c5",
+  "rows": 106467,
+  "duration_s": 5071.8315679999996,
+  "rollovers": 1,
+  "missing_sequence_IDs": 2,
+  "full_calibration_rows": 106467,
+  "health_status_ok_rows": 106467,
+  "baro_new_rows": 59762,
+  "pressure_temperature_changed_while_cached": 0,
+  "equal_flagged_pressure_temperature_pairs": 1326,
+  "operator_confirmed_stationary_fixed_pose_Z_up_fixed_height": true,
+  "fusion_outputs_are_independent_truth": false,
+  "temperature_source": "DPS310 proxy; not BNO die temperature"
+}

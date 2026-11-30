@@ -1,0 +1,55 @@
+HONEYWELL IRIDIUM WINDOWS HANDOFF — 2026-11-24
+
+1. Extract the ENTIRE ZIP into a writable folder on the other Windows x64 laptop.
+   Do not run executables from inside the ZIP. A short local path is helpful.
+
+2. Open this extracted folder as the Codex workspace. Give the new Codex session
+   CODEX_HANDOFF_CONTEXT.md and say:
+
+   "Read AGENTS.md and CODEX_HANDOFF_CONTEXT.md. Continue the native Windows live
+    SDR port using the existing shared C++ pipeline. First verify the actual SDR
+    on THIS computer; preserve the Linux/Pi path and existing math/guards. Do not
+    confuse mock or offline tests with real USB capture or position convergence."
+
+3. Offline executable/recorded-data smoke test, from this folder in PowerShell:
+
+   powershell -NoProfile -ExecutionPolicy Bypass -File .\RUN_WINDOWS_SMOKE_TEST.ps1
+
+4. To rebuild and run the current C++ tests with the bundled native compiler:
+
+   powershell -NoProfile -ExecutionPolicy Bypass -File .\BUILD_AND_TEST_WINDOWS.ps1
+
+   No compiler installation, administrator action or system PATH change is
+   performed. The wrapper uses the included GCC/MinGW, CMake, Eigen and FFTW.
+   Fresh build caches are created locally; the old computer's caches are absent.
+
+5. Optional package integrity check:
+
+   powershell -NoProfile -ExecutionPolicy Bypass -File .\VERIFY_PACKAGE.ps1
+
+WHAT WORKS NOW
+Windows offline IQ -> frequency/decoder -> orbit/Channel3 processing and plots;
+the shared C++ EKF; known-height stationary constraint; Linux/Pi live launcher.
+The most recent development-machine run passed all 21 CTest suites and real RF
+known-answer tests. The Windows smoke replay should accept all 35 run-162
+measurements and keep ellipsoidal height at 279 m. Horizontal convergence was
+NOT achieved on that short single-satellite observation arc.
+
+WHAT STILL NEEDS DOING
+Real native Windows live acquisition, Windows UTC/monotonic/clock-status support,
+real Windows RTL-SDR library/driver setup and actual hardware/throughput tests.
+These are described in the handoff. Windows live acquisition is not secretly
+implemented by the supplied mock test. Installing Linux is not the chosen plan.
+
+DATA INCLUDED
+The complete run-162 capture (931 MB raw IQ), its source logs/review/plots, smaller
+run-155 raw/logs, run-02 review, latest performance/height diagnostics, timing
+fixtures, TLE snapshots and prior IMU/barometer calibration material. The large
+historical 5/10-minute raw IQ files and run-02 raw IQ are not duplicated.
+
+Python is optional for plotting and is not bundled. Requirements are in
+iridium_pipeline\requirements.txt. A real Windows RTL-SDR driver/utility is not
+included and must be selected/verified on the actual SDR laptop. No hardware
+driver, time service or system configuration should be changed merely by running
+the offline scripts above. Sample coordinates in the replay INI belong to an
+old experiment; update metadata deliberately for any new test location.

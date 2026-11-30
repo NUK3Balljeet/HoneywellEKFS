@@ -1,0 +1,3 @@
+block,first_sample_index,num_samples,callback_enter_utc_ns,callback_enter_monotonic_raw_ns
+0,0,131072,1800000000104758893,1000104758893
+1,131072,71328,1800000000169517786,1000169517786

@@ -1,0 +1,8 @@
+PASS raw/block/profile/metadata sample totals; contiguous software indices. Hardware continuity remains unproven.
+PASS original phase-to-EKF candidate, RF and integer UTC joins.
+PASS selected local TLE reproduces archived decoded spacecraft position matches.
+PASS current model reproduces recorded EKF positions, innovations and acceptance decisions.
+Offline diagnostic trials change ONLY labeled oscillator P0/Q/model or the satellite subset; sigma=100 Hz, gate=25, fixed height retained.
+Operator reference is evaluation-only, supplied as CLI arguments and recorded in metrics.csv; survey uncertainty unspecified.
+Apparent RF residual fits are not independent oscillator calibration or measured PSDs.
+Production code/configuration and input archive/result files were not modified.

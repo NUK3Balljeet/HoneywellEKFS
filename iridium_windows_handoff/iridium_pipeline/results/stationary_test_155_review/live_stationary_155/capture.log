@@ -1,0 +1,26 @@
+Device=Generic RTL2832U OEM
+chrony_before:
+Reference ID    : C62EFE82 (mail.koehn.com)
+Stratum         : 3
+Ref time (UTC)  : Tue Nov 24 03:19:20 2026
+System time     : 0.000253103 seconds slow of NTP time
+Last offset     : +0.000599906 seconds
+RMS offset      : 0.006977863 seconds
+Frequency       : 18.033 ppm fast
+Residual freq   : -0.215 ppm
+Skew            : 5.531 ppm
+Root delay      : 0.075647034 seconds
+Root dispersion : 0.001236092 seconds
+Update interval : 64.5 seconds
+Leap status     : Normal
+sample_rate=2024000
+center_frequency=1626250000
+gain_db=40
+sample_continuity_proven=false
+processed_samples=12058624
+stored_samples=12058624
+received_samples=14286848
+max_processing_lag_s=1.1669496290000001
+async_result=0
+interrupted=0
+error=PROCESSING_QUEUE_OVERRUN: no samples may be silently dropped

@@ -1,0 +1,2 @@
+norad_id,training_points,holdout_points,offset_hz,training_rms_hz,holdout_rms_hz,holdout_mean_hz,train_start_s,train_end_s,holdout_start_s,holdout_end_s,status,added_time_s,last_calibration_sample
+43071,21,10,180.00000004227141,6.9262979521640614e-08,7.4943514114774205e-08,-4.7659256097176694e-08,66.12102470355731,87.12102470355731,88.12102470355731,97.12102470355731,QUALIFIED_EFFECTIVE_OFFSET_FOR_TEST,97.12102470355731,196575028

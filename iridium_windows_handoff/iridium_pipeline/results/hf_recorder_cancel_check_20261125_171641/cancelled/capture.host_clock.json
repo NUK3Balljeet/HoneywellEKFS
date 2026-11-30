@@ -1,0 +1,1 @@
+{"mode":"startup_UTC_plus_monotonic_offline_holdover","host_utc_anchor_ns":1795648602174746400,"monotonic_anchor_ns":87447203691900,"clock_read_bracket_ns":400,"absolute_time_accuracy_verified":false,"initial_host_utc_error_bound_ns":null,"host_holdover_rate_bound_ppm":null,"internet_required_during_capture":false}

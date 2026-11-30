@@ -1,0 +1,199 @@
+FIRST STATIONARY FIELD TEST REVIEW
+
+Verdict
+
+The acquisition-to-decoder-to-Doppler-to-EKF connection operated, but this run
+did not demonstrate receiver-position recovery. A longitude sign error made the
+recorded starting guess geographically wrong. A separate replay correcting only
+that sign still stayed near its starting position. The short single-satellite
+observation arc and the present oscillator/measurement uncertainty model supplied
+very little independent position correction.
+
+Reference supplied by the operator
+
+Latitude: +44.98737 degrees
+Longitude: -93.23177 degrees (west)
+WGS84 ellipsoidal height: 279 m
+No independent survey uncertainty was supplied for this reference.
+
+What was recorded
+
+Requested duration: 300 seconds at 2,048,000 complex samples/second.
+Center frequency: 1,626,250,000 Hz. Requested gain: 40.2 dB.
+Saved duration: 119.488 seconds, 244,711,424 complex samples.
+Raw IQ file: capture.cu8, 489,422,848 bytes, unsigned 8-bit interleaved IQ.
+Saved blocks: 1,867. Software sample indices are sequential and their total
+matches the raw file size exactly. This does not prove hardware/USB continuity.
+
+Twenty IRA packets were decoded. Header ID 13 was associated with NORAD 43577,
+named IRIDIUM 164 in the selected tle11_23_26 snapshot. Ten eligible spacecraft
+position records support the association. Their median decoded-position/TLE
+separation is about 2.495 km. That separation includes decoded XYZ quantization,
+orbit error, timing and other effects; it is not an identified TLE covariance.
+
+There are 98 live frequency-candidate rows: 96 PASS and 2 duration-review rows.
+The radio tracker has 41 confirmed-continuity associations plus 2 tentative
+associations. Two confirmed-continuity points preceded NORAD confirmation.
+Thirty-nine observations reached the EKF, all from NORAD 43577. All 39 passed
+its NIS gate; none were rejected by that gate.
+
+The last periodic status displayed 38 accepted updates. The final saved EKF
+files contain one additional completed update, bringing the total to 39.
+
+Times
+
+Estimated sample-zero UTC: 2026-11-24T01:59:54.420069143Z.
+First IRA measurement: 44.392054537 s after sample zero.
+NORAD confirmation became available at 53.245634185 s.
+First EKF measurement: 54.560536133 s after sample zero,
+2026-11-24T02:00:48.980605276Z.
+Last EKF measurement: 119.359272461 s after sample zero,
+2026-11-24T02:01:53.779341604Z.
+The EKF observation arc spans only 64.798736328 seconds.
+UTC dates cross midnight; these times correspond to the evening of November 23
+in America/Chicago. They are RF measurement epochs, not CPU execution times.
+
+Longitude configuration error
+
+Saved initial position: latitude +44.97995, longitude +93.23441, height 279 m.
+Positive longitude means east. The actual location has negative longitude.
+This initial guess is about 9,991 km away using a mean-radius surface great-circle
+approximation, or 9,023.759 km in straight-line ECEF distance. The 1,000 m
+per-axis initial covariance did not represent such an enormous starting error.
+The local EKF is not a global position-search algorithm.
+
+Recorded final estimate:
+  latitude +44.979975796994516 degrees
+  longitude +93.234408875786769 degrees
+  ellipsoidal height 281.10208084640482 m
+
+The estimate moved only 3.556 m in ECEF from its configured seed. It remained
+geographically wrong. Conditional ECEF position standard deviations remained
+approximately 1,000 m per axis. Those conditional covariance values are not
+credible bounds on an error caused by a starting guess across the world.
+
+Separate corrected-sign replay
+
+This review re-used the original 39 observations with identical UTC, satellites,
+100 Hz Doppler standard deviation, NIS gate 25, and original oscillator priors
+and process noise. It changed only the initial longitude sign to -93.23441.
+It did not change the production code, archived outputs, association or data.
+
+Corrected-sign initial ECEF error: 850.514 m.
+Corrected-sign final ECEF error: 849.642 m.
+Error reduction: only 0.872 m.
+Total movement from this initial seed: 2.257 m.
+Corrected-sign final latitude: +44.979960291337207 degrees.
+Corrected-sign final longitude: -93.234422139823536 degrees.
+Corrected-sign final ellipsoidal height: 280.69432199653238 m.
+
+Four further sensitivity replays began 1,000 m north, south, east and west of
+the reference in the local tangent frame. Their final ECEF errors were about
+1,001.091 m, 998.851 m, 999.045 m and 1,000.946 m respectively. They did not
+converge to a common position. An additional diagnostic initialized exactly at
+the reference ended 2.232 m away. That result is NOT independent recovery of
+the reference position; the correct position was supplied as its initial guess.
+
+What the oscillator states did
+
+At the incorrect positive-longitude seed, the first predicted-minus-measured
+Doppler residual was -9,150.378 Hz. It passed because NIS was 10.542, below 25.
+The innovation standard deviation, including state uncertainty, was about
+2,818 Hz. The corresponding first NIS boundary was about +/-14.1 kHz, not
+100 Hz. The 100 Hz value was measurement sigma, not the full innovation sigma.
+
+The original estimated fractional RF bias changed from about +5.620 ppm after
+the first update to +2.642 ppm at the end. Final estimated drift was about
+-0.054060 ppm/s. These states largely absorbed the incorrect geometric prediction.
+The original seed even places this satellite approximately 46 to 48 degrees
+below that seed's horizon. The current live path has no receiver-visibility
+rejection that prevents this case; NIS acceptance does not verify visibility.
+
+In the corrected-sign replay the final RF bias was about +0.784770 ppm and
+drift -0.000165671 ppm/s. At the operator's reference location, measured minus
+geometric Doppler has a median of +1,282.002 Hz. These quantities include possible
+RF oscillator, transmitter, orbit, UTC and estimator effects. They are not an
+independent experimental calibration of the SDR oscillator.
+
+This is empirical evidence that this particular short observation arc, with
+these priors/noise settings and one identified satellite, provides weak position
+correction while allowing the oscillator states to fit the frequency curve.
+The 850 m corrected-sign position difference changes the geometric Doppler
+prediction by only 4.732 to 9.926 Hz over this arc, below the assumed 100 Hz
+measurement sigma. Initial oscillator uncertainty alone projects to about
+2,816 Hz. The small position-dependent change is also smooth enough to be
+largely confused with fractional-frequency bias and drift over the short arc.
+It does not prove that a single satellite can never provide position information
+over a longer arc or under other justified constraints.
+
+Overflow and remaining data quality
+
+Stop reason: PROCESSING_QUEUE_OVERRUN. The 16-block queue holds 1.024 seconds
+at this sample rate. It first appeared full in a saved health report at
+109.632 seconds. Maximum lag in capture.log was 1.098935 seconds. The separate
+2-second lag threshold was not the trigger. CPU work, disk writes and temporary
+stalls are not separately timed, so this log cannot identify their contributions.
+
+The acquisition callback counted 246,939,648 samples, whereas 244,711,424 were
+saved. The unsaved tail is 2,228,224 samples, or 1.088 seconds. Earlier saved
+blocks have sequential software indices. The recording is a partial prefix,
+not a completed five-minute capture. The driver returned zero after the program
+requested cancellation; interrupted=0 means the stop was not a Ctrl+C request.
+
+The UTC model records an uncalibrated software anchor with a heuristic
+plus/minus range of approximately 104.096 ms, not a Gaussian standard deviation.
+Across the saved callback endpoints, UTC elapsed minus raw-monotonic elapsed is
+-2.221 ms. The final timing flags include CAPTURE_FAILURE_OR_DISCONTINUITY and
+HOST_CLOCK_STEP_OR_SLEW_SUSPECT. Hardware sample continuity remains unproven.
+The experimental EKF nevertheless assumed input UTC and orbits exact and TX
+error zero, as requested for this initial test. Its covariance omits those errors.
+
+Nine rows marked out_of_order_measurement are phase estimates near IRA/Channel 7
+frequencies around 1626.30 MHz, not nine demonstrated missing Channel 3 Dopplers.
+Do not interpret every rejected candidate as a lost usable satellite observation.
+
+Checks performed
+
+The local TLE snapshot reproduced recorded spacecraft-position match distances
+to better than 0.000001 m. Calling the existing navigation library reproduced
+the original 39 saved positions within 0.000001 m and original prior residuals
+within 0.000001 Hz. This checks that the replay follows the original code path;
+it does not establish physical positioning accuracy.
+
+Raw bytes, sample/block totals, candidate uniqueness, phase-frequency joins and
+integer UTC timestamp joins were reconciled. Review calculations and replays
+were C++; Python only generated the three static figures. Original input files
+and production processing/EKF code were not changed by this review.
+
+Before another position-recovery trial
+
+1. Enter west longitude as negative. For the intended displaced seed use
+   initial_latitude_deg=44.97995
+   initial_longitude_deg=-93.23441
+   initial_ellipsoidal_height_m=279
+   Keep the independently known test location for assessment.
+2. Obtain a sustained capture without queue overrun. Lower-rate/buffer trials
+   remain hardware performance tests, not guarantees of real-time throughput.
+3. Collect a longer useful Doppler arc and preferably additional independently
+   identified satellites with different geometry. Repeat sensitivity replays
+   from different nearby starting guesses and assess reference error.
+4. Do not tighten noise parameters or fix oscillator error to force apparent
+   convergence without independent justification. Longer data and oscillator
+   characterization/observability assessment are needed to separate the effects.
+5. Treat visibility checks and runtime profiling as implementation issues to
+   review separately. No fixes or filter tuning were applied in this analysis.
+6. Do not move the initial guess farther away to force a larger residual. The
+   existing 850 m offset and +/-1 km sensitivity trials already test convergence.
+   A larger offset supplies no new information and can invalidate the local
+   linearization or trigger rejection. Improve observation duration/geometry and
+   justified calibration information before increasing initial-position difficulty.
+
+Files to open
+
+plots/01_measurements_and_realtime.png: RF candidates, usable observations and lag.
+plots/02_doppler_and_clock.png: geometry, clock fit, NIS and receiver visibility.
+plots/03_position_seed_sensitivity.png: starting-guess dependence and uncertainty.
+replay_results.csv: initial/final errors for all seven replay cases.
+replay_trajectories.csv: per-observation replay states and errors.
+doppler_comparison.csv: measured offsets and geometric predictions.
+review_metrics.csv and validation.txt: numerical audit and reproduction checks.

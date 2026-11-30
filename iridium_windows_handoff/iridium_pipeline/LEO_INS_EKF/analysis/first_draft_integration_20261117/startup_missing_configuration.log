@@ -1,0 +1,20 @@
+Navigation is unconfigured; no real filter was run. Required:
+ - initial navigation state
+ - fractional frequency PSD
+ - frequency drift PSD
+ - initial error standard deviation [0]
+ - initial error standard deviation [1]
+ - initial error standard deviation [2]
+ - initial error standard deviation [3]
+ - initial error standard deviation [4]
+ - initial error standard deviation [5]
+ - initial error standard deviation [6]
+ - initial error standard deviation [7]
+ - initial error standard deviation [8]
+ - initial error standard deviation [12]
+ - initial error standard deviation [13]
+ - initial error standard deviation [14]
+ - initial error standard deviation [15]
+ - initial error standard deviation [16]
+ - initial error standard deviation [17]
+ - maximum IMU hold time

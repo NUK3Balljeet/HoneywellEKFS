@@ -1,0 +1,13 @@
+Reference ID    : 4559CFC7 (ntp2.wiktel.com)
+Stratum         : 2
+Ref time (UTC)  : Sat Nov 21 06:31:44 2026
+System time     : 0.000114019 seconds slow of NTP time
+Last offset     : +0.000025039 seconds
+RMS offset      : 0.000532782 seconds
+Frequency       : 14.228 ppm fast
+Residual freq   : +0.001 ppm
+Skew            : 0.066 ppm
+Root delay      : 0.015464567 seconds
+Root dispersion : 0.001298203 seconds
+Update interval : 259.9 seconds
+Leap status     : Normal

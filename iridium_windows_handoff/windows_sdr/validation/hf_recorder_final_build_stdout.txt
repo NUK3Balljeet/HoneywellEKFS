@@ -1,0 +1,2 @@
+PASS synthetic continuous-tone/noise/clipping checks and unchanged final partial raw IQ; no hardware claim
+Built separate HF raw recorder: C:\Users\admiin\Desktop\Iridium_Windows_Handoff_20261124\iridium_windows_handoff\windows_sdr\rtlsdr\bin\record_hf_reference.exe

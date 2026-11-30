@@ -1,0 +1,2 @@
+session,decoded_satellite_id,norad_id,association_status,evidence_count,first_utc_unix_s,last_utc_unix_s
+recording_A,72,41917,confirmed,2,100,104.31999999999999

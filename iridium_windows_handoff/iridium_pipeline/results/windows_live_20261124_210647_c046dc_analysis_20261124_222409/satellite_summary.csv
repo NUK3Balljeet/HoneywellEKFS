@@ -1,0 +1,2 @@
+norad_id,count,first_time_s,last_time_s,arc_span_s,apparent_offset_at_first_hz,apparent_slope_hz_per_s,affine_fit_rms_hz,mean_apparent_offset_hz,original_accepted,original_rejected,accepted_affine_fit_rms_hz
+43479,376,393.52089031620551,889.77220059288538,496.25131027667987,633.85711060443452,0.32012380998566864,260.1430850633302,697.27775827183314,373,3,79.02760253751407

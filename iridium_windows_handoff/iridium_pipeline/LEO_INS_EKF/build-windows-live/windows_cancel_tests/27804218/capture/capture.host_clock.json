@@ -1,0 +1,13 @@
+{
+  "mode": "startup_UTC_plus_monotonic_offline_holdover",
+  "host_utc_anchor_ns": 1795588961117903700,
+  "monotonic_anchor_ns": 27806146751550,
+  "clock_read_bracket_ns": 1100,
+  "initial_host_utc_error_bound_ns": null,
+  "host_holdover_rate_bound_ppm": null,
+  "absolute_time_accuracy_verified": false,
+  "holdover_error_bound_ns": null,
+  "internet_required_during_capture": false,
+  "uncertainty_status": "UNKNOWN_PENDING_INDEPENDENT_CHARACTERIZATION",
+  "holdover_elapsed_s": null
+}

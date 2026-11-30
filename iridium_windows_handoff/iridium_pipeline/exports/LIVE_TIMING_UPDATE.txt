@@ -1,0 +1,83 @@
+LIVE STATIONARY PIPELINE TIMING UPDATE
+
+Purpose: identify which processing stage stalls on the Raspberry Pi. This is
+diagnostic instrumentation, not a throughput fix. It does not alter the sample
+rate, frequency estimators, detection thresholds, association rules, EKF models,
+UTC/sample indexing or configured queue/lag limits.
+
+Copy live_stage_timing_update.zip to your Pi. From your existing iridium_pipeline
+directory, extract it into that same directory, replacing these source files:
+
+  LEO_INS_EKF/include/LiveStationary.h
+  LEO_INS_EKF/src/LiveStationary.cpp
+  LEO_INS_EKF/src/live_stationary_navigation.cpp
+
+The ZIP also updates LEO_INS_EKF/LIVE_STATIONARY_TEST.md and includes this note.
+It contains no configuration INI, TLE snapshot, results, mock driver or executable.
+Your initial position and other existing settings are not replaced.
+
+Then rebuild on the Pi:
+
+  bash build_pi_live.sh
+
+Use a fresh output directory and a sample rate that has decoded IRA packets on
+your hardware. For the operator's recent 2,024,000 samples/s setting:
+
+  ./LEO_INS_EKF/build-pi-live/live_stationary_navigation \
+    --config LEO_INS_EKF/config/stationary_no_imu.ini \
+    --tle-dir LEO_INS_EKF/satellite_orbits/tle_data \
+    --output results/live_stationary_158 \
+    --seconds 180 --sample-rate 2024000 \
+    --frequency 1626250000 --gain 40 \
+    --queue-blocks 32 --max-lag-seconds 2
+
+Choose a different output name if that directory already exists. Maintain the
+corrected negative longitude in your own INI. This trial assumes power is now
+stable; it does not diagnose or change the power supply.
+
+After the run, send these four small files:
+
+  processing_profile.csv
+  capture.log
+  capture.metadata.json
+  live_status.csv
+
+processing_profile.csv contains one row per worker block attempted, including a
+failing block when it is available. A queue overflow can stop acquisition between
+blocks; in that case the stop reason is in capture.log and the last completed
+block profiles describe the preceding workload. A lag failure also prints a
+BLOCK PROFILE line with the failing stage times in milliseconds.
+
+Column meanings (all durations are seconds):
+
+  queue_wait_s: callback entry to the worker's start of this block.
+  raw_and_block_write_s: raw IQ and capture-block CSV writes.
+  packet_decode_and_seed_s: RF packet decoder and any IRA seed/orbit matching
+    callbacks invoked during that decoder feed, including their output writes.
+  frequency_estimation_and_log_s: frequency scanner, FFT/phase estimation and
+    frequency audit CSV writes.
+  channel3_orbit_ekf_s: Channel 3 association, same-UTC orbit queries, EKF updates
+    and their output writes.
+  status_and_flush_s: periodic terminal status and stream flushing, including
+    flushing the preceding profile rows. Zero for blocks without a status report.
+  worker_elapsed_s: total wall time for this worker block up to writing its
+    profile row; includes small setup/accounting work outside the named stages.
+  completion_lag_s: callback entry to that profile timestamp, including queue wait.
+  outcome: OK or the block exception/lag failure reason.
+
+These are elapsed wall times, not isolated CPU times. A large duration may
+include IO waits, scheduling or preemption. Profile-writing time for the current
+row is outside worker_elapsed_s; it can contribute to the next block's queue
+wait. Instrumentation adds timing/logging overhead that has not been benchmarked
+on the Pi. The profile narrows the bottleneck; it does not guarantee real-time
+operation or positioning convergence.
+
+At 2,024,000 samples/s each 131,072-sample USB block represents about 64.76 ms.
+Processing must sustain that average budget; queues can absorb temporary longer
+blocks but cannot fix sustained excess processing time.
+
+Verification on the development computer:
+  Three affected CTest suites pass: LiveCaptureMock, LiveStationary and
+  LiveStationaryCli. Checks include real known-answer IRA decoding, synthetic
+  causal EKF updates, finite stage durations and a forced lag failure whose
+  profile row survives termination. No Raspberry Pi hardware benchmark was run.

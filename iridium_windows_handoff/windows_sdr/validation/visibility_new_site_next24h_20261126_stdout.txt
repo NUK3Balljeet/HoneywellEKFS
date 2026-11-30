@@ -1,0 +1,1 @@
+Catalog objects=80 max_element_age_days_at_start=2.41647 fixed triples >=30s=0

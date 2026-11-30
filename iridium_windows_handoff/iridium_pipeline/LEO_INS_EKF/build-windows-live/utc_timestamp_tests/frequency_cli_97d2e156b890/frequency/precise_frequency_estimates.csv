@@ -1,0 +1,2 @@
+candidate_id,time_s,center_frequency_hz,fft_frequency_hz,phase_frequency_hz,estimator_difference_hz,snr_db,tone_duration_s,phase_rms_rad,quality_flag
+1,0.006265,1625800000,1626272640.6205513,1626272641.3446088,0.72405744338175282,18.721165842329185,0.0020600000000000002,0.10823920303268926,PASS_TONE_COHERENCE

@@ -1,0 +1,138 @@
+RUN 155 DIAGNOSTIC REVIEW
+
+Verdict
+
+The application stopped because its processing queue filled. The EKF never
+received a usable Doppler observation, so Kalman updates were not the cause of
+this run's overload. An independent workload replay of the saved IQ points to
+the frequency-scanner branch as the main optimization target. The replay was
+performed on the development desktop, not the Pi; exact Pi stage timings remain
+unavailable in this archive.
+
+What the saved Pi logs establish
+
+Sample rate: 2,024,000 complex samples/second. Center: 1,626,250,000 Hz. Gain: 40 dB.
+Requested duration: 180 seconds.
+Saved duration: 5.957818182 seconds, 12,058,624 complex samples in 92 USB blocks.
+Raw IQ: 24,117,248 bytes, unsigned 8-bit interleaved IQ.
+Callback counter: 14,286,848 received samples. The unsaved tail is 2,228,224
+samples, or 1.100901186 seconds. The source command used the default 16-block
+queue, about 1.036 seconds at this sample rate, and the default 2-second lag limit.
+
+Queue depth/lag at the recorded status reports:
+  IQ time 0.065 s: queue 1, processing lag 0.090 s
+  IQ time 1.101 s: queue 3, processing lag 0.223 s
+  IQ time 2.137 s: queue 7, processing lag 0.498 s
+  IQ time 3.173 s: queue 10, processing lag 0.684 s
+  IQ time 4.209 s: queue 12, processing lag 0.818 s
+  IQ time 5.245 s: queue 14, processing lag 0.970 s
+
+The backlog grows throughout these reports. This short run did not keep pace
+with arriving data. Maximum logged completion lag was 1.166949629 seconds.
+Stop reason: PROCESSING_QUEUE_OVERRUN. The queue filled before the separate
+2-second lag rule triggered. async_result=0 reflects program-requested driver
+cancellation, and interrupted=0 indicates no Ctrl+C request.
+
+Why no receiver estimate appeared
+
+The completed logs contain 16 PASS frequency rows and 2 duration-review rows.
+The packet detector tagged 32 bursts and exported 22 demodulated-frame records.
+One IRA packet was decoded with a usable BCH/parity header:
+  measurement time: 4.796701856 s since sample zero
+  decoded header satellite ID: 103
+  spot beam ID: 24
+  position type: spot_beam_ground_position
+  decoder-reported SNR: 29.619 dB
+
+ira_seed_events.csv explicitly reports:
+  position_match_status=not_spacecraft_position
+  seed_status=no_prior_usable_spacecraft_position
+
+That XYZ is a ground-beam position, not the spacecraft's orbital position.
+The code correctly did not match it to a spacecraft TLE or seed a satellite
+trajectory from it. There were zero NORAD confirmations, zero Doppler updates
+and header-only position/innovation CSVs. The recorded longitude sign is now
+negative (-93.23441). There is no receiver-position result to assess in run 155.
+
+Seventeen demodulated frames were labeled UNSUPPORTED_TYPE_OR_IRA_DECODE_FAILED
+and four ACCESS_CODE_OR_LENGTH_FAILED. The combined unsupported/decode-failed
+label does not establish that all 17 were corrupted IRA packets; unsupported
+message types can also reach that branch. The IRA recall rate cannot be inferred
+from these counts alone.
+
+Desktop replay of the actual saved IQ
+
+The current C++ processing algorithms were replayed on exactly this saved raw
+prefix, with the archived settings and sample UTC. Pending DSP was not drained
+with synthetic end padding, matching the original overrun termination.
+All 22 phase-frequency rows, their quality flags and integer UTC timestamps
+were reproduced. Maximum RF difference was 0 Hz at exported precision. The one
+decoded IRA payload and its ID/beam/type/XYZ fields were reproduced.
+
+Measured desktop wall times for this replay:
+  packet decoder plus IRA seed callback: 0.0835595 s
+  frequency estimation and frequency audit output: 3.2129208 s
+  Channel 3/navigation delivery: 0.0004263 s
+  total replay including raw read, output and bookkeeping: 3.3061917 s
+
+The frequency branch accounts for 97.45 percent of those three processing-stage
+durations on this desktop. This is not a measurement of the original Pi's CPU
+usage or stage percentages. Raw-IQ writing was not benchmarked: this replay reads
+the existing raw file and does not write another full raw capture. Pi SD-card
+or USB-storage delays therefore cannot be ruled out from these desktop timings.
+
+A second host-only frequency breakdown, omitting frequency-audit CSV formatting
+and writes, reproduced the same 22 phase-frequency rows and quality flags:
+  scanner total: approximately 3.17405 s
+  candidate analysis (channelization, fine FFT/phase and quality tests): 0.143451 s
+  scanner time outside candidate analysis: approximately 3.03060 s
+
+This puts most frequency cost in acquisition/scanner work outside the candidate
+analyze() function. That work includes coarse FFT/windowing, region noise-floor
+estimation, peak searching, buffering and sample-loop overhead. The measurement
+does not isolate one of those sub-operations as the sole cause. It does show that
+optimizing only IRA decoding, Kalman matrices or phase regression would miss the
+largest measured host cost.
+
+Relevant source locations
+
+include/frequency_stream.hpp, Scanner::acquire(): coarse FFT, regional median,
+local noise verification, peak search and candidate creation.
+include/frequency_stream.hpp, Scanner::push(): per-sample buffering and FFT cadence.
+include/tone_estimator.hpp, FFT::transform(): windowing and FFT execution.
+LEO_INS_EKF/src/LiveStationary.cpp, LiveRadioPipeline::push(): packet/frequency/
+navigation stage ordering.
+
+What is still unknown
+
+This archive predates processing_profile.csv. It contains no per-stage Pi timings,
+thread CPU history, IO-wait history, temperature trace or kernel journal export.
+It cannot prove whether CPU scheduling, storage or thermal throttling added to
+the scanner workload during the original run. The operator reports the power
+issue has been fixed; these files do not log the board's power flags during 155.
+
+This archive also cannot establish why a separate 1.024 MS/s trial decoded fewer
+IRA packets. That requires that trial's logs and preferably a fixed-input rate
+validation; different RF conditions across live captures confound the comparison.
+
+Recommended next step
+
+Use the stage-timing update on the Pi at a rate that has decoded IRA packets.
+Upload processing_profile.csv with capture.log, capture.metadata.json and
+live_status.csv from that run. Confirm that the frequency branch is also dominant
+on the Pi, then optimize the coarse-acquisition path. Validate any optimization
+against saved IQ so candidate counts, quality flags, frequency values and sample
+timestamps remain unchanged. No detection or EKF algorithm changes were made in
+this review.
+
+Increasing queue capacity can postpone a sustained-overload stop but does not
+increase processing throughput. Removing the spacecraft-position requirement
+would invent an unsupported satellite identity and would not solve this overload.
+
+Review outputs
+
+run155_diagnostic.png: original Pi backlog and separately labeled desktop timings.
+desktop_replay/desktop_benchmark.txt: host replay results and reproduction checks.
+desktop_replay/desktop_stage_profile.csv: host per-block stage wall times.
+desktop_frequency_breakdown.txt: independent host frequency-scanner breakdown.
+live_stationary_155/: unchanged extracted original recording and logs.

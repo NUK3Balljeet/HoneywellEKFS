@@ -1,0 +1,7 @@
+PASS raw-byte/block/profile totals and contiguous software sample indices. Hardware continuity/absolute UTC are not proven.
+PASS original RF, sample UTC, candidate ordering, disjoint calibration/navigation IQ with 10ms guard.
+PASS frozen-profile/fixed-TX replay reproduces all position estimates, oscillator states, innovations and acceptance decisions.
+PASS recorded calibration transition reproduced from original chronological observations.
+Reference site was USED in original correction calibration; this is not independent unknown-site accuracy validation.
+Sensitivity, satellite-only, no-TX and calibration-threshold runs are labeled offline diagnostics, never deployed.
+Source recordings, old reports, production code/configuration and raw IQ were not edited.

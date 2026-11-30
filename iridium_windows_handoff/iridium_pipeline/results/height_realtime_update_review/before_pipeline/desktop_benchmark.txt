@@ -1,0 +1,20 @@
+HOST DESKTOP WORKLOAD REPLAY; THESE ARE NOT PI CPU TIMINGS
+Same saved raw IQ, configured sample rate/center, archived filter settings and dated TLE snapshot.
+Availability is fixed at block-end reception time + 0.25 s for before/after equivalence; original Pi scheduling is not reproduced.
+No synthetic end padding; same un-drained prefix as the failed source capture.
+samples=465567744
+blocks=3552
+recorded_seconds=230.02358893280632
+replay_wall_seconds=44.197127700000003
+packet_stage_seconds=2.163477900000002
+frequency_stage_seconds=41.825231000000038
+navigation_stage_seconds=0.0081386000000000288
+raw_read_seconds=0.16477580000000011
+worker_sum_seconds=43.997476600000013
+maximum_packet_block_seconds=0.0046001000000000002
+maximum_frequency_block_seconds=0.0263609
+frequency_share_of_three_stages=0.95064154312419757
+phase_rows_reproduced=341
+maximum_phase_RF_difference_hz=0
+IRA_payloads_reproduced=19
+EKF_updates=35

@@ -1,0 +1,2 @@
+Callback timing hypotheses use the captured startup UTC plus monotonic elapsed time; raw wall UTC stays separate.
+Original RF observation UTC is never altered. Fitted time shifts are retrospective diagnostics, not calibrated corrections.

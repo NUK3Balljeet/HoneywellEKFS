@@ -1,0 +1,6 @@
+"file","source_url","retrieved_date","sha256","bytes"
+"SGP4.cpp","https://raw.githubusercontent.com/brandon-rhodes/python-sgp4/master/extension/SGP4.cpp","2026-11-17","2EE7AD0E8F201E8251894083FE21E33A7AACE2F43C871BF04357EB44A891B06E","110786"
+"SGP4.h","https://raw.githubusercontent.com/brandon-rhodes/python-sgp4/master/extension/SGP4.h","2026-11-17","2A5EC44E059A52B3173D78D9A28BDA8142B4F6497C1EB16FEBC2CEA4B5006B0C","6830"
+"LICENSE","https://raw.githubusercontent.com/brandon-rhodes/python-sgp4/master/LICENSE","2026-11-17","4474EA9ECCBB829C6BC3652381BFE78B1C815DE021D4A284A2A5B383A374D030","1086"
+"SGP4-VER.TLE","https://raw.githubusercontent.com/brandon-rhodes/python-sgp4/master/sgp4/SGP4-VER.TLE","2026-11-17","D246D1D9D768ACE445A38A965713FA9BA52D80FD8A41A0502FF83D7ACFFE2881","8616"
+"tcppver.out","https://raw.githubusercontent.com/brandon-rhodes/python-sgp4/master/sgp4/tcppver.out","2026-11-17","687BF28DBE52DF86E8E60AB5CB4A08D1AA3DBCAF4E63B1F7AB95F044FBE3833B","140162"

@@ -1,0 +1,2 @@
+first_sample_index,num_samples,sample_time_end_s,queue_blocks_at_start,queue_wait_s,raw_and_block_write_s,packet_decode_and_seed_s,frequency_estimation_and_log_s,channel3_orbit_ekf_s,status_and_flush_s,worker_elapsed_s,completion_lag_s,outcome
+0,131072,0.064000000000000001,0,0.064000000000000001,0.00046569999999999999,0.0022693000000000001,0.61122149999999997,3.9999999999999998e-07,0.0018098000000000001,0.61822750000000004,0.128,OK

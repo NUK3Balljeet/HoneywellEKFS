@@ -1,0 +1,18 @@
+TRANSFER VALIDATION — 2026-11-24 (America/Chicago)
+
+PASS relocated prebuilt Windows offline executable help, known real RF fixture,
+and real run-162 Doppler replay: 35 accepted, fixed WGS-84 height 279 m.
+PASS relocated bundled MinGW/UCRT GCC 13.1.0 compiler and source-relative paths.
+PASS fresh Release CMake build from copied source with bundled Eigen/FFTW/CMake.
+PASS native real-IRA known-answer tests across five configured sample rates.
+PASS all 21 CTest suites from relocated source/build directory (8.94 seconds).
+The supplied smoke test can be rerun after extraction using the copied binaries.
+
+Build caches, test-generated files and smoke output directories are excluded
+from the final ZIP. Fresh builds regenerate their absolute paths on the laptop.
+PACKAGE_MANIFEST.csv records included source/dependency/data file hashes.
+
+No real SDR was accessed by these tests. Windows live acquisition remains to be
+ported and verified on the operator's OTHER Windows laptop. Tests of the mock
+driver are synthetic. Neither offline replay nor passing tests demonstrates
+horizontal position convergence on the field data.

@@ -1,0 +1,7 @@
+decoded_ID,later_confirmed_NORAD,time_s,local_CST,position_type,original_status,note
+6,43251,540.26048539700002,22:32:02 CST,not_spacecraft_position,no_prior_usable_spacecraft_position,Later mapping is explanatory only; not an original confirmed identity or calibration input
+17,41925,592.91114307600003,22:32:55 CST,not_spacecraft_position,no_prior_usable_spacecraft_position,Later mapping is explanatory only; not an original confirmed identity or calibration input
+17,41925,601.55102126300005,22:33:03 CST,not_spacecraft_position,no_prior_usable_spacecraft_position,Later mapping is explanatory only; not an original confirmed identity or calibration input
+6,43251,731.95720005700002,22:35:14 CST,not_spacecraft_position,no_prior_usable_spacecraft_position,Later mapping is explanatory only; not an original confirmed identity or calibration input
+6,43251,774.79702213200005,22:35:57 CST,not_spacecraft_position,no_prior_usable_spacecraft_position,Later mapping is explanatory only; not an original confirmed identity or calibration input
+6,43251,809.71714532800002,22:36:31 CST,not_spacecraft_position,no_prior_usable_spacecraft_position,Later mapping is explanatory only; not an original confirmed identity or calibration input

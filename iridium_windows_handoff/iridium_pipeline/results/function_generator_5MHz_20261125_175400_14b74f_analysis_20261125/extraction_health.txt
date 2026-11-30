@@ -1,0 +1,5 @@
+samples=8640000000
+rail_bytes=0
+maximum_100us_phase_increment_rad=2.0282099103633704
+minimum_100us_amplitude_counts=4.9114384875285673
+phase_unwrap_ambiguity_threshold_rad=3.1415926535897931

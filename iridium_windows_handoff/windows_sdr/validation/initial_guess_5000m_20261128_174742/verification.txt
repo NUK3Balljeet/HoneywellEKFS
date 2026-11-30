@@ -1,0 +1,1 @@
+PASS: 5000m WGS84 surface displacement verified by C++; only initial latitude/longitude setting values changed. Existing382m heights,1000m position sigma and NIS25 retained.

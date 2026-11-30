@@ -1,0 +1,20 @@
+Stationary WGS84 ellipsoidal height FIXED at 279 m (experimental exact-height assumption).
+Live stationary experiment. KEEP THE ANTENNA FIXED. Waiting for IRA identity and Channel 3 Doppler.
+Provisional software sample-zero UTC=2026-11-24T19:56:01.436212603Z (not hardware calibrated)
+LIVE t=0.06s processing_lag=0.01s queue=0 last_Doppler_age_s=none WAITING_FOR_USABLE_DOPPLER IRA=0 NORAD_confirmed=0 PASS=0 Doppler_accepted=0
+LIVE t=1.10s processing_lag=0.01s queue=0 last_Doppler_age_s=none WAITING_FOR_USABLE_DOPPLER IRA=0 NORAD_confirmed=0 PASS=0 Doppler_accepted=0
+LIVE t=2.14s processing_lag=0.02s queue=0 last_Doppler_age_s=none WAITING_FOR_USABLE_DOPPLER IRA=0 NORAD_confirmed=0 PASS=0 Doppler_accepted=0
+LIVE t=3.17s processing_lag=0.02s queue=0 last_Doppler_age_s=none WAITING_FOR_USABLE_DOPPLER IRA=0 NORAD_confirmed=0 PASS=0 Doppler_accepted=0
+LIVE t=4.21s processing_lag=0.01s queue=0 last_Doppler_age_s=none WAITING_FOR_USABLE_DOPPLER IRA=0 NORAD_confirmed=0 PASS=0 Doppler_accepted=0
+LIVE t=5.25s processing_lag=0.01s queue=0 last_Doppler_age_s=none WAITING_FOR_USABLE_DOPPLER IRA=0 NORAD_confirmed=0 PASS=0 Doppler_accepted=0
+LIVE t=6.28s processing_lag=0.01s queue=0 last_Doppler_age_s=none WAITING_FOR_USABLE_DOPPLER IRA=0 NORAD_confirmed=0 PASS=0 Doppler_accepted=0
+LIVE t=7.32s processing_lag=0.01s queue=0 last_Doppler_age_s=none WAITING_FOR_USABLE_DOPPLER IRA=0 NORAD_confirmed=0 PASS=0 Doppler_accepted=0
+LIVE t=8.35s processing_lag=0.01s queue=0 last_Doppler_age_s=none WAITING_FOR_USABLE_DOPPLER IRA=0 NORAD_confirmed=0 PASS=0 Doppler_accepted=0
+LIVE t=9.39s processing_lag=0.01s queue=0 last_Doppler_age_s=none WAITING_FOR_USABLE_DOPPLER IRA=0 NORAD_confirmed=0 PASS=0 Doppler_accepted=0
+LIVE t=10.43s processing_lag=0.01s queue=0 last_Doppler_age_s=none WAITING_FOR_USABLE_DOPPLER IRA=0 NORAD_confirmed=0 PASS=0 Doppler_accepted=0
+LIVE t=11.46s processing_lag=0.01s queue=0 last_Doppler_age_s=none WAITING_FOR_USABLE_DOPPLER IRA=0 NORAD_confirmed=0 PASS=0 Doppler_accepted=0
+LIVE t=12.50s processing_lag=0.01s queue=0 last_Doppler_age_s=none WAITING_FOR_USABLE_DOPPLER IRA=0 NORAD_confirmed=0 PASS=0 Doppler_accepted=0
+LIVE t=13.53s processing_lag=0.01s queue=0 last_Doppler_age_s=none WAITING_FOR_USABLE_DOPPLER IRA=0 NORAD_confirmed=0 PASS=0 Doppler_accepted=0
+LIVE t=14.57s processing_lag=0.01s queue=0 last_Doppler_age_s=none WAITING_FOR_USABLE_DOPPLER IRA=0 NORAD_confirmed=0 PASS=0 Doppler_accepted=0
+WAITING_FOR_USABLE_DOPPLER IRA=0 NORAD_confirmed=0 PASS=0 Doppler_accepted=0
+Output=C:\Users\admiin\Desktop\Iridium_Windows_Handoff_20261124\iridium_windows_handoff\iridium_pipeline\results\windows_live_usb_diagnostic_20261124_135600

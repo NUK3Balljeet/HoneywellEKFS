@@ -1,0 +1,8 @@
+IQ format explicitly selected: u8
+Samples processed: 364320000
+Candidates: 919
+Coherent waveform candidates: 197
+Pass-tone-coherence rows: 196
+Review rows (disagreement or duration): 1
+Rejected candidates: 722
+Frequencies are received RF estimates; no carrier or oscillator calibration is inferred.

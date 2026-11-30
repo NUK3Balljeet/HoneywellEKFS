@@ -1,0 +1,1 @@
+{"schema_version":1,"receiver_ecef_m":[-336969.14524935611,-4513150.5156507613,4479753.0640513543],"nominal_frequency_hz":1626270833.3333333,"overview_step_s":60,"best_window_step_s":60,"overview_scope":"full_catalog","best_window_scope":"satellites_above_horizon_at_any_scientific_sample_in_window","endpoints_included_for_display_interpolation":true}

@@ -1,0 +1,25 @@
+EXPERIMENTAL LIVE STATIONARY NO-IMU; NOT VALIDATED POSITION ACCURACY
+Receiver must remain stationary. Existing 19 nominal/18 error components retained.
+Orbit and software UTC assumed exact for test; TX error assumed zero.
+Approximate EOP (UT1=UTC, zero polar motion/LOD); newest dated TLE selected once per run.
+No validated clock/RF calibration or position-observability guarantee implied.
+Identity requires two consistent spacecraft positions and causal Channel 3 confirmation.
+IRA frequency anchor uses original decoder integer-Hz estimate; Channel 3 uses PASS phase regression.
+selected_tle=C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF\satellite_orbits/tle_data\tle11_24_26
+assume_exact_orbits_for_test=true
+assume_input_utc_exact_for_test=true
+assume_zero_transmitter_error_for_test=true
+doppler_nis_gate=25
+doppler_standard_deviation_hz=100
+initial_ellipsoidal_height_m=250
+initial_latitude_deg=45
+initial_longitude_deg=-93
+initial_position_std_m=1000
+ACTIVE RTL-SDR Blog V3 oscillator: PROVISIONAL; explicit profile provenance, if selected, follows
+epsilon_0=0 dimensionless
+epsilon_dot_0=0 1/s
+legacy_uncalibrated_assumed_uniform_fractional_range=+/-3.0000000000000001e-06 (not +/-3 sigma; superseded by explicit profile if selected)
+P_epsilon_0=3.0000000000000001e-12 dimensionless^2 P_epsilon_dot_0=1.0000000000000001e-16 1/s^2
+q_epsilon=3.3333333333333326e-16 1/s
+q_d=3.3333333333333337e-18 1/s^3
+Oscillator states represent frequency error/rate, not receiver clock time.

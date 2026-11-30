@@ -1,0 +1,8 @@
+"Algorithm","Hash","Path"
+"SHA256","22373101D73BFDC51E3FBA84310B585F7BC12EC27C55D4DB3279F2AFD40328AD","C:\Users\admiin\Desktop\Iridium_Windows_Handoff_20261124\iridium_windows_handoff\BUILD_WINDOWS_SDR.ps1"
+"SHA256","5AF3FBE620B733AD3AF8B64DD01DB9A4EA740865910C604F814F030D164A4224","C:\Users\admiin\Desktop\Iridium_Windows_Handoff_20261124\iridium_windows_handoff\RUN_WINDOWS_LIVE.ps1"
+"SHA256","9A94B948270E45814B1B1828FBED9FACB642CFA635BF93EB18EC72B880145D22","C:\Users\admiin\Desktop\Iridium_Windows_Handoff_20261124\iridium_windows_handoff\TEST_WINDOWS_SDR_STREAM.ps1"
+"SHA256","C97B592AAEB58E19AA5DD79F589A9D32E85849035476DC153152B28557379933","C:\Users\admiin\Desktop\Iridium_Windows_Handoff_20261124\iridium_windows_handoff\iridium_pipeline\LEO_INS_EKF\src\live_stationary_navigation.cpp"
+"SHA256","B4DFCAF71620D1EDD46914A682C7F1456697A842C397EB32718838D9E3AD6BFE","C:\Users\admiin\Desktop\Iridium_Windows_Handoff_20261124\iridium_windows_handoff\iridium_pipeline\LEO_INS_EKF\include\LivePlatform.h"
+"SHA256","995C3950DA7EC917D963FB244A8E7515FC2E785A15876B05F2FEA245137C3633","C:\Users\admiin\Desktop\Iridium_Windows_Handoff_20261124\iridium_windows_handoff\iridium_pipeline\LEO_INS_EKF\include\SampleClockMonitor.h"
+"SHA256","EB4E63CDC6D1819D151234814B593624BA87BBE4A08D857BB624A5C28F25D544","C:\Users\admiin\Desktop\Iridium_Windows_Handoff_20261124\iridium_windows_handoff\windows_sdr\patches\iridium_winusb_stream.h"

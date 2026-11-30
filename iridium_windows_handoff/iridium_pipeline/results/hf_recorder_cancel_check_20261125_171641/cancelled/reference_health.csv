@@ -1,0 +1,2 @@
+first_sample_index,fft_samples,sample_time_s,diagnostic_peak_baseband_hz,diagnostic_peak_rf_hz,peak_to_local_median_db,rail_fraction,reference_present,clipped
+0,65536,0.013653125,504929.61834348721,5004929.6183434874,10.06628846862071,0,0,0

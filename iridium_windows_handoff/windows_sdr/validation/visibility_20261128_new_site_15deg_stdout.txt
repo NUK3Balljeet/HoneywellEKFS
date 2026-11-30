@@ -1,0 +1,22 @@
+mask=15 deg 2026-11-28 16:05:00 CST -> 2026-11-28 16:06:44 CST duration=104s maximum=3
+mask=15 deg 2026-11-28 16:15:14 CST -> 2026-11-28 16:15:28 CST duration=14s maximum=3
+mask=15 deg 2026-11-28 18:14:50 CST -> 2026-11-28 18:15:09 CST duration=19s maximum=3
+mask=15 deg 2026-11-28 18:17:24 CST -> 2026-11-28 18:19:14 CST duration=110s maximum=3
+mask=15 deg 2026-11-28 18:35:14 CST -> 2026-11-28 18:35:48 CST duration=34s maximum=3
+mask=15 deg 2026-11-28 20:17:22 CST -> 2026-11-28 20:18:42 CST duration=80s maximum=3
+mask=15 deg 2026-11-28 20:21:11 CST -> 2026-11-28 20:23:00 CST duration=109s maximum=3
+mask=15 deg 2026-11-28 20:37:31 CST -> 2026-11-28 20:37:32 CST duration=1s maximum=3
+mask=15 deg 2026-11-28 20:38:49 CST -> 2026-11-28 20:39:51 CST duration=62s maximum=3
+mask=15 deg 2026-11-28 20:50:08 CST -> 2026-11-28 20:50:34 CST duration=26s maximum=3
+mask=15 deg 2026-11-28 21:02:44 CST -> 2026-11-28 21:03:26 CST duration=42s maximum=3
+mask=15 deg 2026-11-28 21:07:12 CST -> 2026-11-28 21:07:38 CST duration=26s maximum=3
+mask=15 deg 2026-11-28 21:39:15 CST -> 2026-11-28 21:41:54 CST duration=159s maximum=3
+mask=15 deg 2026-11-28 21:42:57 CST -> 2026-11-28 21:47:08 CST duration=251s maximum=3
+mask=15 deg 2026-11-28 22:14:42 CST -> 2026-11-28 22:17:57 CST duration=195s maximum=3
+mask=15 deg 2026-11-28 22:20:48 CST -> 2026-11-28 22:20:51 CST duration=3s maximum=3
+mask=15 deg 2026-11-28 22:24:21 CST -> 2026-11-28 22:26:45 CST duration=144s maximum=3
+mask=15 deg 2026-11-28 22:41:33 CST -> 2026-11-28 22:43:50 CST duration=137s maximum=3
+mask=15 deg 2026-11-28 23:15:18 CST -> 2026-11-28 23:16:42 CST duration=84s maximum=3
+mask=15 deg 2026-11-28 23:19:47 CST -> 2026-11-28 23:21:30 CST duration=103s maximum=4
+mask=15 deg 2026-11-28 23:24:50 CST -> 2026-11-28 23:25:37 CST duration=47s maximum=3
+Catalog objects=80 max_element_age_days_at_start=1.97617 fixed triples >=30s=18

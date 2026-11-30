@@ -1,0 +1,4 @@
+candidate_id,time_s,available_s,rf_frequency_hz,quality_flag,association_status,decoded_satellite_id,norad_id,norad_status,radio_confirmed,association_residual_hz,association_gate_hz,track_id,track_point_index,ekf_status
+62,214.68428754940712,214.776376497,1626122834.4823472,PASS_TONE_COHERENCE,no_active_IRA_seed,,,,0,nan,nan,,,WAITING_FOR_CONFIRMED_IDENTITY_AND_CONTINUITY
+65,219.00425592885375,219.12311649700001,1626122046.640677,PASS_TONE_COHERENCE,no_active_IRA_seed,,,,0,nan,nan,,,WAITING_FOR_CONFIRMED_IDENTITY_AND_CONTINUITY
+73,223.86434683794465,223.97532299700001,1626454529.6978555,REVIEW_BURST_DURATION,measurement_quality_review,,,,0,nan,nan,,,WAITING_FOR_CONFIRMED_IDENTITY_AND_CONTINUITY

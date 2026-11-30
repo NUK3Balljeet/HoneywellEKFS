@@ -1,0 +1,5 @@
+"Algorithm","Hash","Path"
+"SHA256","0A1307BDA7B785C8D4FDA10E797EEC24FB68408D10F7024FAB73F84897F90364","C:\Users\admiin\Desktop\Iridium_Windows_Handoff_20261124\iridium_windows_handoff\BUILD_WINDOWS_HF_RECORDER.ps1"
+"SHA256","7A8AB34BA67E13A1969B93E2F1053F53D18398C26519E087BC35611E265694A3","C:\Users\admiin\Desktop\Iridium_Windows_Handoff_20261124\iridium_windows_handoff\RECORD_WINDOWS_FUNCTION_GENERATOR.ps1"
+"SHA256","F77ED3E1A21F923EFCF9DDDF65EC5F37367D466CBBD533F11B2F73649241A506","C:\Users\admiin\Desktop\Iridium_Windows_Handoff_20261124\iridium_windows_handoff\windows_sdr\analysis_tools\record_hf_reference.cpp"
+"SHA256","20D8DDD41E27A4AB011B4925D6A0BD0C0BB7023F35D4CE1D968949842845E52B","C:\Users\admiin\Desktop\Iridium_Windows_Handoff_20261124\iridium_windows_handoff\windows_sdr\analysis_tools\HfReferenceQuality.h"

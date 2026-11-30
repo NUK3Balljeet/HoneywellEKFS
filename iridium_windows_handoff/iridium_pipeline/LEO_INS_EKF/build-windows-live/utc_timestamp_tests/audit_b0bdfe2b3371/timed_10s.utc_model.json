@@ -1,0 +1,19 @@
+{
+  "capture_id": "timed_10s",
+  "segment_id": "1795243673016825362",
+  "sample_zero_utc_estimate_ns": 1795243673038563569,
+  "nominal_sample_rate_sps": 2048000,
+  "epsilon_initial": 0,
+  "epsilon_dot_initial_per_s": 0,
+  "startup_window_width_ns": 43475733.0000000000036,
+  "startup_window_uniform_sigma_ns": 12550363.0753831480542,
+  "chrony_error_bound_conservative_ns": 9531671,
+  "initial_anchor_heuristic_plusminus_ns": 31269537.5000000000018,
+  "epsilon_assumed_range_ppm": 3,
+  "epsilon_dot_provisional_sigma_per_s": 1e-08,
+  "sample_continuity_proven": false,
+  "timing_quality": "PROVISIONAL_SOFTWARE_ANCHOR;UNCALIBRATED_STARTUP_BOUNDS;USB_CONTINUITY_UNPROVEN;REGRESSION_FIXTURE_USER_SUPPLIED_ANCHOR",
+  "anchor_method": "startup_window_midpoint_assumed_bounds_not_hardware_calibrated",
+  "model_source": "USER_SUPPLIED_TEST_ANCHOR;uncertainty_diagnostics_reconstructed_from_uploaded_sidecars_not_actual_utc_model",
+  "discontinuities": []
+}

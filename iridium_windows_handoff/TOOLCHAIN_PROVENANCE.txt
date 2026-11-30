@@ -1,0 +1,21 @@
+Portable native Windows x64 build snapshot for the operator's own project transfer
+
+Source environment: C:\msys64\ucrt64 on the original development computer.
+Compiler: g++.exe (Rev6, Built by MSYS2 project) 13.1.0.
+Native C++ build programs, their local runtime DLLs, include tree, GCC libraries,
+target libraries and available installed license notices are retained under
+toolchains/ucrt64. Unrelated Python/Tcl package trees and package-manager/machine
+configuration were omitted. This is not an MSYS2 installer or a Linux compiler.
+
+GCC's relative compiler/include/library paths are relocated under this folder.
+Its diagnostic output can still list original build-time fallback prefixes;
+the fresh handoff build uses the copied local programs/libraries first.
+BUILD_AND_TEST_WINDOWS.ps1 explicitly selects this compiler and bundled CMake/
+make and uses Release mode. It changes PATH only in the process and restores it.
+No administrator action or permanent environment change is performed.
+
+Prebuilt project executables retain their adjacent MinGW/FFTW runtime DLLs.
+The original dependency versions were preserved for regression reproducibility,
+not claimed to be the newest versions available. PACKAGE_MANIFEST.csv records
+the exact transferred file bytes. Native SDR drivers/librtlsdr and Python plotting
+packages are separate next-machine setup tasks.

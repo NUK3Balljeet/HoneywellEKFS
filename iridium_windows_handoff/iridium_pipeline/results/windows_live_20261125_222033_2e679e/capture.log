@@ -1,0 +1,51 @@
+Device=Generic RTL2832U OEM
+device_index=0
+windows_time_before:
+Windows UTC accuracy/bound UNKNOWN; explicit provisional opt-in.
+Leap Indicator: 0(no warning)
+Stratum: 5 (secondary reference - syncd by (S)NTP)
+Precision: -23 (119.209ns per tick)
+Root Delay: 0.0591088s
+Root Dispersion: 8.0462718s
+ReferenceId: 0x3A1CE397 (MD5 hash fraction of the IPv6 address: )
+Last Successful Sync Time: 11/25/2026 10:20:25 PM
+Source: time.windows.com,0x9 
+Poll Interval: 10 (1024s)
+
+Phase Offset: 0.2762688s
+ClockRate: 0.0156250s
+State Machine: 1 (Hold)
+Time Source Flags: 4 (IPv6 )
+Server Role: 0 (None)
+Last Sync Error: 0 (The command completed successfully.)
+Time since Last Good Sync Time: 8.8808763s
+
+w32tm_exit=0
+clock_apis=GetSystemTimePreciseAsFileTime Unix ns; QueryPerformanceCounter scaled ns (legacy monotonic_raw column)
+allow_unverified_host_utc=1
+sample_rate=2024000
+center_frequency=1625800000
+gain_db=40
+sample_continuity_proven=false
+queue_blocks=32
+max_lag_seconds=2
+save_iq=1
+max_difference_hz=20
+profile=processing_profile.csv (wall durations, not CPU-only)
+sample_clock_engineering_budget_s=0.10000000000000001
+sample_clock_policy=5s_startup_settling_then_5s_delivery_lower_envelope;no_timestamp_correction;not_calibrated_ADC_time
+windows_capture_activity=system_awake;acquisition_thread_above_normal;session_scoped
+startup_bound_before_fifo_reset_utc_ns=1795666835104204100
+startup_bound_before_fifo_reset_monotonic_ns=105680133137900
+first_callback_utc_ns=1795666835176972200
+first_callback_monotonic_ns=105680205906600
+first_callback_received_samples=131072
+processed_samples=1821600000
+stored_samples=1821600000
+received_samples=1821600000
+max_processing_lag_s=0.065526899999999999
+async_result=0
+interrupted=0
+error=
+sample_clock_monitor_ready=1
+sample_clock_persistent_disagreement_s=-0.0039032324110932493

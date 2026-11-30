@@ -1,0 +1,78 @@
+LIVE SCANNER EFFICIENCY UPDATE
+
+The repeated real-time stops are queue/lag failures in the processing pipeline,
+not evidence that the EKF matrix operations are crashing. Run 155 stopped before
+any EKF update. Desktop replay showed the frequency scanner dominated processing.
+
+What changed:
+  - Cache the existing exact Hann window coefficients.
+  - Cache bin-to-frequency calculations and fixed frequency search indices.
+  - Reuse FFT and noise-estimation scratch buffers.
+  - Copy contiguous IQ spans up to the SAME FFT sample boundaries instead of
+    doing ring indexing and FFT scheduling checks for every individual sample.
+  - Skip local-noise calculations for an already-suppressed frequency peak.
+
+No FFT sizes, hops, signal thresholds, estimator formulas, sample timestamp
+conventions, association rules, EKF equations or queue/lag stop limits changed.
+The latest stage-timing diagnostics are included, even if you did not install
+the earlier timing-only update. Your INI settings, TLEs and saved results are
+not included and will not be replaced.
+
+Measured verification on the Windows development computer:
+  Saved run 02: 119.488 s of IQ; replay 62.3779 s -> 14.4606 s (4.31x faster).
+  Saved run 155: 5.95782 s of IQ; replay 3.17971 s -> 0.847344 s
+    (3.75x faster; medians of three trials per version).
+  Frequency CSVs, sample UTC, Channel 3 associations, identity seeds, Doppler
+    innovations and EKF positions match byte for byte on both recordings.
+  All 190 demodulated frame payloads match (168 + 22).
+  Same 179 + 22 phase measurements and same 20 + 1 IRA packet payloads.
+  Same 39 accepted EKF updates on run 02; zero on run 155.
+  Small float decoder diagnostic differences also occur across repeats of the
+    original binary: maximum 0.000028 Hz / 0.000027 dB / 1 ns in these runs.
+  All 21 CTest suites pass, including the new frozen-reference scanner test.
+
+These are HOST replay timings. Live USB acquisition, Pi storage performance,
+hardware continuity and Pi scheduling were not benchmarked. Faster desktop
+replay does not prove that every Pi block will meet its deadline or that the
+position estimate will converge. The raw recordings and old results are intact.
+
+INSTALL ON THE PI:
+
+Copy live_scanner_efficiency_update.zip to your Pi. From your EXISTING
+iridium_pipeline directory, extract it into that same directory, replacing
+the five source/header files and the accompanying documentation:
+
+  unzip -o /path/to/live_scanner_efficiency_update.zip -d .
+  bash build_pi_live.sh
+
+The ZIP's entries start with include/ and LEO_INS_EKF/; do not extract into an
+additional nested iridium_pipeline subdirectory. Wait for a successful build
+before running. Replacing source files without rebuilding changes nothing in
+the executable.
+
+Start with a short trial, preserving the sample rate that decoded IRA packets:
+
+  ./LEO_INS_EKF/build-pi-live/live_stationary_navigation \
+    --config LEO_INS_EKF/config/stationary_no_imu.ini \
+    --tle-dir LEO_INS_EKF/satellite_orbits/tle_data \
+    --output results/live_stationary_159 \
+    --seconds 180 --sample-rate 2024000 \
+    --frequency 1626250000 --gain 40 \
+    --queue-blocks 32 --max-lag-seconds 2
+
+Use another NEW output name if 159 already exists. Keep your corrected negative
+longitude in stationary_no_imu.ini. The 32-block queue provides limited transient
+headroom; it does not solve sustained excess processing. At this sample rate,
+each 131072-sample input block represents 64.76 ms. Processing must sustain that
+average budget and completion lag must stay below the configured guard.
+
+Afterward preserve/send:
+  processing_profile.csv
+  capture.log
+  capture.metadata.json
+  live_status.csv
+
+The profile distinguishes scanner/estimator time, packet decoding plus seeding,
+Channel 3/orbit/EKF work, raw/timing writes and status/flush waits. It retains a
+failing block when available. Queue overruns can occur between completed blocks;
+their overall stop reason is recorded in capture.log.

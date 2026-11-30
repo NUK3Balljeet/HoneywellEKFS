@@ -1,0 +1,9 @@
+HOST DESKTOP ONLY; NOT PI TIMINGS
+Same scanner and candidate analysis; this breakdown omits frequency-audit CSV formatting/writes.
+scanner_seconds=27.675321399999923
+candidate_analysis_seconds=6.0364913999999494
+scanner_outside_candidate_analysis_seconds=21.638829999999974
+u8_conversion_seconds=0.15496679999999941
+candidate_count=10111
+phase_rows_reproduced=341
+maximum_phase_RF_difference_hz=0

@@ -1,0 +1,4 @@
+windows_live_20261124_163416_029709: WOULD_STOP sample_s=80.8191 persistent_disagreement_s=0.100213
+windows_live_20261124_204659_c99af5: WOULD_STOP sample_s=48.2454 persistent_disagreement_s=0.100116
+windows_live_20261124_210647_c046dc: WOULD_STOP sample_s=64.1113 persistent_disagreement_s=0.100558
+timing_baseline_20261125_003116: NO_PERSISTENT_DELIVERY_DISAGREEMENT; not ADC continuity proof

@@ -1,0 +1,48 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Animation browser checks</title>
+<h1>Offline animation browser checks</h1><pre id="results">RUNNING</pre>
+<iframe id="preview" title="Animation under verification" style="width:1000px;height:850px"></iframe>
+<script>
+// Local development harness: exercises the actual generated pages in a browser.
+const root='../results/review_20261117/';
+const runs=[['capture_ira_10min_nominal_utc',3],['capture_ira_5min_position_fitted_time',2],
+ ['capture_ira_10min_position_fitted_time',3],['capture_ira_5min_nominal_utc',0]];
+const results=[];let index=0;
+function check(condition,message){if(!condition)throw new Error(message);}
+const iframe=document.getElementById('preview');
+iframe.onload=()=>{
+ try{
+  const w=iframe.contentWindow,d=iframe.contentDocument,api=w.orbitAnimation;
+  check(!!api,'Animation initialized');
+  const payload=JSON.parse(d.getElementById('scene-data').textContent);
+  check(api.snapshot.satellites===runs[index][1],'Expected satellite count');
+  check(api.snapshot.width>0 && api.snapshot.height>0,'Canvas has positive dimensions');
+  const firstTime=api.snapshot.time;
+  if(api.snapshot.playing)d.getElementById('play').click();
+  check(!api.snapshot.playing,'Pause control');
+  const slider=d.getElementById('time');slider.value=payload.duration/2;
+  slider.dispatchEvent(new w.Event('input',{bubbles:true}));
+  check(api.snapshot.time===payload.duration/2,'Seek midpoint');
+  const expected=payload.satellites.map(s=>s.rows.find(row=>row[0]===payload.duration/2));
+  api.snapshot.positions.forEach((p,i)=>p.values.forEach((v,j)=>check(Math.abs(v-expected[i][j])<1e-10,'Midpoint matches exported state')));
+  check(d.getElementById('elapsed').textContent.startsWith((payload.duration/2).toFixed(1)),'Readout follows slider');
+  slider.value=payload.duration;slider.dispatchEvent(new w.Event('input',{bubbles:true}));
+  check(api.snapshot.time===payload.duration,'Seek final state');
+  api.snapshot.positions.forEach((p,i)=>p.values.forEach((v,j)=>check(Math.abs(v-payload.satellites[i].rows.at(-1)[j])<1e-10,'Final position matches exported state')));
+  const initialZoom=api.snapshot.zoom;
+  d.getElementById('globe').dispatchEvent(new w.WheelEvent('wheel',{deltaY:-100,cancelable:true}));
+  check(api.snapshot.zoom>initialZoom,'Zoom control');
+  d.getElementById('reset').click();check(api.snapshot.zoom===1,'Receiver view reset');
+  check(w.eval('visible(receiver)'),'Receiver visible in receiver view');
+  check(!w.eval('visible(receiver.map(v=>-v))'),'Far-side surface hidden by ellipsoid');
+  check(!w.eval('visible(view.map(v=>-1.12*v))'),'Far-side satellite hidden by ellipsoid');
+  d.getElementById('restart').click();check(api.snapshot.time===0 && api.snapshot.playing,'Restart playback');
+  d.getElementById('speed').value='60';
+  check(Number(d.getElementById('speed').value)===60,'Playback speed selection');
+  results.push({run:runs[index][0],result:'PASS',satellites:api.snapshot.satellites,checks:12});
+ }catch(error){results.push({run:runs[index][0],result:'FAIL',message:String(error)});}
+ index++;
+ if(index<runs.length)iframe.src=root+runs[index][0]+'/plots/globe_animation.html';
+ else{document.getElementById('results').textContent=JSON.stringify({passed:results.every(r=>r.result==='PASS'),runs:results},null,2);document.title=results.every(r=>r.result==='PASS')?'PASS: animation checks':'FAIL: animation checks';}
+};
+iframe.src=root+runs[0][0]+'/plots/globe_animation.html';
+</script></html>

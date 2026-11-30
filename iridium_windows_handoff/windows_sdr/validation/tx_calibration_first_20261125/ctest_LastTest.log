@@ -1,0 +1,781 @@
+Start testing: Nov 25 21:46 Central Standard Time
+----------------------------------------------------------
+1/27 Testing: SdrUtc
+1/27 Test: SdrUtc
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestSdrUtc.exe"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"SdrUtc" start time: Nov 25 21:46 Central Standard Time
+Output:
+----------------------------------------------------------
+PASS A sample zero preserves all three supplied integer anchors exactly
+PASS B 2048000 samples add exactly one integer second
+PASS C FFT window uses 511.5 and round-to-nearest nanoseconds
+PASS D real block counters and midpoint times are continuous and increasing
+PASS E capture identity prevents accidental cross-recording anchor reuse
+PASS F oscillator sign stable quadratic and independent drift reference
+PASS G missing anchors invalid formats rates indices and malformed JSON fail clearly
+PASS H integer nanoseconds survive JSON ISO CSV and large Unix epochs
+PASS I heuristic anchor and oscillator uncertainties keep provenance and components
+PASS FIR support and nonuniform OLS effective times map to original IQ
+PASS indexed live callbacks share scanner timing without per-burst resets
+PASS EKF handoff uses sample UTC and preserves sign and synchronization policy
+12 checks passed; 0 failed
+<end of output>
+Test time =   0.37 sec
+----------------------------------------------------------
+Test Passed.
+"SdrUtc" end time: Nov 25 21:46 Central Standard Time
+"SdrUtc" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/27 Testing: UtcBlockAudit
+2/27 Test: UtcBlockAudit
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/deps/cmake-3.31.6-windows-x86_64/bin/cmake.exe" "-DTEST_EXE=C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestSdrUtc.exe" "-DAUDIT_EXE=C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/sdr_timestamp_audit.exe" "-DINPUT=C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/../../sdr_timing" "-DOUTPUT=C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/utc_timestamp_tests" "-P" "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/tests/TestUtcAudit.cmake"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"UtcBlockAudit" start time: Nov 25 21:46 Central Standard Time
+Output:
+----------------------------------------------------------
+-- All three uploaded block timelines audited with separate regression anchors; no raw IQ required
+<end of output>
+Test time =   0.24 sec
+----------------------------------------------------------
+Test Passed.
+"UtcBlockAudit" end time: Nov 25 21:46 Central Standard Time
+"UtcBlockAudit" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/27 Testing: LiveCaptureMock
+3/27 Test: LiveCaptureMock
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/deps/cmake-3.31.6-windows-x86_64/bin/cmake.exe" "-DEXE=C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/MockTimedCapture.exe" "-DOUTPUT=C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/utc_timestamp_tests" "-P" "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/tests/TestLiveCapture.cmake"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"LiveCaptureMock" start time: Nov 25 21:46 Central Standard Time
+Output:
+----------------------------------------------------------
+-- Original async callback with mock driver: continuous counter, live DSP, startup model, output files and overwrite guard passed; no hardware tested
+<end of output>
+Test time =   6.52 sec
+----------------------------------------------------------
+Test Passed.
+"LiveCaptureMock" end time: Nov 25 21:46 Central Standard Time
+"LiveCaptureMock" time elapsed: 00:00:06
+----------------------------------------------------------
+
+4/27 Testing: UtcFrequencyCli
+4/27 Test: UtcFrequencyCli
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/deps/cmake-3.31.6-windows-x86_64/bin/cmake.exe" "-DFREQUENCY_EXE=C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestFrequencyCliProgram.exe" "-DTEST_EXE=C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestSdrUtc.exe" "-DIQ_FIXTURE=C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/../tests/fixtures/ira_u8.iq" "-DOUTPUT=C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/utc_timestamp_tests" "-P" "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/tests/TestUtcFrequencyCli.cmake"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"UtcFrequencyCli" start time: Nov 25 21:46 Central Standard Time
+Output:
+----------------------------------------------------------
+Frequency CLI sample/UTC reconstruction passed for 8 estimator outputs
+-- Production frequency CLI timestamps each estimator and refuses conflicting sample-rate metadata; fixture UTC explicitly synthetic
+<end of output>
+Test time =   0.34 sec
+----------------------------------------------------------
+Test Passed.
+"UtcFrequencyCli" end time: Nov 25 21:46 Central Standard Time
+"UtcFrequencyCli" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/27 Testing: StatePropagation
+5/27 Test: StatePropagation
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestStatePropagation.exe"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"StatePropagation" start time: Nov 25 21:46 Central Standard Time
+Output:
+----------------------------------------------------------
+PASS zero relative rotation and stationary ECEF balance
+PASS constant body angular rate uses Hamilton left/right rotations
+PASS bias correction changes acceleration in the correct direction
+PASS Gauss-Markov decay and oscillator deterministic drift
+PASS quaternion sign and scalar-first interface
+PASS WGS84 and NED round trips including poles
+6 checks passed; 0 failed
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"StatePropagation" end time: Nov 25 21:46 Central Standard Time
+"StatePropagation" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/27 Testing: Jacobians
+6/27 Test: Jacobians
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestJacobians.exe"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"Jacobians" start time: Nov 25 21:46 Central Standard Time
+Output:
+----------------------------------------------------------
+PASS complete F finite differences, RW and GM, manifold attitude
+PASS analytic J2 plus centrifugal gravity gradient
+PASS full F agrees with finite differences of implemented nominal flow
+PASS Doppler receiver position velocity and oscillator derivatives
+PASS satellite six-state sensitivity
+PASS magnetic attitude and optional spatial-gradient Jacobians
+PASS ellipsoidal altitude and bias Jacobians
+PASS left attitude injection and exact local covariance reset
+8 checks passed; 0 failed
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"Jacobians" end time: Nov 25 21:46 Central Standard Time
+"Jacobians" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/27 Testing: Covariance
+7/27 Test: Covariance
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestCovariance.exe"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"Covariance" start time: Nov 25 21:46 Central Standard Time
+Output:
+----------------------------------------------------------
+PASS zero dynamics gives Phi=I and Qd=L*dt
+PASS integrated random walk has exact dt^3/3 cross covariance
+PASS scalar Gauss-Markov exact noise integral
+PASS PSD validation detects small invalid frequency block
+PASS recursive no-satellite covariance remains symmetric PSD
+PASS noise dimensions rotations and continuous PSD
+PASS missing noise P and GM correlation time rejected
+PASS failed reinitialization cannot corrupt an existing filter
+8 checks passed; 0 failed
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"Covariance" end time: Nov 25 21:46 Central Standard Time
+"Covariance" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/27 Testing: MeasurementUpdates
+8/27 Test: MeasurementUpdates
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestMeasurementUpdates.exe"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"MeasurementUpdates" start time: Nov 25 21:46 Central Standard Time
+Output:
+----------------------------------------------------------
+PASS receding satellite is negative Doppler; positive RX bias adds Hz
+PASS barometer subtracts estimated error and keeps reset covariance
+PASS Doppler update reduces oscillator error
+PASS magnetic vector update reduces attitude error
+PASS missing orbit covariance rejected; validated alternative allowed
+PASS validated total Doppler R replaces component sum
+PASS unconfigured gates do not accept measurements
+PASS invalid Doppler prerequisites individually rejected
+PASS magnetic calibration reference covariance and datum safeguards
+PASS NIS outlier rejected without state correction
+PASS calibration and pressure conversion helpers require explicit data
+PASS SGP4 backend explicitly unavailable
+12 checks passed; 0 failed
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"MeasurementUpdates" end time: Nov 25 21:46 Central Standard Time
+"MeasurementUpdates" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/27 Testing: InputTiming
+9/27 Test: InputTiming
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestInputTiming.exe"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"InputTiming" start time: Nov 25 21:46 Central Standard Time
+Output:
+----------------------------------------------------------
+PASS external observation between IMU samples uses preceding IMU
+PASS new IMU is not used retroactively
+PASS unsupported delayed data rejected with state rollback
+PASS mismatched sensor/event timestamps refused
+PASS no prior IMU and over-age IMU both refused
+PASS ordered input handoff handles wait EOF and equal-time events
+PASS unsynchronized UTC disables Doppler only
+PASS multiple same-time Doppler observations supported
+8 checks passed; 0 failed
+<end of output>
+Test time =   0.06 sec
+----------------------------------------------------------
+Test Passed.
+"InputTiming" end time: Nov 25 21:46 Central Standard Time
+"InputTiming" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/27 Testing: MeasuredParameters
+10/27 Test: MeasuredParameters
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestMeasuredParameters.exe" "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/config/Honeywell_Static_EKF_Statistics.csv"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"MeasuredParameters" start time: Nov 25 21:46 Central Standard Time
+Output:
+----------------------------------------------------------
+PASS all snapshot numbers and units match the compiled measured profile
+PASS measured covariances PSD and sigma squared agrees with diagonal
+PASS proper mounting retains all cross-axis covariance
+PASS provisional gyro bias removes Earth rate in the capture frame
+PASS empirical magnetic fallback equals explicit rotated body R
+PASS unverified empirical covariance or absent mounting cannot enable correction
+PASS soft iron is applied once after sensor-to-body covariance rotation
+PASS active V5 calibration leaves unrelated deployment references unconfigured
+PASS observed gap sizes still use actual event elapsed time
+9 checks passed; 0 failed
+<end of output>
+Test time =   0.07 sec
+----------------------------------------------------------
+Test Passed.
+"MeasuredParameters" end time: Nov 25 21:46 Central Standard Time
+"MeasuredParameters" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/27 Testing: NoiseAnalysis
+11/27 Test: NoiseAnalysis
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestNoiseAnalysis.exe"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"NoiseAnalysis" start time: Nov 25 21:46 Central Standard Time
+Output:
+----------------------------------------------------------
+PASS white likelihood reproduces ordinary sample ML mean and variance
+PASS irregular OU and RW GLS likelihoods equal dense covariance
+PASS one-sided Hann PSD integrates to window-weighted signal variance
+PASS gap-aware Welch recovers white q without bridging acquisition gaps
+PASS known irregular stationary OU plus white noise parameters recovered
+PASS known irregular random walk driving PSD recovered
+PASS bad timestamps and unsupported spectral windows rejected
+PASS spike sensitivity flags excursions without modifying primary data
+8 checks passed; 0 failed
+<end of output>
+Test time =  12.89 sec
+----------------------------------------------------------
+Test Passed.
+"NoiseAnalysis" end time: Nov 25 21:46 Central Standard Time
+"NoiseAnalysis" time elapsed: 00:00:12
+----------------------------------------------------------
+
+12/27 Testing: LongCalibration
+12/27 Test: LongCalibration
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestLongCalibration.exe"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"LongCalibration" start time: Nov 25 21:46 Central Standard Time
+Output:
+----------------------------------------------------------
+PASS supported rollover and missing IDs preserve elapsed time
+PASS clock resets duplicate IDs and repeated ticks rejected
+PASS exact OU average kernel equals direct covariance sums
+PASS exact RW average kernel equals direct min-time covariance
+PASS block-average OU RW likelihood and temperature GLS equal dense covariance
+PASS all samples retained by occupied actual-time bins
+PASS known OU plus temperature process recovered from irregular block averages
+PASS RW driving PSD retains profile uncertainty at zero white variance boundary
+PASS calibration bundle candidates cannot silently configure production
+9 checks passed; 0 failed
+<end of output>
+Test time =   0.85 sec
+----------------------------------------------------------
+Test Passed.
+"LongCalibration" end time: Nov 25 21:46 Central Standard Time
+"LongCalibration" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/27 Testing: FirstDraftCalibration
+13/27 Test: FirstDraftCalibration
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestFirstDraftCalibration.exe"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"FirstDraftCalibration" start time: Nov 25 21:46 Central Standard Time
+Output:
+----------------------------------------------------------
+ACTIVE provisional profile=HoneywellV5FirstDraft_20261117 (user-selected; not certified)
+B_A0=-0.21344585646256589  0.10562728357143532 0.025344754712728346 m/s^2
+B_G0=-0.00015757995154609496 -3.8749138851560354e-05 -4.5406232185103872e-05 rad/s
+Q_A=6.2128699544331315e-06 4.6824972295641439e-06 8.6562391138500528e-06 m^2/s^3
+Q_G=8.5850171849114335e-08 1.8459421561297898e-07 1.8072518736373158e-07 rad^2/s
+Q_BA=9.2784473056125823e-10 1.3465088988031553e-09 1.3190611983515626e-09 m^2/s^5
+Q_BG=1.0145819295939582e-11 3.3095684585050996e-11 4.1039185420696204e-11 rad^2/s^3
+TAU_A=892.43320142444793 423.46451157028105  804.9798548684231 s
+SIGMA_BA2=4.1401972165979398e-07 2.8509936657835755e-07 5.3090884600580459e-07 m^2/s^4
+accel_mean_target=-0.21344585646256589  0.10562728357143532 0.025344754712728346 m/s^2
+gyro_model=random_walk; accel_model=gauss_markov; baro_model=random_walk
+TAU_G=not_applicable; SIGMA_BG2_LATENT=not_applicable
+Q_H=0.00065433391357450858 m^2/s; R_H=0.00028042025769192935 m^2
+GRAVITY_REFERENCE=9.7999999999999989 m/s^2 (offset provenance only; ECEF gravity unchanged)
+GYRO_MINUTE_VARIANCE=9.3191042381346284e-10 2.5903956070558481e-09 2.4261575406003499e-09 rad^2/s^2 (diagnostic only)
+BARO_GM_ALTERNATIVE inactive: tau_s=525.87411609578066 sigma2_m2=0.28251857229258315 q_m2_s=0.0010744722497090019
+PASS all exact supplied constants reach the active deployment profile
+PASS active profiles initialize IMU biases and provisional oscillator without changing position
+PASS profile preserves supplied full covariance and other tuning
+PASS per-axis GM reverts to measured nonzero mean and gyro stays RW
+PASS full F G Qc use correct 18-state 15-noise ordering
+PASS Van Loan bias increments equal analytic GM RW covariances
+PASS live covariance propagation adds bias diffusion exactly once
+PASS corrected specific force retains gravity and propagation applies it once
+PASS barometer uses R_H and height plus bias sign
+ACTUAL initialized EKF bias states: ba=-0.21344585646256589  0.10562728357143532 0.025344754712728346 bg=-0.00015757995154609496 -3.8749138851560354e-05 -4.5406232185103872e-05
+PASS Doppler updates evolving IMU biases instead of resetting corrections
+PASS CSV uses raw accel converts gyro once preserves rollover and cached baro
+PASS CSV never invents absolute altitude datum or accepts invalid clocks
+PASS inconsistent GM inputs are rejected without changing supplied PSDs
+13 checks passed; 0 failed
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"FirstDraftCalibration" end time: Nov 25 21:46 Central Standard Time
+"FirstDraftCalibration" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/27 Testing: OscillatorParameters
+14/27 Test: OscillatorParameters
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestOscillatorParameters.exe"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"OscillatorParameters" start time: Nov 25 21:46 Central Standard Time
+Output:
+----------------------------------------------------------
+PASS deployed oscillator assumptions and all state/noise indices
+PASS actual initialization replaces placeholder means with calibration and startup covariance
+PASS generic callers retain their initial states and explicit full P0
+PASS priors and PSDs remain replaceable without altering models
+PASS Van Loan equals exact two-noise oscillator Q for variable seconds
+PASS substepped propagation retains stochastic growth at zero mean
+PASS oscillator profile preserves all other F G and Qc entries
+7 checks passed; 0 failed
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"OscillatorParameters" end time: Nov 25 21:46 Central Standard Time
+"OscillatorParameters" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/27 Testing: OscillatorCalibration
+15/27 Test: OscillatorCalibration
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestOscillatorCalibration.exe" "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/config/rtl_sdr_hf_provisional_20261125.ini" "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/oscillator_calibration_tests"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"OscillatorCalibration" start time: Nov 25 21:46 Central Standard Time
+Output:
+----------------------------------------------------------
+PASS explicit profile initializes the real filter with correct units and preserved position prior
+PASS profile selection is explicit and paths resolve relative to settings
+PASS invalid profile and conflicting covariance fail before filter initialization
+3 checks passed; 0 failed
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Passed.
+"OscillatorCalibration" end time: Nov 25 21:46 Central Standard Time
+"OscillatorCalibration" time elapsed: 00:00:00
+----------------------------------------------------------
+
+16/27 Testing: StationaryNoImu
+16/27 Test: StationaryNoImu
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestStationaryNoImu.exe"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"StationaryNoImu" start time: Nov 25 21:46 Central Standard Time
+Output:
+----------------------------------------------------------
+PASS no IMU parameters or hold policy required in explicit stationary mode
+PASS stationary propagation holds position and evolves oscillator without fake IMU
+PASS known height is optional, stationary only and uses ellipsoidal metres
+PASS height projection transports full covariance with its numerical Jacobian
+PASS height stays fixed during horizontal Doppler correction and gaps
+PASS inactive covariance and velocity constraints are enforced
+PASS unexpected sensor or delayed frame rolls back stationary event
+Synthetic stationary initial error=1157.58 m final error=0.13741 m
+PASS diverse synthetic Doppler geometry corrects displaced stationary seed
+8 checks passed; 0 failed
+<end of output>
+Test time =   0.23 sec
+----------------------------------------------------------
+Test Passed.
+"StationaryNoImu" end time: Nov 25 21:46 Central Standard Time
+"StationaryNoImu" time elapsed: 00:00:00
+----------------------------------------------------------
+
+17/27 Testing: StationaryReplayCli
+17/27 Test: StationaryReplayCli
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/deps/cmake-3.31.6-windows-x86_64/bin/cmake.exe" "-DREPLAY=C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/stationary_doppler_ekf.exe" "-DFIXTURE_WRITER=C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestStationaryNoImu.exe" "-DOUTPUT=C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/stationary_cli_fixture" "-P" "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/tests/TestStationaryReplay.cmake"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"StationaryReplayCli" start time: Nov 25 21:46 Central Standard Time
+Output:
+----------------------------------------------------------
+-- Stationary replay CLI: valid outputs, reception-time sorting, no overwrite, explicit assumptions and invalid-settings guards passed
+-- Fixed-height stationary CLI: all 180 actual state outputs remain at 100 m WGS84 ellipsoidal height
+<end of output>
+Test time =   0.97 sec
+----------------------------------------------------------
+Test Passed.
+"StationaryReplayCli" end time: Nov 25 21:46 Central Standard Time
+"StationaryReplayCli" time elapsed: 00:00:00
+----------------------------------------------------------
+
+18/27 Testing: LivePlatform
+18/27 Test: LivePlatform
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestLivePlatform.exe"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"LivePlatform" start time: Nov 25 21:46 Central Standard Time
+Output:
+----------------------------------------------------------
+PASS platform conversions, overflow, native clocks and unknown UTC provenance; no hardware claim
+<end of output>
+Test time =   0.07 sec
+----------------------------------------------------------
+Test Passed.
+"LivePlatform" end time: Nov 25 21:46 Central Standard Time
+"LivePlatform" time elapsed: 00:00:00
+----------------------------------------------------------
+
+19/27 Testing: SampleClock
+19/27 Test: SampleClock
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestSampleClock.exe"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"SampleClock" start time: Nov 25 21:46 Central Standard Time
+Output:
+----------------------------------------------------------
+PASS sample-clock monitor: persistent compression/expansion, transient latency, startup backlog and invalid evidence
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"SampleClock" end time: Nov 25 21:46 Central Standard Time
+"SampleClock" time elapsed: 00:00:00
+----------------------------------------------------------
+
+20/27 Testing: FrequencyScanner
+20/27 Test: FrequencyScanner
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestFrequencyScanner.exe"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"FrequencyScanner" start time: Nov 25 21:46 Central Standard Time
+Output:
+----------------------------------------------------------
+PASS: exact FFT, candidate, IQ-context, analysis and sample-index parity (55 candidate records).
+<end of output>
+Test time =   3.52 sec
+----------------------------------------------------------
+Test Passed.
+"FrequencyScanner" end time: Nov 25 21:46 Central Standard Time
+"FrequencyScanner" time elapsed: 00:00:03
+----------------------------------------------------------
+
+21/27 Testing: LiveStationary
+21/27 Test: LiveStationary
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestLiveStationary.exe"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"LiveStationary" start time: Nov 25 21:46 Central Standard Time
+Output:
+----------------------------------------------------------
+PASS bounded queue preserves indices, drains on close and fails on overflow
+POSITION sample_utc=2026-11-24T00:07:12.320064000Z lat=45.00003212 lon=-93.23994774 height_m=253.6471495 accepted=1 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:13.320064000Z lat=45.00003217 lon=-93.23994773 height_m=253.648339 accepted=2 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:14.320064000Z lat=45.00003221 lon=-93.23994774 height_m=253.6490198 accepted=3 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:15.320064000Z lat=45.00003225 lon=-93.23994774 height_m=253.649574 accepted=4 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:16.320064000Z lat=45.00003229 lon=-93.23994775 height_m=253.6500778 accepted=5 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:17.320064000Z lat=45.00003233 lon=-93.23994776 height_m=253.6505566 accepted=6 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:18.320064000Z lat=45.00003238 lon=-93.23994777 height_m=253.6510209 accepted=7 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:19.320064000Z lat=45.00003242 lon=-93.23994777 height_m=253.6514754 accepted=8 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:20.320064000Z lat=45.00003246 lon=-93.23994778 height_m=253.6519225 accepted=9 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:21.320064000Z lat=45.0000325 lon=-93.23994779 height_m=253.6523628 accepted=10 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:22.320064000Z lat=45.00003254 lon=-93.2399478 height_m=253.6527963 accepted=11 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:23.320064000Z lat=45.00003258 lon=-93.23994781 height_m=253.6532224 accepted=12 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:24.320064000Z lat=45.00003262 lon=-93.23994782 height_m=253.6536401 accepted=13 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:25.320064000Z lat=45.00003266 lon=-93.23994782 height_m=253.6540482 accepted=14 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:26.320064000Z lat=45.00003269 lon=-93.23994783 height_m=253.6544453 accepted=15 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+Stationary WGS84 ellipsoidal height FIXED at 250 m (experimental exact-height assumption).
+POSITION sample_utc=2026-11-24T00:07:12.320064000Z lat=45.00003212 lon=-93.23994774 height_m=250 accepted=1 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:13.320064000Z lat=45.00003217 lon=-93.23994773 height_m=250 accepted=2 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:14.320064000Z lat=45.00003221 lon=-93.23994774 height_m=250 accepted=3 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:15.320064000Z lat=45.00003225 lon=-93.23994774 height_m=250 accepted=4 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:16.320064000Z lat=45.00003229 lon=-93.23994775 height_m=250 accepted=5 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:17.320064000Z lat=45.00003233 lon=-93.23994776 height_m=250 accepted=6 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:18.320064000Z lat=45.00003238 lon=-93.23994777 height_m=250 accepted=7 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:19.320064000Z lat=45.00003242 lon=-93.23994777 height_m=250 accepted=8 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:20.320064000Z lat=45.00003246 lon=-93.23994778 height_m=250 accepted=9 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:21.320064000Z lat=45.0000325 lon=-93.23994779 height_m=250 accepted=10 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:22.320064000Z lat=45.00003254 lon=-93.2399478 height_m=250 accepted=11 [EXPERIMENTAL, NOT ACCURiridium-sniffer: using scalar kernels
+burst_detect: tagged 2 bursts total
+iridium-sniffer: using scalar kernels
+burst_detect: tagged 0 bursts total
+ACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:23.320064000Z lat=45.00003258 lon=-93.23994781 height_m=250 accepted=12 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:24.320064000Z lat=45.00003262 lon=-93.23994782 height_m=250 accepted=13 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:25.320064000Z lat=45.00003266 lon=-93.23994782 height_m=250 accepted=14 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:26.320064000Z lat=45.00003269 lon=-93.23994783 height_m=250 accepted=15 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+PASS causal decoded identity and Channel 3 feed the existing EKF
+PASS live packet stream decodes original known IQ fixture without file rereads
+PASS stage timings include completed and failing stages without fabricated navigation
+4 checks passed; 0 failed
+<end of output>
+Test time =   2.04 sec
+----------------------------------------------------------
+Test Passed.
+"LiveStationary" end time: Nov 25 21:46 Central Standard Time
+"LiveStationary" time elapsed: 00:00:02
+----------------------------------------------------------
+
+22/27 Testing: TransmitterCalibration
+22/27 Test: TransmitterCalibration
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestTransmitterCalibration.exe" "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/transmitter_calibration_tests"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"TransmitterCalibration" start time: Nov 25 21:46 Central Standard Time
+Output:
+----------------------------------------------------------
+PASS receiver/TX common frequency offset is not independently observable
+PASS two qualified tracks freeze only earlier training coefficients
+PASS changing residuals cannot be accepted as a constant satellite bias
+PASS stale calibration tracks cannot qualify alongside a later satellite
+CALIBRATION FIRST: remain at the configured known site; waiting for 2 satellite tracks with independent later validation. No position estimate yet.
+Stationary WGS84 ellipsoidal height FIXED at 279 m (experimental exact-height assumption).
+CALIBRATION FROZEN: effective satellite corrections saved; starting BLIND navigation on new measurements from your configured initial guess.
+POSITION sample_utc=2026-11-24T00:07:44.321088704Z lat=44.9799297 lon=-93.2343712 height_m=279 accepted=1 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:44.321088704Z lat=44.97992963 lon=-93.23436917 height_m=279 accepted=2 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:45.321088704Z lat=44.9799296 lon=-93.23436851 height_m=279 accepted=3 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:45.321088704Z lat=44.97992955 lon=-93.23436719 height_m=279 accepted=4 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:46.321088704Z lat=44.97992952 lon=-93.23436643 height_m=279 accepted=5 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:46.321088704Z lat=44.97992947 lon=-93.23436527 height_m=279 accepted=6 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:47.321088704Z lat=44.97992944 lon=-93.23436449 height_m=279 accepted=7 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:47.321088704Z lat=44.97992939 lon=-93.23436341 height_m=279 accepted=8 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:48.321088704Z lat=44.97992935 lon=-93.23436262 height_m=279 accepted=9 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:48.321088704Z lat=44.9799293 lon=-93.23436161 height_m=279 accepted=10 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:49.321088704Z lat=44.97992926 lon=-93.23436083 height_m=279 accepted=11 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:49.321088704Z lat=44.97992921 lon=-93.23435986 height_m=279 accepted=12 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:50.321088704Z lat=44.97992917 lon=-93.23435909 height_m=279 accepted=13 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:50.321088704Z lat=44.97992912 lon=-93.23435816 height_m=279 accepted=14 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:51.321088704Z lat=44.97992907 lon=-93.23435742 height_m=279 accepted=15 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:51.321088704Z lat=44.97992902 lon=-93.23435652 height_m=279 accepted=16 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:52.321088704Z lat=44.97992898 lon=-93.2343558 height_m=279 accepted=17 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:52.321088704Z lat=44.97992892 lon=-93.23435494 height_m=279 accepted=18 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:53.321088704Z lat=44.97992888 lon=-93.23435424 height_m=279 accepted=19 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:53.321088704Z lat=44.97992882 lon=-93.2343534 height_m=279 accepted=20 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:54.321088704Z lat=44.97992878 lon=-93.23435273 height_m=279 accepted=21 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:54.321088704Z lat=44.97992872 lon=-93.23435193 height_m=279 accepted=22 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:55.321088704Z lat=44.97992868 lon=-93.23435128 height_m=279 accepted=23 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:55.321088704Z lat=44.97992862 lon=-93.23435051 height_m=279 accepted=24 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:56.321088704Z lat=44.97992857 lon=-93.23434988 height_m=279 accepted=25 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:56.321088704Z lat=44.97992852 lon=-93.23434914 height_m=279 accepted=26 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:57.321088704Z lat=44.97992847 lon=-93.23434853 height_m=279 accepted=27 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:57.321088704Z lat=44.97992841 lon=-93.23434782 height_m=279 accepted=28 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:58.321088704Z lat=44.97992837 lon=-93.23434724 height_m=279 accepted=29 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:58.321088704Z lat=44.97992831 lon=-93.23434656 height_m=279 accepted=30 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:59.321088704Z lat=44.97992826 lon=-93.234346 height_m=279 accepted=31 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:59.321088704Z lat=44.9799282 lon=-93.23434535 height_m=279 accepted=32 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:00.321088704Z lat=44.97992816 lon=-93.23434482 height_m=279 accepted=33 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:00.321088704Z lat=44.9799281 lon=-93.23434419 height_m=279 accepted=34 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:01.321088704Z lat=44.97992805 lon=-93.23434368 height_m=279 accepted=35 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:01.321088704Z lat=44.979928 lon=-93.23434309 height_m=279 accepted=36 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:02.321088704Z lat=44.97992795 lon=-93.2343426 height_m=279 accepted=37 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:02.321088704Z lat=44.9799279 lon=-93.23434204 height_m=279 accepted=38 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:03.321088704Z lat=44.97992785 lon=-93.23434157 height_m=279 accepted=39 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:03.321088704Z lat=44.9799278 lon=-93.23434104 height_m=279 accepted=40 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:04.321088704Z lat=44.97992775 lon=-93.23434059 height_m=279 accepted=41 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:04.321088704Z lat=44.9799277 lon=-93.23434009 height_m=279 accepted=42 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:05.321088704Z lat=44.97992765 lon=-93.23433967 height_m=279 accepted=43 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:05.321088704Z lat=44.9799276 lon=-93.23433919 height_m=279 accepted=44 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:06.321088704Z lat=44.97992756 lon=-93.2343388 height_m=279 accepted=45 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:06.321088704Z lat=44.97992751 lon=-93.23433835 height_m=279 accepted=46 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:07.321088704Z lat=44.97992747 lon=-93.23433797 height_m=279 accepted=47 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:07.321088704Z lat=44.97992742 lon=-93.23433755 height_m=279 accepted=48 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:08.321088704Z lat=44.97992738 lon=-93.2343372 height_m=279 accepted=49 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:08.321088704Z lat=44.97992733 lon=-93.23433681 height_m=279 accepted=50 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:09.321088704Z lat=44.97992729 lon=-93.23433648 height_m=279 accepted=51 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:09.321088704Z lat=44.97992724 lon=-93.23433612 height_m=279 accepted=52 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:10.321088704Z lat=44.97992721 lon=-93.23433581 height_m=279 accepted=53 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:10.321088704Z lat=44.97992716 lon=-93.23433548 height_m=279 accepted=54 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:11.321088704Z lat=44.97992713 lon=-93.23433519 height_m=279 accepted=55 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:11.321088704Z lat=44.97992709 lon=-93.23433489 height_m=279 accepted=56 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:12.321088704Z lat=44.97992705 lon=-93.23433463 height_m=279 accepted=57 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:12.321088704Z lat=44.97992701 lon=-93.23433435 height_m=279 accepted=58 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:13.321088704Z lat=44.97992698 lon=-93.23433411 height_m=279 accepted=59 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:13.321088704Z lat=44.97992695 lon=-93.23433386 height_m=279 accepted=60 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:14.321088704Z lat=44.97992692 lon=-93.23433364 height_m=279 accepted=61 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:14.321088704Z lat=44.97992689 lon=-93.23433342 height_m=279 accepted=62 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:15.321088704Z lat=44.97992686 lon=-93.23433323 height_m=279 accepted=63 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:15.321088704Z lat=44.97992683 lon=-93.23433304 height_m=279 accepted=64 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:16.321088704Z lat=44.9799268 lon=-93.23433286 height_m=279 accepted=65 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:16.321088704Z lat=44.97992678 lon=-93.2343327 height_m=279 accepted=66 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:17.321088704Z lat=44.97992676 lon=-93.23433254 height_m=279 accepted=67 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:17.321088704Z lat=44.97992674 lon=-93.23433241 height_m=279 accepted=68 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:18.321088704Z lat=44.97992672 lon=-93.23433228 height_m=279 accepted=69 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:18.321088704Z lat=44.9799267 lon=-93.23433217 height_m=279 accepted=70 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:19.321088704Z lat=44.97992668 lon=-93.23433206 height_m=279 accepted=71 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:19.321088704Z lat=44.97992667 lon=-93.23433199 height_m=279 accepted=72 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:20.321088704Z lat=44.97992665 lon=-93.2343319 height_m=279 accepted=73 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:20.321088704Z lat=44.97992665 lon=-93.23433185 height_m=279 accepted=74 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:21.321088704Z lat=44.97992664 lon=-93.23433178 height_m=279 accepted=75 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:21.321088704Z lat=44.97992663 lon=-93.23433176 height_m=279 accepted=76 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:22.321088704Z lat=44.97992662 lon=-93.23433172 height_m=279 accepted=77 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:22.321088704Z lat=44.97992663 lon=-93.23433173 height_m=279 accepted=78 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:23.321088704Z lat=44.97992662 lon=-93.2343317 height_m=279 accepted=79 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:23.321088704Z lat=44.97992663 lon=-93.23433174 height_m=279 accepted=80 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:24.321088704Z lat=44.97992663 lon=-93.23433174 height_m=279 accepted=81 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:24.321088704Z lat=44.97992664 lon=-93.2343318 height_m=279 accepted=82 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:25.321088704Z lat=44.97992664 lon=-93.23433182 height_m=279 accepted=83 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:25.321088704Z lat=44.97992666 lon=-93.23433191 height_m=279 accepted=84 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:26.321088704Z lat=44.97992667 lon=-93.23433195 height_m=279 accepted=85 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:26.321088704Z lat=44.97992669 lon=-93.23433208 height_m=279 accepted=86 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:27.321088704Z lat=44.9799267 lon=-93.23433214 height_m=279 accepted=87 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:27.321088704Z lat=44.97992673 lon=-93.23433229 height_m=279 accepted=88 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:28.321088704Z lat=44.97992675 lon=-93.23433237 height_m=279 accepted=89 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:28.321088704Z lat=44.97992679 lon=-93.23433255 height_m=279 accepted=90 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:29.321088704Z lat=44.97992681 lon=-93.23433265 height_m=279 accepted=91 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:29.321088704Z lat=44.97992685 lon=-93.23433286 height_m=279 accepted=92 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:30.321088704Z lat=44.97992688 lon=-93.23433299 height_m=279 accepted=93 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:30.321088704Z lat=44.97992693 lon=-93.23433322 height_m=279 accepted=94 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:31.321088704Z lat=44.97992696 lon=-93.23433337 height_m=279 accepted=95 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:31.321088704Z lat=44.97992701 lon=-93.23433363 height_m=279 accepted=96 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:32.321088704Z lat=44.97992705 lon=-93.2343338 height_m=279 accepted=97 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:32.321088704Z lat=44.97992711 lon=-93.23433409 height_m=279 accepted=98 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:33.321088704Z lat=44.97992715 lon=-93.23433429 height_m=279 accepted=99 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:33.321088704Z lat=44.97992723 lon=-93.23433461 height_m=279 accepted=100 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:34.321088704Z lat=44.97992727 lon=-93.23433482 height_m=279 accepted=101 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:34.321088704Z lat=44.97992735 lon=-93.23433517 height_m=279 accepted=102 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:35.321088704Z lat=44.97992741 lon=-93.2343354 height_m=279 accepted=103 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:35.321088704Z lat=44.97992749 lon=-93.23433578 height_m=279 accepted=104 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:36.321088704Z lat=44.97992755 lon=-93.23433604 height_m=279 accepted=105 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:36.321088704Z lat=44.97992765 lon=-93.23433644 height_m=279 accepted=106 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:37.321088704Z lat=44.97992771 lon=-93.23433672 height_m=279 accepted=107 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:37.321088704Z lat=44.97992782 lon=-93.23433715 height_m=279 accepted=108 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:38.321088704Z lat=44.97992789 lon=-93.23433746 height_m=279 accepted=109 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:38.321088704Z lat=44.97992801 lon=-93.23433791 height_m=279 accepted=110 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:39.321088704Z lat=44.97992808 lon=-93.23433824 height_m=279 accepted=111 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:39.321088704Z lat=44.97992821 lon=-93.23433873 height_m=279 accepted=112 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:40.321088704Z lat=44.97992829 lon=-93.23433908 height_m=279 accepted=113 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:40.321088704Z lat=44.97992843 lon=-93.23433959 height_m=279 accepted=114 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:41.321088704Z lat=44.97992852 lon=-93.23433996 height_m=279 accepted=115 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:41.321088704Z lat=44.97992866 lon=-93.2343405 height_m=279 accepted=116 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:42.321088704Z lat=44.97992876 lon=-93.2343409 height_m=279 accepted=117 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:42.321088704Z lat=44.97992891 lon=-93.23434147 height_m=279 accepted=118 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:43.321088704Z lat=44.97992902 lon=-93.23434189 height_m=279 accepted=119 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:43.321088704Z lat=44.97992919 lon=-93.23434249 height_m=279 accepted=120 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:44.321088704Z lat=44.9799293 lon=-93.23434292 height_m=279 accepted=121 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:44.321088704Z lat=44.97992948 lon=-93.23434355 height_m=279 accepted=122 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:45.321088704Z lat=44.9799296 lon=-93.23434401 height_m=279 accepted=123 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:45.321088704Z lat=44.97992979 lon=-93.23434467 height_m=279 accepted=124 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:46.321088704Z lat=44.97992991 lon=-93.23434516 height_m=279 accepted=125 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:46.321088704Z lat=44.97993012 lon=-93.23434584 height_m=279 accepted=126 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+PASS live calibration is separate from offset-seeded navigation and exports replay evidence
+5 checks passed; 0 failed
+Synthetic live output=C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/transmitter_calibration_tests\103651991725300\live
+<end of output>
+Test time =   1.48 sec
+----------------------------------------------------------
+Test Passed.
+"TransmitterCalibration" end time: Nov 25 21:46 Central Standard Time
+"TransmitterCalibration" time elapsed: 00:00:01
+----------------------------------------------------------
+
+23/27 Testing: TransmitterCalibrationReplay
+23/27 Test: TransmitterCalibrationReplay
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/deps/cmake-3.31.6-windows-x86_64/bin/cmake.exe" "-DTEST_EXE=C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestTransmitterCalibration.exe" "-DREPLAY=C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/stationary_doppler_ekf.exe" "-DOUTPUT=C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/transmitter_calibration_tests" "-P" "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/tests/TestTransmitterReplay.cmake"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"TransmitterCalibrationReplay" start time: Nov 25 21:46 Central Standard Time
+Output:
+----------------------------------------------------------
+-- PASS frozen-table replay reproduces live calibration-first navigation
+
+<end of output>
+Test time =   0.73 sec
+----------------------------------------------------------
+Test Passed.
+"TransmitterCalibrationReplay" end time: Nov 25 21:46 Central Standard Time
+"TransmitterCalibrationReplay" time elapsed: 00:00:00
+----------------------------------------------------------
+
+24/27 Testing: LiveStationaryCli
+24/27 Test: LiveStationaryCli
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/deps/cmake-3.31.6-windows-x86_64/bin/cmake.exe" "-DEXE=C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/MockLiveStationary.exe" "-DOUTPUT=C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/live_cli_tests" "-DSOURCE=C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF" "-P" "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/tests/TestLiveStationary.cmake"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"LiveStationaryCli" start time: Nov 25 21:46 Central Standard Time
+Output:
+----------------------------------------------------------
+-- Mock live capture no-solution/lag/overflow/discontinuity/startup/sample-clock/output guards passed; NOT a hardware or throughput test
+<end of output>
+Test time =  28.60 sec
+----------------------------------------------------------
+Test Passed.
+"LiveStationaryCli" end time: Nov 25 21:47 Central Standard Time
+"LiveStationaryCli" time elapsed: 00:00:28
+----------------------------------------------------------
+
+25/27 Testing: WindowsLiveCancel
+25/27 Test: WindowsLiveCancel
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestWindowsLiveCancel.exe" "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/MockWindowsLiveStationary.exe" "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF" "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/windows_cancel_tests"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"WindowsLiveCancel" start time: Nov 25 21:47 Central Standard Time
+Output:
+----------------------------------------------------------
+PASS native Windows Ctrl+C cancels stalled synthetic RTL acquisition and preserves files; no USB claim
+<end of output>
+Test time =   2.79 sec
+----------------------------------------------------------
+Test Passed.
+"WindowsLiveCancel" end time: Nov 25 21:47 Central Standard Time
+"WindowsLiveCancel" time elapsed: 00:00:02
+----------------------------------------------------------
+
+26/27 Testing: OrbitPipeline
+26/27 Test: OrbitPipeline
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/satellite_orbits/TestOrbitPipeline.exe"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/satellite_orbits
+"OrbitPipeline" start time: Nov 25 21:47 Central Standard Time
+Output:
+----------------------------------------------------------
+PASS UTC parsing Gregorian dates fractions leap days and explicit zone
+PASS newest filename calendar date wins independent of modification time
+PASS supplied CelesTrak GP CSV loads all 80 numeric NORAD objects
+PASS traditional TLE checksums IDs and GP metadata are validated
+PASS GP CSV and TLE initialization give equivalent SGP4 states
+Published SGP4 comparisons=666 max_position_error_m=0.00412045725737 max_velocity_error_m_s=1.85011668538e-06 deliberate_invalid_reference_rows=1
+PASS published Vallado SGP4 near deep resonant and long interval vectors
+Appendix C ECEF reference error_m=0.00967392395294 velocity_error_m_s=7.06529266119e-06
+PASS Vallado Appendix C TEME to ITRF position AND velocity reference
+PASS rotation preserves norm and transforms full covariance with velocity term
+PASS ECEF orbital velocity and Doppler agree with time differenced ranges
+PASS existing strict ephemeris interface accepts concrete validated backend
+PASS 4 km quantized decoded position matches NORAD independently of decoded ID
+PASS ground beam header failure stale epoch and distance gates retain review reasons
+PASS equal-distance competing orbits are ambiguous
+PASS persistent ID evidence needs distinct times and conflicts never silently reassign
+PASS position-based time alignment recovers an injected common UTC offset
+PASS saved associations reload by session and replay cannot add duplicate evidence
+16 checks passed; 0 failed
+<end of output>
+Test time =   0.50 sec
+----------------------------------------------------------
+Test Passed.
+"OrbitPipeline" end time: Nov 25 21:47 Central Standard Time
+"OrbitPipeline" time elapsed: 00:00:00
+----------------------------------------------------------
+
+27/27 Testing: Channel3Tracker
+27/27 Test: Channel3Tracker
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/satellite_orbits/TestChannel3Tracker.exe"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/satellite_orbits
+"Channel3Tracker" start time: Nov 25 21:47 Central Standard Time
+Output:
+----------------------------------------------------------
+PASS nominal carriers and fractional Doppler transfer
+PASS unseeded grey measurements do not create an identity
+PASS requested 5000 Hz gate admits a sparse plausible point rejected by the old gate
+PASS no retrospective assignment before IRA decode availability
+PASS quality and old nominal channel ambiguity are different gates
+PASS point indices increment only on accepted Channel 3 measurements
+PASS seeded Channel 3 can bypass the old 50 kHz nominal hypothesis gate
+PASS a known IRA measurement is never substituted for Channel 3
+PASS duplicate candidate and packet replay cannot add evidence
+PASS three measurements and real time span confirm radio continuity
+PASS crossing or indistinguishable satellite predictions stay unassigned
+PASS one-to-one candidate competition is independent of row order
+PASS separated simultaneous candidates can match separate seeds
+PASS large jump cannot retune an existing trajectory
+PASS frequency-rate gate rejects rather than clamps an impossible slope
+PASS requested 120-second timeout retains sparse measurements in the same episode
+PASS timeout accepts exactly 120 seconds and requires a new IRA beyond the boundary
+PASS NORAD confirmation is causal and never rewrites old decisions
+PASS NORAD contradiction quarantines identity instead of relabeling
+PASS surface coordinate packet cannot initialize spacecraft identity
+PASS history is bounded and out-of-order inputs do not update it
+PASS navigation record keeps Channel 3 Doppler and leaves uncertainty unconfigured
+22 checks passed; 0 failed
+<end of output>
+Test time =   0.07 sec
+----------------------------------------------------------
+Test Passed.
+"Channel3Tracker" end time: Nov 25 21:47 Central Standard Time
+"Channel3Tracker" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 25 21:47 Central Standard Time

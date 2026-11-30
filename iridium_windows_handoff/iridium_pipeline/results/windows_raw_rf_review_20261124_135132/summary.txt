@@ -1,0 +1,12 @@
+Complex IQ samples processed per stage: 121440000
+Recording duration at configured clock: 60 s
+Coarse candidates: 99
+PASS frequency measurements: 5
+Review frequency measurements: 1
+Rejected frequency candidates: 93
+PASS Channel 7 frequency hypotheses: 0
+Decoded IRA header candidates: 0
+Precise measurements with uniquely matched usable packet ID: 0
+RF values are uncalibrated received frequencies. No satellite identity is propagated along curves.
+Position labels use WGS-84 height: ground |height| <= 50 km; spacecraft 100..2000 km; otherwise undetermined.
+Output ID usability is a BCH/parity policy, not independently proven satellite identification.

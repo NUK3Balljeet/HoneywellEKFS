@@ -1,0 +1,14 @@
+{
+  "source_recording_sha256": "48ff29015620003be79ddeab95d328bec38853bbff1a7c4bfcd6d95f4e85e6ae",
+  "sample_rate_hz": 2400000,
+  "center_frequency_hz": 1625800000,
+  "first_sample": 9955200,
+  "complex_samples": 76800,
+  "known_first_header": {
+    "satellite_id": 72,
+    "spot_beam_id": 33,
+    "x": -406,
+    "y": -1173,
+    "z": 1286
+  }
+}

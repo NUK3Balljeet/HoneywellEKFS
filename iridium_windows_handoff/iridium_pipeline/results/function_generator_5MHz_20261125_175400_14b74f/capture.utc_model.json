@@ -1,0 +1,20 @@
+{
+  "capture_id": "function_generator_5MHz_20261125_175400_14b74f",
+  "segment_id": "1795650841607464300",
+  "sample_zero_utc_estimate_ns": 1795650841611391133,
+  "nominal_sample_rate_sps": 2400000,
+  "epsilon_initial": 0,
+  "epsilon_dot_initial_per_s": 0,
+  "startup_window_width_ns": 7853666.66666666666424,
+  "startup_window_uniform_sigma_ns": 2267158.28206279543883,
+  "chrony_error_bound_conservative_ns": null,
+  "initial_anchor_heuristic_plusminus_ns": null,
+  "epsilon_assumed_range_ppm": null,
+  "epsilon_dot_provisional_sigma_per_s": null,
+  "sample_continuity_proven": false,
+  "timing_quality": "PROVISIONAL_SOFTWARE_ANCHOR;UNCALIBRATED_STARTUP_BOUNDS;USB_CONTINUITY_UNPROVEN;HOST_UTC_ERROR_BOUND_UNKNOWN;HOST_UTC_HELD_FROM_STARTUP_MONOTONIC;HOST_HOLDOVER_BOUND_UNKNOWN;HF_REFERENCE_NOT_CALIBRATED",
+  "anchor_method": "startup_window_midpoint_assumed_bounds_not_hardware_calibrated",
+  "model_source": "C:\\Users\\admiin\\Desktop\\Iridium_Windows_Handoff_20261124\\iridium_windows_handoff\\iridium_pipeline\\results\\function_generator_5MHz_20261125_175400_14b74f\\capture.utc_model.json",
+  "recorded_samples": 8640000000,
+  "discontinuities": []
+}

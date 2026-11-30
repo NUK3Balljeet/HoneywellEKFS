@@ -1,0 +1,23 @@
+{
+  "note": "Host callback time, not ADC time",
+  "center_frequency_hz": 1626250000,
+  "nominal_sample_rate_sps": 2048000,
+  "sample_rate_measured_hz": null,
+  "gain_db": 40.2,
+  "requested_samples": 2048000,
+  "recorded_samples": 2048000,
+  "recorded_bytes": 4096000,
+  "host_block_count": 16,
+  "host_utc_before_async_ns": 1800000000000000000,
+  "host_utc_after_async_ns": 1800000001064000000,
+  "host_monotonic_raw_before_async_ns": 1000000000000,
+  "host_monotonic_raw_after_async_ns": 1001064000000,
+  "chrony_before": "System time : 0.0001 seconds slow of NTP time\nRoot delay : 0.002 seconds\nRoot dispersion : 0.0002 seconds\nLeap status : Normal\n",
+  "chrony_after": "System time : 0.0001 seconds slow of NTP time\nRoot delay : 0.002 seconds\nRoot dispersion : 0.0002 seconds\nLeap status : Normal\n",
+  "async_return_code": 0,
+  "utc_anchor_sample_index": 0,
+  "utc_anchor_ns": 1800000000020000000,
+  "utc_anchor_uncertainty_ns": 21300000.0000000000018,
+  "utc_anchor_uncertainty_kind": "heuristic_plusminus_not_gaussian_sigma",
+  "sample_continuity_proven": false
+}

@@ -1,0 +1,2 @@
+requested_rate_sps,requested_host_seconds,callbacks,received_bytes,first_to_last_callback_s,counter_mismatches,modular_counter_jump_bytes,endpoint_delivered_rate_sps,warmup_excluded_fitted_delivery_rate_sps,fitted_delivery_rate_offset_ppm,async_result,usb_stall,interrupted,error,input_mode
+2024000,90,1389,364118016,89.884773899999999,,,2024012.8345029969,2024019.9922670783,9.8776023114144351,0,0,0,,real_RF_without_hardware_counter

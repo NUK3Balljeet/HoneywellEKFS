@@ -1,0 +1,79 @@
+EXPERIMENTAL LIVE STATIONARY NO-IMU; NOT VALIDATED POSITION ACCURACY
+Receiver must remain stationary. Existing 19 nominal/18 error components retained.
+Orbit and software UTC assumed exact for test; TX policy is recorded below.
+Approximate EOP (UT1=UTC, zero polar motion/LOD); newest dated TLE selected once per run.
+No validated clock/RF calibration or position-observability guarantee implied.
+Identity requires two consistent spacecraft positions and causal Channel 3 confirmation.
+IRA frequency anchor uses original decoder integer-Hz estimate; Channel 3 uses PASS phase regression.
+selected_tle=C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF\satellite_orbits/tle_data\tle11_24_26
+assume_calibration_position_exact_for_test=true
+assume_exact_orbits_for_test=true
+assume_input_utc_exact_for_test=true
+assume_zero_transmitter_error_for_test=false
+calibration_ellipsoidal_height_m=279
+calibration_latitude_deg=44.98737
+calibration_longitude_deg=-93.23177
+doppler_nis_gate=25
+doppler_standard_deviation_hz=100
+fixed_ellipsoidal_height_m=279
+initial_ellipsoidal_height_m=279
+initial_latitude_deg=44.9799297
+initial_longitude_deg=-93.2343712
+initial_position_std_m=1000
+oscillator_calibration_file=C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF\config/rtl_sdr_hf_provisional_20261125.ini
+transmitter_calibration_first=true
+tx_calibration_max_residual_hz=1
+tx_calibration_min_points=30
+tx_calibration_min_satellites=2
+tx_calibration_min_span_s=30
+tx_calibration_validity_s=600
+Height is HARD constrained at the configured WGS84 ellipsoidal height; assumed exact for this experiment.
+No barometer/IMU measurements are fabricated. Horizontal position remains estimated.
+ACTIVE RTL-SDR Blog V3 oscillator: PROVISIONAL HF-to-L-band transfer; startup prior revision 3
+epsilon_0=-5.2484590723438594e-06 dimensionless
+epsilon_dot_0=-1.0044365484823976e-11 1/s
+default_oscillator_source=function_generator_5MHz_20261125_175400_14b74f
+Startup uncertainties are engineering standard deviations, not measured absolute error bounds.
+P_epsilon_0=8.9999999999999996e-12 dimensionless^2 P_epsilon_dot_0=1.0000000000000001e-18 1/s^2 (explicit full P0)
+q_epsilon=3.1773129388971288e-19 1/s
+q_d=4.488073817207852e-22 1/s^3
+Oscillator states represent frequency error/rate, not receiver clock time.
+sigma_epsilon_0=3.0000000000000001e-06 fractional (3 ppm)
+sigma_epsilon_dot_0=1.0000000000000001e-09 1/s (0.001 ppm/s)
+Explicit oscillator profile=C:\Users\admiin\Desktop\Iridium_Windows_Handoff_20261124\iridium_windows_handoff\iridium_pipeline\LEO_INS_EKF\config\rtl_sdr_hf_provisional_20261125.ini
+oscillator_calibration.calibration_id=HF_REFERENCE_function_generator_5MHz_20261125_175400_14b74f_STARTUP_V3
+oscillator_calibration.covariance_epsilon_drift=0
+oscillator_calibration.drift0_s_inv=-1.0044365484823976e-11
+oscillator_calibration.epsilon0=-5.2484590723438594e-06
+oscillator_calibration.generator_accuracy_verified=false
+oscillator_calibration.hf_to_rf_transfer_verified=false
+oscillator_calibration.initialization_policy=FIRST_EKF_INITIALIZATION_NO_WALL_TIME_EXTRAPOLATION
+oscillator_calibration.q_drift_1_s3=4.488073817207852e-22
+oscillator_calibration.q_epsilon_1_s=3.1773129388971288e-19
+oscillator_calibration.source_capture=function_generator_5MHz_20261125_175400_14b74f
+oscillator_calibration.status=PROVISIONAL_HF_TO_LBAND_OPERATOR_ASSUMPTION
+oscillator_calibration.systematic_uncertainty_bounded=false
+oscillator_calibration.variance_drift=1e-18
+oscillator_calibration.variance_epsilon=9e-12
+HF reference and generator errors are inseparable here. HF-to-L-band transfer is an OPERATOR ASSUMPTION.
+P0 is an engineering startup/reuse prior; it is NOT a measured absolute error bound.
+No absolute-wall-time extrapolation, SDR PPM correction, resampling or UTC correction is applied.
+TX policy=KNOWN_POSITION_CALIBRATION_THEN_BLIND_NAVIGATION; conditional effective offsets, NOT isolated transmitter oscillator bias.
+Calibration reference is operator-declared exact FOR TEST and is never an EKF position observation.
+Receiver reference epsilon(t)=epsilon0+d0*t, anchored at this capture's sample zero; no wall-time extrapolation.
+Rolling window=120s, max4096 points/satellite, 70% training then later holdout, 10ms/sample-span separation.
+Freeze requires recent qualifying tracks; no calibration samples are reused for navigation.
+Frozen offset coefficients are treated exact FOR TEST; parameter error remains correlated and unmodeled.
+CALIBRATION_FROZEN sample_utc_ns=1795478863321088704 relative_s=37.001024703557313 last_calibration_sample=74892148
+NAVIGATION_START time_s=38.001024703557313; reference position is not used in the EKF.
+ACTIVE RTL-SDR Blog V3 oscillator: PROVISIONAL HF-to-L-band transfer; startup prior revision 3
+epsilon_0=-5.2488407685247794e-06 dimensionless
+epsilon_dot_0=-1.0044365484823976e-11 1/s
+default_oscillator_source=function_generator_5MHz_20261125_175400_14b74f
+Startup uncertainties are engineering standard deviations, not measured absolute error bounds.
+P_epsilon_0=8.9999999999999996e-12 dimensionless^2 P_epsilon_dot_0=1.0000000000000001e-18 1/s^2 (explicit full P0)
+q_epsilon=3.1773129388971288e-19 1/s
+q_d=4.488073817207852e-22 1/s^3
+Oscillator states represent frequency error/rate, not receiver clock time.
+sigma_epsilon_0=3.0000000000000001e-06 fractional (3 ppm)
+sigma_epsilon_dot_0=1.0000000000000001e-09 1/s (0.001 ppm/s)

@@ -1,0 +1,51 @@
+Device=SYNTHETIC TEST DRIVER, NOT RTL HARDWARE
+device_index=0
+windows_time_before:
+Windows UTC accuracy/bound UNKNOWN; explicit provisional opt-in.
+Leap Indicator: 3(not synchronized)
+Stratum: 0 (unspecified)
+Precision: -23 (119.209ns per tick)
+Root Delay: 0.0200391s
+Root Dispersion: 7.8877157s
+ReferenceId: 0x00000000 (unspecified)
+Last Successful Sync Time: 11/25/2026 1:15:51 PM
+Source: time.windows.com,0x9 
+Poll Interval: 10 (1024s)
+
+Phase Offset: 0.1176600s
+ClockRate: 0.0156250s
+State Machine: 0 (Unset)
+Time Source Flags: 0 (None)
+Server Role: 0 (None)
+Last Sync Error: 1 (The computer did not resync because no time data was available.)
+Time since Last Good Sync Time: 16121.3412004s
+
+w32tm_exit=0
+clock_apis=GetSystemTimePreciseAsFileTime Unix ns; QueryPerformanceCounter scaled ns (legacy monotonic_raw column)
+allow_unverified_host_utc=1
+sample_rate=2048000
+center_frequency=1625800000
+gain_db=40.200000000000003
+sample_continuity_proven=false
+queue_blocks=16
+max_lag_seconds=2
+save_iq=1
+max_difference_hz=20
+profile=processing_profile.csv (wall durations, not CPU-only)
+sample_clock_engineering_budget_s=0.10000000000000001
+sample_clock_policy=5s_startup_settling_then_5s_delivery_lower_envelope;no_timestamp_correction;not_calibrated_ADC_time
+windows_capture_activity=system_awake;acquisition_thread_above_normal;session_scoped
+startup_bound_before_fifo_reset_utc_ns=1795661715031482500
+startup_bound_before_fifo_reset_monotonic_ns=100560060427900
+first_callback_utc_ns=1795661715174859900
+first_callback_monotonic_ns=100560203806100
+first_callback_received_samples=131072
+processed_samples=131072
+stored_samples=131072
+received_samples=131072
+max_processing_lag_s=0.67477540000000003
+async_result=0
+interrupted=1
+error=
+sample_clock_monitor_ready=0
+sample_clock_persistent_disagreement_s=0

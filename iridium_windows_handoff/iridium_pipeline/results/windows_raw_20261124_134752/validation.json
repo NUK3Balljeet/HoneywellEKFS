@@ -1,0 +1,9 @@
+{
+    "output":  "C:\\Users\\admiin\\Desktop\\Iridium_Windows_Handoff_20261124\\iridium_windows_handoff\\iridium_pipeline\\results\\windows_raw_20261124_134752",
+    "exit_code":  0,
+    "elapsed_s":  61.000531699999996,
+    "requested_samples":  121440000,
+    "recorded_bytes":  242880000,
+    "continuity_proven":  false,
+    "utc_anchor":  "not established by this upstream utility"
+}

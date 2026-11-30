@@ -1,0 +1,14 @@
+C:\Users\admiin\Desktop\Iridium_Windows_Handoff_20261124\iridium_windows_handoff\windows_sdr\analysis_tools\record_hf_reference.cpp: In lambda function:
+C:\Users\admiin\Desktop\Iridium_Windows_Handoff_20261124\iridium_windows_handoff\windows_sdr\analysis_tools\record_hf_reference.cpp:170:9: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  170 |         if(stopped()||capture.done)capture.cancel();this_thread::sleep_for(chrono::milliseconds(10));}});
+      |         ^~
+C:\Users\admiin\Desktop\Iridium_Windows_Handoff_20261124\iridium_windows_handoff\windows_sdr\analysis_tools\record_hf_reference.cpp:170:53: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  170 |         if(stopped()||capture.done)capture.cancel();this_thread::sleep_for(chrono::milliseconds(10));}});
+      |                                                     ^~~~~~~~~~~
+C:\Users\admiin\Desktop\Iridium_Windows_Handoff_20261124\iridium_windows_handoff\windows_sdr\analysis_tools\record_hf_reference.cpp: In function 'int main(int, char**)':
+C:\Users\admiin\Desktop\Iridium_Windows_Handoff_20261124\iridium_windows_handoff\windows_sdr\analysis_tools\record_hf_reference.cpp:194:5: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  194 |     if(stopped())return 130;require(complete,"Incomplete reference acquisition");
+      |     ^~
+C:\Users\admiin\Desktop\Iridium_Windows_Handoff_20261124\iridium_windows_handoff\windows_sdr\analysis_tools\record_hf_reference.cpp:194:29: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  194 |     if(stopped())return 130;require(complete,"Incomplete reference acquisition");
+      |                             ^~~~~~~

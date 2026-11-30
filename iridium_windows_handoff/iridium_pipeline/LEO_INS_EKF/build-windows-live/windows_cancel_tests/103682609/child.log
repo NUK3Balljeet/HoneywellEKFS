@@ -1,0 +1,8 @@
+iridium-sniffer: using scalar kernels
+Live stationary experiment. KEEP THE ANTENNA FIXED. Waiting for IRA identity and Channel 3 Doppler.
+Provisional software sample-zero UTC=2026-11-26T03:47:19.403930500Z (not hardware calibrated)
+LIVE t=0.06s processing_lag=0.72s queue=0 last_Doppler_age_s=none WAITING_FOR_USABLE_DOPPLER IRA=0 NORAD_confirmed=0 PASS=0 Doppler_accepted=0
+burst_detect: tagged 0 bursts total
+WAITING_FOR_USABLE_DOPPLER IRA=0 NORAD_confirmed=0 PASS=0 Doppler_accepted=0
+Output=C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/windows_cancel_tests\103682609\capture
+Live stationary test failed: No Doppler accepted: no position estimate was obtained

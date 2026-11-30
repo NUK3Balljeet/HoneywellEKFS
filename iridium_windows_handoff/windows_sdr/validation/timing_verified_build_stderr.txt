@@ -1,0 +1,13 @@
+fatal: not a git repository (or any of the parent directories): .git
+C:\Users\admiin\Desktop\Iridium_Windows_Handoff_20261124\iridium_windows_handoff\iridium_pipeline\LEO_INS_EKF\src\live_stationary_navigation.cpp: In function 'int main(int, char**)':
+C:\Users\admiin\Desktop\Iridium_Windows_Handoff_20261124\iridium_windows_handoff\iridium_pipeline\LEO_INS_EKF\src\live_stationary_navigation.cpp:126:39: warning: unused variable 'capture_activity' [-Wunused-variable]
+  126 |         liveplatform::CaptureActivity capture_activity;
+      |                                       ^~~~~~~~~~~~~~~~
+Errors while running CTest
+Windows live CTest failed
+At C:\Users\admiin\Desktop\Iridium_Windows_Handoff_20261124\iridium_windows_handoff\BUILD_WINDOWS_SDR.ps1:68 char:33
++         if($LASTEXITCODE -ne 0){throw 'Windows live CTest failed'}
++                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (Windows live CTest failed:String) [], RuntimeException
+    + FullyQualifiedErrorId : Windows live CTest failed
+ 

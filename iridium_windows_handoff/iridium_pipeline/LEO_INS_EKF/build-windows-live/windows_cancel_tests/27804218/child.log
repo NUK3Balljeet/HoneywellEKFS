@@ -1,0 +1,4 @@
+iridium-sniffer: using scalar kernels
+Live stationary experiment. KEEP THE ANTENNA FIXED. Waiting for IRA identity and Channel 3 Doppler.
+Provisional software sample-zero UTC=2026-11-25T06:42:41.154556325Z (not hardware calibrated)
+LIVE t=0.06s processing_lag=0.65s queue=0 last_Doppler_age_s=none WAITING_FOR_USABLE_DOPPLER IRA=0 NORAD_confirmed=0 PASS=0 Doppler_accepted=0

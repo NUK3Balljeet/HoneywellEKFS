@@ -1,0 +1,2 @@
+mask=30 deg 2026-11-26 22:00:35 CST -> 2026-11-26 22:01:10 CST duration=35s maximum=3
+Catalog objects=80 max_element_age_days_at_start=1.93592 fixed triples >=30s=1

@@ -1,0 +1,12 @@
+[
+    {
+        "input":  "C:\\Users\\admiin\\Desktop\\Iridium_Windows_Handoff_20261124\\iridium_windows_handoff\\iridium_pipeline\\results\\windows_live_20261124_204659_c99af5",
+        "output":  "C:\\Users\\admiin\\Desktop\\Iridium_Windows_Handoff_20261124\\iridium_windows_handoff\\iridium_pipeline\\results\\windows_live_20261124_204659_c99af5_analysis_20261124_221933",
+        "name":  "windows_live_20261124_204659_c99af5"
+    },
+    {
+        "input":  "C:\\Users\\admiin\\Desktop\\Iridium_Windows_Handoff_20261124\\iridium_windows_handoff\\iridium_pipeline\\results\\windows_live_20261124_210647_c046dc",
+        "output":  "C:\\Users\\admiin\\Desktop\\Iridium_Windows_Handoff_20261124\\iridium_windows_handoff\\iridium_pipeline\\results\\windows_live_20261124_210647_c046dc_analysis_20261124_221933",
+        "name":  "windows_live_20261124_210647_c046dc"
+    }
+]

@@ -1,0 +1,6 @@
+Real USB RTL-SDR acquisition. Software sample UTC is PROVISIONAL.
+Host UTC error bound UNKNOWN; w32tm output is diagnostic, not calibration.
+The navigation configuration assumes exact input UTC for this experiment only.
+FILETIME 100ns ticks converted from 1601 epoch to Unix ns. QPC scaled to ns.
+callback_enter_monotonic_raw_ns retains its legacy name; on Windows it contains QPC ns.
+No ADC hardware counter, PPS calibration, or proven USB continuity.

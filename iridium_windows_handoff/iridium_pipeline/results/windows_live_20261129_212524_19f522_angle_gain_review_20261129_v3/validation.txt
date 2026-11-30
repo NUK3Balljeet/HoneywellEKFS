@@ -1,0 +1,6 @@
+C++ standalone analyzer built with -Wall -Wextra and completed successfully.
+Exported C3 events: 1904; original assigned observation rows: 1905.
+Geometry rows: 18; completed rows: 15; unobserved rows: 3.
+Shared core hashes matching baseline: 37 of 37.
+Plot renderer completed; figures inspected visually. Original recording and gain settings unchanged.
+The single excluded C3 candidate 23605 / NORAD 43480 became available at 2343.435797772 s, after cutoff 2342.782482213439 s, outside the completed overlap windows. No unexplained count discrepancy.

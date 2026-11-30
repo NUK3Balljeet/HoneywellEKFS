@@ -1,0 +1,5 @@
+REAL RTL2832 USB BYTE-COUNTER MODE; NOT RF IQ AND NOT NAVIGATION
+Counter repeats every 256 bytes: zero mismatches cannot exclude skipped multiples of 256 bytes.
+Nonzero mismatches can indicate lost, corrupted or reordered bytes; modular jumps are not exact lost-byte totals.
+Delivered samples per host second are NOT an RF oscillator or physical ADC sample-clock calibration.
+No raw antenna IQ or production configuration is changed. Test mode is disabled before device close.

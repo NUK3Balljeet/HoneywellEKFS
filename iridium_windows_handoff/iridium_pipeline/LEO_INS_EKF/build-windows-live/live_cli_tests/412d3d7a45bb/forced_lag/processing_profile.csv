@@ -1,0 +1,2 @@
+first_sample_index,num_samples,sample_time_end_s,queue_blocks_at_start,queue_wait_s,raw_and_block_write_s,packet_decode_and_seed_s,frequency_estimation_and_log_s,channel3_orbit_ekf_s,status_and_flush_s,worker_elapsed_s,completion_lag_s,outcome
+0,102400,0.050000000000000003,0,3,0,0,0,0,0,0.00047980000000000001,3,NOT_REALTIME: processing queue exceeds maximum lag

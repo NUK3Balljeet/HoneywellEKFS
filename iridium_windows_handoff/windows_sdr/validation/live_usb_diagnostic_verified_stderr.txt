@@ -1,0 +1,6 @@
+Found Rafael Micro R820T tuner
+Exact sample rate is: 2024000.001609 Hz
+[R82XX] PLL not locked!
+iridium-sniffer: using scalar kernels
+burst_detect: tagged 14 bursts total
+Live stationary test failed: No Doppler accepted: no position estimate was obtained

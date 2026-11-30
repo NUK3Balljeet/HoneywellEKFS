@@ -1,0 +1,22 @@
+Start testing: Nov 25 21:10 Central Standard Time
+----------------------------------------------------------
+15/25 Testing: OscillatorCalibration
+15/25 Test: OscillatorCalibration
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestOscillatorCalibration.exe" "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/config/rtl_sdr_hf_provisional_20261125.ini" "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/oscillator_calibration_tests"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"OscillatorCalibration" start time: Nov 25 21:10 Central Standard Time
+Output:
+----------------------------------------------------------
+PASS explicit profile initializes the real filter with correct units and preserved position prior
+PASS profile selection is explicit and paths resolve relative to settings
+PASS invalid profile and conflicting covariance fail before filter initialization
+3 checks passed; 0 failed
+<end of output>
+Test time =   0.22 sec
+----------------------------------------------------------
+Test Passed.
+"OscillatorCalibration" end time: Nov 25 21:10 Central Standard Time
+"OscillatorCalibration" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 25 21:10 Central Standard Time

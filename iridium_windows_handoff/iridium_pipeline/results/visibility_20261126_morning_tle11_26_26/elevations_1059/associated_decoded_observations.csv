@@ -1,0 +1,1 @@
+time_s,utc,decoded_satellite_id,position_type,review_status,norad_id,association_status,measured_rf_frequency_hz,nominal_frequency_hz,measured_offset_hz,predicted_geometric_doppler_hz,measured_minus_predicted_hz,ecef_x_m,ecef_y_m,ecef_z_m,ecef_vx_m_s,ecef_vy_m_s,ecef_vz_m_s,navigation_ready

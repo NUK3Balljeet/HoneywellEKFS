@@ -1,0 +1,20 @@
+{
+  "capture_id": "mock_actual_config",
+  "segment_id": "1800000000000000000",
+  "sample_zero_utc_estimate_ns": 1800000000020000000,
+  "nominal_sample_rate_sps": 2024000,
+  "epsilon_initial": 0,
+  "epsilon_dot_initial_per_s": 0,
+  "startup_window_width_ns": 39999999.7193675889357,
+  "startup_window_uniform_sigma_ns": 11547005.3027809162541,
+  "chrony_error_bound_conservative_ns": 1300000,
+  "initial_anchor_heuristic_plusminus_ns": 21299999.8596837944679,
+  "epsilon_assumed_range_ppm": 3,
+  "epsilon_dot_provisional_sigma_per_s": 1e-08,
+  "sample_continuity_proven": false,
+  "timing_quality": "PROVISIONAL_SOFTWARE_ANCHOR;UNCALIBRATED_STARTUP_BOUNDS;USB_CONTINUITY_UNPROVEN",
+  "anchor_method": "startup_window_midpoint_assumed_bounds_not_hardware_calibrated",
+  "model_source": "windows_sdr\\validation\\tx_calibration_first_20261125\\mock_actual_config\\capture.utc_model.json",
+  "recorded_samples": 202400,
+  "discontinuities": []
+}

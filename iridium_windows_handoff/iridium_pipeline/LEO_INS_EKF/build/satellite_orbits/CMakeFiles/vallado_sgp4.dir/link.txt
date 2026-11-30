@@ -1,0 +1,2 @@
+C:\Users\admiin\Desktop\Iridium_Windows_Handoff_20261124\iridium_windows_handoff\toolchains\ucrt64\bin\ar.exe qc libvallado_sgp4.a CMakeFiles/vallado_sgp4.dir/third_party/sgp4/SGP4.cpp.obj
+C:\Users\admiin\Desktop\Iridium_Windows_Handoff_20261124\iridium_windows_handoff\toolchains\ucrt64\bin\ranlib.exe libvallado_sgp4.a

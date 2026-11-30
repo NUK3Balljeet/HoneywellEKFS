@@ -1,0 +1,24 @@
+Uploaded archive: live_stationary_02.zip
+SHA256: 5729094F4299F9DE691E574191E2DA607219614E1DA6E5BD5E4EEC3242AA344F
+
+Local TLE snapshot used for read-only reproduction: tle11_23_26
+SHA256: 01078E38DD2E85CF0564756FA46E8640BFB52BD3599265E03C911670F03BC44F
+The same snapshot is included in this review. Its relevant propagation/matching
+results were checked against the original saved match distances and EKF results.
+
+input_integrity.csv lists SHA256 hashes and byte lengths of the 20 extracted
+original files. The uploaded archive and extracted original files were not edited.
+The raw IQ remains in the extracted live_stationary_02 folder and in the original
+upload. This compact analysis archive omits a second copy of that large raw file.
+
+Reference position supplied by operator:
+latitude_deg=44.98737
+longitude_deg=-93.23177
+ellipsoidal_height_m=279
+Reference uncertainty was not supplied. It is a comparison reference, not a
+position measurement injected into the recorded or corrected-sign EKF replay.
+
+All navigation replays and calculations used the existing C++ EKF, coordinate,
+Doppler and orbit libraries. Python was used only for static review figures.
+The seven trials reuse exactly the saved 39 EKF observations. They do not rerun
+or alter the burst detector, decoder or Channel 3 association.

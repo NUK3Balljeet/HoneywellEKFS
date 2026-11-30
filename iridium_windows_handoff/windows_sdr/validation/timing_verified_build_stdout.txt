@@ -1,0 +1,160 @@
+-- Extracting version information from git describe...
+-- Udev rules not being installed, install them with -DINSTALL_UDEV_RULES=ON
+-- Building with kernel driver detaching disabled, use -DDETACH_KERNEL_DRIVER=ON to enable
+-- Building with usbfs zero-copy support disabled, use -DENABLE_ZEROCOPY=ON to enable
+-- Building for version: 2.0.3 / 2.0.3
+-- Using install prefix: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/windows_sdr/rtlsdr
+-- Configuring done (1.7s)
+-- Generating done (2.0s)
+-- Build files have been written to: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/windows_sdr/build-rtlsdr-winusb-stream
+[  2%] Building C object src/CMakeFiles/rtlsdr.dir/librtlsdr.c.obj
+[  5%] Building C object src/CMakeFiles/rtlsdr_static.dir/librtlsdr.c.obj
+[  8%] Linking C shared library librtlsdr.dll
+[ 11%] Linking C static library librtlsdr_static.a
+[ 26%] Built target rtlsdr_static
+[ 41%] Built target rtlsdr
+[ 47%] Built target libgetopt_static
+[ 52%] Built target convenience_static
+[ 55%] Linking C executable rtl_sdr.exe
+[ 58%] Linking C executable rtl_tcp.exe
+[ 61%] Built target rtl_sdr
+[ 64%] Built target rtl_tcp
+[ 67%] Linking C executable rtl_test.exe
+[ 70%] Linking C executable rtl_fm.exe
+[ 73%] Built target rtl_test
+[ 76%] Built target rtl_fm
+[ 79%] Linking C executable rtl_eeprom.exe
+[ 82%] Linking C executable rtl_adsb.exe
+[ 85%] Built target rtl_eeprom
+[ 88%] Built target rtl_adsb
+[ 91%] Linking C executable rtl_power.exe
+[ 94%] Linking C executable rtl_biast.exe
+[ 97%] Built target rtl_power
+[100%] Built target rtl_biast
+-- Install configuration: "Release"
+-- Up-to-date: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/windows_sdr/rtlsdr/include/rtl-sdr.h
+-- Up-to-date: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/windows_sdr/rtlsdr/include/rtl-sdr_export.h
+-- Installing: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/windows_sdr/rtlsdr/lib/librtlsdr.dll.a
+-- Installing: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/windows_sdr/rtlsdr/bin/librtlsdr.dll
+-- Installing: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/windows_sdr/rtlsdr/lib/librtlsdr_static.a
+-- Installing: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/windows_sdr/rtlsdr/bin/rtl_sdr.exe
+-- Installing: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/windows_sdr/rtlsdr/bin/rtl_tcp.exe
+-- Installing: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/windows_sdr/rtlsdr/bin/rtl_test.exe
+-- Installing: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/windows_sdr/rtlsdr/bin/rtl_fm.exe
+-- Installing: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/windows_sdr/rtlsdr/bin/rtl_eeprom.exe
+-- Installing: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/windows_sdr/rtlsdr/bin/rtl_adsb.exe
+-- Installing: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/windows_sdr/rtlsdr/bin/rtl_power.exe
+-- Installing: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/windows_sdr/rtlsdr/bin/rtl_biast.exe
+-- Up-to-date: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/windows_sdr/rtlsdr/lib/pkgconfig/librtlsdr.pc
+-- Up-to-date: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/windows_sdr/rtlsdr/lib/cmake/rtlsdr/rtlsdrTargets.cmake
+-- Up-to-date: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/windows_sdr/rtlsdr/lib/cmake/rtlsdr/rtlsdrTargets-release.cmake
+-- Up-to-date: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/windows_sdr/rtlsdr/lib/cmake/rtlsdr/rtlsdrConfig.cmake
+-- Up-to-date: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/windows_sdr/rtlsdr/lib/cmake/rtlsdr/rtlsdrConfigVersion.cmake
+-- Configuring done (1.2s)
+-- Generating done (8.8s)
+-- Build files have been written to: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+[  2%] Built target estimate_sensor_noise
+[ 14%] Built target leo_navigation
+[ 16%] Built target vallado_sgp4
+[ 18%] Built target sdr_timestamp_audit
+[ 20%] Built target TestSdrUtc
+[ 22%] Built target TestFrequencyCliProgram
+[ 25%] Built target MockTimedCapture
+[ 27%] Built target TestStatePropagation
+[ 29%] Built target TestJacobians
+[ 31%] Built target TestCovariance
+[ 33%] Built target TestMeasurementUpdates
+[ 35%] Built target TestInputTiming
+[ 38%] Built target TestMeasuredParameters
+[ 40%] Built target TestNoiseAnalysis
+[ 42%] Built target TestLongCalibration
+[ 44%] Built target TestFirstDraftCalibration
+[ 46%] Built target TestOscillatorParameters
+[ 47%] Building CXX object CMakeFiles/TestLivePlatform.dir/tests/TestLivePlatform.cpp.obj
+[ 48%] Building CXX object CMakeFiles/TestSampleClock.dir/tests/TestSampleClock.cpp.obj
+[ 50%] Linking CXX executable TestSampleClock.exe
+[ 50%] Built target TestSampleClock
+[ 52%] Built target TestWindowsLiveCancel
+[ 54%] Built target leo_ins_ekf
+[ 55%] Linking CXX executable TestLivePlatform.exe
+[ 57%] Built target calibrate_stationary_v5
+[ 57%] Built target TestLivePlatform
+[ 64%] Built target honeywell_orbits
+[ 66%] Built target stationary_doppler_ekf
+[ 68%] Built target TestStationaryNoImu
+[ 70%] Built target orbit_pipeline
+[ 80%] Built target honeywell_live
+[ 82%] Built target channel3_pipeline
+[ 84%] Built target TestOrbitPipeline
+[ 86%] Built target TestChannel3Tracker
+[ 89%] Built target validate_channel3_outputs
+[ 91%] Built target TestFrequencyScanner
+[ 92%] Building CXX object CMakeFiles/live_stationary_navigation.dir/src/live_stationary_navigation.cpp.obj
+[ 94%] Built target TestLiveStationary
+[ 95%] Building CXX object CMakeFiles/MockLiveStationary.dir/src/live_stationary_navigation.cpp.obj
+[ 96%] Linking CXX executable MockLiveStationary.exe
+[ 96%] Built target MockLiveStationary
+[ 97%] Building CXX object CMakeFiles/MockWindowsLiveStationary.dir/src/live_stationary_navigation.cpp.obj
+[ 98%] Linking CXX executable live_stationary_navigation.exe
+[ 98%] Built target live_stationary_navigation
+[100%] Linking CXX executable MockWindowsLiveStationary.exe
+[100%] Built target MockWindowsLiveStationary
+Internal ctest changing into directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+Test project C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+      Start  1: SdrUtc
+ 1/24 Test  #1: SdrUtc ...........................   Passed    1.76 sec
+      Start  2: UtcBlockAudit
+ 2/24 Test  #2: UtcBlockAudit ....................   Passed    1.07 sec
+      Start  3: LiveCaptureMock
+ 3/24 Test  #3: LiveCaptureMock ..................   Passed   10.24 sec
+      Start  4: UtcFrequencyCli
+ 4/24 Test  #4: UtcFrequencyCli ..................   Passed    1.31 sec
+      Start  5: StatePropagation
+ 5/24 Test  #5: StatePropagation .................   Passed    0.30 sec
+      Start  6: Jacobians
+ 6/24 Test  #6: Jacobians ........................   Passed    0.28 sec
+      Start  7: Covariance
+ 7/24 Test  #7: Covariance .......................   Passed    0.29 sec
+      Start  8: MeasurementUpdates
+ 8/24 Test  #8: MeasurementUpdates ...............   Passed    0.28 sec
+      Start  9: InputTiming
+ 9/24 Test  #9: InputTiming ......................   Passed    0.26 sec
+      Start 10: MeasuredParameters
+10/24 Test #10: MeasuredParameters ...............   Passed    0.35 sec
+      Start 11: NoiseAnalysis
+11/24 Test #11: NoiseAnalysis ....................   Passed   11.31 sec
+      Start 12: LongCalibration
+12/24 Test #12: LongCalibration ..................   Passed    0.85 sec
+      Start 13: FirstDraftCalibration
+13/24 Test #13: FirstDraftCalibration ............   Passed    0.11 sec
+      Start 14: OscillatorParameters
+14/24 Test #14: OscillatorParameters .............   Passed    0.11 sec
+      Start 15: StationaryNoImu
+15/24 Test #15: StationaryNoImu ..................   Passed    0.20 sec
+      Start 16: StationaryReplayCli
+16/24 Test #16: StationaryReplayCli ..............   Passed    0.74 sec
+      Start 17: LivePlatform
+17/24 Test #17: LivePlatform .....................   Passed    0.13 sec
+      Start 18: SampleClock
+18/24 Test #18: SampleClock ......................   Passed    0.03 sec
+      Start 19: FrequencyScanner
+19/24 Test #19: FrequencyScanner .................   Passed    4.05 sec
+      Start 20: LiveStationary
+20/24 Test #20: LiveStationary ...................   Passed    3.55 sec
+      Start 21: LiveStationaryCli
+21/24 Test #21: LiveStationaryCli ................   Passed   10.18 sec
+      Start 22: WindowsLiveCancel
+22/24 Test #22: WindowsLiveCancel ................***Failed   13.15 sec
+Ctrl+C did not cancel stalled acquisition
+
+      Start 23: OrbitPipeline
+23/24 Test #23: OrbitPipeline ....................   Passed    0.87 sec
+      Start 24: Channel3Tracker
+24/24 Test #24: Channel3Tracker ..................   Passed    0.20 sec
+
+96% tests passed, 1 tests failed out of 24
+
+Total Test time (real) =  61.90 sec
+
+The following tests FAILED:
+	 22 - WindowsLiveCancel (Failed)

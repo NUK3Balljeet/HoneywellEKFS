@@ -1,0 +1,2 @@
+C:\Users\admiin\Desktop\Iridium_Windows_Handoff_20261124\iridium_windows_handoff\toolchains\ucrt64\bin\ar.exe qc librtlsdr_static.a CMakeFiles/rtlsdr_static.dir/librtlsdr.c.obj CMakeFiles/rtlsdr_static.dir/tuner_e4k.c.obj CMakeFiles/rtlsdr_static.dir/tuner_fc0012.c.obj CMakeFiles/rtlsdr_static.dir/tuner_fc0013.c.obj CMakeFiles/rtlsdr_static.dir/tuner_fc2580.c.obj CMakeFiles/rtlsdr_static.dir/tuner_r82xx.c.obj
+C:\Users\admiin\Desktop\Iridium_Windows_Handoff_20261124\iridium_windows_handoff\toolchains\ucrt64\bin\ranlib.exe librtlsdr_static.a

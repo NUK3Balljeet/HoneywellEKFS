@@ -1,0 +1,46 @@
+Device=Generic RTL2832U OEM
+device_index=0
+windows_time_before:
+Windows UTC accuracy/bound UNKNOWN; explicit provisional opt-in.
+Leap Indicator: 0(no warning)
+Stratum: 5 (secondary reference - syncd by (S)NTP)
+Precision: -23 (119.209ns per tick)
+Root Delay: 0.0371597s
+Root Dispersion: 7.7893674s
+ReferenceId: 0xA83DD74A (source IP:  168.61.215.74)
+Last Successful Sync Time: 11/24/2026 5:02:48 PM
+Source: time.windows.com,0x9 
+Poll Interval: 10 (1024s)
+
+Phase Offset: 0.0138690s
+ClockRate: 0.0156250s
+State Machine: 1 (Hold)
+Time Source Flags: 0 (None)
+Server Role: 0 (None)
+Last Sync Error: 2 (The computer did not resync because only stale time data was available.)
+Time since Last Good Sync Time: 2395.8224233s
+
+w32tm_exit=0
+clock_apis=GetSystemTimePreciseAsFileTime Unix ns; QueryPerformanceCounter scaled ns (legacy monotonic_raw column)
+allow_unverified_host_utc=1
+sample_rate=2024000
+center_frequency=1626250000
+gain_db=40
+sample_continuity_proven=false
+queue_blocks=32
+max_lag_seconds=2
+save_iq=1
+max_difference_hz=20
+profile=processing_profile.csv (wall durations, not CPU-only)
+startup_bound_before_fifo_reset_utc_ns=1795563765061462100
+startup_bound_before_fifo_reset_monotonic_ns=2610137274900
+first_callback_utc_ns=1795563765130336500
+first_callback_monotonic_ns=2610206149900
+first_callback_received_samples=131072
+processed_samples=30360000
+stored_samples=30360000
+received_samples=30360000
+max_processing_lag_s=0.025797500000000001
+async_result=0
+interrupted=0
+error=

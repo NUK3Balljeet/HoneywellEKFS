@@ -1,0 +1,31 @@
+Device=Generic RTL2832U OEM
+chrony_before:
+Reference ID    : 1430D2A4 (LAX1.CALTICK.NET)
+Stratum         : 3
+Ref time (UTC)  : Tue Nov 24 05:46:43 2026
+System time     : 0.002090703 seconds fast of NTP time
+Last offset     : +0.000955283 seconds
+RMS offset      : 0.004440362 seconds
+Frequency       : 14.711 ppm fast
+Residual freq   : +10.752 ppm
+Skew            : 3.181 ppm
+Root delay      : 0.072873145 seconds
+Root dispersion : 0.007387830 seconds
+Update interval : 64.2 seconds
+Leap status     : Normal
+sample_rate=2024000
+center_frequency=1626250000
+gain_db=40
+sample_continuity_proven=false
+queue_blocks=32
+max_lag_seconds=2
+save_iq=1
+max_difference_hz=20
+profile=processing_profile.csv (wall durations, not CPU-only)
+processed_samples=465567744
+stored_samples=465567744
+received_samples=469630976
+max_processing_lag_s=2.051342998
+async_result=0
+interrupted=0
+error=NOT_REALTIME: DSP block completion exceeds maximum lag

@@ -1,0 +1,25 @@
+Device=SYNTHETIC TEST DRIVER, NOT RTL HARDWARE
+device_index=0
+chrony_before:
+System time : 0.0001 seconds slow of NTP time
+Root delay : 0.002 seconds
+Root dispersion : 0.0002 seconds
+Leap status : Normal
+clock_apis=CLOCK_REALTIME Unix ns; CLOCK_MONOTONIC_RAW ns
+allow_unverified_host_utc=0
+sample_rate=2048000
+center_frequency=1626250000
+gain_db=40.200000000000003
+sample_continuity_proven=false
+queue_blocks=16
+max_lag_seconds=2
+save_iq=0
+max_difference_hz=20
+profile=processing_profile.csv (wall durations, not CPU-only)
+processed_samples=102400
+stored_samples=102400
+received_samples=102400
+max_processing_lag_s=0
+async_result=0
+interrupted=0
+error=

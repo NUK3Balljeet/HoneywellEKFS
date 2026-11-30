@@ -1,0 +1,1 @@
+PASS counter crosses callback boundaries, detects a 7-byte jump, and explicitly cannot detect a 256-byte-period skip

@@ -1,0 +1,11 @@
+V3 HF direct Q; 4.5 MHz center, 2.4 MS/s. Bias tee OFF; AGC OFF; PPM correction 0.
+Requested 40 dB tuner gain is BYPASSED in HF mode. Saving unchanged raw IQ.
+Output=C:\Users\admiin\Desktop\Iridium_Windows_Handoff_20261124\iridium_windows_handoff\iridium_pipeline\results\function_generator_5MHz_check_20261125_171355
+RAW HF t=0.05s reference=NOT_DETECTED peak=5005776.10 Hz diagnostic_contrast=10.04 dB clip=0.00% delivery_clock_ms=0.00
+RAW HF t=1.09s reference=NOT_DETECTED peak=5009132.30 Hz diagnostic_contrast=9.33 dB clip=0.00% delivery_clock_ms=0.00
+RAW HF t=2.13s reference=NOT_DETECTED peak=5003101.48 Hz diagnostic_contrast=11.32 dB clip=0.00% delivery_clock_ms=0.00
+RAW HF t=3.17s reference=NOT_DETECTED peak=4996583.08 Hz diagnostic_contrast=9.64 dB clip=0.00% delivery_clock_ms=0.00
+RAW HF t=4.21s reference=NOT_DETECTED peak=4991823.73 Hz diagnostic_contrast=9.44 dB clip=0.00% delivery_clock_ms=0.00
+RAW HF t=5.24s reference=NOT_DETECTED peak=5008378.19 Hz diagnostic_contrast=9.37 dB clip=0.00% delivery_clock_ms=0.00
+Raw IQ=C:\Users\admiin\Desktop\Iridium_Windows_Handoff_20261124\iridium_windows_handoff\iridium_pipeline\results\function_generator_5MHz_check_20261125_171355\capture.cu8
+Saved samples=12582912 reference_detected=0 complete=0

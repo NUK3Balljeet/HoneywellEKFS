@@ -1,0 +1,11 @@
+Found Rafael Micro R820T tuner
+[R82XX] PLL not locked!
+Enabled direct sampling mode, input 2
+V3 HF direct Q; 4.5 MHz center, 2.4 MS/s. Bias tee OFF; AGC OFF; PPM correction 0.
+Requested 40 dB tuner gain is BYPASSED in HF mode. Saving unchanged raw IQ.
+Output=C:\Users\admiin\Desktop\Iridium_Windows_Handoff_20261124\iridium_windows_handoff\iridium_pipeline\results\hf_recorder_cancel_check_20261125_171641\cancelled
+USB backend libusb 1.0.30
+WinUSB RAW_IO enabled: endpoint=0x81 buffers=15 transfer_bytes=262144 maximum=2097152
+RAW HF t=0.05s reference=NOT_DETECTED peak=5004929.62 Hz diagnostic_contrast=10.07 dB clip=0.00% delivery_clock_ms=0.00
+Raw IQ=C:\Users\admiin\Desktop\Iridium_Windows_Handoff_20261124\iridium_windows_handoff\iridium_pipeline\results\hf_recorder_cancel_check_20261125_171641\cancelled\capture.cu8
+Saved samples=131072 reference_detected=0 complete=0

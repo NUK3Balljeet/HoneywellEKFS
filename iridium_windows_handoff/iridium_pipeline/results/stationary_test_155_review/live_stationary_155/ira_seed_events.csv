@@ -1,0 +1,2 @@
+demod_id,time_s,available_s,decoded_satellite_id,nearest_norad_id,distance_m,position_match_status,norad_status,seed_status
+I:00000000240,4.7967018560000003,5.7467291390000002,103,,nan,not_spacecraft_position,,no_prior_usable_spacecraft_position

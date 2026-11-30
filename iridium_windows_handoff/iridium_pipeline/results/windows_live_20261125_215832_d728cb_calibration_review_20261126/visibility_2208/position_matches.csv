@@ -1,0 +1,1 @@
+packet_row,time_s,utc,decoded_satellite_id,position_type,header_id_usable,review_status,nearest_norad_id,nearest_object_name,distance_m,runner_up_norad_id,runner_up_distance_m,element_age_days,status,eligible,propagation_failures

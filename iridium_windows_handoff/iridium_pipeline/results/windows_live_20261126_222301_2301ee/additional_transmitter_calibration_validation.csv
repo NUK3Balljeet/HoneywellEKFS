@@ -1,0 +1,1 @@
+norad_id,training_points,holdout_points,offset_hz,training_rms_hz,holdout_rms_hz,holdout_mean_hz,train_start_s,train_end_s,holdout_start_s,holdout_end_s,status,added_time_s,last_calibration_sample

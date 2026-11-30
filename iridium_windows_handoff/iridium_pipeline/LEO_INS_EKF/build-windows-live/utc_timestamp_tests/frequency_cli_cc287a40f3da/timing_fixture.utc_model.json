@@ -1,0 +1,1 @@
+{"sample_zero_utc_estimate_ns":1800000000000000001,"nominal_sample_rate_sps":2400000,"initial_anchor_heuristic_plusminus_ns":30000000,"epsilon_assumed_range_ppm":3,"epsilon_dot_provisional_sigma_per_s":1e-8,"timing_quality":"TEST_FIXTURE_TIMESTAMP_NOT_REAL_CAPTURE_UTC"}

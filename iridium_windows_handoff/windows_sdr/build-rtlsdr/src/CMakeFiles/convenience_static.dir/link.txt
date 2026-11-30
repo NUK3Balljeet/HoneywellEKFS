@@ -1,0 +1,2 @@
+C:\Users\admiin\Desktop\Iridium_Windows_Handoff_20261124\iridium_windows_handoff\toolchains\ucrt64\bin\ar.exe qc libconvenience_static.a CMakeFiles/convenience_static.dir/convenience/convenience.c.obj
+C:\Users\admiin\Desktop\Iridium_Windows_Handoff_20261124\iridium_windows_handoff\toolchains\ucrt64\bin\ranlib.exe libconvenience_static.a

@@ -1,0 +1,25 @@
+EXPERIMENTAL STATIONARY NO-IMU REPLAY; NOT VALIDATED NAVIGATION ACCURACY
+Receiver velocity exactly zero; no IMU/barometer/magnetic observations.
+Existing 19 nominal/18 error components retained; only r,epsilon,d active.
+Orbit/UTC assumed exact and TX error assumed zero for this experiment.
+Input navigation_ready flags are NOT changed; uncertainty output is conditional on assumptions.
+Input=C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/stationary_cli_fixture/doppler.csv
+assume_exact_orbits_for_test=true
+assume_input_utc_exact_for_test=true
+assume_zero_transmitter_error_for_test=true
+doppler_nis_gate=1000000
+doppler_standard_deviation_hz=1
+fixed_ellipsoidal_height_m=100
+initial_ellipsoidal_height_m=926.894611408934
+initial_latitude_deg=40.104306064070585
+initial_longitude_deg=-68.746130372957154
+initial_position_std_m=2000
+Height is HARD constrained at the configured WGS84 ellipsoidal height; assumed exact for this experiment.
+ACTIVE RTL-SDR Blog V3 oscillator: PROVISIONAL assumptions pending characterization
+epsilon_0=0 dimensionless
+epsilon_dot_0=0 1/s
+assumed_uniform_fractional_range=+/-3.0000000000000001e-06 (not +/-3 sigma)
+P_epsilon_0=3.0000000000000001e-12 dimensionless^2 P_epsilon_dot_0=1.0000000000000001e-16 1/s^2
+q_epsilon=3.3333333333333326e-16 1/s
+q_d=3.3333333333333337e-18 1/s^3
+Oscillator states represent frequency error/rate, not receiver clock time.

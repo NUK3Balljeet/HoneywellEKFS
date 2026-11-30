@@ -1,0 +1,16 @@
+string(RANDOM LENGTH 12 ALPHABET 0123456789abcdef suffix)
+set(folder "${OUTPUT}/audit_${suffix}")
+file(MAKE_DIRECTORY "${folder}")
+execute_process(COMMAND "${TEST_EXE}" --write-regression-models "${folder}" RESULT_VARIABLE result)
+if(NOT result EQUAL 0)
+    message(FATAL_ERROR "Regression UTC model generation failed")
+endif()
+foreach(capture timed_10s timed_30s iridium_30s)
+    execute_process(COMMAND "${AUDIT_EXE}" --utc-model "${folder}/${capture}.utc_model.json"
+        --metadata "${INPUT}/${capture}.metadata.json" --blocks "${INPUT}/${capture}.blocks.csv"
+        --output "${folder}/${capture}.block_centers_utc.csv" RESULT_VARIABLE result OUTPUT_VARIABLE output ERROR_VARIABLE error)
+    if(NOT result EQUAL 0)
+        message(FATAL_ERROR "UTC audit failed: ${output} ${error}")
+    endif()
+endforeach()
+message(STATUS "All three uploaded block timelines audited with separate regression anchors; no raw IQ required")

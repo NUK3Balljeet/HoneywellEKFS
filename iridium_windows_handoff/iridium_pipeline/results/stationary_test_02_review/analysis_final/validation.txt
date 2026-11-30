@@ -1,0 +1,12 @@
+PASS input raw size/even IQ bytes; one joined phase estimate per EKF observation; no duplicate candidate IDs.
+PASS saved block indices sequential and total agrees exactly with raw byte count; hardware continuity still unproven.
+PASS original UTC nanoseconds and relative sample timing preserved.
+PASS local TLE reproduces archived spacecraft-position match distances within 0.02 m.
+PASS existing navigation library reproduces recorded positions within 0.01 m and prior residuals within 0.001 Hz.
+Reference: operator-confirmed latitude +44.98737 deg, longitude -93.23177 deg (west), 279 m ellipsoidal height. Reference is used only for review error and explicitly labeled sensitivity trial seeds.
+All replays retain original observations, 100 Hz sigma, NIS=25 and provisional oscillator model; no production code or recording changed.
+Surface errors use a mean-radius great-circle approximation; ECEF error and local NED quantities use existing WGS84 functions.
+Reference coordinates/height have no supplied survey uncertainty. Partial capture has software UTC and unproven hardware continuity.
+Sample-zero UTC=2026-11-24T01:59:54.420069143Z
+First EKF measurement UTC=2026-11-24T02:00:48.980605276Z
+Last EKF measurement UTC=2026-11-24T02:01:53.779341604Z

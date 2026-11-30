@@ -1,0 +1,21 @@
+TLE=C:\Users\admiin\Desktop\Iridium_Windows_Handoff_20261124\iridium_windows_handoff\iridium_pipeline\LEO_INS_EKF\satellite_orbits\tle_data\tle11_26_26
+objects=80
+start_utc=2026-11-26T16:46:00.000000Z
+end_utc_exclusive=2026-11-27T04:03:00.000000Z
+receiver_lat_deg=44.98737
+receiver_lon_deg=-93.23177
+receiver_ellipsoidal_height_m=279
+max_absolute_element_age_days_at_start=1.9359158611104443
+step_s=1
+requested_elevation_mask_deg=30
+local_timezone=America/Chicago CST UTC-06:00
+Explicit approximate EOP: UT1=UTC, zero polar motion/LOD.
+Masks are planning choices, not changed radio/calibration gates.
+Windows clipped to requested interval; boundary resolution equals step_s, not certified forecast accuracy.
+Geometric visibility does not guarantee decodable IRA, usable Doppler, calibration or accurate position.
+maximum_count_above_requested_mask=3
+best_third_highest_elevation_deg=32.335620904083335
+best_third_time_CST=2026-11-26 22:00:50 CST
+best_three=43249 elevation_deg=39.922656236624796
+best_three=43480 elevation_deg=32.468590930860572
+best_three=43482 elevation_deg=32.335620904083335

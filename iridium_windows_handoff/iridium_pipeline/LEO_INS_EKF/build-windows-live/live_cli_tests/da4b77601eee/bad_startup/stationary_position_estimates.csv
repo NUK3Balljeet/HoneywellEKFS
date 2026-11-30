@@ -1,0 +1,1 @@
+time_s,utc_ns,latitude_deg,longitude_deg,ellipsoidal_height_m,sigma_x_m,sigma_y_m,sigma_z_m,epsilon,epsilon_dot_s_inv,accepted_doppler,rejected_doppler,mode

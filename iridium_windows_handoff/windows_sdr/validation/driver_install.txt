@@ -1,0 +1,80 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261124134324
+Username: DESKTOP-LFP5CS9\admiin
+RunAs User: DESKTOP-LFP5CS9\admiin
+Configuration Name: 
+Machine: DESKTOP-LFP5CS9 (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\Users\admiin\Desktop\Iridium_Windows_Handoff_20261124\iridium_windows_handoff\windows_sdr\INSTALL_SDR_WINUSB.ps1
+Process ID: 3584
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+
+
+Status       : Error
+FriendlyName : Bulk-In, Interface
+InstanceId   : USB\VID_0BDA&PID_2838&MI_00\6&38A180A5&1&0000
+
+
+
+Exact SDR Interface 00 not found; no installation attempted
+At
+C:\Users\admiin\Desktop\Iridium_Windows_Handoff_20261124\iridium_windows_handoff\windows_sdr\INSTALL_SDR_WINUSB.ps1:62
+char:17
++ ... if(!$found){throw 'Exact SDR Interface 00 not found; no installation  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (Exact SDR Inter...ation attempted:String) [], RuntimeException
+    + FullyQualifiedErrorId : Exact SDR Interface 00 not found; no installation attempted
+
+**********************
+Windows PowerShell transcript end
+End time: 20261124134328
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261124134409
+Username: DESKTOP-LFP5CS9\admiin
+RunAs User: DESKTOP-LFP5CS9\admiin
+Configuration Name: 
+Machine: DESKTOP-LFP5CS9 (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\Users\admiin\Desktop\Iridium_Windows_Handoff_20261124\iridium_windows_handoff\windows_sdr\INSTALL_SDR_WINUSB.ps1
+Process ID: 5572
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+
+
+Status       : OK
+FriendlyName : Bulk-In, Interface
+InstanceId   : USB\VID_0BDA&PID_2838&MI_00\6&38A180A5&1&0000
+
+
+
+Listed: Bulk-In, Interface (Interface 0)
+Listed: Bulk-In, Interface (Interface 1)
+Exact SDR Interface 00 not found; no installation attempted
+At
+C:\Users\admiin\Desktop\Iridium_Windows_Handoff_20261124\iridium_windows_handoff\windows_sdr\INSTALL_SDR_WINUSB.ps1:63
+char:17
++ ... if(!$found){throw 'Exact SDR Interface 00 not found; no installation  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (Exact SDR Inter...ation attempted:String) [], RuntimeException
+    + FullyQualifiedErrorId : Exact SDR Interface 00 not found; no installation attempted
+
+**********************
+Windows PowerShell transcript end
+End time: 20261124134412
+**********************

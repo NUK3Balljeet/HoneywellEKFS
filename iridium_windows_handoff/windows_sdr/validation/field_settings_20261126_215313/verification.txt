@@ -1,0 +1,3 @@
+PASS stationary_windows_live.ini: requested values match; only six requested setting values changed; existing 1000m sigma retained.
+PASS stationary_windows_tx_calibration_first.ini: requested values match; only six requested setting values changed; existing 1000m sigma retained.
+PASS matching live configs; existing native executable present; no RF capture started; config-only change requires no rebuild.

@@ -1,0 +1,7 @@
+Device: SYNTHETIC TEST DRIVER, NOT RTL HARDWARE
+Frequency Hz: 1626250000
+Reported sample rate: 2048000
+Requested gain dB: 40.2
+Driver warnings may appear in terminal.
+Sample continuity is not independently proven.
+Async return code: 0

@@ -1,0 +1,1178 @@
+Start testing: Nov 26 00:28 Central Standard Time
+----------------------------------------------------------
+1/27 Testing: SdrUtc
+1/27 Test: SdrUtc
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestSdrUtc.exe"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"SdrUtc" start time: Nov 26 00:28 Central Standard Time
+Output:
+----------------------------------------------------------
+PASS A sample zero preserves all three supplied integer anchors exactly
+PASS B 2048000 samples add exactly one integer second
+PASS C FFT window uses 511.5 and round-to-nearest nanoseconds
+PASS D real block counters and midpoint times are continuous and increasing
+PASS E capture identity prevents accidental cross-recording anchor reuse
+PASS F oscillator sign stable quadratic and independent drift reference
+PASS G missing anchors invalid formats rates indices and malformed JSON fail clearly
+PASS H integer nanoseconds survive JSON ISO CSV and large Unix epochs
+PASS I heuristic anchor and oscillator uncertainties keep provenance and components
+PASS FIR support and nonuniform OLS effective times map to original IQ
+PASS indexed live callbacks share scanner timing without per-burst resets
+PASS EKF handoff uses sample UTC and preserves sign and synchronization policy
+12 checks passed; 0 failed
+<end of output>
+Test time =   0.71 sec
+----------------------------------------------------------
+Test Passed.
+"SdrUtc" end time: Nov 26 00:28 Central Standard Time
+"SdrUtc" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/27 Testing: UtcBlockAudit
+2/27 Test: UtcBlockAudit
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/deps/cmake-3.31.6-windows-x86_64/bin/cmake.exe" "-DTEST_EXE=C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestSdrUtc.exe" "-DAUDIT_EXE=C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/sdr_timestamp_audit.exe" "-DINPUT=C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/../../sdr_timing" "-DOUTPUT=C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/utc_timestamp_tests" "-P" "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/tests/TestUtcAudit.cmake"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"UtcBlockAudit" start time: Nov 26 00:28 Central Standard Time
+Output:
+----------------------------------------------------------
+-- All three uploaded block timelines audited with separate regression anchors; no raw IQ required
+<end of output>
+Test time =   0.49 sec
+----------------------------------------------------------
+Test Passed.
+"UtcBlockAudit" end time: Nov 26 00:28 Central Standard Time
+"UtcBlockAudit" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/27 Testing: LiveCaptureMock
+3/27 Test: LiveCaptureMock
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/deps/cmake-3.31.6-windows-x86_64/bin/cmake.exe" "-DEXE=C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/MockTimedCapture.exe" "-DOUTPUT=C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/utc_timestamp_tests" "-P" "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/tests/TestLiveCapture.cmake"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"LiveCaptureMock" start time: Nov 26 00:28 Central Standard Time
+Output:
+----------------------------------------------------------
+-- Original async callback with mock driver: continuous counter, live DSP, startup model, output files and overwrite guard passed; no hardware tested
+<end of output>
+Test time =   5.08 sec
+----------------------------------------------------------
+Test Passed.
+"LiveCaptureMock" end time: Nov 26 00:28 Central Standard Time
+"LiveCaptureMock" time elapsed: 00:00:05
+----------------------------------------------------------
+
+4/27 Testing: UtcFrequencyCli
+4/27 Test: UtcFrequencyCli
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/deps/cmake-3.31.6-windows-x86_64/bin/cmake.exe" "-DFREQUENCY_EXE=C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestFrequencyCliProgram.exe" "-DTEST_EXE=C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestSdrUtc.exe" "-DIQ_FIXTURE=C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/../tests/fixtures/ira_u8.iq" "-DOUTPUT=C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/utc_timestamp_tests" "-P" "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/tests/TestUtcFrequencyCli.cmake"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"UtcFrequencyCli" start time: Nov 26 00:28 Central Standard Time
+Output:
+----------------------------------------------------------
+Frequency CLI sample/UTC reconstruction passed for 8 estimator outputs
+-- Production frequency CLI timestamps each estimator and refuses conflicting sample-rate metadata; fixture UTC explicitly synthetic
+<end of output>
+Test time =   0.31 sec
+----------------------------------------------------------
+Test Passed.
+"UtcFrequencyCli" end time: Nov 26 00:28 Central Standard Time
+"UtcFrequencyCli" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/27 Testing: StatePropagation
+5/27 Test: StatePropagation
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestStatePropagation.exe"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"StatePropagation" start time: Nov 26 00:28 Central Standard Time
+Output:
+----------------------------------------------------------
+PASS zero relative rotation and stationary ECEF balance
+PASS constant body angular rate uses Hamilton left/right rotations
+PASS bias correction changes acceleration in the correct direction
+PASS Gauss-Markov decay and oscillator deterministic drift
+PASS quaternion sign and scalar-first interface
+PASS WGS84 and NED round trips including poles
+6 checks passed; 0 failed
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"StatePropagation" end time: Nov 26 00:28 Central Standard Time
+"StatePropagation" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/27 Testing: Jacobians
+6/27 Test: Jacobians
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestJacobians.exe"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"Jacobians" start time: Nov 26 00:28 Central Standard Time
+Output:
+----------------------------------------------------------
+PASS complete F finite differences, RW and GM, manifold attitude
+PASS analytic J2 plus centrifugal gravity gradient
+PASS full F agrees with finite differences of implemented nominal flow
+PASS Doppler receiver position velocity and oscillator derivatives
+PASS satellite six-state sensitivity
+PASS magnetic attitude and optional spatial-gradient Jacobians
+PASS ellipsoidal altitude and bias Jacobians
+PASS left attitude injection and exact local covariance reset
+8 checks passed; 0 failed
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"Jacobians" end time: Nov 26 00:28 Central Standard Time
+"Jacobians" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/27 Testing: Covariance
+7/27 Test: Covariance
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestCovariance.exe"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"Covariance" start time: Nov 26 00:28 Central Standard Time
+Output:
+----------------------------------------------------------
+PASS zero dynamics gives Phi=I and Qd=L*dt
+PASS integrated random walk has exact dt^3/3 cross covariance
+PASS scalar Gauss-Markov exact noise integral
+PASS PSD validation detects small invalid frequency block
+PASS recursive no-satellite covariance remains symmetric PSD
+PASS noise dimensions rotations and continuous PSD
+PASS missing noise P and GM correlation time rejected
+PASS failed reinitialization cannot corrupt an existing filter
+8 checks passed; 0 failed
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"Covariance" end time: Nov 26 00:28 Central Standard Time
+"Covariance" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/27 Testing: MeasurementUpdates
+8/27 Test: MeasurementUpdates
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestMeasurementUpdates.exe"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"MeasurementUpdates" start time: Nov 26 00:28 Central Standard Time
+Output:
+----------------------------------------------------------
+PASS receding satellite is negative Doppler; positive RX bias adds Hz
+PASS barometer subtracts estimated error and keeps reset covariance
+PASS Doppler update reduces oscillator error
+PASS magnetic vector update reduces attitude error
+PASS missing orbit covariance rejected; validated alternative allowed
+PASS validated total Doppler R replaces component sum
+PASS unconfigured gates do not accept measurements
+PASS invalid Doppler prerequisites individually rejected
+PASS magnetic calibration reference covariance and datum safeguards
+PASS NIS outlier rejected without state correction
+PASS calibration and pressure conversion helpers require explicit data
+PASS SGP4 backend explicitly unavailable
+12 checks passed; 0 failed
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"MeasurementUpdates" end time: Nov 26 00:28 Central Standard Time
+"MeasurementUpdates" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/27 Testing: InputTiming
+9/27 Test: InputTiming
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestInputTiming.exe"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"InputTiming" start time: Nov 26 00:28 Central Standard Time
+Output:
+----------------------------------------------------------
+PASS external observation between IMU samples uses preceding IMU
+PASS new IMU is not used retroactively
+PASS unsupported delayed data rejected with state rollback
+PASS mismatched sensor/event timestamps refused
+PASS no prior IMU and over-age IMU both refused
+PASS ordered input handoff handles wait EOF and equal-time events
+PASS unsynchronized UTC disables Doppler only
+PASS multiple same-time Doppler observations supported
+8 checks passed; 0 failed
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"InputTiming" end time: Nov 26 00:28 Central Standard Time
+"InputTiming" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/27 Testing: MeasuredParameters
+10/27 Test: MeasuredParameters
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestMeasuredParameters.exe" "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/config/Honeywell_Static_EKF_Statistics.csv"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"MeasuredParameters" start time: Nov 26 00:28 Central Standard Time
+Output:
+----------------------------------------------------------
+PASS all snapshot numbers and units match the compiled measured profile
+PASS measured covariances PSD and sigma squared agrees with diagonal
+PASS proper mounting retains all cross-axis covariance
+PASS provisional gyro bias removes Earth rate in the capture frame
+PASS empirical magnetic fallback equals explicit rotated body R
+PASS unverified empirical covariance or absent mounting cannot enable correction
+PASS soft iron is applied once after sensor-to-body covariance rotation
+PASS active V5 calibration leaves unrelated deployment references unconfigured
+PASS observed gap sizes still use actual event elapsed time
+9 checks passed; 0 failed
+<end of output>
+Test time =   0.17 sec
+----------------------------------------------------------
+Test Passed.
+"MeasuredParameters" end time: Nov 26 00:28 Central Standard Time
+"MeasuredParameters" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/27 Testing: NoiseAnalysis
+11/27 Test: NoiseAnalysis
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestNoiseAnalysis.exe"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"NoiseAnalysis" start time: Nov 26 00:28 Central Standard Time
+Output:
+----------------------------------------------------------
+PASS white likelihood reproduces ordinary sample ML mean and variance
+PASS irregular OU and RW GLS likelihoods equal dense covariance
+PASS one-sided Hann PSD integrates to window-weighted signal variance
+PASS gap-aware Welch recovers white q without bridging acquisition gaps
+PASS known irregular stationary OU plus white noise parameters recovered
+PASS known irregular random walk driving PSD recovered
+PASS bad timestamps and unsupported spectral windows rejected
+PASS spike sensitivity flags excursions without modifying primary data
+8 checks passed; 0 failed
+<end of output>
+Test time =   8.85 sec
+----------------------------------------------------------
+Test Passed.
+"NoiseAnalysis" end time: Nov 26 00:28 Central Standard Time
+"NoiseAnalysis" time elapsed: 00:00:08
+----------------------------------------------------------
+
+12/27 Testing: LongCalibration
+12/27 Test: LongCalibration
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestLongCalibration.exe"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"LongCalibration" start time: Nov 26 00:28 Central Standard Time
+Output:
+----------------------------------------------------------
+PASS supported rollover and missing IDs preserve elapsed time
+PASS clock resets duplicate IDs and repeated ticks rejected
+PASS exact OU average kernel equals direct covariance sums
+PASS exact RW average kernel equals direct min-time covariance
+PASS block-average OU RW likelihood and temperature GLS equal dense covariance
+PASS all samples retained by occupied actual-time bins
+PASS known OU plus temperature process recovered from irregular block averages
+PASS RW driving PSD retains profile uncertainty at zero white variance boundary
+PASS calibration bundle candidates cannot silently configure production
+9 checks passed; 0 failed
+<end of output>
+Test time =   0.76 sec
+----------------------------------------------------------
+Test Passed.
+"LongCalibration" end time: Nov 26 00:28 Central Standard Time
+"LongCalibration" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/27 Testing: FirstDraftCalibration
+13/27 Test: FirstDraftCalibration
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestFirstDraftCalibration.exe"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"FirstDraftCalibration" start time: Nov 26 00:28 Central Standard Time
+Output:
+----------------------------------------------------------
+ACTIVE provisional profile=HoneywellV5FirstDraft_20261117 (user-selected; not certified)
+B_A0=-0.21344585646256589  0.10562728357143532 0.025344754712728346 m/s^2
+B_G0=-0.00015757995154609496 -3.8749138851560354e-05 -4.5406232185103872e-05 rad/s
+Q_A=6.2128699544331315e-06 4.6824972295641439e-06 8.6562391138500528e-06 m^2/s^3
+Q_G=8.5850171849114335e-08 1.8459421561297898e-07 1.8072518736373158e-07 rad^2/s
+Q_BA=9.2784473056125823e-10 1.3465088988031553e-09 1.3190611983515626e-09 m^2/s^5
+Q_BG=1.0145819295939582e-11 3.3095684585050996e-11 4.1039185420696204e-11 rad^2/s^3
+TAU_A=892.43320142444793 423.46451157028105  804.9798548684231 s
+SIGMA_BA2=4.1401972165979398e-07 2.8509936657835755e-07 5.3090884600580459e-07 m^2/s^4
+accel_mean_target=-0.21344585646256589  0.10562728357143532 0.025344754712728346 m/s^2
+gyro_model=random_walk; accel_model=gauss_markov; baro_model=random_walk
+TAU_G=not_applicable; SIGMA_BG2_LATENT=not_applicable
+Q_H=0.00065433391357450858 m^2/s; R_H=0.00028042025769192935 m^2
+GRAVITY_REFERENCE=9.7999999999999989 m/s^2 (offset provenance only; ECEF gravity unchanged)
+GYRO_MINUTE_VARIANCE=9.3191042381346284e-10 2.5903956070558481e-09 2.4261575406003499e-09 rad^2/s^2 (diagnostic only)
+BARO_GM_ALTERNATIVE inactive: tau_s=525.87411609578066 sigma2_m2=0.28251857229258315 q_m2_s=0.0010744722497090019
+PASS all exact supplied constants reach the active deployment profile
+PASS active profiles initialize IMU biases and provisional oscillator without changing position
+PASS profile preserves supplied full covariance and other tuning
+PASS per-axis GM reverts to measured nonzero mean and gyro stays RW
+PASS full F G Qc use correct 18-state 15-noise ordering
+PASS Van Loan bias increments equal analytic GM RW covariances
+PASS live covariance propagation adds bias diffusion exactly once
+PASS corrected specific force retains gravity and propagation applies it once
+PASS barometer uses R_H and height plus bias sign
+ACTUAL initialized EKF bias states: ba=-0.21344585646256589  0.10562728357143532 0.025344754712728346 bg=-0.00015757995154609496 -3.8749138851560354e-05 -4.5406232185103872e-05
+PASS Doppler updates evolving IMU biases instead of resetting corrections
+PASS CSV uses raw accel converts gyro once preserves rollover and cached baro
+PASS CSV never invents absolute altitude datum or accepts invalid clocks
+PASS inconsistent GM inputs are rejected without changing supplied PSDs
+13 checks passed; 0 failed
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"FirstDraftCalibration" end time: Nov 26 00:28 Central Standard Time
+"FirstDraftCalibration" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/27 Testing: OscillatorParameters
+14/27 Test: OscillatorParameters
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestOscillatorParameters.exe"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"OscillatorParameters" start time: Nov 26 00:28 Central Standard Time
+Output:
+----------------------------------------------------------
+PASS deployed oscillator assumptions and all state/noise indices
+PASS actual initialization replaces placeholder means with calibration and startup covariance
+PASS generic callers retain their initial states and explicit full P0
+PASS priors and PSDs remain replaceable without altering models
+PASS Van Loan equals exact two-noise oscillator Q for variable seconds
+PASS substepped propagation retains stochastic growth at zero mean
+PASS oscillator profile preserves all other F G and Qc entries
+7 checks passed; 0 failed
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"OscillatorParameters" end time: Nov 26 00:28 Central Standard Time
+"OscillatorParameters" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/27 Testing: OscillatorCalibration
+15/27 Test: OscillatorCalibration
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestOscillatorCalibration.exe" "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/config/rtl_sdr_hf_provisional_20261125.ini" "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/oscillator_calibration_tests"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"OscillatorCalibration" start time: Nov 26 00:28 Central Standard Time
+Output:
+----------------------------------------------------------
+PASS explicit profile initializes the real filter with correct units and preserved position prior
+PASS profile selection is explicit and paths resolve relative to settings
+PASS invalid profile and conflicting covariance fail before filter initialization
+3 checks passed; 0 failed
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"OscillatorCalibration" end time: Nov 26 00:28 Central Standard Time
+"OscillatorCalibration" time elapsed: 00:00:00
+----------------------------------------------------------
+
+16/27 Testing: StationaryNoImu
+16/27 Test: StationaryNoImu
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestStationaryNoImu.exe"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"StationaryNoImu" start time: Nov 26 00:28 Central Standard Time
+Output:
+----------------------------------------------------------
+PASS no IMU parameters or hold policy required in explicit stationary mode
+PASS stationary propagation holds position and evolves oscillator without fake IMU
+PASS known height is optional, stationary only and uses ellipsoidal metres
+PASS height projection transports full covariance with its numerical Jacobian
+PASS height stays fixed during horizontal Doppler correction and gaps
+PASS inactive covariance and velocity constraints are enforced
+PASS unexpected sensor or delayed frame rolls back stationary event
+Synthetic stationary initial error=1157.58 m final error=0.13741 m
+PASS diverse synthetic Doppler geometry corrects displaced stationary seed
+8 checks passed; 0 failed
+<end of output>
+Test time =   0.10 sec
+----------------------------------------------------------
+Test Passed.
+"StationaryNoImu" end time: Nov 26 00:28 Central Standard Time
+"StationaryNoImu" time elapsed: 00:00:00
+----------------------------------------------------------
+
+17/27 Testing: StationaryReplayCli
+17/27 Test: StationaryReplayCli
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/deps/cmake-3.31.6-windows-x86_64/bin/cmake.exe" "-DREPLAY=C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/stationary_doppler_ekf.exe" "-DFIXTURE_WRITER=C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestStationaryNoImu.exe" "-DOUTPUT=C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/stationary_cli_fixture" "-P" "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/tests/TestStationaryReplay.cmake"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"StationaryReplayCli" start time: Nov 26 00:28 Central Standard Time
+Output:
+----------------------------------------------------------
+-- Stationary replay CLI: valid outputs, reception-time sorting, no overwrite, explicit assumptions and invalid-settings guards passed
+-- Fixed-height stationary CLI: all 180 actual state outputs remain at 100 m WGS84 ellipsoidal height
+<end of output>
+Test time =   0.76 sec
+----------------------------------------------------------
+Test Passed.
+"StationaryReplayCli" end time: Nov 26 00:28 Central Standard Time
+"StationaryReplayCli" time elapsed: 00:00:00
+----------------------------------------------------------
+
+18/27 Testing: LivePlatform
+18/27 Test: LivePlatform
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestLivePlatform.exe"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"LivePlatform" start time: Nov 26 00:28 Central Standard Time
+Output:
+----------------------------------------------------------
+PASS platform conversions, overflow, native clocks and unknown UTC provenance; no hardware claim
+<end of output>
+Test time =   0.06 sec
+----------------------------------------------------------
+Test Passed.
+"LivePlatform" end time: Nov 26 00:28 Central Standard Time
+"LivePlatform" time elapsed: 00:00:00
+----------------------------------------------------------
+
+19/27 Testing: SampleClock
+19/27 Test: SampleClock
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestSampleClock.exe"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"SampleClock" start time: Nov 26 00:28 Central Standard Time
+Output:
+----------------------------------------------------------
+PASS sample-clock monitor: persistent compression/expansion, transient latency, startup backlog and invalid evidence
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"SampleClock" end time: Nov 26 00:28 Central Standard Time
+"SampleClock" time elapsed: 00:00:00
+----------------------------------------------------------
+
+20/27 Testing: FrequencyScanner
+20/27 Test: FrequencyScanner
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestFrequencyScanner.exe"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"FrequencyScanner" start time: Nov 26 00:28 Central Standard Time
+Output:
+----------------------------------------------------------
+PASS: exact FFT, candidate, IQ-context, analysis and sample-index parity (55 candidate records).
+<end of output>
+Test time =   3.30 sec
+----------------------------------------------------------
+Test Passed.
+"FrequencyScanner" end time: Nov 26 00:28 Central Standard Time
+"FrequencyScanner" time elapsed: 00:00:03
+----------------------------------------------------------
+
+21/27 Testing: LiveStationary
+21/27 Test: LiveStationary
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestLiveStationary.exe"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"LiveStationary" start time: Nov 26 00:28 Central Standard Time
+Output:
+----------------------------------------------------------
+PASS bounded queue preserves indices, drains on close and fails on overflow
+POSITION sample_utc=2026-11-24T00:07:12.320064000Z lat=45.00003212 lon=-93.23994774 height_m=253.6471495 accepted=1 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:13.320064000Z lat=45.00003217 lon=-93.23994773 height_m=253.648339 accepted=2 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:14.320064000Z lat=45.00003221 lon=-93.23994774 height_m=253.6490198 accepted=3 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:15.320064000Z lat=45.00003225 lon=-93.23994774 height_m=253.649574 accepted=4 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:16.320064000Z lat=45.00003229 lon=-93.23994775 height_m=253.6500778 accepted=5 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:17.320064000Z lat=45.00003233 lon=-93.23994776 height_m=253.6505566 accepted=6 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:18.320064000Z lat=45.00003238 lon=-93.23994777 height_m=253.6510209 accepted=7 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:19.320064000Z lat=45.00003242 lon=-93.23994777 height_m=253.6514754 accepted=8 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:20.320064000Z lat=45.00003246 lon=-93.23994778 height_m=253.6519225 accepted=9 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:21.320064000Z lat=45.0000325 lon=-93.23994779 height_m=253.6523628 accepted=10 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:22.320064000Z lat=45.00003254 lon=-93.2399478 height_m=253.6527963 accepted=11 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:23.320064000Z lat=45.00003258 lon=-93.23994781 height_m=253.6532224 accepted=12 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:24.320064000Z lat=45.00003262 lon=-93.23994782 height_m=253.6536401 accepted=13 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:25.320064000Z lat=45.00003266 lon=-93.23994782 height_m=253.6540482 accepted=14 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:26.320064000Z lat=45.00003269 lon=-93.23994783 height_m=253.6544453 accepted=15 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+Stationary WGS84 ellipsoidal height FIXED at 250 m (experimental exact-height assumption).
+POSITION sample_utc=2026-11-24T00:07:12.320064000Z lat=45.00003212 lon=-93.23994774 height_m=250 accepted=1 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:13.320064000Z lat=45.00003217 lon=-93.23994773 height_m=250 accepted=2 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:14.320064000Z lat=45.00003221 lon=-93.23994774 height_m=250 accepted=3 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:15.320064000Z lat=45.00003225 lon=-93.23994774 height_m=250 accepted=4 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:16.320064000Z lat=45.00003229 lon=-93.23994775 height_m=250 accepted=5 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:17.320064000Z lat=45.00003233 lon=-93.23994776 height_m=250 accepted=6 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:18.320064000Z lat=45.00003238 lon=-93.23994777 height_m=250 accepted=7 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:19.320064000Z lat=45.00003242 lon=-93.23994777 height_m=250 accepted=8 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:20.320064000Z lat=45.00003246 lon=-93.23994778 height_m=250 accepted=9 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:21.320064000Z lat=45.0000325 lon=-93.23994779 height_m=250 accepted=10 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:22.320064000Z lat=45.00003254 lon=-93.2399478 height_m=250 accepted=11 [EXPERIMENTAL, NOT ACCURiridium-sniffer: using scalar kernels
+burst_detect: tagged 2 bursts total
+iridium-sniffer: using scalar kernels
+burst_detect: tagged 0 bursts total
+ACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:23.320064000Z lat=45.00003258 lon=-93.23994781 height_m=250 accepted=12 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:24.320064000Z lat=45.00003262 lon=-93.23994782 height_m=250 accepted=13 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:25.320064000Z lat=45.00003266 lon=-93.23994782 height_m=250 accepted=14 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:26.320064000Z lat=45.00003269 lon=-93.23994783 height_m=250 accepted=15 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+PASS causal decoded identity and Channel 3 feed the existing EKF
+PASS live packet stream decodes original known IQ fixture without file rereads
+PASS stage timings include completed and failing stages without fabricated navigation
+4 checks passed; 0 failed
+<end of output>
+Test time =   2.14 sec
+----------------------------------------------------------
+Test Passed.
+"LiveStationary" end time: Nov 26 00:28 Central Standard Time
+"LiveStationary" time elapsed: 00:00:02
+----------------------------------------------------------
+
+22/27 Testing: TransmitterCalibration
+22/27 Test: TransmitterCalibration
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestTransmitterCalibration.exe" "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/transmitter_calibration_tests"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"TransmitterCalibration" start time: Nov 26 00:28 Central Standard Time
+Output:
+----------------------------------------------------------
+PASS receiver/TX common frequency offset is not independently observable
+PASS two qualified tracks freeze only earlier training coefficients
+PASS changing residuals cannot be accepted as a constant satellite bias
+PASS stale calibration tracks cannot qualify alongside a later satellite
+PASS three required at startup, unfinished fourth survives without refitting startup coefficients
+CALIBRATION FIRST: remain at the configured known site; waiting for 2 satellite tracks with independent later validation. No position estimate yet.
+Stationary WGS84 ellipsoidal height FIXED at 279 m (experimental exact-height assumption).
+CALIBRATION FROZEN: effective satellite corrections saved; starting BLIND navigation on new measurements from your configured initial guess.
+POSITION sample_utc=2026-11-24T00:07:44.321088704Z lat=44.9799297 lon=-93.2343712 height_m=279 accepted=1 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:44.321088704Z lat=44.97992963 lon=-93.23436917 height_m=279 accepted=2 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:45.321088704Z lat=44.9799296 lon=-93.23436851 height_m=279 accepted=3 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:45.321088704Z lat=44.97992955 lon=-93.23436719 height_m=279 accepted=4 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:46.321088704Z lat=44.97992952 lon=-93.23436643 height_m=279 accepted=5 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:46.321088704Z lat=44.97992947 lon=-93.23436527 height_m=279 accepted=6 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:47.321088704Z lat=44.97992944 lon=-93.23436449 height_m=279 accepted=7 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:47.321088704Z lat=44.97992939 lon=-93.23436341 height_m=279 accepted=8 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:48.321088704Z lat=44.97992935 lon=-93.23436262 height_m=279 accepted=9 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:48.321088704Z lat=44.9799293 lon=-93.23436161 height_m=279 accepted=10 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:49.321088704Z lat=44.97992926 lon=-93.23436083 height_m=279 accepted=11 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:49.321088704Z lat=44.97992921 lon=-93.23435986 height_m=279 accepted=12 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:50.321088704Z lat=44.97992917 lon=-93.23435909 height_m=279 accepted=13 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:50.321088704Z lat=44.97992912 lon=-93.23435816 height_m=279 accepted=14 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:51.321088704Z lat=44.97992907 lon=-93.23435742 height_m=279 accepted=15 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:51.321088704Z lat=44.97992902 lon=-93.23435652 height_m=279 accepted=16 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:52.321088704Z lat=44.97992898 lon=-93.2343558 height_m=279 accepted=17 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:52.321088704Z lat=44.97992892 lon=-93.23435494 height_m=279 accepted=18 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:53.321088704Z lat=44.97992888 lon=-93.23435424 height_m=279 accepted=19 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:53.321088704Z lat=44.97992882 lon=-93.2343534 height_m=279 accepted=20 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:54.321088704Z lat=44.97992878 lon=-93.23435273 height_m=279 accepted=21 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:54.321088704Z lat=44.97992872 lon=-93.23435193 height_m=279 accepted=22 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:55.321088704Z lat=44.97992868 lon=-93.23435128 height_m=279 accepted=23 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:55.321088704Z lat=44.97992862 lon=-93.23435051 height_m=279 accepted=24 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:56.321088704Z lat=44.97992857 lon=-93.23434988 height_m=279 accepted=25 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:56.321088704Z lat=44.97992852 lon=-93.23434914 height_m=279 accepted=26 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:57.321088704Z lat=44.97992847 lon=-93.23434853 height_m=279 accepted=27 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:57.321088704Z lat=44.97992841 lon=-93.23434782 height_m=279 accepted=28 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:58.321088704Z lat=44.97992837 lon=-93.23434724 height_m=279 accepted=29 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:58.321088704Z lat=44.97992831 lon=-93.23434656 height_m=279 accepted=30 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:59.321088704Z lat=44.97992826 lon=-93.234346 height_m=279 accepted=31 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:59.321088704Z lat=44.9799282 lon=-93.23434535 height_m=279 accepted=32 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:00.321088704Z lat=44.97992816 lon=-93.23434482 height_m=279 accepted=33 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:00.321088704Z lat=44.9799281 lon=-93.23434419 height_m=279 accepted=34 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:01.321088704Z lat=44.97992805 lon=-93.23434368 height_m=279 accepted=35 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:01.321088704Z lat=44.979928 lon=-93.23434309 height_m=279 accepted=36 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:02.321088704Z lat=44.97992795 lon=-93.2343426 height_m=279 accepted=37 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:02.321088704Z lat=44.9799279 lon=-93.23434204 height_m=279 accepted=38 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:03.321088704Z lat=44.97992785 lon=-93.23434157 height_m=279 accepted=39 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:03.321088704Z lat=44.9799278 lon=-93.23434104 height_m=279 accepted=40 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:04.321088704Z lat=44.97992775 lon=-93.23434059 height_m=279 accepted=41 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:04.321088704Z lat=44.9799277 lon=-93.23434009 height_m=279 accepted=42 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:05.321088704Z lat=44.97992765 lon=-93.23433967 height_m=279 accepted=43 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:05.321088704Z lat=44.9799276 lon=-93.23433919 height_m=279 accepted=44 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:06.321088704Z lat=44.97992756 lon=-93.2343388 height_m=279 accepted=45 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:06.321088704Z lat=44.97992751 lon=-93.23433835 height_m=279 accepted=46 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:07.321088704Z lat=44.97992747 lon=-93.23433797 height_m=279 accepted=47 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:07.321088704Z lat=44.97992742 lon=-93.23433755 height_m=279 accepted=48 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:08.321088704Z lat=44.97992738 lon=-93.2343372 height_m=279 accepted=49 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:08.321088704Z lat=44.97992733 lon=-93.23433681 height_m=279 accepted=50 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:09.321088704Z lat=44.97992729 lon=-93.23433648 height_m=279 accepted=51 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:09.321088704Z lat=44.97992724 lon=-93.23433612 height_m=279 accepted=52 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:10.321088704Z lat=44.97992721 lon=-93.23433581 height_m=279 accepted=53 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:10.321088704Z lat=44.97992716 lon=-93.23433548 height_m=279 accepted=54 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:11.321088704Z lat=44.97992713 lon=-93.23433519 height_m=279 accepted=55 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:11.321088704Z lat=44.97992709 lon=-93.23433489 height_m=279 accepted=56 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:12.321088704Z lat=44.97992705 lon=-93.23433463 height_m=279 accepted=57 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:12.321088704Z lat=44.97992701 lon=-93.23433435 height_m=279 accepted=58 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:13.321088704Z lat=44.97992698 lon=-93.23433411 height_m=279 accepted=59 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:13.321088704Z lat=44.97992695 lon=-93.23433386 height_m=279 accepted=60 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:14.321088704Z lat=44.97992692 lon=-93.23433364 height_m=279 accepted=61 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:14.321088704Z lat=44.97992689 lon=-93.23433342 height_m=279 accepted=62 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:15.321088704Z lat=44.97992686 lon=-93.23433323 height_m=279 accepted=63 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:15.321088704Z lat=44.97992683 lon=-93.23433304 height_m=279 accepted=64 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:16.321088704Z lat=44.9799268 lon=-93.23433286 height_m=279 accepted=65 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:16.321088704Z lat=44.97992678 lon=-93.2343327 height_m=279 accepted=66 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:17.321088704Z lat=44.97992676 lon=-93.23433254 height_m=279 accepted=67 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:17.321088704Z lat=44.97992674 lon=-93.23433241 height_m=279 accepted=68 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:18.321088704Z lat=44.97992672 lon=-93.23433228 height_m=279 accepted=69 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:18.321088704Z lat=44.9799267 lon=-93.23433217 height_m=279 accepted=70 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:19.321088704Z lat=44.97992668 lon=-93.23433206 height_m=279 accepted=71 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:19.321088704Z lat=44.97992667 lon=-93.23433199 height_m=279 accepted=72 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:20.321088704Z lat=44.97992665 lon=-93.2343319 height_m=279 accepted=73 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:20.321088704Z lat=44.97992665 lon=-93.23433185 height_m=279 accepted=74 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:21.321088704Z lat=44.97992664 lon=-93.23433178 height_m=279 accepted=75 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:21.321088704Z lat=44.97992663 lon=-93.23433176 height_m=279 accepted=76 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:22.321088704Z lat=44.97992662 lon=-93.23433172 height_m=279 accepted=77 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:22.321088704Z lat=44.97992663 lon=-93.23433173 height_m=279 accepted=78 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:23.321088704Z lat=44.97992662 lon=-93.2343317 height_m=279 accepted=79 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:23.321088704Z lat=44.97992663 lon=-93.23433174 height_m=279 accepted=80 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:24.321088704Z lat=44.97992663 lon=-93.23433174 height_m=279 accepted=81 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:24.321088704Z lat=44.97992664 lon=-93.2343318 height_m=279 accepted=82 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:25.321088704Z lat=44.97992664 lon=-93.23433182 height_m=279 accepted=83 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:25.321088704Z lat=44.97992666 lon=-93.23433191 height_m=279 accepted=84 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:26.321088704Z lat=44.97992667 lon=-93.23433195 height_m=279 accepted=85 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:26.321088704Z lat=44.97992669 lon=-93.23433208 height_m=279 accepted=86 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:27.321088704Z lat=44.9799267 lon=-93.23433214 height_m=279 accepted=87 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:27.321088704Z lat=44.97992673 lon=-93.23433229 height_m=279 accepted=88 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:28.321088704Z lat=44.97992675 lon=-93.23433237 height_m=279 accepted=89 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:28.321088704Z lat=44.97992679 lon=-93.23433255 height_m=279 accepted=90 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:29.321088704Z lat=44.97992681 lon=-93.23433265 height_m=279 accepted=91 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:29.321088704Z lat=44.97992685 lon=-93.23433286 height_m=279 accepted=92 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:30.321088704Z lat=44.97992688 lon=-93.23433299 height_m=279 accepted=93 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:30.321088704Z lat=44.97992693 lon=-93.23433322 height_m=279 accepted=94 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:31.321088704Z lat=44.97992696 lon=-93.23433337 height_m=279 accepted=95 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:31.321088704Z lat=44.97992701 lon=-93.23433363 height_m=279 accepted=96 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:32.321088704Z lat=44.97992705 lon=-93.2343338 height_m=279 accepted=97 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:32.321088704Z lat=44.97992711 lon=-93.23433409 height_m=279 accepted=98 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:33.321088704Z lat=44.97992715 lon=-93.23433429 height_m=279 accepted=99 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:33.321088704Z lat=44.97992723 lon=-93.23433461 height_m=279 accepted=100 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:34.321088704Z lat=44.97992727 lon=-93.23433482 height_m=279 accepted=101 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:34.321088704Z lat=44.97992735 lon=-93.23433517 height_m=279 accepted=102 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:35.321088704Z lat=44.97992741 lon=-93.2343354 height_m=279 accepted=103 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:35.321088704Z lat=44.97992749 lon=-93.23433578 height_m=279 accepted=104 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:36.321088704Z lat=44.97992755 lon=-93.23433604 height_m=279 accepted=105 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:36.321088704Z lat=44.97992765 lon=-93.23433644 height_m=279 accepted=106 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:37.321088704Z lat=44.97992771 lon=-93.23433672 height_m=279 accepted=107 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:37.321088704Z lat=44.97992782 lon=-93.23433715 height_m=279 accepted=108 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:38.321088704Z lat=44.97992789 lon=-93.23433746 height_m=279 accepted=109 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:38.321088704Z lat=44.97992801 lon=-93.23433791 height_m=279 accepted=110 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:39.321088704Z lat=44.97992808 lon=-93.23433824 height_m=279 accepted=111 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:39.321088704Z lat=44.97992821 lon=-93.23433873 height_m=279 accepted=112 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:40.321088704Z lat=44.97992829 lon=-93.23433908 height_m=279 accepted=113 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:40.321088704Z lat=44.97992843 lon=-93.23433959 height_m=279 accepted=114 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:41.321088704Z lat=44.97992852 lon=-93.23433996 height_m=279 accepted=115 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:41.321088704Z lat=44.97992866 lon=-93.2343405 height_m=279 accepted=116 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:42.321088704Z lat=44.97992876 lon=-93.2343409 height_m=279 accepted=117 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:42.321088704Z lat=44.97992891 lon=-93.23434147 height_m=279 accepted=118 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:43.321088704Z lat=44.97992902 lon=-93.23434189 height_m=279 accepted=119 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:43.321088704Z lat=44.97992919 lon=-93.23434249 height_m=279 accepted=120 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:44.321088704Z lat=44.9799293 lon=-93.23434292 height_m=279 accepted=121 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:44.321088704Z lat=44.97992948 lon=-93.23434355 height_m=279 accepted=122 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:45.321088704Z lat=44.9799296 lon=-93.23434401 height_m=279 accepted=123 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:45.321088704Z lat=44.97992979 lon=-93.23434467 height_m=279 accepted=124 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:46.321088704Z lat=44.97992991 lon=-93.23434516 height_m=279 accepted=125 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:46.321088704Z lat=44.97993012 lon=-93.23434584 height_m=279 accepted=126 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+PASS live calibration is separate from offset-seeded navigation and exports replay evidence
+CALIBRATION FIRST: remain at the configured known site; waiting for 3 satellite tracks with independent later validation. No position estimate yet.
+Stationary WGS84 ellipsoidal height FIXED at 279 m (experimental exact-height assumption).
+CALIBRATION FROZEN: effective satellite corrections saved; starting BLIND navigation on new measurements from your configured initial guess.
+POSITION sample_utc=2026-11-24T00:07:44.321088704Z lat=44.9799297 lon=-93.2343712 height_m=279 accepted=1 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:44.361088209Z lat=44.9799344 lon=-93.23436472 height_m=279 accepted=2 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:44.401088209Z lat=44.97993595 lon=-93.23435978 height_m=279 accepted=3 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:45.321088704Z lat=44.97993905 lon=-93.23435423 height_m=279 accepted=4 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:45.361088209Z lat=44.97994091 lon=-93.2343524 height_m=279 accepted=5 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:45.401088209Z lat=44.97994214 lon=-93.23434847 height_m=279 accepted=6 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:46.321088704Z lat=44.97994564 lon=-93.2343422 height_m=279 accepted=7 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:46.361088209Z lat=44.97994713 lon=-93.23434093 height_m=279 accepted=8 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:46.401088209Z lat=44.97994828 lon=-93.23433726 height_m=279 accepted=9 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:47.321088704Z lat=44.97995191 lon=-93.23433075 height_m=279 accepted=10 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:47.361088209Z lat=44.97995325 lon=-93.23432969 height_m=279 accepted=11 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:47.401088209Z lat=44.97995435 lon=-93.23432616 height_m=279 accepted=12 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:48.321088704Z lat=44.97995804 lon=-93.23431956 height_m=279 accepted=13 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:48.361088209Z lat=44.9799593 lon=-93.23431862 height_m=279 accepted=14 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:48.401088209Z lat=44.97996037 lon=-93.23431516 height_m=279 accepted=15 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:49.321088704Z lat=44.97996408 lon=-93.23430853 height_m=279 accepted=16 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:49.361088209Z lat=44.97996528 lon=-93.23430766 height_m=279 accepted=17 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:49.401088209Z lat=44.97996634 lon=-93.23430426 height_m=279 accepted=18 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:50.321088704Z lat=44.97997004 lon=-93.23429764 height_m=279 accepted=19 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:50.361088209Z lat=44.97997121 lon=-93.23429683 height_m=279 accepted=20 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:50.401088209Z lat=44.97997225 lon=-93.23429347 height_m=279 accepted=21 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:51.321088704Z lat=44.97997593 lon=-93.23428687 height_m=279 accepted=22 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:51.361088209Z lat=44.97997708 lon=-93.23428609 height_m=279 accepted=23 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:51.401088209Z lat=44.9799781 lon=-93.23428278 height_m=279 accepted=24 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:52.321088704Z lat=44.97998177 lon=-93.23427622 height_m=279 accepted=25 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:52.361088209Z lat=44.9799829 lon=-93.23427547 height_m=279 accepted=26 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:52.401088209Z lat=44.97998391 lon=-93.23427218 height_m=279 accepted=27 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:53.321088704Z lat=44.97998755 lon=-93.23426566 height_m=279 accepted=28 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:53.361088209Z lat=44.97998866 lon=-93.23426494 height_m=279 accepted=29 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:53.401088209Z lat=44.97998966 lon=-93.23426168 height_m=279 accepted=30 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:54.321088704Z lat=44.97999327 lon=-93.23425521 height_m=279 accepted=31 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:54.361088209Z lat=44.97999437 lon=-93.23425451 height_m=279 accepted=32 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:54.401088209Z lat=44.97999536 lon=-93.23425127 height_m=279 accepted=33 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:55.321088704Z lat=44.97999894 lon=-93.23424486 height_m=279 accepted=34 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:55.361088209Z lat=44.98000003 lon=-93.23424417 height_m=279 accepted=35 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:55.401088209Z lat=44.980001 lon=-93.23424096 height_m=279 accepted=36 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:56.321088704Z lat=44.98000456 lon=-93.2342346 height_m=279 accepted=37 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:56.361088209Z lat=44.98000564 lon=-93.23423393 height_m=279 accepted=38 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:56.401088209Z lat=44.9800066 lon=-93.23423075 height_m=279 accepted=39 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:57.321088704Z lat=44.98001013 lon=-93.23422444 height_m=279 accepted=40 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:57.361088209Z lat=44.98001119 lon=-93.23422378 height_m=279 accepted=41 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:57.401088209Z lat=44.98001215 lon=-93.23422062 height_m=279 accepted=42 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:58.321088704Z lat=44.98001565 lon=-93.23421437 height_m=279 accepted=43 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:58.361088209Z lat=44.9800167 lon=-93.23421373 height_m=279 accepted=44 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:58.401088209Z lat=44.98001765 lon=-93.23421059 height_m=279 accepted=45 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:59.321088704Z lat=44.98002112 lon=-93.23420439 height_m=279 accepted=46 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:59.361088209Z lat=44.98002216 lon=-93.23420376 height_m=279 accepted=47 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:07:59.401088209Z lat=44.9800231 lon=-93.23420064 height_m=279 accepted=48 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:00.321088704Z lat=44.98002654 lon=-93.2341945 height_m=279 accepted=49 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:00.361088209Z lat=44.98002758 lon=-93.23419388 height_m=279 accepted=50 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:00.401088209Z lat=44.9800285 lon=-93.23419079 height_m=279 accepted=51 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:01.321088704Z lat=44.98003191 lon=-93.2341847 height_m=279 accepted=52 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:01.361088209Z lat=44.98003294 lon=-93.23418409 height_m=279 accepted=53 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:01.401088209Z lat=44.98003386 lon=-93.23418102 height_m=279 accepted=54 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:02.321088704Z lat=44.98003724 lon=-93.23417498 height_m=279 accepted=55 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:02.361088209Z lat=44.98003826 lon=-93.23417439 height_m=279 accepted=56 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:02.401088209Z lat=44.98003917 lon=-93.23417133 height_m=279 accepted=57 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:03.321088704Z lat=44.98004252 lon=-93.23416535 height_m=279 accepted=58 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:03.361088209Z lat=44.98004354 lon=-93.23416477 height_m=279 accepted=59 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:03.401088209Z lat=44.98004443 lon=-93.23416173 height_m=279 accepted=60 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:04.321088704Z lat=44.98004776 lon=-93.2341558 height_m=279 accepted=61 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:04.361088209Z lat=44.98004877 lon=-93.23415523 height_m=279 accepted=62 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:04.401088209Z lat=44.98004965 lon=-93.23415222 height_m=279 accepted=63 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:05.321088704Z lat=44.98005295 lon=-93.23414634 height_m=279 accepted=64 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:05.361088209Z lat=44.98005395 lon=-93.23414578 height_m=279 accepted=65 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:05.401088209Z lat=44.98005483 lon=-93.23414279 height_m=279 accepted=66 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:06.321088704Z lat=44.9800581 lon=-93.23413695 height_m=279 accepted=67 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:06.361088209Z lat=44.98005909 lon=-93.2341364 height_m=279 accepted=68 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:06.401088209Z lat=44.98005996 lon=-93.23413344 height_m=279 accepted=69 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:07.321088704Z lat=44.98006321 lon=-93.23412765 height_m=279 accepted=70 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:07.361088209Z lat=44.98006419 lon=-93.23412711 height_m=279 accepted=71 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:07.401088209Z lat=44.98006505 lon=-93.23412417 height_m=279 accepted=72 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:08.321088704Z lat=44.98006827 lon=-93.23411842 height_m=279 accepted=73 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:08.361088209Z lat=44.98006924 lon=-93.2341179 height_m=279 accepted=74 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:08.401088209Z lat=44.98007009 lon=-93.23411498 height_m=279 accepted=75 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:09.321088704Z lat=44.98007329 lon=-93.23410928 height_m=279 accepted=76 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:09.361088209Z lat=44.98007426 lon=-93.23410877 height_m=279 accepted=77 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:09.401088209Z lat=44.98007509 lon=-93.23410586 height_m=279 accepted=78 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:10.321088704Z lat=44.98007827 lon=-93.23410021 height_m=279 accepted=79 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:10.361088704Z lat=44.98007923 lon=-93.23409971 height_m=279 accepted=80 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:10.401088209Z lat=44.98008006 lon=-93.23409683 height_m=279 accepted=81 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:11.321088704Z lat=44.98008321 lon=-93.23409122 height_m=279 accepted=82 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:11.361088704Z lat=44.98008416 lon=-93.23409073 height_m=279 accepted=83 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:11.401088209Z lat=44.98008498 lon=-93.23408787 height_m=279 accepted=84 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:12.321088704Z lat=44.9800881 lon=-93.23408231 height_m=279 accepted=85 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:12.361088704Z lat=44.98008904 lon=-93.23408183 height_m=279 accepted=86 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:12.401088209Z lat=44.98008986 lon=-93.23407899 height_m=279 accepted=87 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:13.321088704Z lat=44.98009296 lon=-93.23407347 height_m=279 accepted=88 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:13.361088704Z lat=44.98009389 lon=-93.234073 height_m=279 accepted=89 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:13.401088209Z lat=44.98009469 lon=-93.23407018 height_m=279 accepted=90 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:14.321088704Z lat=44.98009778 lon=-93.2340647 height_m=279 accepted=91 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:14.361088704Z lat=44.9800987 lon=-93.23406424 height_m=279 accepted=92 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:14.401088209Z lat=44.98009949 lon=-93.23406145 height_m=279 accepted=93 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:15.321088704Z lat=44.98010255 lon=-93.23405601 height_m=279 accepted=94 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:15.361088704Z lat=44.98010347 lon=-93.23405556 height_m=279 accepted=95 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:15.401088209Z lat=44.98010426 lon=-93.23405279 height_m=279 accepted=96 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:16.321088704Z lat=44.98010729 lon=-93.23404739 height_m=279 accepted=97 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:16.361088704Z lat=44.9801082 lon=-93.23404695 height_m=279 accepted=98 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:16.401088209Z lat=44.98010898 lon=-93.2340442 height_m=279 accepted=99 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:17.321088704Z lat=44.980112 lon=-93.23403884 height_m=279 accepted=100 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:17.361088704Z lat=44.9801129 lon=-93.23403841 height_m=279 accepted=101 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:17.401088209Z lat=44.98011366 lon=-93.23403568 height_m=279 accepted=102 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:18.321088704Z lat=44.98011666 lon=-93.23403036 height_m=279 accepted=103 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:18.361088704Z lat=44.98011755 lon=-93.23402995 height_m=279 accepted=104 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:18.401088209Z lat=44.98011831 lon=-93.23402723 height_m=279 accepted=105 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:19.321088704Z lat=44.98012128 lon=-93.23402195 height_m=279 accepted=106 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:19.361088704Z lat=44.98012217 lon=-93.23402155 height_m=279 accepted=107 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:19.401088209Z lat=44.98012292 lon=-93.23401885 height_m=279 accepted=108 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:20.321088704Z lat=44.98012587 lon=-93.23401361 height_m=279 accepted=109 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:20.361088704Z lat=44.98012675 lon=-93.23401322 height_m=279 accepted=110 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:20.401088209Z lat=44.98012749 lon=-93.23401054 height_m=279 accepted=111 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:21.321088704Z lat=44.98013043 lon=-93.23400534 height_m=279 accepted=112 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:21.361088704Z lat=44.9801313 lon=-93.23400496 height_m=279 accepted=113 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:21.401088209Z lat=44.98013203 lon=-93.2340023 height_m=279 accepted=114 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:22.321088704Z lat=44.98013494 lon=-93.23399713 height_m=279 accepted=115 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:22.361088704Z lat=44.98013581 lon=-93.23399676 height_m=279 accepted=116 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:22.401088209Z lat=44.98013653 lon=-93.23399412 height_m=279 accepted=117 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:23.321088704Z lat=44.98013942 lon=-93.23398899 height_m=279 accepted=118 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:23.361088704Z lat=44.98014028 lon=-93.23398864 height_m=279 accepted=119 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:23.401088209Z lat=44.980141 lon=-93.23398601 height_m=279 accepted=120 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:24.321088704Z lat=44.98014387 lon=-93.23398092 height_m=279 accepted=121 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:24.361088704Z lat=44.98014472 lon=-93.23398057 height_m=279 accepted=122 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:24.401088209Z lat=44.98014543 lon=-93.23397797 height_m=279 accepted=123 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:25.321088704Z lat=44.98014828 lon=-93.23397291 height_m=279 accepted=124 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:25.361088704Z lat=44.98014912 lon=-93.23397257 height_m=279 accepted=125 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:25.401088209Z lat=44.98014983 lon=-93.23396999 height_m=279 accepted=126 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:26.321088704Z lat=44.98015266 lon=-93.23396497 height_m=279 accepted=127 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:26.361088704Z lat=44.9801535 lon=-93.23396464 height_m=279 accepted=128 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:26.401088209Z lat=44.98015419 lon=-93.23396207 height_m=279 accepted=129 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:27.321088704Z lat=44.980157 lon=-93.23395709 height_m=279 accepted=130 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:27.361088704Z lat=44.98015783 lon=-93.23395677 height_m=279 accepted=131 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:28.321088704Z lat=44.98016055 lon=-93.23395202 height_m=279 accepted=132 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:28.361088704Z lat=44.98016142 lon=-93.23395164 height_m=279 accepted=133 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:28.401088209Z lat=44.98016213 lon=-93.23394897 height_m=279 accepted=134 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:29.321088704Z lat=44.98016484 lon=-93.23394424 height_m=279 accepted=135 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:29.361088704Z lat=44.98016569 lon=-93.23394387 height_m=279 accepted=136 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:29.401088209Z lat=44.9801664 lon=-93.23394122 height_m=279 accepted=137 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:30.321088704Z lat=44.98016909 lon=-93.23393652 height_m=279 accepted=138 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:30.361088704Z lat=44.98016994 lon=-93.23393617 height_m=279 accepted=139 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:30.401088209Z lat=44.98017064 lon=-93.23393354 height_m=279 accepted=140 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:31.321088704Z lat=44.98017331 lon=-93.23392887 height_m=279 accepted=141 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:31.361088704Z lat=44.98017415 lon=-93.23392852 height_m=279 accepted=142 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:31.401088209Z lat=44.98017484 lon=-93.23392592 height_m=279 accepted=143 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:32.321088704Z lat=44.9801775 lon=-93.23392127 height_m=279 accepted=144 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:32.361088704Z lat=44.98017833 lon=-93.23392094 height_m=279 accepted=145 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:32.401088209Z lat=44.98017901 lon=-93.23391836 height_m=279 accepted=146 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:33.321088704Z lat=44.98018165 lon=-93.23391374 height_m=279 accepted=147 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:33.361088704Z lat=44.98018248 lon=-93.23391342 height_m=279 accepted=148 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:33.401088209Z lat=44.98018315 lon=-93.23391086 height_m=279 accepted=149 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:34.321088704Z lat=44.98018578 lon=-93.23390626 height_m=279 accepted=150 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:34.361088704Z lat=44.98018659 lon=-93.23390595 height_m=279 accepted=151 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:34.401088209Z lat=44.98018726 lon=-93.23390342 height_m=279 accepted=152 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:35.321088704Z lat=44.98018987 lon=-93.23389885 height_m=279 accepted=153 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:35.361088704Z lat=44.98019068 lon=-93.23389855 height_m=279 accepted=154 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:35.401088209Z lat=44.98019134 lon=-93.23389604 height_m=279 accepted=155 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:36.321088704Z lat=44.98019394 lon=-93.23389149 height_m=279 accepted=156 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:36.361088704Z lat=44.98019474 lon=-93.2338912 height_m=279 accepted=157 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:36.401088209Z lat=44.98019538 lon=-93.23388871 height_m=279 accepted=158 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:37.321088704Z lat=44.98019797 lon=-93.23388419 height_m=279 accepted=159 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:37.361088704Z lat=44.98019876 lon=-93.23388391 height_m=279 accepted=160 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:37.401088209Z lat=44.9801994 lon=-93.23388144 height_m=279 accepted=161 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:38.321088704Z lat=44.98020197 lon=-93.23387694 height_m=279 accepted=162 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:38.361088704Z lat=44.98020276 lon=-93.23387667 height_m=279 accepted=163 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:38.401088209Z lat=44.98020339 lon=-93.23387422 height_m=279 accepted=164 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:39.321088704Z lat=44.98020595 lon=-93.23386975 height_m=279 accepted=165 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:39.361088704Z lat=44.98020672 lon=-93.2338695 height_m=279 accepted=166 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:39.401088209Z lat=44.98020735 lon=-93.23386706 height_m=279 accepted=167 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:40.321088704Z lat=44.98020989 lon=-93.23386262 height_m=279 accepted=168 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:40.361088704Z lat=44.98021066 lon=-93.23386237 height_m=279 accepted=169 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:40.401088209Z lat=44.98021128 lon=-93.23385996 height_m=279 accepted=170 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:41.321088704Z lat=44.98021381 lon=-93.23385554 height_m=279 accepted=171 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:41.361088704Z lat=44.98021457 lon=-93.2338553 height_m=279 accepted=172 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:41.401088209Z lat=44.98021518 lon=-93.2338529 height_m=279 accepted=173 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:42.321088704Z lat=44.98021769 lon=-93.23384851 height_m=279 accepted=174 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:42.361088704Z lat=44.98021845 lon=-93.23384828 height_m=279 accepted=175 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:42.401088209Z lat=44.98021906 lon=-93.2338459 height_m=279 accepted=176 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:43.321088704Z lat=44.98022155 lon=-93.23384154 height_m=279 accepted=177 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:43.361088704Z lat=44.98022231 lon=-93.23384132 height_m=279 accepted=178 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:43.401088209Z lat=44.9802229 lon=-93.23383896 height_m=279 accepted=179 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+ADDITIONAL SATELLITE CALIBRATED norad=43071 calibrated_satellites=4; using only new independent observations.
+POSITION sample_utc=2026-11-24T00:08:44.321088704Z lat=44.98022538 lon=-93.23383462 height_m=279 accepted=180 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:44.361088704Z lat=44.98022613 lon=-93.23383441 height_m=279 accepted=181 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:44.401088209Z lat=44.98022672 lon=-93.23383206 height_m=279 accepted=182 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:44.441088704Z lat=44.98022978 lon=-93.23383796 height_m=279 accepted=183 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:45.321088704Z lat=44.98023213 lon=-93.23383357 height_m=279 accepted=184 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:45.361088704Z lat=44.98023293 lon=-93.23383344 height_m=279 accepted=185 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:45.401088209Z lat=44.98023358 lon=-93.23383113 height_m=279 accepted=186 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:45.441088704Z lat=44.98023653 lon=-93.23383679 height_m=279 accepted=187 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:46.321088704Z lat=44.98023875 lon=-93.23383235 height_m=279 accepted=188 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:46.361088704Z lat=44.98023961 lon=-93.2338323 height_m=279 accepted=189 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:46.401088209Z lat=44.98024031 lon=-93.23383003 height_m=279 accepted=190 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:46.441088704Z lat=44.98024316 lon=-93.23383548 height_m=279 accepted=191 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:47.321088704Z lat=44.98024527 lon=-93.23383101 height_m=279 accepted=192 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:47.361088704Z lat=44.98024619 lon=-93.23383103 height_m=279 accepted=193 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:47.401088209Z lat=44.98024694 lon=-93.2338288 height_m=279 accepted=194 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:47.441088704Z lat=44.98024969 lon=-93.23383406 height_m=279 accepted=195 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:48.321088704Z lat=44.98025171 lon=-93.23382956 height_m=279 accepted=196 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:48.361088704Z lat=44.98025267 lon=-93.23382965 height_m=279 accepted=197 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:48.401088209Z lat=44.98025347 lon=-93.23382746 height_m=279 accepted=198 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:48.441088704Z lat=44.98025614 lon=-93.23383255 height_m=279 accepted=199 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:49.321088704Z lat=44.98025807 lon=-93.23382803 height_m=279 accepted=200 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:49.361088704Z lat=44.98025907 lon=-93.2338282 height_m=279 accepted=201 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:49.401088209Z lat=44.98025992 lon=-93.23382605 height_m=279 accepted=202 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:49.441088704Z lat=44.98026252 lon=-93.23383097 height_m=279 accepted=203 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:50.321088704Z lat=44.98026436 lon=-93.23382645 height_m=279 accepted=204 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:50.361088704Z lat=44.98026541 lon=-93.23382668 height_m=279 accepted=205 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:50.401088209Z lat=44.98026629 lon=-93.23382457 height_m=279 accepted=206 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:50.441088704Z lat=44.98026883 lon=-93.23382935 height_m=279 accepted=207 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:51.321088704Z lat=44.9802706 lon=-93.23382482 height_m=279 accepted=208 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:51.361088704Z lat=44.98027168 lon=-93.23382511 height_m=279 accepted=209 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:51.401088209Z lat=44.98027261 lon=-93.23382304 height_m=279 accepted=210 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:51.441088704Z lat=44.98027508 lon=-93.23382769 height_m=279 accepted=211 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:52.321088704Z lat=44.98027678 lon=-93.23382316 height_m=279 accepted=212 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:52.361088704Z lat=44.9802779 lon=-93.23382351 height_m=279 accepted=213 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:52.401088209Z lat=44.98027886 lon=-93.23382148 height_m=279 accepted=214 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:52.441088704Z lat=44.98028128 lon=-93.23382601 height_m=279 accepted=215 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:53.321088704Z lat=44.98028291 lon=-93.23382149 height_m=279 accepted=216 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:53.361088704Z lat=44.98028407 lon=-93.23382189 height_m=279 accepted=217 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:53.401088209Z lat=44.98028506 lon=-93.23381989 height_m=279 accepted=218 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:53.441088704Z lat=44.98028743 lon=-93.23382431 height_m=279 accepted=219 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:54.321088704Z lat=44.980289 lon=-93.2338198 height_m=279 accepted=220 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:54.361088704Z lat=44.98029019 lon=-93.23382026 height_m=279 accepted=221 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:54.401088209Z lat=44.98029122 lon=-93.2338183 height_m=279 accepted=222 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:54.441088704Z lat=44.98029354 lon=-93.23382261 height_m=279 accepted=223 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:55.321088704Z lat=44.98029506 lon=-93.23381811 height_m=279 accepted=224 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:55.361088704Z lat=44.98029628 lon=-93.23381862 height_m=279 accepted=225 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:55.401088209Z lat=44.98029733 lon=-93.23381669 height_m=279 accepted=226 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:55.441088704Z lat=44.98029961 lon=-93.23382091 height_m=279 accepted=227 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:56.321088704Z lat=44.98030107 lon=-93.23381642 height_m=279 accepted=228 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:56.361088704Z lat=44.98030232 lon=-93.23381699 height_m=279 accepted=229 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:56.401088209Z lat=44.98030341 lon=-93.23381509 height_m=279 accepted=230 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:56.441088704Z lat=44.98030565 lon=-93.23381922 height_m=279 accepted=231 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:57.321088704Z lat=44.98030706 lon=-93.23381475 height_m=279 accepted=232 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:57.361088704Z lat=44.98030834 lon=-93.23381536 height_m=279 accepted=233 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:57.401088209Z lat=44.98030945 lon=-93.23381349 height_m=279 accepted=234 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:57.441088704Z lat=44.98031165 lon=-93.23381754 height_m=279 accepted=235 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:58.321088704Z lat=44.98031302 lon=-93.23381308 height_m=279 accepted=236 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:58.361088704Z lat=44.98031432 lon=-93.23381374 height_m=279 accepted=237 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:58.401088209Z lat=44.98031546 lon=-93.2338119 height_m=279 accepted=238 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:58.441088704Z lat=44.98031763 lon=-93.23381588 height_m=279 accepted=239 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:59.321088704Z lat=44.98031895 lon=-93.23381144 height_m=279 accepted=240 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:59.361088704Z lat=44.98032027 lon=-93.23381214 height_m=279 accepted=241 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:59.401088209Z lat=44.98032143 lon=-93.23381033 height_m=279 accepted=242 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:08:59.441088704Z lat=44.98032357 lon=-93.23381424 height_m=279 accepted=243 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:00.321088704Z lat=44.98032485 lon=-93.23380982 height_m=279 accepted=244 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:00.361088704Z lat=44.9803262 lon=-93.23381056 height_m=279 accepted=245 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:00.401088209Z lat=44.98032738 lon=-93.23380878 height_m=279 accepted=246 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:00.441088704Z lat=44.98032949 lon=-93.23381262 height_m=279 accepted=247 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:01.321088704Z lat=44.98033074 lon=-93.23380822 height_m=279 accepted=248 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:01.361088704Z lat=44.9803321 lon=-93.233809 height_m=279 accepted=249 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:01.401088209Z lat=44.98033331 lon=-93.23380725 height_m=279 accepted=250 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:01.441088704Z lat=44.98033539 lon=-93.23381102 height_m=279 accepted=251 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:02.321088704Z lat=44.98033659 lon=-93.23380665 height_m=279 accepted=252 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:02.361088704Z lat=44.98033798 lon=-93.23380746 height_m=279 accepted=253 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:02.401088209Z lat=44.98033921 lon=-93.23380574 height_m=279 accepted=254 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:02.441088704Z lat=44.98034126 lon=-93.23380945 height_m=279 accepted=255 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:03.321088704Z lat=44.98034243 lon=-93.2338051 height_m=279 accepted=256 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:03.361088704Z lat=44.98034384 lon=-93.23380595 height_m=279 accepted=257 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:03.401088209Z lat=44.98034508 lon=-93.23380426 height_m=279 accepted=258 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:03.441088704Z lat=44.98034711 lon=-93.23380792 height_m=279 accepted=259 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:04.321088704Z lat=44.98034825 lon=-93.23380359 height_m=279 accepted=260 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:04.361088704Z lat=44.98034968 lon=-93.23380447 height_m=279 accepted=261 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:04.401088209Z lat=44.98035093 lon=-93.2338028 height_m=279 accepted=262 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:04.441088704Z lat=44.98035295 lon=-93.23380641 height_m=279 accepted=263 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:05.321088704Z lat=44.98035405 lon=-93.23380211 height_m=279 accepted=264 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:05.361088704Z lat=44.98035549 lon=-93.23380302 height_m=279 accepted=265 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:05.401088209Z lat=44.98035677 lon=-93.23380138 height_m=279 accepted=266 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:05.441088704Z lat=44.98035876 lon=-93.23380493 height_m=279 accepted=267 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:06.321088704Z lat=44.98035984 lon=-93.23380066 height_m=279 accepted=268 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:06.361088704Z lat=44.98036129 lon=-93.2338016 height_m=279 accepted=269 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:06.401088209Z lat=44.98036258 lon=-93.23379998 height_m=279 accepted=270 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:06.441088704Z lat=44.98036455 lon=-93.23380349 height_m=279 accepted=271 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:07.321088704Z lat=44.9803656 lon=-93.23379924 height_m=279 accepted=272 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:07.361088704Z lat=44.98036707 lon=-93.23380022 height_m=279 accepted=273 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:07.401088209Z lat=44.98036837 lon=-93.23379861 height_m=279 accepted=274 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:07.441088704Z lat=44.98037033 lon=-93.23380208 height_m=279 accepted=275 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:08.321088704Z lat=44.98037135 lon=-93.23379786 height_m=279 accepted=276 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:08.361088704Z lat=44.98037284 lon=-93.23379886 height_m=279 accepted=277 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:08.401088209Z lat=44.98037415 lon=-93.23379728 height_m=279 accepted=278 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:08.441088704Z lat=44.98037609 lon=-93.23380071 height_m=279 accepted=279 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:09.321088704Z lat=44.98037709 lon=-93.23379651 height_m=279 accepted=280 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:09.361088704Z lat=44.98037858 lon=-93.23379754 height_m=279 accepted=281 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:09.401088209Z lat=44.98037991 lon=-93.23379598 height_m=279 accepted=282 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:09.441088704Z lat=44.98038183 lon=-93.23379937 height_m=279 accepted=283 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:10.321088704Z lat=44.98038281 lon=-93.2337952 height_m=279 accepted=284 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:10.361088704Z lat=44.98038431 lon=-93.23379625 height_m=279 accepted=285 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:10.401088209Z lat=44.98038565 lon=-93.23379471 height_m=279 accepted=286 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:10.441088704Z lat=44.98038756 lon=-93.23379806 height_m=279 accepted=287 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:11.321088704Z lat=44.98038851 lon=-93.23379392 height_m=279 accepted=288 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:11.361088704Z lat=44.98039003 lon=-93.23379499 height_m=279 accepted=289 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:11.401088209Z lat=44.98039138 lon=-93.23379347 height_m=279 accepted=290 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:11.441088704Z lat=44.98039327 lon=-93.23379679 height_m=279 accepted=291 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:12.321088704Z lat=44.9803942 lon=-93.23379268 height_m=279 accepted=292 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:12.361088704Z lat=44.98039573 lon=-93.23379377 height_m=279 accepted=293 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:12.401088209Z lat=44.98039709 lon=-93.23379227 height_m=279 accepted=294 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:12.441088704Z lat=44.98039897 lon=-93.23379555 height_m=279 accepted=295 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:13.321088704Z lat=44.98039988 lon=-93.23379147 height_m=279 accepted=296 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:13.361088704Z lat=44.98040141 lon=-93.23379258 height_m=279 accepted=297 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:13.401088209Z lat=44.98040278 lon=-93.2337911 height_m=279 accepted=298 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:13.441088704Z lat=44.98040465 lon=-93.23379435 height_m=279 accepted=299 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:14.321088704Z lat=44.98040554 lon=-93.23379029 height_m=279 accepted=300 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:14.361088209Z lat=44.98040708 lon=-93.23379143 height_m=279 accepted=301 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:14.401088704Z lat=44.98040846 lon=-93.23378996 height_m=279 accepted=302 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:14.441088704Z lat=44.98041032 lon=-93.23379318 height_m=279 accepted=303 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:15.321088704Z lat=44.98041119 lon=-93.23378916 height_m=279 accepted=304 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:15.361088209Z lat=44.98041274 lon=-93.23379031 height_m=279 accepted=305 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:15.401088704Z lat=44.98041412 lon=-93.23378886 height_m=279 accepted=306 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:15.441088704Z lat=44.98041598 lon=-93.23379205 height_m=279 accepted=307 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:16.321088704Z lat=44.98041683 lon=-93.23378805 height_m=279 accepted=308 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:16.361088209Z lat=44.98041838 lon=-93.23378923 height_m=279 accepted=309 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:16.401088704Z lat=44.98041977 lon=-93.23378779 height_m=279 accepted=310 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:16.441088704Z lat=44.98042162 lon=-93.23379096 height_m=279 accepted=311 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:17.321088704Z lat=44.98042245 lon=-93.23378698 height_m=279 accepted=312 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:17.361088209Z lat=44.98042401 lon=-93.23378817 height_m=279 accepted=313 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:17.401088704Z lat=44.98042541 lon=-93.23378675 height_m=279 accepted=314 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:17.441088704Z lat=44.98042724 lon=-93.23378989 height_m=279 accepted=315 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:18.321088704Z lat=44.98042806 lon=-93.23378595 height_m=279 accepted=316 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:18.361088209Z lat=44.98042963 lon=-93.23378715 height_m=279 accepted=317 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:18.401088704Z lat=44.98043103 lon=-93.23378575 height_m=279 accepted=318 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:18.441088704Z lat=44.98043286 lon=-93.23378887 height_m=279 accepted=319 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:19.321088704Z lat=44.98043366 lon=-93.23378495 height_m=279 accepted=320 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:19.361088209Z lat=44.98043523 lon=-93.23378617 height_m=279 accepted=321 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:19.401088704Z lat=44.98043664 lon=-93.23378477 height_m=279 accepted=322 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:19.441088704Z lat=44.98043846 lon=-93.23378787 height_m=279 accepted=323 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:20.321088704Z lat=44.98043925 lon=-93.23378398 height_m=279 accepted=324 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:20.361088209Z lat=44.98044082 lon=-93.23378522 height_m=279 accepted=325 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:20.401088704Z lat=44.98044224 lon=-93.23378383 height_m=279 accepted=326 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:20.441088704Z lat=44.98044405 lon=-93.23378691 height_m=279 accepted=327 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:21.321088704Z lat=44.98044482 lon=-93.23378305 height_m=279 accepted=328 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:21.361088209Z lat=44.9804464 lon=-93.2337843 height_m=279 accepted=329 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:21.401088704Z lat=44.98044782 lon=-93.23378293 height_m=279 accepted=330 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:21.441088704Z lat=44.98044962 lon=-93.23378598 height_m=279 accepted=331 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:22.321088704Z lat=44.98045038 lon=-93.23378215 height_m=279 accepted=332 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:22.361088209Z lat=44.98045197 lon=-93.23378341 height_m=279 accepted=333 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:22.401088704Z lat=44.98045339 lon=-93.23378205 height_m=279 accepted=334 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:22.441088704Z lat=44.98045519 lon=-93.23378509 height_m=279 accepted=335 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:23.321088704Z lat=44.98045593 lon=-93.23378128 height_m=279 accepted=336 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:23.361088209Z lat=44.98045752 lon=-93.23378255 height_m=279 accepted=337 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:23.401088704Z lat=44.98045894 lon=-93.23378121 height_m=279 accepted=338 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:23.441088704Z lat=44.98046074 lon=-93.23378422 height_m=279 accepted=339 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:24.321088704Z lat=44.98046147 lon=-93.23378045 height_m=279 accepted=340 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:24.361088209Z lat=44.98046306 lon=-93.23378173 height_m=279 accepted=341 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:24.401088704Z lat=44.98046449 lon=-93.23378039 height_m=279 accepted=342 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:24.441088704Z lat=44.98046628 lon=-93.23378339 height_m=279 accepted=343 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:25.321088704Z lat=44.980467 lon=-93.23377964 height_m=279 accepted=344 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:25.361088209Z lat=44.98046859 lon=-93.23378093 height_m=279 accepted=345 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:25.401088704Z lat=44.98047002 lon=-93.23377961 height_m=279 accepted=346 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:25.441088704Z lat=44.9804718 lon=-93.23378259 height_m=279 accepted=347 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:26.321088704Z lat=44.98047251 lon=-93.23377887 height_m=279 accepted=348 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:26.361088209Z lat=44.9804741 lon=-93.23378017 height_m=279 accepted=349 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:26.401088704Z lat=44.98047553 lon=-93.23377886 height_m=279 accepted=350 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:26.441088704Z lat=44.98047732 lon=-93.23378182 height_m=279 accepted=351 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:27.321088704Z lat=44.98047801 lon=-93.23377813 height_m=279 accepted=352 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:27.361088209Z lat=44.98047961 lon=-93.23377944 height_m=279 accepted=353 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:27.401088704Z lat=44.98048104 lon=-93.23377813 height_m=279 accepted=354 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:27.441088704Z lat=44.98048282 lon=-93.23378109 height_m=279 accepted=355 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:28.321088704Z lat=44.9804835 lon=-93.23377742 height_m=279 accepted=356 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:28.361088209Z lat=44.9804851 lon=-93.23377873 height_m=279 accepted=357 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:28.401088704Z lat=44.98048653 lon=-93.23377744 height_m=279 accepted=358 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:28.441088704Z lat=44.98048831 lon=-93.23378038 height_m=279 accepted=359 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:29.321088704Z lat=44.98048898 lon=-93.23377673 height_m=279 accepted=360 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:29.361088209Z lat=44.98049058 lon=-93.23377806 height_m=279 accepted=361 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:29.401088704Z lat=44.98049201 lon=-93.23377677 height_m=279 accepted=362 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:29.441088704Z lat=44.98049379 lon=-93.2337797 height_m=279 accepted=363 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:30.321088704Z lat=44.98049445 lon=-93.23377608 height_m=279 accepted=364 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:30.361088209Z lat=44.98049605 lon=-93.23377742 height_m=279 accepted=365 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:30.401088704Z lat=44.98049748 lon=-93.23377614 height_m=279 accepted=366 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:30.441088704Z lat=44.98049925 lon=-93.23377905 height_m=279 accepted=367 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:31.321088704Z lat=44.98049991 lon=-93.23377546 height_m=279 accepted=368 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:31.361088209Z lat=44.9805015 lon=-93.2337768 height_m=279 accepted=369 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:31.401088704Z lat=44.98050294 lon=-93.23377553 height_m=279 accepted=370 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:31.441088704Z lat=44.98050471 lon=-93.23377843 height_m=279 accepted=371 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:32.321088704Z lat=44.98050535 lon=-93.23377486 height_m=279 accepted=372 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:32.361088209Z lat=44.98050695 lon=-93.23377621 height_m=279 accepted=373 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:32.401088704Z lat=44.98050838 lon=-93.23377495 height_m=279 accepted=374 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:32.441088704Z lat=44.98051015 lon=-93.23377784 height_m=279 accepted=375 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:33.321088704Z lat=44.98051078 lon=-93.2337743 height_m=279 accepted=376 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:33.361088209Z lat=44.98051238 lon=-93.23377565 height_m=279 accepted=377 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:33.401088704Z lat=44.98051381 lon=-93.23377439 height_m=279 accepted=378 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:33.441088704Z lat=44.98051558 lon=-93.23377727 height_m=279 accepted=379 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:34.321088704Z lat=44.98051621 lon=-93.23377376 height_m=279 accepted=380 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:34.361088209Z lat=44.9805178 lon=-93.23377512 height_m=279 accepted=381 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:34.401088704Z lat=44.98051923 lon=-93.23377387 height_m=279 accepted=382 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:34.441088704Z lat=44.980521 lon=-93.23377673 height_m=279 accepted=383 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:35.321088704Z lat=44.98052162 lon=-93.23377325 height_m=279 accepted=384 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:35.361088209Z lat=44.98052321 lon=-93.23377461 height_m=279 accepted=385 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:35.401088704Z lat=44.98052464 lon=-93.23377336 height_m=279 accepted=386 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:35.441088704Z lat=44.9805264 lon=-93.23377622 height_m=279 accepted=387 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:36.321088704Z lat=44.98052702 lon=-93.23377276 height_m=279 accepted=388 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:36.361088209Z lat=44.9805286 lon=-93.23377413 height_m=279 accepted=389 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:36.401088704Z lat=44.98053004 lon=-93.23377289 height_m=279 accepted=390 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+POSITION sample_utc=2026-11-24T00:09:36.441088704Z lat=44.9805318 lon=-93.23377574 height_m=279 accepted=391 [EXPERIMENTAL, NOT ACCURACY VALIDATED]
+PASS three-satellite navigation admits a separately calibrated fourth with disjoint IQ
+7 checks passed; 0 failed
+Synthetic live output=C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/transmitter_calibration_tests\113357021003800\adding
+<end of output>
+Test time =   2.71 sec
+----------------------------------------------------------
+Test Passed.
+"TransmitterCalibration" end time: Nov 26 00:28 Central Standard Time
+"TransmitterCalibration" time elapsed: 00:00:02
+----------------------------------------------------------
+
+23/27 Testing: TransmitterCalibrationReplay
+23/27 Test: TransmitterCalibrationReplay
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/deps/cmake-3.31.6-windows-x86_64/bin/cmake.exe" "-DTEST_EXE=C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestTransmitterCalibration.exe" "-DREPLAY=C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/stationary_doppler_ekf.exe" "-DOUTPUT=C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/transmitter_calibration_tests" "-P" "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/tests/TestTransmitterReplay.cmake"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"TransmitterCalibrationReplay" start time: Nov 26 00:28 Central Standard Time
+Output:
+----------------------------------------------------------
+-- PASS frozen-table replay reproduces live calibration-first navigation
+
+<end of output>
+Test time =   0.86 sec
+----------------------------------------------------------
+Test Passed.
+"TransmitterCalibrationReplay" end time: Nov 26 00:28 Central Standard Time
+"TransmitterCalibrationReplay" time elapsed: 00:00:00
+----------------------------------------------------------
+
+24/27 Testing: LiveStationaryCli
+24/27 Test: LiveStationaryCli
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/deps/cmake-3.31.6-windows-x86_64/bin/cmake.exe" "-DEXE=C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/MockLiveStationary.exe" "-DOUTPUT=C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/live_cli_tests" "-DSOURCE=C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF" "-P" "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/tests/TestLiveStationary.cmake"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"LiveStationaryCli" start time: Nov 26 00:28 Central Standard Time
+Output:
+----------------------------------------------------------
+-- Mock live capture no-solution/lag/overflow/discontinuity/startup/sample-clock/output guards passed; NOT a hardware or throughput test
+<end of output>
+Test time =  30.16 sec
+----------------------------------------------------------
+Test Passed.
+"LiveStationaryCli" end time: Nov 26 00:29 Central Standard Time
+"LiveStationaryCli" time elapsed: 00:00:30
+----------------------------------------------------------
+
+25/27 Testing: WindowsLiveCancel
+25/27 Test: WindowsLiveCancel
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/TestWindowsLiveCancel.exe" "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/MockWindowsLiveStationary.exe" "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF" "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/windows_cancel_tests"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+"WindowsLiveCancel" start time: Nov 26 00:29 Central Standard Time
+Output:
+----------------------------------------------------------
+PASS native Windows Ctrl+C cancels stalled synthetic RTL acquisition and preserves files; no USB claim
+<end of output>
+Test time =   2.37 sec
+----------------------------------------------------------
+Test Passed.
+"WindowsLiveCancel" end time: Nov 26 00:29 Central Standard Time
+"WindowsLiveCancel" time elapsed: 00:00:02
+----------------------------------------------------------
+
+26/27 Testing: OrbitPipeline
+26/27 Test: OrbitPipeline
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/satellite_orbits/TestOrbitPipeline.exe"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/satellite_orbits
+"OrbitPipeline" start time: Nov 26 00:29 Central Standard Time
+Output:
+----------------------------------------------------------
+PASS UTC parsing Gregorian dates fractions leap days and explicit zone
+PASS newest filename calendar date wins independent of modification time
+PASS supplied CelesTrak GP CSV loads all 80 numeric NORAD objects
+PASS traditional TLE checksums IDs and GP metadata are validated
+PASS GP CSV and TLE initialization give equivalent SGP4 states
+Published SGP4 comparisons=666 max_position_error_m=0.00412045725737 max_velocity_error_m_s=1.85011668538e-06 deliberate_invalid_reference_rows=1
+PASS published Vallado SGP4 near deep resonant and long interval vectors
+Appendix C ECEF reference error_m=0.00967392395294 velocity_error_m_s=7.06529266119e-06
+PASS Vallado Appendix C TEME to ITRF position AND velocity reference
+PASS rotation preserves norm and transforms full covariance with velocity term
+PASS ECEF orbital velocity and Doppler agree with time differenced ranges
+PASS existing strict ephemeris interface accepts concrete validated backend
+PASS 4 km quantized decoded position matches NORAD independently of decoded ID
+PASS ground beam header failure stale epoch and distance gates retain review reasons
+PASS equal-distance competing orbits are ambiguous
+PASS persistent ID evidence needs distinct times and conflicts never silently reassign
+PASS position-based time alignment recovers an injected common UTC offset
+PASS saved associations reload by session and replay cannot add duplicate evidence
+16 checks passed; 0 failed
+<end of output>
+Test time =   1.07 sec
+----------------------------------------------------------
+Test Passed.
+"OrbitPipeline" end time: Nov 26 00:29 Central Standard Time
+"OrbitPipeline" time elapsed: 00:00:01
+----------------------------------------------------------
+
+27/27 Testing: Channel3Tracker
+27/27 Test: Channel3Tracker
+Command: "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/satellite_orbits/TestChannel3Tracker.exe"
+Directory: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/satellite_orbits
+"Channel3Tracker" start time: Nov 26 00:29 Central Standard Time
+Output:
+----------------------------------------------------------
+PASS nominal carriers and fractional Doppler transfer
+PASS unseeded grey measurements do not create an identity
+PASS requested 5000 Hz gate admits a sparse plausible point rejected by the old gate
+PASS no retrospective assignment before IRA decode availability
+PASS quality and old nominal channel ambiguity are different gates
+PASS point indices increment only on accepted Channel 3 measurements
+PASS seeded Channel 3 can bypass the old 50 kHz nominal hypothesis gate
+PASS a known IRA measurement is never substituted for Channel 3
+PASS duplicate candidate and packet replay cannot add evidence
+PASS three measurements and real time span confirm radio continuity
+PASS crossing or indistinguishable satellite predictions stay unassigned
+PASS one-to-one candidate competition is independent of row order
+PASS separated simultaneous candidates can match separate seeds
+PASS large jump cannot retune an existing trajectory
+PASS frequency-rate gate rejects rather than clamps an impossible slope
+PASS requested 120-second timeout retains sparse measurements in the same episode
+PASS timeout accepts exactly 120 seconds and requires a new IRA beyond the boundary
+PASS NORAD confirmation is causal and never rewrites old decisions
+PASS NORAD contradiction quarantines identity instead of relabeling
+PASS surface coordinate packet cannot initialize spacecraft identity
+PASS history is bounded and out-of-order inputs do not update it
+PASS navigation record keeps Channel 3 Doppler and leaves uncertainty unconfigured
+22 checks passed; 0 failed
+<end of output>
+Test time =   0.06 sec
+----------------------------------------------------------
+Test Passed.
+"Channel3Tracker" end time: Nov 26 00:29 Central Standard Time
+"Channel3Tracker" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 26 00:29 Central Standard Time

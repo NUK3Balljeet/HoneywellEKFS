@@ -1,0 +1,11 @@
+prefix=C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/windows_sdr/rtlsdr
+exec_prefix=${prefix}
+libdir=${exec_prefix}/lib
+includedir=${prefix}/include
+
+Name: RTL-SDR Library
+Description: C Utility Library
+Version: 2.0.3
+Cflags: -I${includedir}/
+Libs: -L${libdir} -lrtlsdr
+Libs.private:  -lusb-1.0 

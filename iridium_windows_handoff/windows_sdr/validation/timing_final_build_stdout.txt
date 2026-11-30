@@ -1,0 +1,71 @@
+-- Extracting version information from git describe...
+-- Udev rules not being installed, install them with -DINSTALL_UDEV_RULES=ON
+-- Building with kernel driver detaching disabled, use -DDETACH_KERNEL_DRIVER=ON to enable
+-- Building with usbfs zero-copy support disabled, use -DENABLE_ZEROCOPY=ON to enable
+-- Building for version: 2.0.3 / 2.0.3
+-- Using install prefix: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/windows_sdr/rtlsdr
+-- Configuring done (1.8s)
+-- Generating done (2.4s)
+-- Build files have been written to: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/windows_sdr/build-rtlsdr-winusb-stream
+[  2%] Building C object src/CMakeFiles/rtlsdr.dir/librtlsdr.c.obj
+[  5%] Building C object src/CMakeFiles/rtlsdr_static.dir/librtlsdr.c.obj
+[  8%] Linking C shared library librtlsdr.dll
+[ 11%] Linking C static library librtlsdr_static.a
+[ 26%] Built target rtlsdr_static
+[ 41%] Built target rtlsdr
+[ 47%] Built target libgetopt_static
+[ 52%] Built target convenience_static
+[ 55%] Linking C executable rtl_sdr.exe
+[ 58%] Linking C executable rtl_tcp.exe
+[ 61%] Built target rtl_sdr
+[ 64%] Built target rtl_tcp
+[ 67%] Linking C executable rtl_test.exe
+[ 70%] Linking C executable rtl_fm.exe
+[ 73%] Built target rtl_test
+[ 76%] Built target rtl_fm
+[ 79%] Linking C executable rtl_eeprom.exe
+[ 82%] Linking C executable rtl_adsb.exe
+[ 85%] Built target rtl_eeprom
+[ 88%] Built target rtl_adsb
+[ 91%] Linking C executable rtl_power.exe
+[ 94%] Linking C executable rtl_biast.exe
+[ 97%] Built target rtl_biast
+[100%] Built target rtl_power
+-- Install configuration: "Release"
+-- Up-to-date: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/windows_sdr/rtlsdr/include/rtl-sdr.h
+-- Up-to-date: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/windows_sdr/rtlsdr/include/rtl-sdr_export.h
+-- Installing: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/windows_sdr/rtlsdr/lib/librtlsdr.dll.a
+-- Installing: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/windows_sdr/rtlsdr/bin/librtlsdr.dll
+-- Installing: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/windows_sdr/rtlsdr/lib/librtlsdr_static.a
+-- Installing: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/windows_sdr/rtlsdr/bin/rtl_sdr.exe
+-- Installing: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/windows_sdr/rtlsdr/bin/rtl_tcp.exe
+-- Installing: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/windows_sdr/rtlsdr/bin/rtl_test.exe
+-- Installing: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/windows_sdr/rtlsdr/bin/rtl_fm.exe
+-- Installing: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/windows_sdr/rtlsdr/bin/rtl_eeprom.exe
+-- Installing: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/windows_sdr/rtlsdr/bin/rtl_adsb.exe
+-- Installing: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/windows_sdr/rtlsdr/bin/rtl_power.exe
+-- Installing: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/windows_sdr/rtlsdr/bin/rtl_biast.exe
+-- Up-to-date: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/windows_sdr/rtlsdr/lib/pkgconfig/librtlsdr.pc
+-- Up-to-date: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/windows_sdr/rtlsdr/lib/cmake/rtlsdr/rtlsdrTargets.cmake
+-- Up-to-date: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/windows_sdr/rtlsdr/lib/cmake/rtlsdr/rtlsdrTargets-release.cmake
+-- Up-to-date: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/windows_sdr/rtlsdr/lib/cmake/rtlsdr/rtlsdrConfig.cmake
+-- Up-to-date: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/windows_sdr/rtlsdr/lib/cmake/rtlsdr/rtlsdrConfigVersion.cmake
+-- Configuring done (0.8s)
+-- Generating done (1.8s)
+-- Build files have been written to: C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live
+[  4%] Built target estimate_sensor_noise
+[ 29%] Built target leo_navigation
+[ 34%] Built target vallado_sgp4
+[ 38%] Built target sdr_timestamp_audit
+[ 43%] Built target leo_ins_ekf
+[ 47%] Built target calibrate_stationary_v5
+[ 61%] Built target honeywell_orbits
+[ 65%] Built target stationary_doppler_ekf
+[ 86%] Built target honeywell_live
+[ 90%] Built target orbit_pipeline
+[ 95%] Built target channel3_pipeline
+[ 97%] Building CXX object CMakeFiles/live_stationary_navigation.dir/src/live_stationary_navigation.cpp.obj
+[100%] Linking CXX executable live_stationary_navigation.exe
+[100%] Built target live_stationary_navigation
+Real Windows RTL-SDR launcher: C:\Users\admiin\Desktop\Iridium_Windows_Handoff_20261124\iridium_windows_handoff\iridium_pipeline\LEO_INS_EKF\build-windows-live/live_stationary_navigation.exe
+A successful build/test does not establish USB access, sustained acquisition, or position convergence.

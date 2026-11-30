@@ -1,0 +1,1 @@
+candidate_id,time_s,utc_ns,norad_id,apparent_effective_offset_hz,classification,training_points,holdout_points,training_rms_hz,holdout_rms_hz,status

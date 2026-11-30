@@ -1,0 +1,10 @@
+{
+    "original_algorithm_files_checked":  81,
+    "changed":  0,
+    "analysis_language":  "C++",
+    "plotting_language":  "Python",
+    "reference_latitude":  44.98737,
+    "reference_longitude":  -93.23177,
+    "reference_height_m":  279,
+    "reference_used_as_measurement":  false
+}

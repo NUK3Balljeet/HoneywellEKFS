@@ -1,0 +1,5 @@
+Snapshot cutoff=2026-11-29 22:04:30 CST relative_s=2342.7824822134389
+Location=44.9718,-93.22 height=336m
+IQ sampled_complex_samples=40480000 rail_bytes=0 near_rail_bytes=0 of_total_bytes=80960000
+Sampled AC RMS LSB/component=0.686003
+Sampling covers half-second snippets at minute intervals only; no measured antenna pattern, calibrated gain or analog-overload bound. Geometry is not transmission or reception. Inclination and RAAN are orbital elements at their TLE epoch. Midpoint azimuth/elevation are predictions at one representative instant. Future windows have no reception classification.

@@ -1,0 +1,9 @@
+FFTW dependency provenance for this private project transfer
+The existing FFTW 3.3.5 Windows x64 DLLs/header are copied unchanged from the
+operator's project. File hashes are in PACKAGE_MANIFEST.csv.
+Official Windows distribution/provenance: https://fftw.org/install/windows.html
+Official release archive: https://fftw.org/fftw-3.3.5-dll64.zip
+Source and license information: https://fftw.org/download.html
+These are existing project dependencies; the original release archive has not
+been downloaded again or represented as reproduced here. The old third_party
+folder referenced by historical records is no longer present in the workspace.

@@ -1,0 +1,29 @@
+metric,value,units
+callback_delivery_excess_at_end_s,0.91882105494062216,s
+callback_delivery_excess_slope_ppm,1616.5323461653672,ppm of host elapsed time; not RF oscillator calibration
+callback_delivery_excess_fit_rms_s,0.0084754346226610967,s
+intercallback_excess_max_s,0.024994306719367601,s
+intercallback_excess_min_s,-0.025194993280632405,s
+intercallback_excess_median_s,4.3106719367594359e-05,s
+reference_common_affine_offset_rms_hz,57.316066244969306,Hz; fitted on these same observations
+reference_common_bias_at_first_hz,670.22380569749032,Hz
+reference_common_drift_hz_per_s,-0.48632872868098892,Hz/s
+seed_reference_geometry_rms_after_common_affine_hz,5.7619107535419571,Hz
+reference_separate_satellite_affine_rms_hz,36.790955683148276,Hz; extra fitted parameters
+cross_satellite_pairs_within_one_second,69,pairs
+cross_satellite_offset_difference_median_hz,-82.275279762492573,Hz; signed in reception order
+cross_satellite_offset_abs_difference_median_hz,86.832003951119987,Hz
+position_signature_strong_singular_hz_per_km,167.4268684856394,Hz/km
+position_signature_weak_singular_hz_per_km,122.72008123432677,Hz/km
+conditional_batch_weak_position_std_at_sigma100_m,814.86256360159905,m; independent errors and affine RF bias assumed
+diagnostic_linear_batch_north_shift_from_reference_m,-6389.4601597914279,m; unvalidated reference-conditioned fit
+diagnostic_linear_batch_east_shift_from_reference_m,-903.77729254905285,m; unvalidated reference-conditioned fit
+diagnostic_linear_batch_position_affine_rms_hz,35.549352247443608,Hz; same-data fit
+diagnostic_constant_time_best_shift_s,0.95000000000000007,"s; same-data hypothesis fit, not calibrated UTC"
+diagnostic_constant_time_best_rms_hz,37.661742102043,Hz
+diagnostic_constant_time_best_bias_hz,785.5510239494181,Hz
+diagnostic_constant_time_best_drift_hz_per_s,-0.39298463818512575,Hz/s
+diagnostic_callback_time_best_shift_s,0.25,"s; same-data hypothesis fit, not calibrated UTC"
+diagnostic_callback_time_best_rms_hz,37.176181046482064,Hz
+diagnostic_callback_time_best_bias_hz,702.83525348149146,Hz
+diagnostic_callback_time_best_drift_hz_per_s,-0.18912090350213043,Hz/s

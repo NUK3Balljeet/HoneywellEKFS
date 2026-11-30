@@ -1,0 +1,7 @@
+PASS original qualifier decisions/counts/RMS reproduced for 632 observations; no startup freeze, matching original run.
+Identity counts are observed in this recording, not TLE visibility. Mapping is causal; earlier unidentified packets are not backfilled.
+RF rolling count uses original reception times with events becoming available causally; 30s is an explicit reporting convention, not continuous RF.
+Literal intervals use original IRA burst sample spans and confirmed C3 tone spans; identities are distinct usable-header decoded IDs. They are not calibrated ADC-time proof.
+Software source/configuration/raw IQ and existing reports unchanged. New output only.
+max_recent_decoded_ids=2 max_recent_confirmed_RF=2 max_recent_confirmed_C3=2 max_simultaneously_qualified=2 literal_three_plus_intervals=0
+exact_event_sweep_max_decoded=2 exact_event_sweep_max_confirmed_RF=2 exact_event_sweep_max_confirmed_C3=2

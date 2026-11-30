@@ -1,0 +1,209 @@
+RUN 162: STATIONARY FIELD TEST REVIEW
+
+Verdict
+The live acquisition -> IRA decode -> NORAD association -> Channel 3 frequency
+-> Doppler -> EKF path operated. The run did not demonstrate position recovery.
+It stopped on the configured real-time delay guard, not an EKF numerical crash.
+Throughput and position observability are separate problems in this recording.
+
+Reference and provenance
+Operator-confirmed antenna reference for THIS run:
+  latitude 44.987771 degrees N, longitude -93.234431 degrees, WGS84 ellipsoidal
+  height 279 m. Independent survey uncertainty was not supplied.
+Do not substitute the earlier run-02 reference coordinates.
+Source: C:\Users\tpfar\Desktop\live_stationary_162.zip
+Source archive SHA256:
+  AAE601703CF46CBCEDFB7FB2A87AAF674DD5771AD4F099337597B12234E12EB4
+Input files were extracted into a new workspace folder and left intact.
+All native analysis code is C++; Python is used only for the figures.
+Production source code, INI settings, TLEs and old outputs were not changed.
+
+What was captured
+  Fs: 2,024,000 complex samples/s; center: 1,626,250,000 Hz; gain: 40 dB.
+  Encoding: unsigned 8-bit interleaved IQ.
+  Requested: 600 s; saved: 230.023588933 s (3 min 50 s).
+  Saved/processed: 465,567,744 complex samples; 931,135,488 bytes; 3,552 blocks.
+  Received: 469,630,976 samples. Unsaved tail: 4,063,232 samples, or 31 blocks
+    / 2.007525692 s, when the program cancelled acquisition.
+  Software block indices and raw/profile/metadata totals reconcile exactly.
+  This does not establish hardware/USB sample continuity.
+  Sample-zero provisional UTC: 2026-11-24T05:48:15.864394610Z
+    (2026-11-23 23:48:15.864394610 America/Chicago).
+  19 IRA packets; 474 demodulated frames; terminal decoder counted 706 bursts.
+  341 phase-frequency estimates: 196 PASS, 13 duration review, one estimator
+    disagreement review, 73 poor phase linearity, 42 unstable phase slope and
+    16 without post-tone energy. These categories sum to all 341 phase rows.
+
+Real-time processing: measured on the Raspberry Pi
+Per input block, all entries below are elapsed wall times, NOT isolated CPU time:
+  Stage                            Mean ms     Share of total worker time
+  Frequency estimation + logging   57.7720       90.45%
+  Packet decoding + IRA seeding     5.5703        8.72%
+  Raw/block writes                  0.4983        0.78%
+  Channel 3/orbits/EKF               0.01157       0.018%
+  Status/flush                      0.01787       0.028%
+  Whole worker block               63.8751
+The stage sums omit small setup/accounting time. Queue wait is not worker work.
+
+Each new block represents 64.7589 ms of RF data. Average measured worker time
+left only 0.8838 ms/block, about 1.36% margin, before uncounted current profile
+write/loop overhead. 761/3552 blocks (21.42%) took longer than the input interval.
+Worker p95: 89.68 ms; p99: 122.70 ms; maximum: 159.48 ms.
+Raw writes were generally small but had an 88.67 ms outlier; one cannot dismiss
+occasional IO/scheduling stalls. Frequency work dominates the aggregate record.
+
+Early backlog recovered repeatedly. The final 20.02 sample-seconds averaged
+69.296 ms/block, 7.01% slower than the arrival budget, and backlog grew strongly.
+The configured 32-block queue did not reach capacity in the recorded start-of-
+block profiles (maximum 29). The separate 2-second guard triggered first.
+Failing block:
+  queue wait 1895.89 ms; frequency 131.42 ms; packet 22.75 ms;
+  navigation 0.82 ms; raw writes 0.46 ms; completion about 2051.34 ms.
+The profile records about 2051.39 ms slightly later, after exception accounting.
+Raising max lag to 3 s would permit this completion, but the 32-block queue only
+represents about 2.07 s at this rate. Continued overload could hit queue capacity
+instead. Future recovery cannot be established from a recording that stopped.
+No CPU-load, CPU-clock, temperature or IO-wait history was provided. Wall timings
+cannot distinguish those causes. The operator previously confirmed power fixed;
+this review does not attribute the failure to undervoltage.
+
+Concrete next optimization opportunity (NOT implemented here)
+The frequency scanner generated 10,111 candidate-analysis records; 9,770 (96.63%)
+were rejected as no_distinct_power_onset. In include/frequency_stream.hpp,
+analyze() computes both the wide FIR (line 33) and narrow FIR (line 34) before
+the wide-envelope rejection at line 51. The narrow result is unnecessary for
+this early-rejected population. Deferring narrow channelization until the onset
+and support checks pass is a targeted opportunity to avoid work without changing
+thresholds or frequency equations. It still requires exact-output comparison and
+Pi measurement before claiming a speedup. Cooldown/threshold changes would be a
+different intervention because they could change which signals are detected.
+
+An additional HOST-only scanner replay used the existing optimized scanner and
+existing analyze() on this same raw IQ, with no synthetic end padding. It exactly
+reproduced all 341 phase frequencies and flags (maximum RF difference 0 Hz).
+Scanner wall time: 41.3628 s; candidate analysis 18.8516 s; outside candidate
+analysis 22.5112 s; U8 conversion 0.1593 s. This omits audit CSV formatting/writes
+and is NOT a Pi timing breakdown. It suggests both candidate analysis and coarse
+scanning remain worth profiling, rather than assuming either is the only cost.
+The archive has no executable hash/build identifier. It proves stage profiling
+was active; output equality alone cannot prove which optimized binary was used.
+
+What reached navigation
+  One satellite: decoded header ID 24, NORAD 42803.
+  First accepted measurement: 178.817074111 s / 2026-11-24T05:51:14.681468721Z.
+  Last accepted measurement: 229.936473320 s / 2026-11-24T05:52:05.800867930Z.
+  Usable EKF arc: only 51.119399209 seconds, despite 230 seconds saved.
+  35 observations reached the EKF; all 35 passed its gate.
+  IRA/TLE median spacecraft-position separation: 1451.28 m. This includes decoded
+    XYZ quantization and timing/orbit errors; it is not a measured TLE covariance.
+  Local tle11_23_26 reproduced archived match distances within 1.1e-7 m.
+
+Channel3_measurements.csv contains 210 phase-candidate records, not 210 proven
+Channel 3 navigation observations. Association statuses: 124 no active IRA seed,
+35 seeded associations, 26 outside prediction gate, 14 measurement quality
+reviews, eight out of order, two tentative and one before initial IRA available.
+The eight out-of-order rows are at approximately 1626.287-1626.294 MHz, not the
+Channel 3 curve used in this run. Of the 26 outside-gate rows, 17 lie within
+50 kHz of nominal Channel 3; proximity does not establish their satellite identity.
+Do not interpret every skipped row as a lost usable Doppler measurement.
+
+Recorded position result
+  Seed: 44.97995, -93.23441, 279 m ellipsoidal height.
+  Final: 44.979936367676501, -93.234392781313588, 279.83749076436175 m.
+  Initial ECEF error against operator reference: 869.198825968 m.
+  Final ECEF error: 870.717971151 m (1.519 m worse).
+  Displacement from seed: 2.200314634 m.
+  Final conditional ECEF standard deviations:
+    X 999.989218 m; Y 999.974469 m; Z 999.983946 m (initially 1000 m each).
+The position is not hard-coded or pinned by measurement updates; almost no
+position information was gained under the current model and observation arc.
+Stationary propagation holds position between updates; NavigationEKF::injectError
+can correct it. The supplied height initializes the state; it is not a repeated
+known-height observation or hard altitude constraint in this no-barometer mode.
+
+Recorded oscillator and residual behavior
+  First epsilon: +0.487340 ppm; final: +0.494482 ppm.
+  Final oscillator contribution to reported-frequency prediction: +804.078 Hz.
+  Final drift: +0.0000214283 ppm/s.
+  First prior predicted-minus-measured residual: -793.509 Hz.
+  Last prior residual: +5.374 Hz. Maximum recorded NIS: 0.07927 (gate 25).
+At the actual reference position, measured-minus-geometric Doppler is roughly
+814.35 Hz at the first observation, with a fitted slope +0.16010 Hz/s.
+Constant-fit RMS: 8.82 Hz; affine-fit RMS: 8.54 Hz on these SAME 35 observations.
+These are combined effective residuals: possible oscillator, transmitter, orbit,
+UTC and estimation effects. They are NOT independent SDR calibration, measured
+clock PSDs or a justified optimum measurement sigma. Fitting a curve can hide
+shared/model errors, and observations are not guaranteed independent.
+
+Why position and oscillator are hard to separate here
+The geometric prediction at the 869 m-wrong seed differs from that at the antenna
+reference by only 12.26-18.19 Hz over this arc. After allowing a best-fit constant
+and linear trend, the remaining geometric difference has RMS only 0.0358 Hz.
+This demonstrates that, over this particular short arc, much of the position
+signature resembles frequency bias/drift. It does not establish that a single
+satellite can NEVER support position recovery on a longer arc or with justified
+additional constraints. Nor does it validate the current provisional clock PSDs.
+
+Offline diagnostic comparisons on the SAME observations, original gate 25
+Only oscillator assumptions and/or the named Doppler measurement sigma differ.
+No raw-IQ detector, association, timestamps or production settings were changed.
+
+  Model                 Sigma Hz   Accepted/rejected   Final ECEF error m
+  Current oscillator      100          35 / 0              870.72
+  Current oscillator       30          35 / 0              870.79
+  Current oscillator       10          35 / 0              870.84
+  Oscillator fixed zero   100           0 / 35             869.20
+  Oscillator fixed zero    30           0 / 35             869.20
+  Oscillator fixed zero    10           0 / 35             869.20
+  Constant bias only      100          35 / 0              874.75
+  Constant bias only       30          35 / 0              907.68
+  Constant bias only       10          35 / 0             1039.53
+
+Fixed-zero means epsilon/drift estimates, their initial variances, and both clock
+driving PSDs are zero. All original states remain present. At sigma=100 Hz this
+gives NIS 58.40-64.88, above 25: every measurement is rejected, so no position
+correction occurs. This directly tests the proposed fixed-zero change.
+Constant-bias-only keeps initial epsilon uncertainty, but fixes drift and removes
+both driving noises. At sigma=10 Hz it moves 172.29 m from the seed, yet ends
+farther from the antenna. More movement and a smaller fitting residual are not
+evidence of better positioning. At sigma=100 Hz it moves only 5.75 m.
+These tests keep the existing local prior and gate. They do not exhaust all
+possible priors, batch solvers, calibrated RF corrections or observation arcs.
+
+Validation and limits
+The current-model replay reproduced all original EKF positions within 2.7e-9 m,
+prior residuals within 2e-9 Hz, and every acceptance decision. This establishes
+that the comparisons follow the actual code path; it does not validate the
+physical measurement model or its uncertainty assumptions.
+The archived UTC model labels an uncalibrated software anchor with heuristic
+plus/minus 65.1 ms bounds and unproven hardware continuity. Callback UTC elapsed
+minus raw-monotonic elapsed changes by -5.413 ms over the capture. The final
+sidecar includes failure/discontinuity and host-clock-step-or-slew flags; these
+flags alone do not locate a hardware drop. Live EKF assumptions deliberately
+treated UTC/orbits as exact and transmitter error as zero, so their actual errors
+are absent from its covariance. No field accuracy certification follows.
+
+Suggested next steps
+1. Fix throughput sufficiently to finish longer observations. Target frequency
+   processing first; avoid removing the guard or changing EKF states to address
+   the separate acquisition backlog. A properly controlled lower-rate test is
+   also reasonable, but actual IRA decoding must be checked at that rate.
+2. Obtain longer independently identified satellite arcs and/or multiple useful
+   satellite geometries. Preserve original measurements and same-UTC states.
+3. Characterize effective RF offset using independent location/orbit/timing
+   information, and validate on separate observations. Do not set an unknown
+   offset to zero merely to force coordinate changes.
+4. Select measurement sigma and oscillator process noise from validated error
+   characterization and held-out performance. The three tested sigmas did not
+   rescue this arc. Known height can be an explicit justified constraint in a
+   separate experiment; it is not currently an observation in this mode.
+
+Review files
+  processing_diagnostics.png: per-block work, delay and queue history.
+  navigation_diagnostics.png: actual error, RF residual/clock estimate, uncertainty.
+  model_comparison.png: offline model/sigma comparisons and rejection counts.
+  diagnostic_trials.csv / diagnostic_trajectories.csv: all nine trial results.
+  stage_statistics.csv / processing_windows.csv: measured Pi workload statistics.
+  doppler_geometry.csv / metrics.csv / validation.txt: numerical evidence.
+  host_scanner_profile.txt: supplementary host-only breakdown.
+  input_integrity.csv: SHA256 comparison of extracted inputs with archive contents.

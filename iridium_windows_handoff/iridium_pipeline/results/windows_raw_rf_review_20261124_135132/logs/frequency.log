@@ -1,0 +1,9 @@
+No capture UTC model: frequency sample intervals retained; UTC fields explicitly invalid/blank.
+IQ format explicitly selected: u8
+Samples processed: 121440000
+Candidates: 99
+Coherent waveform candidates: 6
+Pass-tone-coherence rows: 5
+Review rows (disagreement or duration): 1
+Rejected candidates: 93
+Frequencies are received RF estimates; no carrier or oscillator calibration is inferred.

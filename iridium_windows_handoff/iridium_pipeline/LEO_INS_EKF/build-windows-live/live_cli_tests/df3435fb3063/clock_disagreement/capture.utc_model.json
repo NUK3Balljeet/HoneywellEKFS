@@ -1,0 +1,20 @@
+{
+  "capture_id": "clock_disagreement",
+  "segment_id": "1800000000000000000",
+  "sample_zero_utc_estimate_ns": 1800000000025000000,
+  "nominal_sample_rate_sps": 1000000,
+  "epsilon_initial": 0,
+  "epsilon_dot_initial_per_s": 0,
+  "startup_window_width_ns": 49999999.9999999999927,
+  "startup_window_uniform_sigma_ns": 14433756.7297406441103,
+  "chrony_error_bound_conservative_ns": 1300000,
+  "initial_anchor_heuristic_plusminus_ns": 26299999.9999999999964,
+  "epsilon_assumed_range_ppm": 3,
+  "epsilon_dot_provisional_sigma_per_s": 1e-08,
+  "sample_continuity_proven": false,
+  "timing_quality": "PROVISIONAL_SOFTWARE_ANCHOR;UNCALIBRATED_STARTUP_BOUNDS;USB_CONTINUITY_UNPROVEN;CAPTURE_FAILURE_OR_DISCONTINUITY",
+  "anchor_method": "startup_window_midpoint_assumed_bounds_not_hardware_calibrated",
+  "model_source": "C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/build-windows-live/live_cli_tests/df3435fb3063/clock_disagreement\\capture.utc_model.json",
+  "recorded_samples": 9437184,
+  "discontinuities": []
+}

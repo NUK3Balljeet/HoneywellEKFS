@@ -1,0 +1,108 @@
+STATIONARY KNOWN-HEIGHT AND REAL-TIME PROCESSING UPDATE
+
+Includes both the previous scanner-cache/timing updates and this new work.
+Install only THIS update; there is no need to install older update ZIPs first.
+
+WHAT CHANGED
+
+1. Optional hard known-height constraint:
+     fixed_ellipsoidal_height_m=279
+   in LEO_INS_EKF/config/stationary_no_imu.ini.
+
+   The real ECEF state stays on the constant-height WGS-84 surface after
+   initialization and accepted Doppler corrections. This does NOT hold ECEF Z
+   fixed: latitude/longitude can still change on the ellipsoidal surface.
+   Covariance and position/oscillator cross terms are transformed consistently
+   with the derivative of that surface projection. No states were added or
+   removed (19 nominal components / 18 errors remain), and no IMU/barometer data
+   are invented. The height is an exact EXPERIMENTAL assumption; actual height
+   uncertainty is not represented while this hard constraint is enabled.
+
+   Without this optional INI entry, behavior is unchanged. It is refused for
+   the moving/inertial mode. Startup and test_assumptions.txt identify the active
+   constraint. Remove/comment this entry to restore the previous behavior.
+
+2. Frequency-processing efficiency:
+   The long narrow FIR is deferred until the wide-envelope checks pass. In run
+   162, 9,770/10,111 acquisition candidates failed an earlier onset check, so
+   calculating that narrow FIR for them was wasted work. Channel output buffers
+   now reserve their known size, and envelope smoothing reuses sample powers
+   without changing the order of its sums. Earlier exact Hann/bin/buffer caches
+   and per-stage diagnostics are included too.
+
+   Sample rate, FFT sizes/hops, thresholds, RF formulas, sample UTC, identity
+   rules, oscillator parameters, Doppler sigma/NIS and queue/lag safeguards are
+   unchanged by the performance update.
+
+MEASURED CHECKS
+
+  HOST full-pipeline replay of the same saved 230.0236-second run 162:
+    Before: 44.1971 s; after: 31.4412 s.
+    About 29% lower elapsed time / 1.41x throughput on the development computer.
+    Frequency stage: 41.8252 -> 29.1145 s.
+
+  HOST scanner-only breakdown, excluding audit CSV formatting/writes:
+    Before: 40.6624 s; final: 27.6753 s (about 32% lower time).
+    Candidate analysis: 18.7789 -> 6.0365 s.
+
+  With the height constraint disabled, full-pipeline before/after frequency,
+  sample UTC, Channel 3 association, IRA seed, Doppler innovation and position
+  CSVs are byte-identical. All 474 demodulated payload bitstrings match, as do
+  all 19 IRA payloads and 341 phase-frequency estimates. Tiny float packet
+  diagnostics can vary across FFTW planner runs, as before.
+
+  Height-constrained replay of run 162's ORIGINAL 35 Doppler observations:
+    All 35 remain accepted. Actual state height remains 279 m to numerical
+    precision. Horizontal error remains about 871 m: fixing altitude alone did
+    not recover latitude/longitude from that short single-satellite arc.
+
+  All 21 CTest suites pass. New checks cover the surface-map Jacobian against
+  finite differences (including poles), full covariance/cross-term transport,
+  positive semidefiniteness, horizontal updates with fixed height, no repeated
+  invented height observations, live/offline adapters and backward compatibility.
+  The INI helper was tested for adding/replacing one key, preserving other
+  settings, keeping backups and rejecting nonnumeric height.
+
+  THESE ARE HOST replay checks, not measurements of the updated Pi binary.
+  Actual Pi throughput, storage/scheduling stalls and full-run reliability still
+  require the next on-device run. Better throughput does not guarantee position
+  convergence or calibrate the RF/orbit/UTC models.
+
+INSTALL ON THE PI
+
+Copy live_height_realtime_update.zip directly into your EXISTING iridium_pipeline
+folder. In a terminal opened in that folder:
+
+  unzip -o live_height_realtime_update.zip
+  bash enable_fixed_height.sh 279
+  bash build_pi_live.sh
+
+The ZIP has source files, documentation and helper/build scripts. It has NO INI,
+TLE, recording, result folder or Windows executable. Your existing coordinates
+are not replaced. The enable script backs up your existing INI and adds or
+replaces only fixed_ellipsoidal_height_m. The 279 is ellipsoidal metres, not
+height above sea level or above the ground. A custom existing INI can be passed
+as the helper's second argument. Wait for the build to finish successfully.
+
+Then run from the package directory with a NEW output folder:
+
+  ./LEO_INS_EKF/build-pi-live/live_stationary_navigation \
+    --config LEO_INS_EKF/config/stationary_no_imu.ini \
+    --tle-dir LEO_INS_EKF/satellite_orbits/tle_data \
+    --output results/live_stationary_height_01 \
+    --seconds 600 --sample-rate 2024000 \
+    --frequency 1626250000 --gain 40 \
+    --queue-blocks 32 --max-lag-seconds 2
+
+Choose another NEW output name if that folder already exists. Keep your initial
+coordinate guess and independent antenna reference separate. The height comes
+from your supplied 279 m; latitude/longitude truth is not injected into updates.
+
+At startup look for:
+  Stationary WGS84 ellipsoidal height FIXED at 279 m
+
+For a comparable first test keep the sample rate and guard limits shown above.
+Afterward preserve processing_profile.csv, capture.log, capture.metadata.json,
+live_status.csv, stationary_position_estimates.csv, doppler_innovations.csv and
+test_assumptions.txt. They show whether the Pi has adequate processing margin
+and whether independent satellite observations improve horizontal position.

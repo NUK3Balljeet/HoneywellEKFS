@@ -1,0 +1,9 @@
+{
+  "purpose": "evaluation only; never an EKF input or repeated position measurement",
+  "latitude_deg": 44.98737,
+  "longitude_deg": -93.23177,
+  "ellipsoidal_height_m": 279,
+  "source": "operator supplied 2026-11-24",
+  "survey_uncertainty": "unspecified",
+  "placement_status": "planned for later; not confirmed for current USB diagnostics"
+}

@@ -1,0 +1,2 @@
+requested_rate_sps,requested_host_seconds,callbacks,received_bytes,first_to_last_callback_s,counter_mismatches,modular_counter_jump_bytes,endpoint_delivered_rate_sps,warmup_excluded_fitted_delivery_rate_sps,fitted_delivery_rate_offset_ppm,async_result,usb_stall,interrupted,error
+2024000,90,1389,364118016,89.884522099999998,0,0,2024018.5045162521,2024034.4444856516,17.01802650777573,0,0,0,

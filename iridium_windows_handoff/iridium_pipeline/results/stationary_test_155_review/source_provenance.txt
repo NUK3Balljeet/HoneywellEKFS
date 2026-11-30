@@ -1,0 +1,21 @@
+Original upload: live_stationary_155.zip
+SHA256: 7B7583DC2B78EAC6B679D9F68326806E5BAD2C75170A706A360B00CD9C5ABD99
+
+The original archive and extracted original files were not edited.
+input_integrity.csv records each extracted file's length and SHA256.
+Saved software block indices and raw byte totals reconcile exactly.
+No hardware ADC counter exists here to independently prove USB continuity.
+
+The compact review ZIP includes the original small logs but omits capture.cu8.
+That raw file remains in the original archive and extracted source directory.
+
+Host replays used the existing C++ processing libraries with the saved raw IQ,
+configured rate/center, archived settings, sample-derived UTC and the existing
+project's tle11_23_26 snapshot. No eligible spacecraft position or EKF measurement
+was present in this run. Replay availability uses block-end reception time plus
+desktop processing time; it does not reconstruct original Pi scheduling.
+
+All phase-frequency values, quality flags and UTC values were checked against
+the source, and the decoded IRA payload was reproduced. Benchmark times are
+desktop elapsed wall times, not measurements of the Pi. Python only plots the
+recorded logs and C++ benchmark outputs. No detection/EKF algorithm was changed.

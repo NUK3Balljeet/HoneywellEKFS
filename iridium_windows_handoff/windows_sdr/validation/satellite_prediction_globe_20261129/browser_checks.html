@@ -1,0 +1,50 @@
+<!doctype html><meta charset="utf-8"><title>RUNNING globe checks</title>
+<h1>Globe forecast and legacy browser verification</h1><pre id="results">RUNNING</pre>
+<iframe id="preview" style="width:1300px;height:1000px" title="Globe under test"></iframe>
+<script>
+const root='file:///C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/satellite_orbits/satellite_prediction/results/11_29_26_12_07_pm';
+const cases=[
+ ['24-hour overview',root+'/next_24_hours/animations/globe_overview.html',80,true],
+ ['3-day overview',root+'/next_3_days/animations/globe_overview.html',80,true],
+ ['Best window',root+'/next_24_hours/animations/best_window_01_globe.html',null,true],
+ ['Legacy mode','legacy_template_fixture.html',1,false]
+];
+const results=[];let index=0;const frame=document.getElementById('preview');
+function check(ok,message){if(!ok)throw Error(message);}
+frame.onload=()=>{
+ try{
+  const w=frame.contentWindow,d=frame.contentDocument,api=w.orbitAnimation;
+  check(!!api,'Animation initialized');const data=JSON.parse(d.getElementById('scene-data').textContent);
+  check(api.snapshot.width>0&&api.snapshot.height>0,'Positive canvas dimensions');
+  check(api.snapshot.forecast===cases[index][3],'Correct forecast/legacy mode');
+  if(cases[index][2]!==null)check(api.snapshot.satellites===cases[index][2],'Expected catalog size');
+  check(d.getElementById('template-warning').hidden,'No unfilled-template warning');
+  const canvas=d.getElementById('globe'),pixel=canvas.getContext('2d').getImageData(canvas.width/2,canvas.height/2,1,1).data;
+  check(pixel[3]>0,'Earth is actually drawn');
+  if(api.snapshot.playing)d.getElementById('play').click();check(!api.snapshot.playing,'Pause control');
+  const slider=d.getElementById('time');slider.value=data.duration/2;slider.dispatchEvent(new w.Event('input'));
+  check(Math.abs(api.snapshot.time-data.duration/2)<1e-6,'Seek midpoint');
+  for(const actual of api.snapshot.positions){const sat=data.satellites.find(s=>s.id===actual.norad);const exact=sat.rows.find(r=>Math.abs(r[0]-data.duration/2)<1e-6);if(exact)actual.values.forEach((v,j)=>check(Math.abs(v-exact[j])<1e-8,'Midpoint equals exported state'));}
+  slider.value=data.duration;slider.dispatchEvent(new w.Event('input'));
+  check(api.snapshot.time===data.duration,'Seek endpoint');
+  api.snapshot.positions.forEach(p=>{check(p.values!==null,'Endpoint has a state');const expected=data.satellites.find(s=>s.id===p.norad).rows.at(-1);p.values.forEach((v,j)=>check(Math.abs(v-expected[j])<1e-8,'Endpoint equals export'));});
+  const originalZoom=api.snapshot.zoom;canvas.dispatchEvent(new w.WheelEvent('wheel',{deltaY:-100,cancelable:true}));check(api.snapshot.zoom>originalZoom,'Zoom works');
+  d.getElementById('reset').click();check(api.snapshot.zoom===1,'Receiver-view reset');
+  check(w.eval('visible(receiver)'),'Receiver is visible');check(!w.eval('visible(receiver.map(v=>-v))'),'Ellipsoid hides far side');
+  if(data.forecast){
+   const toggle=d.getElementById('show-below');toggle.checked=true;toggle.dispatchEvent(new w.Event('change'));
+   check(d.querySelectorAll('.satellite:not([hidden])').length===data.satellites.length,'Below-horizon checkbox');
+   toggle.checked=false;toggle.dispatchEvent(new w.Event('change'));
+   check(d.getElementById('counts').textContent.includes('Above 15°'),'Count readout');
+   check(d.querySelectorAll('.overlap-bar').length===data.intervals.length,'Overlap timeline bars');
+  }
+  d.getElementById('restart').click();check(api.snapshot.time===0&&api.snapshot.playing,'Restart works');
+  w.eval('(()=>{const base=lastStamp===null?performance.now():lastStamp;tick(base+10);tick(base+110);})()');check(api.snapshot.time>0,'Playback advances');
+  d.getElementById('play').click();
+  results.push({case:cases[index][0],result:'PASS',satellites:api.snapshot.satellites});
+ }catch(error){results.push({case:cases[index][0],result:'FAIL',message:String(error)});}
+ index++;if(index<cases.length)frame.src=cases[index][1];
+ else{const passed=results.every(r=>r.result==='PASS');document.getElementById('results').textContent=JSON.stringify({passed,results},null,2);document.title=passed?'PASS globe verification':'FAIL globe verification';}
+};
+frame.src=cases[0][1];
+</script>

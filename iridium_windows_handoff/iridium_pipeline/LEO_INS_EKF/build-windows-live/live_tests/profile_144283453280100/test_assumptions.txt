@@ -1,0 +1,30 @@
+EXPERIMENTAL LIVE STATIONARY NO-IMU; NOT VALIDATED POSITION ACCURACY
+Receiver must remain stationary. Existing 19 nominal/18 error components retained.
+Orbit and software UTC assumed exact for test; TX policy is recorded below.
+Approximate EOP (UT1=UTC, zero polar motion/LOD); newest dated TLE selected once per run.
+No validated clock/RF calibration or position-observability guarantee implied.
+Identity requires 2 eligible spacecraft-position packet(s) and causal Channel 3 confirmation.
+A one-packet identity policy removes independent repeat-position confirmation; header, geometry, ambiguity and radio-continuity gates still apply.
+IRA frequency anchor uses original decoder integer-Hz estimate; Channel 3 uses PASS phase regression.
+selected_tle=C:/Users/admiin/Desktop/Iridium_Windows_Handoff_20261124/iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF\satellite_orbits/tle_data\tle11_24_26
+assume_exact_orbits_for_test=true
+assume_input_utc_exact_for_test=true
+assume_zero_transmitter_error_for_test=true
+doppler_nis_gate=1000
+doppler_standard_deviation_hz=100
+initial_ellipsoidal_height_m=250
+initial_latitude_deg=45.0
+initial_longitude_deg=-93.24
+initial_position_std_m=2000
+ACTIVE RTL-SDR Blog V3 oscillator: PROVISIONAL HF-to-L-band transfer; startup prior revision 3
+epsilon_0=-5.2484590723438594e-06 dimensionless
+epsilon_dot_0=-1.0044365484823976e-11 1/s
+default_oscillator_source=function_generator_5MHz_20261125_175400_14b74f
+Startup uncertainties are engineering standard deviations, not measured absolute error bounds.
+P_epsilon_0=9.0000000000000012e-12 dimensionless^2 P_epsilon_dot_0=1.0000000000000001e-18 1/s^2
+q_epsilon=3.1773129388971288e-19 1/s
+q_d=4.488073817207852e-22 1/s^3
+Oscillator states represent frequency error/rate, not receiver clock time.
+sigma_epsilon_0=3.0000000000000001e-06 fractional (3 ppm)
+sigma_epsilon_dot_0=1.0000000000000001e-09 1/s (0.001 ppm/s)
+TX policy=ASSUMED_ZERO_FOR_TEST_NOT_MEASURED; no transmitter calibration applied.

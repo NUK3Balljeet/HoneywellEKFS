@@ -1,0 +1,1 @@
+kind,time_s,frequency_hz,demod_id,superframe_block,frame,group,declared_bch_pairs,bch_complete,body_valid,format,ric,sequence,text,bcd,checksum10_valid,checksum7,acq_counter,message_complete

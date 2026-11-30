@@ -1,0 +1,5 @@
+demod_id,time_s,available_s,decoded_satellite_id,nearest_norad_id,distance_m,position_match_status,norad_status,seed_status
+IRA-0-1,1,1.1000000000000001,TEST-ID-0,42961,0,eligible_position_match,tentative,IRA_initialized_new_track
+IRA-1-1,1,1.1000000000000001,TEST-ID-1,56730,0,eligible_position_match,tentative,IRA_initialized_new_track
+IRA-0-3,3,3.1000000000000001,TEST-ID-0,42961,0,eligible_position_match,confirmed,IRA_refreshed_active_track
+IRA-1-3,3,3.1000000000000001,TEST-ID-1,56730,0,eligible_position_match,confirmed,IRA_refreshed_active_track

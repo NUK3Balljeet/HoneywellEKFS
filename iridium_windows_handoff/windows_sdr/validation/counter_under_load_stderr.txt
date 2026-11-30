@@ -1,0 +1,3 @@
+Found Rafael Micro R820T tuner
+Exact sample rate is: 2024000.001609 Hz
+[R82XX] PLL not locked!

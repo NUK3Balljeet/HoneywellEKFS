@@ -1,0 +1,7 @@
+window_start_CST,association_status,count,interpretation
+2026-11-26 22:27:31 CST,IRA_seeded_Channel3_frequency_association,157,Does not identify the physical satellite of rejected tones
+2026-11-26 22:27:31 CST,measurement_quality_review,8,Does not identify the physical satellite of rejected tones
+2026-11-26 22:27:31 CST,outside_prediction_gate,13,Does not identify the physical satellite of rejected tones
+2026-11-26 22:34:18 CST,IRA_seeded_Channel3_frequency_association,5,Does not identify the physical satellite of rejected tones
+2026-11-26 22:34:18 CST,measurement_quality_review,1,Does not identify the physical satellite of rejected tones
+2026-11-26 22:34:18 CST,outside_prediction_gate,31,Does not identify the physical satellite of rejected tones

@@ -1,0 +1,79 @@
+SCANNER EFFICIENCY REVIEW
+
+Scope: reduce repeated processing in the shared frequency scanner without
+changing detection, frequency-estimation, timestamping or navigation equations.
+No settings, recordings or previous result files were replaced.
+
+Changed production DSP files:
+  include/tone_estimator.hpp
+    Cache exact Hann coefficients; expose in-place median for reusable buffers.
+  include/frequency_stream.hpp
+    Cache fixed bin/search tables and scratch space; copy ring-buffer spans
+    ending at original FFT boundaries; check cooldown before local-noise work.
+    No change to FFT sizes, hop, bin arithmetic, peak order or threshold rules.
+  Scanner configuration is fixed for its lifetime; invalid zero-hop or a ring
+    shorter than its FFT now raises an explicit configuration error.
+
+Controlled host replay:
+  Both binaries use identical compiler options (-O3, C++20), saved raw IQ,
+  archived acquisition/navigation settings and the same dated TLE directory.
+  Availability is fixed to reception block end + 0.25 seconds, so differences
+  in host execution speed cannot alter causal availability during comparison.
+  No artificial end padding: both reproduce the undrained failed-run prefix.
+  Workload streams 131072 complex samples at a time. It includes decoder,
+  frequency CSV output, association, propagation and EKF work. Live RTL USB
+  capture and duplicating raw IQ writes are not benchmarked by this helper.
+
+  Run 155: 5.9578181818 seconds / 92 blocks.
+    Before trials: 3.2938622, 3.1797057, 3.1653443 seconds.
+    After trials:  0.8428023, 0.8676062, 0.8473435 seconds.
+    Median comparison: 3.1797057 -> 0.8473435 seconds, about 3.75x faster.
+  Run 02: 119.488 seconds / 1867 blocks.
+    Before: 62.3778997 seconds; after: 14.4606047 seconds, about 4.31x faster.
+    Frequency stage: 61.044919 -> 13.27075 seconds.
+    Separate original-binary repeat: 61.3670046 seconds. Used to investigate
+    numerical repeatability, not folded into the main before/after timing.
+
+Equivalence (see output_equivalence.csv):
+  frequency_measurements_utc.csv, channel3_measurements.csv, ira_seed_events.csv,
+  doppler_innovations.csv and stationary_position_estimates.csv are byte-identical
+  before/after on BOTH recordings. This includes coarse/fine/phase frequencies,
+  flags, original sample support and measurement UTC.
+  Run 155: same 22 phase estimates, one IRA payload, zero EKF updates.
+  Run 02: same 179 phase estimates, 20 IRA payloads, 39 accepted EKF updates.
+  Every demodulated payload bitstring matches (22 and 168 frames).
+  IRA/message JSON matches after excluding the receiver's SNR/amplitude
+  diagnostics; all decoded payload fields remain identical.
+
+  Decoder diagnostics are not all byte-identical. Largest frame diagnostic
+  differences on run 02: 0.000028133392333984375 Hz, 0.000026702880859375 dB,
+  and about 1 ns. IRA amplitude differences are below 4e-9 in these runs.
+  Repeating the ORIGINAL binary on run 02 produced the same maxima in frame
+  frequency/SNR/time and the same IRA diagnostic differences. The existing
+  float decoder uses FFTW_MEASURE planning; no decoder math was edited.
+
+Tests:
+  New TestFrequencyScanner uses frozen, test-only original implementation in
+  LEO_INS_EKF/tests/reference_frequency. It compares exact FFT powers, Hann
+  count changes/zero padding, medians, both frequency signs, candidate order,
+  copied IQ support, all analysis fields, chunk scheduling, ring wrap, capacity,
+  discontinuity rejection and original retained-context failure behavior.
+  Sample rates: 1.024, 2.024, 2.048 and 2.4 MS/s. Default and nonstandard hops.
+  All 21 CTest suites pass. Root build.ps1 -Tests also passes known-answer IRA
+  decoding across five rates, IQ formats, tones, WGS84, BCH and parity checks.
+
+Limits:
+  These are Windows desktop timings, NOT Raspberry Pi benchmarks. A large mean
+  speedup does not guarantee the Pi's worst-case latency, USB continuity, storage
+  stalls or position convergence. The queue/lag fail-fast checks remain enabled.
+  At 2.024 MS/s each USB block spans about 64.76 ms; average worker time must
+  keep up. The included stage profiler is needed to establish Pi margins.
+  Run 155 never reached an EKF update. Blaming EKF matrix computation for that
+  run's overrun is unsupported by the recorded evidence.
+
+Deployment:
+  exports/live_scanner_efficiency_update.zip contains the two optimized headers,
+  the three existing stage-profiling live files, updated live instructions and
+  SCANNER_EFFICIENCY_UPDATE.txt. No INI/TLE/results/executable is included.
+  Extract into the existing iridium_pipeline folder; rebuild on the Pi using
+  bash build_pi_live.sh. Source replacement alone does not update the executable.
