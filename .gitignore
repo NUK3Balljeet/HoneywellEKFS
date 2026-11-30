@@ -1,0 +1,32 @@
+# ---- Raw data: stays on this PC / OneDrive, not in Git ----
+# (GitHub blocks files over 100 MB; the 24 h IMU CSV alone is 115 MB)
+data/
+*.zip
+*.7z
+*.npz
+*.bin
+*.mat
+*.log
+*.malformed.csv
+imu_*.csv
+Team_Export/
+Previous_Team/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+.ipynb_checkpoints/
+
+# ---- Arduino / editors / OS ----
+firmware/**/build/
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+~$*
