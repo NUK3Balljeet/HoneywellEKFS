@@ -1,0 +1,59 @@
+name: Build Iridium Pass Planner (Windows Portable)
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - feat/iridium-pass-planner-desktop
+    paths:
+      - 'iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/satellite_orbits/pass_planner_desktop/**'
+      - '.github/workflows/build-pass-planner-windows.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+    defaults:
+      run:
+        working-directory: iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/satellite_orbits/pass_planner_desktop
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Run SGP4 unit tests
+        run: npm test
+
+      - name: Build portable Windows executable
+        run: npm run dist:win
+
+      - name: Upload Actions artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: IridiumPassPlanner-Windows-x64
+          path: |
+            iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/satellite_orbits/pass_planner_desktop/dist/IridiumPassPlanner.exe
+            iridium_windows_handoff/iridium_pipeline/LEO_INS_EKF/satellite_orbits/pass_planner_desktop/IridiumPassPlanner.html
+
+      - name: Publish pre-release with direct download links
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $tag = "pass-planner-desktop-v1.0.0"
+          gh release delete $tag --cleanup-tag -y 2>$null
+          gh release create $tag `
+            dist/IridiumPassPlanner.exe `
+            IridiumPassPlanner.html `
+            --target "${{ github.sha }}" `
+            --prerelease `
+            --title "Iridium Pass Planner Desktop v1.0.0 (Windows Portable)" `
+            --notes "Direct downloads built on Windows from branch feat/iridium-pass-planner-desktop (main unchanged). Double-click IridiumPassPlanner.exe to run (no install needed), or open IridiumPassPlanner.html in any browser."

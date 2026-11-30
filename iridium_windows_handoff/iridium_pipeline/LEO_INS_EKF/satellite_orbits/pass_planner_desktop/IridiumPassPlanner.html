@@ -1,0 +1,3647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Iridium Pass Planner</title>
+  <meta name="description" content="SGP4 Iridium operational-satellite pass planner with spare filtering, co-located slot merge, timeline, polar sky plot, and CSV export." />
+  <style>
+:root {
+  --bg: #f3f6f9;
+  --surface: #ffffff;
+  --surface-subtle: #f8fafc;
+  --surface-hover: #eef4f8;
+  --border: #d9e2ec;
+  --border-strong: #bcccdc;
+  --text: #102a43;
+  --text-muted: #486581;
+  --text-faint: #627d98;
+  --primary: #0b6e99;
+  --primary-hover: #09587a;
+  --primary-soft: #e0f2fe;
+  --primary-fg: #ffffff;
+  --emerald: #0d8a5f;
+  --emerald-soft: #d1fae5;
+  --amber: #b45309;
+  --amber-soft: #fef3c7;
+  --danger: #b91c1c;
+  --danger-soft: #fee2e2;
+  --sat-1: #94a3b8;
+  --sat-2: #d97706;
+  --sat-3: #0d8a5f;
+  --shadow-sm: 0 1px 2px rgba(16, 42, 67, 0.06);
+  --shadow-md: 0 4px 14px rgba(16, 42, 67, 0.08);
+  --radius: 10px;
+  --radius-sm: 6px;
+  --mono: ui-monospace, 'Cascadia Code', 'SFMono-Regular', Menlo, Consolas, monospace;
+  --sans: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+}
+
+[data-theme="dark"] {
+  --bg: #0f1720;
+  --surface: #16212e;
+  --surface-subtle: #1c2a3a;
+  --surface-hover: #223347;
+  --border: #2a3c51;
+  --border-strong: #3a506b;
+  --text: #e6eef7;
+  --text-muted: #9fb3c8;
+  --text-faint: #7b93ad;
+  --primary: #38bdf8;
+  --primary-hover: #0ea5e9;
+  --primary-soft: rgba(56, 189, 248, 0.14);
+  --primary-fg: #082032;
+  --emerald: #34d399;
+  --emerald-soft: rgba(52, 211, 153, 0.14);
+  --amber: #fbbf24;
+  --amber-soft: rgba(251, 191, 36, 0.14);
+  --danger: #f87171;
+  --danger-soft: rgba(248, 113, 113, 0.15);
+  --sat-1: #475569;
+  --sat-2: #f59e0b;
+  --sat-3: #10b981;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 6px 18px rgba(0, 0, 0, 0.35);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 13.5px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+}
+
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Top Header */
+.topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 18px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+  position: sticky;
+  top: 0;
+  z-index: 30;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand-mark {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background: var(--primary);
+  color: var(--primary-fg);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.brand h1 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+
+.brand-sub {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.topbar-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 120ms ease, border-color 120ms ease, transform 80ms ease;
+}
+
+.btn:hover:not(:disabled) {
+  background: var(--surface-hover);
+}
+
+.btn:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: var(--primary-fg);
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: var(--primary-hover);
+  border-color: var(--primary-hover);
+}
+
+.btn-sm {
+  padding: 4px 9px;
+  font-size: 12px;
+}
+
+.btn-pill {
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 600;
+}
+
+.btn-pill.active {
+  background: var(--primary-soft);
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+/* Status Banner */
+.status-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 7px 18px;
+  background: var(--surface-subtle);
+  border-bottom: 1px solid var(--border);
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.status-bar.warn {
+  background: var(--amber-soft);
+  color: var(--amber);
+}
+
+.status-bar.error {
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
+.progress-track {
+  height: 3px;
+  background: var(--border);
+  overflow: hidden;
+  display: none;
+}
+
+.progress-track.active {
+  display: block;
+}
+
+.progress-fill {
+  height: 100%;
+  width: 0%;
+  background: var(--primary);
+  transition: width 120ms linear;
+}
+
+/* Main Grid */
+.workspace {
+  display: grid;
+  grid-template-columns: 300px minmax(0, 1fr);
+  gap: 16px;
+  padding: 16px 18px 24px;
+  flex: 1;
+}
+
+@media (max-width: 1024px) {
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Left Control Rail */
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  padding: 14px;
+}
+
+.panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.panel-title {
+  margin: 0;
+  font-size: 12.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+}
+
+.form-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.form-grid-3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 8px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  margin-bottom: 8px;
+}
+
+.field:last-child {
+  margin-bottom: 0;
+}
+
+.field label {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.field input,
+.field select {
+  width: 100%;
+  padding: 6px 8px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+  background: var(--surface-subtle);
+  color: var(--text);
+  font-family: var(--mono);
+  font-size: 12.5px;
+}
+
+.field input:focus,
+.field select:focus {
+  outline: 2px solid var(--primary);
+  outline-offset: -1px;
+  background: var(--surface);
+}
+
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12.5px;
+  color: var(--text);
+  cursor: pointer;
+  margin-top: 6px;
+}
+
+.quick-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 4px;
+}
+
+.mask-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: var(--danger-soft);
+  color: var(--danger);
+  font-family: var(--mono);
+  font-size: 11.5px;
+  font-weight: 600;
+}
+
+.chip button {
+  border: none;
+  background: transparent;
+  color: inherit;
+  font-size: 13px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0 2px;
+}
+
+/* Main Column */
+.main-col {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+}
+
+/* KPI Strip */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 10px;
+}
+
+@media (max-width: 1220px) {
+  .kpi-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .kpi-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.kpi-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 11px 13px;
+  box-shadow: var(--shadow-sm);
+}
+
+.kpi-label {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-faint);
+}
+
+.kpi-value {
+  margin-top: 3px;
+  font-family: var(--mono);
+  font-size: 21px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.kpi-value.emerald { color: var(--emerald); }
+.kpi-value.amber { color: var(--amber); }
+.kpi-value.danger { color: var(--danger); }
+
+.kpi-sub {
+  margin-top: 2px;
+  font-size: 11.5px;
+  color: var(--text-muted);
+}
+
+/* Visualizations Grid */
+.viz-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(300px, 0.95fr);
+  gap: 14px;
+}
+
+@media (max-width: 1140px) {
+  .viz-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.canvas-wrap {
+  position: relative;
+  width: 100%;
+}
+
+canvas.viz-canvas {
+  display: block;
+  width: 100%;
+  border-radius: var(--radius-sm);
+  cursor: crosshair;
+}
+
+.legend-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  display: inline-block;
+}
+
+.scrubber-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+}
+
+.scrubber-bar input[type="range"] {
+  flex: 1;
+  min-width: 120px;
+  accent-color: var(--primary);
+}
+
+.mono-readout {
+  font-family: var(--mono);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  color: var(--text);
+}
+
+.sky-sat-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.sat-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 8px;
+  border-radius: var(--radius-sm);
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  font-family: var(--mono);
+  font-size: 11.5px;
+}
+
+/* Tabs & Tables */
+.tabs-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+}
+
+.tab-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.tab-btn {
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-muted);
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tab-btn:hover {
+  background: var(--surface-hover);
+  color: var(--text);
+}
+
+.tab-btn.active {
+  background: var(--primary-soft);
+  color: var(--primary);
+  border-color: var(--primary);
+}
+
+.tab-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.search-input {
+  padding: 5px 9px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+  background: var(--surface-subtle);
+  color: var(--text);
+  font-size: 12.5px;
+  width: 210px;
+}
+
+.table-scroll {
+  overflow-x: auto;
+  max-height: 440px;
+  overflow-y: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12.5px;
+}
+
+thead th {
+  position: sticky;
+  top: 0;
+  background: var(--surface-subtle);
+  color: var(--text-muted);
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  text-align: left;
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+  z-index: 2;
+}
+
+tbody td {
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+}
+
+tbody tr.clickable {
+  cursor: pointer;
+}
+
+tbody tr.clickable:hover {
+  background: var(--surface-hover);
+}
+
+tbody tr.selected {
+  background: var(--primary-soft);
+}
+
+.td-mono {
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.badge {
+  display: inline-block;
+  padding: 1px 7px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.badge-emerald {
+  background: var(--emerald-soft);
+  color: var(--emerald);
+}
+
+.badge-amber {
+  background: var(--amber-soft);
+  color: var(--amber);
+}
+
+.badge-primary {
+  background: var(--primary-soft);
+  color: var(--primary);
+}
+
+.empty-state {
+  padding: 28px 16px;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+.tooltip {
+  position: absolute;
+  pointer-events: none;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  padding: 6px 9px;
+  font-size: 12px;
+  box-shadow: var(--shadow-md);
+  white-space: nowrap;
+  display: none;
+  z-index: 15;
+}
+
+.section-subhead {
+  margin: 14px 0 6px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+}
+
+.section-subhead:first-child {
+  margin-top: 0;
+}
+
+</style>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9" opacity="0.45"></circle>
+            <circle cx="12" cy="12" r="4.5" opacity="0.7"></circle>
+            <path d="M12 3v18M3 12h18"></path>
+            <circle cx="16.5" cy="7.5" r="2.2" fill="currentColor" stroke="none"></circle>
+          </svg>
+        </div>
+        <div>
+          <h1>Iridium Pass Planner</h1>
+          <div class="brand-sub">SGP4 1 s operational constellation windows · America/Chicago</div>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <button id="btn-download" class="btn btn-primary" type="button">Download CelesTrak</button>
+        <button id="btn-load-file" class="btn" type="button">Load TLE / CSV File</button>
+        <input id="file-input-fallback" type="file" accept=".tle,.txt,.csv,.json" hidden />
+        <button id="btn-bundled" class="btn" type="button">Bundled Snapshot</button>
+        <button id="btn-theme" class="btn" type="button" title="Toggle Light / Dark theme">Dark Mode</button>
+      </div>
+    </header>
+
+    <div id="status-bar" class="status-bar">
+      <span id="status-text">Ready. Click "Download CelesTrak" or "Load TLE / CSV File".</span>
+      <span id="status-source" class="mono-readout">No TLE loaded</span>
+    </div>
+    <div id="progress-track" class="progress-track">
+      <div id="progress-fill" class="progress-fill"></div>
+    </div>
+
+    <div class="workspace">
+      <aside class="sidebar">
+        <section class="panel">
+          <div class="panel-header">
+            <h2 class="panel-title">Receiver Site (WGS84)</h2>
+          </div>
+          <div class="form-grid-2">
+            <div class="field">
+              <label for="inp-lat">Latitude (°)</label>
+              <input id="inp-lat" type="number" step="any" value="44.9" />
+            </div>
+            <div class="field">
+              <label for="inp-lon">Longitude (°)</label>
+              <input id="inp-lon" type="number" step="any" value="-93.21" />
+            </div>
+          </div>
+          <div class="field">
+            <label for="inp-alt">Altitude (m)</label>
+            <input id="inp-alt" type="number" step="any" value="300" />
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-header">
+            <h2 class="panel-title">Forecast &amp; Elevation</h2>
+          </div>
+          <div class="field">
+            <label for="inp-start-mode">Start Time</label>
+            <select id="inp-start-mode">
+              <option value="now" selected>Current time (Now)</option>
+              <option value="epoch">Match TLE epoch</option>
+              <option value="custom">Custom UTC ISO</option>
+            </select>
+          </div>
+          <div id="custom-utc-wrap" class="field" style="display: none;">
+            <label for="inp-start-utc">Start UTC (ISO-8601)</label>
+            <input id="inp-start-utc" type="text" placeholder="2026-11-30T03:00:00Z" />
+          </div>
+          <div class="form-grid-3">
+            <div class="field">
+              <label for="inp-span">Span (h)</label>
+              <input id="inp-span" type="number" min="1" max="168" step="1" value="48" />
+            </div>
+            <div class="field">
+              <label for="inp-step">Step (s)</label>
+              <input id="inp-step" type="number" min="1" max="60" step="1" value="1" />
+            </div>
+            <div class="field">
+              <label for="inp-min-el">Min El (°)</label>
+              <input id="inp-min-el" type="number" min="0" max="85" step="0.5" value="15" />
+            </div>
+          </div>
+          <div class="quick-pills" aria-label="Quick minimum elevation presets">
+            <button type="button" class="btn btn-pill" data-el="5">5°</button>
+            <button type="button" class="btn btn-pill" data-el="10">10°</button>
+            <button type="button" class="btn btn-pill active" data-el="15">15°</button>
+            <button type="button" class="btn btn-pill" data-el="20">20°</button>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-header">
+            <h2 class="panel-title">Constellation Filters</h2>
+          </div>
+          <div class="form-grid-2">
+            <div class="field">
+              <label for="inp-period-center">Period (min)</label>
+              <input id="inp-period-center" type="number" step="0.01" value="100.40" />
+            </div>
+            <div class="field">
+              <label for="inp-period-tol">Tolerance (±min)</label>
+              <input id="inp-period-tol" type="number" step="0.01" value="0.10" />
+            </div>
+          </div>
+          <div class="form-grid-2">
+            <div class="field">
+              <label for="inp-coloc-km">Co-located (km)</label>
+              <input id="inp-coloc-km" type="number" min="0" step="5" value="100" />
+            </div>
+            <div class="field">
+              <label for="inp-prefer">Prefer NORAD</label>
+              <input id="inp-prefer" type="text" value="43570" />
+            </div>
+          </div>
+          <div class="field">
+            <label for="inp-exclude-norad">Manual Exclude NORADs</label>
+            <input id="inp-exclude-norad" type="text" placeholder="e.g. 41921, 43478" />
+          </div>
+          <label class="checkbox-row">
+            <input id="inp-include-spares" type="checkbox" />
+            Include parked spares (disable period filter)
+          </label>
+        </section>
+
+        <section class="panel">
+          <div class="panel-header">
+            <h2 class="panel-title">Blocked Azimuth Ranges</h2>
+          </div>
+          <div class="form-grid-2">
+            <div class="field">
+              <label for="inp-mask-start">Start Az (°)</label>
+              <input id="inp-mask-start" type="number" min="0" max="360" step="1" placeholder="45" />
+            </div>
+            <div class="field">
+              <label for="inp-mask-end">End Az (°)</label>
+              <input id="inp-mask-end" type="number" min="0" max="360" step="1" placeholder="135" />
+            </div>
+          </div>
+          <div class="quick-pills">
+            <button id="btn-add-mask" type="button" class="btn btn-sm">Add Range</button>
+            <button id="btn-east-mask" type="button" class="btn btn-sm">East 45°–135°</button>
+          </div>
+          <div id="mask-chips" class="mask-chips"></div>
+        </section>
+
+        <button id="btn-run" type="button" class="btn btn-primary" style="width: 100%; justify-content: center; padding: 10px;">
+          Recalculate 48 h Forecast
+        </button>
+      </aside>
+
+      <main class="main-col">
+        <section class="kpi-grid" aria-label="Forecast summary metrics">
+          <div class="kpi-card">
+            <div class="kpi-label">Working Slots</div>
+            <div id="kpi-working" class="kpi-value">—</div>
+            <div id="kpi-working-sub" class="kpi-sub">Active operational slots</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">3+ Sat Windows</div>
+            <div id="kpi-3plus" class="kpi-value emerald">—</div>
+            <div id="kpi-3plus-sub" class="kpi-sub">Longest: —</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">2+ Sat Windows</div>
+            <div id="kpi-2sat" class="kpi-value amber">—</div>
+            <div id="kpi-2sat-sub" class="kpi-sub">Total: —</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Filtered Out</div>
+            <div id="kpi-excluded" class="kpi-value">—</div>
+            <div id="kpi-excluded-sub" class="kpi-sub">Spares + co-located</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Element Age</div>
+            <div id="kpi-age" class="kpi-value">—</div>
+            <div id="kpi-age-sub" class="kpi-sub">Warn &gt; 3.0 days</div>
+          </div>
+        </section>
+
+        <section class="viz-grid">
+          <div class="panel">
+            <div class="panel-header">
+              <h2 class="panel-title">Visibility Timeline (America/Chicago)</h2>
+              <div class="legend-row">
+                <span class="legend-item"><span class="legend-dot" style="background: var(--sat-1);"></span>1 sat</span>
+                <span class="legend-item"><span class="legend-dot" style="background: var(--sat-2);"></span>2 sats</span>
+                <span class="legend-item"><span class="legend-dot" style="background: var(--sat-3);"></span>3+ sats</span>
+              </div>
+            </div>
+            <div class="canvas-wrap">
+              <canvas id="timeline-canvas" class="viz-canvas" height="240"></canvas>
+              <div id="timeline-tooltip" class="tooltip"></div>
+            </div>
+            <div class="scrubber-bar">
+              <button id="btn-play" type="button" class="btn btn-sm">Play</button>
+              <input id="time-scrubber" type="range" min="0" max="100" value="0" />
+              <span id="scrubber-readout" class="mono-readout">—</span>
+            </div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-header">
+              <h2 class="panel-title">Polar Sky Plot</h2>
+              <span id="sky-title-badge" class="badge badge-primary">Zenith center</span>
+            </div>
+            <div class="canvas-wrap" style="display: flex; justify-content: center;">
+              <canvas id="sky-canvas" class="viz-canvas" width="360" height="300" style="max-width: 360px;"></canvas>
+            </div>
+            <div id="sky-sat-list" class="sky-sat-list"></div>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="tabs-header">
+            <div class="tab-strip" role="tablist">
+              <button id="tab-3plus" class="tab-btn active" role="tab" type="button" data-tab="3plus">
+                3+ Sat Windows (<span id="count-3plus">0</span>)
+              </button>
+              <button id="tab-2sat" class="tab-btn" role="tab" type="button" data-tab="2sat">
+                2+ Sat Windows (<span id="count-2sat">0</span>)
+              </button>
+              <button id="tab-excluded" class="tab-btn" role="tab" type="button" data-tab="excluded">
+                Excluded (<span id="count-excluded">0</span>)
+              </button>
+            </div>
+            <div class="tab-tools">
+              <input id="table-search" class="search-input" type="search" placeholder="Filter by NORAD or name…" />
+              <button id="btn-export-csv" class="btn btn-sm" type="button">Export CSV</button>
+            </div>
+          </div>
+
+          <div id="pane-3plus" class="tab-pane">
+            <div class="table-scroll">
+              <table>
+                <thead>
+                  <tr>
+                    <th>#</th>
+                    <th>Start (America/Chicago)</th>
+                    <th>End (America/Chicago)</th>
+                    <th>Duration</th>
+                    <th>Peak</th>
+                    <th>Satellites (Max El · Az Range)</th>
+                  </tr>
+                </thead>
+                <tbody id="tbody-3plus"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div id="pane-2sat" class="tab-pane" style="display: none;">
+            <div class="table-scroll">
+              <table>
+                <thead>
+                  <tr>
+                    <th>#</th>
+                    <th>Start (America/Chicago)</th>
+                    <th>End (America/Chicago)</th>
+                    <th>Duration</th>
+                    <th>Peak</th>
+                    <th>Satellites (Max El · Az Range)</th>
+                  </tr>
+                </thead>
+                <tbody id="tbody-2sat"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div id="pane-excluded" class="tab-pane" style="display: none;">
+            <div style="display: flex; gap: 8px; margin-bottom: 10px;">
+              <button id="btn-export-spares" class="btn btn-sm" type="button">Export Spares CSV</button>
+              <button id="btn-export-coloc" class="btn btn-sm" type="button">Export Co-located CSV</button>
+            </div>
+            <h3 class="section-subhead">Co-located Merged Slots</h3>
+            <div class="table-scroll" style="max-height: 180px;">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Merged NORAD</th>
+                    <th>Name</th>
+                    <th>Kept Slot</th>
+                    <th>Separation (km)</th>
+                    <th>Reason</th>
+                  </tr>
+                </thead>
+                <tbody id="tbody-coloc"></tbody>
+              </table>
+            </div>
+            <h3 class="section-subhead">Parked Spares &amp; Manual Exclusions</h3>
+            <div class="table-scroll" style="max-height: 240px;">
+              <table>
+                <thead>
+                  <tr>
+                    <th>NORAD</th>
+                    <th>Name</th>
+                    <th>Period (min)</th>
+                    <th>Inclination (°)</th>
+                    <th>Reason</th>
+                  </tr>
+                </thead>
+                <tbody id="tbody-spares"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script>
+
+window.__BUNDLED_TLE__ = "OBJECT_NAME,OBJECT_ID,EPOCH,MEAN_MOTION,ECCENTRICITY,INCLINATION,RA_OF_ASC_NODE,ARG_OF_PERICENTER,MEAN_ANOMALY,EPHEMERIS_TYPE,CLASSIFICATION_TYPE,NORAD_CAT_ID,ELEMENT_SET_NO,REV_AT_EPOCH,BSTAR,MEAN_MOTION_DOT,MEAN_MOTION_DDOT\r\nIRIDIUM 106,2017-003A,2026-11-29T02:21:10.274112,14.34217729,.0002369,86.3977,19.5944,93.2328,266.9139,0,U,41917,999,51684,-.58096E-6,.18E-6,0\r\nIRIDIUM 103,2017-003B,2026-11-29T02:02:54.219264,14.34218003,.0002178,86.3981,19.4995,98.6324,261.5119,0,U,41918,999,51686,.73751E-5,.4E-6,0\r\nIRIDIUM 109,2017-003C,2026-11-29T02:12:02.111040,14.34218727,.0002173,86.3980,19.5589,94.4346,265.7098,0,U,41919,999,51683,.32438E-4,.111E-5,0\r\nIRIDIUM 102,2017-003D,2026-11-28T23:45:54.219168,14.34217853,.0002194,86.3980,19.5215,94.5348,265.6099,0,U,41920,999,51690,.39102E-6,.21E-6,0\r\nIRIDIUM 105,2017-003E,2026-11-29T00:26:44.961216,14.34218012,.000201,86.3970,347.9784,93.7360,266.4066,0,U,41921,999,51876,.36141E-4,.121E-5,0\r\nIRIDIUM 104,2017-003F,2026-11-29T03:25:06.189600,14.34217959,.0002039,86.3981,19.5028,98.8331,261.3096,0,U,41922,999,51691,.43818E-5,.32E-6,0\r\nIRIDIUM 114,2017-003G,2026-11-29T03:34:14.224800,14.34217890,.0002202,86.3980,19.4829,97.3232,262.8214,0,U,41923,999,51689,.13854E-5,.24E-6,0\r\nIRIDIUM 108,2017-003H,2026-11-28T01:27:30.477888,14.34217799,.00021203,86.3965,348.2588,91.4009,268.7429,0,U,41924,999,51859,.15348197E-4,.63E-6,0\r\nIRIDIUM 112,2017-003J,2026-11-29T03:15:58.214016,14.34217835,.0002106,86.3976,19.3226,95.6774,264.4662,0,U,41925,999,51691,.1135E-4,.52E-6,0\r\nIRIDIUM 111,2017-003K,2026-11-28T23:36:46.201248,14.34217902,.000222,86.3978,19.4606,96.0666,264.0783,0,U,41926,999,51687,.36347E-6,.21E-6,0\r\nIRIDIUM 113,2017-039A,2026-11-27T11:58:07.120992,14.34217932,.0002024,86.3970,253.8844,84.5819,275.5607,0,U,42803,999,49459,.13346E-4,.57E-6,0\r\nIRIDIUM 123,2017-039B,2026-11-29T03:28:34.934592,14.34218083,.0002245,86.3947,284.6760,87.8620,272.2833,0,U,42804,999,49359,.24833E-4,.89E-6,0\r\nIRIDIUM 120,2017-039C,2026-11-28T17:57:23.228064,14.34218134,.00021941,86.3961,253.1233,81.8337,278.3107,0,U,42805,999,49476,.52158773E-4,.166E-5,0\r\nIRIDIUM 115,2017-039D,2026-11-29T01:21:33.338304,14.43279347,.0002339,86.4499,253.1454,86.9152,273.2317,0,U,42806,999,49804,.74188E-4,.27E-5,0\r\nIRIDIUM 118,2017-039E,2026-11-29T02:33:46.949760,14.34217746,.0002142,86.3947,284.6889,85.2586,274.8854,0,U,42807,999,49358,.98487E-5,.47E-6,0\r\nIRIDIUM 117,2017-039F,2026-11-29T03:01:10.968096,14.34218042,.0002296,86.3947,284.6373,86.6688,273.4770,0,U,42808,999,49361,.27562E-4,.97E-6,0\r\nIRIDIUM 126,2017-039G,2026-11-29T03:37:42.996576,14.34218310,.0002199,86.3948,284.6806,88.6158,271.5290,0,U,42809,999,49359,.52786E-4,.168E-5,0\r\nIRIDIUM 124,2017-039H,2026-11-29T03:05:55.473792,14.43281731,.0002105,86.4516,221.3830,85.5598,274.5843,0,U,42810,999,49890,.5119E-4,.192E-5,0\r\nIRIDIUM 128,2017-039J,2026-11-27T16:14:34.728576,14.34217536,.00022774,86.3946,316.8247,89.6185,270.5271,0,U,42811,999,49341,-.4119589E-5,.8E-7,0\r\nIRIDIUM 121,2017-039K,2026-11-29T04:05:06.938880,14.34218088,.0002242,86.3949,284.7016,85.3333,274.8119,0,U,42812,999,49347,.23912E-4,.87E-6,0\r\nIRIDIUM 133,2017-061A,2026-11-28T16:26:48.185952,14.34218316,.00022691,86.3948,316.5248,88.5923,271.5533,0,U,42955,999,47835,.56583348E-4,.178E-5,0\r\nIRIDIUM 100,2017-061B,2026-11-28T16:17:38.712192,14.34217885,.00022259,86.3947,316.4424,89.3592,270.7859,0,U,42956,999,47835,.21143982E-4,.79E-6,0\r\nIRIDIUM 122,2017-061C,2026-11-28T10:30:34.727616,14.34216852,.0002206,86.3947,316.5437,90.1979,269.9469,0,U,42957,999,47832,.30976828E-4,.107E-5,0\r\nIRIDIUM 129,2017-061D,2026-11-28T16:08:30.687360,14.34216930,.00019384,86.3945,316.5146,90.1493,269.9925,0,U,42958,999,47837,.1837225E-5,.25E-6,0\r\nIRIDIUM 119,2017-061E,2026-11-28T10:21:26.717472,14.34217278,.00020783,86.3945,316.6119,91.7201,268.4233,0,U,42959,999,47835,-.8153052E-5,-.3E-7,0\r\nIRIDIUM 107,2017-061F,2026-11-28T15:50:14.732736,14.34217529,.00022247,86.3946,316.5386,92.6014,267.5437,0,U,42960,999,47839,-.194317E-5,.14E-6,0\r\nIRIDIUM 132,2017-061G,2026-11-28T15:59:22.717824,14.34217323,.00020898,86.3945,316.5142,89.8120,270.3315,0,U,42961,999,47839,-.8073099E-5,-.3E-7,0\r\nIRIDIUM 136,2017-061H,2026-11-28T21:46:26.812128,14.34216753,.000206,86.3946,316.4210,88.8779,271.2653,0,U,42962,999,47844,-.21697E-4,-.41E-6,0\r\nIRIDIUM 139,2017-061J,2026-11-29T04:37:26.671584,14.34217492,.0002239,86.3951,316.3658,89.0240,271.1212,0,U,42963,999,47849,.42674E-4,.139E-5,0\r\nIRIDIUM 125,2017-061K,2026-11-28T08:13:34.815648,14.34217144,.00022416,86.3952,316.7856,100.2679,259.8770,0,U,42964,999,47838,.31119912E-4,.107E-5,0\r\nIRIDIUM 135,2017-083A,2026-11-28T17:39:07.157664,14.34217832,.00021224,86.3966,253.1938,84.3389,275.8049,0,U,43070,999,46773,.11281843E-4,.51E-6,0\r\nIRIDIUM 138,2017-083B,2026-11-29T00:57:31.052736,14.34218789,.0002065,86.3982,252.7874,87.9990,272.1442,0,U,43071,999,46776,.44137E-4,.143E-5,0\r\nIRIDIUM 116,2017-083C,2026-11-29T01:52:19.451424,14.34214920,.0002375,86.3965,253.0347,80.9999,279.1465,0,U,43072,999,46780,.49212E-4,.158E-5,0\r\nIRIDIUM 130,2017-083D,2026-11-29T01:06:39.197664,14.34217996,.0002254,86.3974,253.3391,85.3980,274.7473,0,U,43073,999,46774,.18195E-4,.71E-6,0\r\nIRIDIUM 151,2017-083E,2026-11-28T06:04:59.143584,14.34218468,.0002144,86.3968,253.4409,83.4546,276.6894,0,U,43074,999,46765,.40174E-4,.132E-5,0\r\nIRIDIUM 134,2017-083F,2026-11-29T01:24:55.084032,14.34216742,.0002069,86.3969,253.1147,85.4079,274.7354,0,U,43075,999,46773,-.44476E-4,-.105E-5,0\r\nIRIDIUM 137,2017-083G,2026-11-28T12:19:27.176736,14.34217355,.00020595,86.3969,253.4386,75.1409,285.0014,0,U,43076,999,46772,-.1802097E-5,.15E-6,0\r\nIRIDIUM 141,2017-083H,2026-11-29T01:34:04.055808,14.34213445,.0002117,86.3968,253.0290,83.5305,276.6132,0,U,43077,999,46780,.28149E-4,.99E-6,0\r\nIRIDIUM 153,2017-083J,2026-11-29T02:05:39.364224,14.34217752,.0002004,86.3993,221.5191,86.2853,273.8572,0,U,43078,999,46891,.95933E-5,.47E-6,0\r\nIRIDIUM 131,2017-083K,2026-11-28T11:52:03.121248,14.34218104,.00020747,86.3970,253.4647,84.4810,275.6622,0,U,43079,999,46765,.39462845E-4,.13E-5,0\r\nIRIDIUM 144,2018-030A,2026-11-29T03:55:15.605184,14.34218847,.0002111,86.3992,221.4125,83.3802,276.7634,0,U,43249,999,45378,.52471E-4,.167E-5,0\r\nIRIDIUM 149,2018-030B,2026-11-29T04:04:23.332800,14.34218413,.0001998,86.3991,221.3752,87.0801,273.0623,0,U,43250,999,45380,.38333E-4,.127E-5,0\r\nIRIDIUM 157,2018-030C,2026-11-29T02:51:19.298304,14.34218319,.0002035,86.3992,221.4531,85.9276,274.2152,0,U,43251,999,45377,.20674E-4,.78E-6,0\r\nIRIDIUM 140,2018-030D,2026-11-28T15:35:27.129120,14.34216972,.00020715,86.3993,221.6614,86.4200,273.7233,0,U,43252,999,45376,.4608563E-4,.149E-5,0\r\nIRIDIUM 145,2018-030E,2026-11-29T03:00:27.335232,14.34218220,.0002227,86.3993,221.4346,83.2738,276.8712,0,U,43253,999,45376,.53153E-4,.169E-5,0\r\nIRIDIUM 146,2018-030F,2026-11-29T02:33:02.424384,14.34216345,.0002097,86.3991,221.4541,82.4649,277.6785,0,U,43254,999,45377,.5381E-4,.17E-5,0\r\nIRIDIUM 148,2018-030G,2026-11-29T03:27:51.306048,14.34219107,.000199,86.3993,221.4838,83.0522,277.0900,0,U,43255,999,45381,.51285E-4,.163E-5,0\r\nIRIDIUM 142,2018-030H,2026-11-29T02:42:11.467008,14.34218318,.0002151,86.3990,221.3802,82.0570,278.0870,0,U,43256,999,45377,.49825E-4,.159E-5,0\r\nIRIDIUM 150,2018-030J,2026-11-28T22:35:34.829376,14.34217262,.0002113,86.3989,221.5733,85.2084,274.9352,0,U,43257,999,45377,.72524E-4,.223E-5,0\r\nIRIDIUM 143,2018-030K,2026-11-29T03:09:35.342784,14.34218184,.0002122,86.3997,221.5928,85.2763,274.8675,0,U,43258,999,45373,.22589E-4,.83E-6,0\r\nIRIDIUM 161,2018-047C,2026-11-29T02:34:10.003008,14.43280266,.0002098,86.4499,19.4951,94.6642,265.4798,0,U,43478,999,44892,.51841E-4,.195E-5,0\r\nIRIDIUM 152,2018-047D,2026-11-29T02:30:18.224640,14.34217728,.0002071,86.3971,19.3589,95.3779,264.7654,0,U,43479,999,44612,.15061E-5,.24E-6,0\r\nIRIDIUM 147,2018-047E,2026-11-29T02:39:26.265024,14.34218070,.0002225,86.3976,19.3645,92.4817,267.6634,0,U,43480,999,44612,.15034E-4,.62E-6,0\r\nIRIDIUM 110,2018-047F,2026-11-29T02:48:34.189632,14.34217904,.0001993,86.3980,19.4580,96.7759,263.3664,0,U,43481,999,44611,-.2407E-6,.19E-6,0\r\nIRIDIUM 162,2018-047G,2026-11-29T02:25:05.360736,14.43280821,.0002174,86.4499,19.3872,95.2908,264.8541,0,U,43482,999,44891,.46937E-4,.178E-5,0\r\nIRIDIUM 160,2018-061A,2026-11-28T18:48:42.387552,14.34218422,.00021617,86.3967,347.9994,91.5669,268.5775,0,U,43569,999,43696,.21003568E-4,.79E-6,0\r\nIRIDIUM 166,2018-061B,2026-11-29T00:26:38.175360,14.34217220,.0002214,86.3968,347.8494,91.6522,268.4927,0,U,43570,999,43702,.47522E-4,.153E-5,0\r\nIRIDIUM 158,2018-061C,2026-11-29T01:21:26.479008,14.34217614,.0002071,86.3962,347.8435,93.5504,266.5928,0,U,43571,999,43699,-.11581E-5,.17E-6,0\r\nIRIDIUM 165,2018-061D,2026-11-27T18:09:06.499008,14.34218063,.00022303,86.3968,348.4369,91.8761,268.2690,0,U,43572,999,43683,.23147677E-4,.85E-6,0\r\nIRIDIUM 155,2018-061E,2026-11-28T01:36:38.494944,14.34217615,.00021482,86.3960,348.1677,92.5138,267.6303,0,U,43573,999,43684,-.1933273E-5,.14E-6,0\r\nIRIDIUM 154,2018-061F,2026-11-29T00:35:46.329792,14.34218597,.0002236,86.3968,347.9090,91.4946,268.6506,0,U,43574,999,43703,.36562E-4,.122E-5,0\r\nIRIDIUM 163,2018-061G,2026-11-29T00:08:22.441920,14.34217921,.0002163,86.3964,347.8269,92.8727,267.2716,0,U,43575,999,43700,.53326E-5,.35E-6,0\r\nIRIDIUM 156,2018-061H,2026-11-29T01:12:18.479232,14.34217746,.0002288,86.3965,347.8161,92.9782,267.1675,0,U,43576,999,43700,-.38479E-5,.9E-7,0\r\nIRIDIUM 164,2018-061J,2026-11-29T00:44:54.447936,14.34217957,.0002301,86.3966,347.8667,90.2579,269.8881,0,U,43577,999,43704,.27786E-4,.98E-6,0\r\nIRIDIUM 159,2018-061K,2026-11-29T01:39:42.431904,14.34217943,.0002126,86.3964,347.7845,93.5293,266.6146,0,U,43578,999,43701,.46093E-5,.33E-6,0\r\nIRIDIUM 180,2019-002A,2026-11-29T03:19:26.927040,14.34217881,.0002186,86.3947,284.6378,84.7506,275.3939,0,U,43922,999,41263,.17704E-4,.69E-6,0\r\nIRIDIUM 176,2019-002B,2026-11-28T07:13:26.302368,14.72253201,.00024355,86.6069,284.9066,89.5984,270.5513,0,U,43923,999,42339,.5533225E-4,.374E-5,0\r\nIRIDIUM 168,2019-002C,2026-11-29T03:10:18.977376,14.34217798,.0002199,86.3950,284.7221,85.1409,275.0038,0,U,43924,999,41261,.14181E-4,.59E-6,0\r\nIRIDIUM 173,2019-002D,2026-11-29T02:52:02.951040,14.34218168,.0002201,86.3946,284.6095,86.4899,273.6548,0,U,43925,999,41259,.31855E-4,.109E-5,0\r\nIRIDIUM 169,2019-002E,2026-11-28T16:22:11.966880,14.38608317,.00024578,86.4202,316.4490,94.4443,265.7036,0,U,43926,999,41387,.28718939E-4,.108E-5,0\r\nIRIDIUM 172,2019-002F,2026-11-29T02:42:54.991872,14.34217478,.0002173,86.3946,284.6207,86.2927,273.8517,0,U,43927,999,41260,.45808E-5,.33E-6,0\r\nIRIDIUM 175,2019-002G,2026-11-29T02:28:20.127072,14.43675690,.0004853,86.4546,221.5731,55.4632,304.7026,0,U,43928,999,42277,.56295E-4,.211E-5,0\r\nIRIDIUM 171,2019-002H,2026-11-29T03:55:58.927872,14.34217998,.000223,86.3957,284.9241,84.5758,275.5692,0,U,43929,999,41260,.18113E-4,.71E-6,0\r\nIRIDIUM 170,2019-002J,2026-11-29T02:56:57.989760,14.72241372,.0002457,86.6068,284.5637,87.8192,272.3307,0,U,43930,999,42352,.69909E-4,.465E-5,0\r\nIRIDIUM 167,2019-002K,2026-11-29T03:46:50.923776,14.34218484,.0002345,86.3947,284.6258,85.1739,274.9724,0,U,43931,999,41260,.3774E-4,.125E-5,0\r\nIRIDIUM 181,2023-068S,2026-11-28T00:01:38.375904,14.43309512,.00021693,86.4502,348.3367,89.0778,271.0671,0,U,56726,999,18606,.40100762E-4,.155E-5,0\r\nIRIDIUM 177,2023-068T,2026-11-29T04:00:20.357856,14.43658340,.0004959,86.4496,253.1719,65.6200,294.5518,0,U,56727,999,19058,.60151E-4,.224E-5,0\r\nIRIDIUM 174,2023-068U,2026-11-29T02:39:01.641024,14.72248297,.0002448,86.6077,284.7330,89.5871,270.5627,0,U,56728,999,19028,.73452E-4,.488E-5,0\r\nIRIDIUM 178,2023-068V,2026-11-28T16:06:45.444384,14.80046862,.00024431,86.6518,316.6662,91.0960,269.0542,0,U,56729,999,19069,.3590254E-4,.298E-5,0\r\nIRIDIUM 179,2023-068W,2026-11-28T09:29:36.572352,14.80041758,.00024953,86.6763,326.2540,90.7798,269.3710,0,U,56730,999,19065,.29016995E-4,.246E-5,0";
+window.desktopApi = {
+  isElectron: false,
+  loadBundledTle: async () => ({ ok: true, source: 'Bundled snapshot (tle11_29_26)', text: window.__BUNDLED_TLE__ }),
+};
+
+/**
+ * Pure-JavaScript Vallado WGS72 SGP4 propagator & Iridium working-satellite pass planner.
+ * Matches PassPlanner.cpp / OrbitCatalog.cpp / OrbitFrames.cpp in HoneywellEKFS.
+ * Works identically in Node.js, Electron, Web Workers, and standalone browsers (zero dependencies).
+ */
+(function (root, factory) {
+  if (typeof module === 'object' && module.exports) {
+    module.exports = factory();
+  } else {
+    root.IridiumPassPlanner = factory();
+  }
+})(typeof self !== 'undefined' ? self : this, function () {
+  'use strict';
+
+  const PI = Math.PI;
+  const TWO_PI = 2.0 * PI;
+  const DEG2RAD = PI / 180.0;
+  const RAD2DEG = 180.0 / PI;
+  const X2O3 = 2.0 / 3.0;
+
+  // WGS-72 gravity constants (identical to Vallado SGP4.cpp getgravconst(wgs72))
+  const MU_WGS72 = 398600.8; // km^3 / s^2
+  const RE_WGS72 = 6378.135; // km
+  const XKE_WGS72 = 60.0 / Math.sqrt((RE_WGS72 * RE_WGS72 * RE_WGS72) / MU_WGS72);
+  const TUMIN_WGS72 = 1.0 / XKE_WGS72;
+  const J2_WGS72 = 0.001082616;
+  const J3_WGS72 = -0.00000253881;
+  const J4_WGS72 = -0.00000165597;
+  const J3OJ2_WGS72 = J3_WGS72 / J2_WGS72;
+
+  // WGS-84 ellipsoid constants (identical to CoordinateTransforms.h geodeticToEcef)
+  const WGS84_A = 6378137.0;
+  const WGS84_F = 1.0 / 298.257223563;
+  const WGS84_E2 = WGS84_F * (2.0 - WGS84_F);
+
+  function wrap360(deg) {
+    let r = deg % 360.0;
+    if (r < 0.0) r += 360.0;
+    if (r >= 360.0) r -= 360.0;
+    return r;
+  }
+
+  function remainder360(delta) {
+    // Matches std::remainder(delta, 360.0) into [-180, 180]
+    let r = ((delta + 180.0) % 360.0 + 360.0) % 360.0 - 180.0;
+    if (r === -180.0 && delta > 0) r = 180.0;
+    return r;
+  }
+
+  function isLeapYear(y) {
+    return (y % 4 === 0 && y % 100 !== 0) || y % 400 === 0;
+  }
+
+  function parseIsoUtcSeconds(str) {
+    const s = String(str).trim();
+    if (!s) throw new Error('Empty UTC timestamp');
+    const normalized = /[zZ]|[+-]\d{2}:?\d{2}$/.test(s) ? s : s + 'Z';
+    const ms = Date.parse(normalized);
+    if (!Number.isFinite(ms)) {
+      throw new Error('Malformed UTC timestamp: ' + s);
+    }
+    return ms / 1000.0;
+  }
+
+  function formatUtcIso(utcSec) {
+    const d = new Date(Math.round(utcSec * 1000));
+    return d.toISOString().replace(/\.\d{3}Z$/, 'Z');
+  }
+
+  function formatLocalTime(utcSec, timeZone) {
+    const tz = timeZone || 'America/Chicago';
+    const d = new Date(Math.round(utcSec * 1000));
+    const parts = new Intl.DateTimeFormat('en-US', {
+      timeZone: tz,
+      year: 'numeric',
+      month: '2-digit',
+      day: '2-digit',
+      hour: '2-digit',
+      minute: '2-digit',
+      second: '2-digit',
+      hour12: false,
+      timeZoneName: 'short',
+    }).formatToParts(d);
+    const map = {};
+    for (const p of parts) map[p.type] = p.value;
+    const hr = map.hour === '24' ? '00' : map.hour;
+    return `${map.year}-${map.month}-${map.day} ${hr}:${map.minute}:${map.second} ${map.timeZoneName || ''}`.trim();
+  }
+
+  function formatLocalShort(utcSec, timeZone) {
+    const tz = timeZone || 'America/Chicago';
+    const d = new Date(Math.round(utcSec * 1000));
+    const parts = new Intl.DateTimeFormat('en-US', {
+      timeZone: tz,
+      month: 'short',
+      day: '2-digit',
+      hour: '2-digit',
+      minute: '2-digit',
+      second: '2-digit',
+      hour12: false,
+    }).formatToParts(d);
+    const map = {};
+    for (const p of parts) map[p.type] = p.value;
+    const hr = map.hour === '24' ? '00' : map.hour;
+    return `${map.month} ${map.day} ${hr}:${map.minute}:${map.second}`;
+  }
+
+  function formatDuration(seconds) {
+    const s = Math.max(0, Math.round(seconds));
+    const h = Math.floor(s / 3600);
+    const m = Math.floor((s % 3600) / 60);
+    const rem = s % 60;
+    if (h > 0) return `${h}h ${String(m).padStart(2, '0')}m ${String(rem).padStart(2, '0')}s`;
+    if (m > 0) return `${m}m ${String(rem).padStart(2, '0')}s`;
+    return `${rem}s`;
+  }
+
+  // GMST82 angle matching OrbitFrames.cpp (split arithmetic to keep full double precision)
+  function gmst82Rad(utcSec) {
+    const daysSinceJ2000 = utcSec / 86400.0 - 10957.5; // 2440587.5 - 2451545.0 = -10957.5
+    const t = daysSinceJ2000 / 36525.0;
+    // (876600*3600)*t = 86400 * daysSinceJ2000; keep fractional day cleanly modulo 86400 s
+    const wholeSec = ((utcSec % 86400.0) + 86400.0) % 86400.0 - 43200.0;
+    const sec =
+      67310.54841 +
+      wholeSec +
+      8640184.812866 * t +
+      0.093104 * t * t -
+      0.0000062 * t * t * t;
+    let theta = (sec * (PI / 43200.0)) % TWO_PI;
+    if (theta < 0.0) theta += TWO_PI;
+    return theta;
+  }
+
+  function geodeticToEcef(latDeg, lonDeg, altM) {
+    const lat = latDeg * DEG2RAD;
+    const lon = lonDeg * DEG2RAD;
+    const sLat = Math.sin(lat);
+    const cLat = Math.cos(lat);
+    const sLon = Math.sin(lon);
+    const cLon = Math.cos(lon);
+    const N = WGS84_A / Math.sqrt(1.0 - WGS84_E2 * sLat * sLat);
+    return {
+      rx: (N + altM) * cLat * cLon,
+      ry: (N + altM) * cLat * sLon,
+      rz: (N * (1.0 - WGS84_E2) + altM) * sLat,
+      upX: cLat * cLon,
+      upY: cLat * sLon,
+      upZ: sLat,
+      eastX: -sLon,
+      eastY: cLon,
+      eastZ: 0.0,
+      northX: -sLat * cLon,
+      northY: -sLat * sLon,
+      northZ: cLat,
+    };
+  }
+
+  // Vallado SGP4 near-earth initialization (WGS-72, improved mode 'i')
+  function sgp4Init(params) {
+    const {
+      noradId,
+      name,
+      epochUtcSec,
+      meanMotionRevPerDay,
+      ecc,
+      inclDeg,
+      raanDeg,
+      argpDeg,
+      meanAnomDeg,
+      bstar,
+    } = params;
+
+    if (!(meanMotionRevPerDay > 0) || ecc < 0 || ecc >= 1 || inclDeg < 0 || inclDeg > 180) {
+      throw new Error(`Invalid orbital elements for NORAD ${noradId}`);
+    }
+
+    const no_kozai = (meanMotionRevPerDay * PI) / 720.0; // rad/min
+    const ecco = ecc;
+    const inclo = inclDeg * DEG2RAD;
+    const nodeo = raanDeg * DEG2RAD;
+    const argpo = argpDeg * DEG2RAD;
+    const mo = meanAnomDeg * DEG2RAD;
+
+    const ss = 78.0 / RE_WGS72 + 1.0;
+    const qzms2ttemp = (120.0 - 78.0) / RE_WGS72;
+    const qzms2t = qzms2ttemp * qzms2ttemp * qzms2ttemp * qzms2ttemp;
+
+    // initl
+    const eccsq = ecco * ecco;
+    const omeosq = 1.0 - eccsq;
+    const rteosq = Math.sqrt(omeosq);
+    const cosio = Math.cos(inclo);
+    const cosio2 = cosio * cosio;
+
+    const ak = Math.pow(XKE_WGS72 / no_kozai, X2O3);
+    const d1 = (0.75 * J2_WGS72 * (3.0 * cosio2 - 1.0)) / (rteosq * omeosq);
+    let del = d1 / (ak * ak);
+    const adel = ak * (1.0 - del * del - del * (1.0 / 3.0 + (134.0 * del * del) / 81.0));
+    del = d1 / (adel * adel);
+    const no_unkozai = no_kozai / (1.0 + del);
+
+    const ao = Math.pow(XKE_WGS72 / no_unkozai, X2O3);
+    const sinio = Math.sin(inclo);
+    const po = ao * omeosq;
+    const con42 = 1.0 - 5.0 * cosio2;
+    const con41 = -con42 - cosio2 - cosio2;
+    const posq = po * po;
+    const rp = ao * (1.0 - ecco);
+
+    const periodMin = TWO_PI / no_kozai;
+    const isDeepSpace = TWO_PI / no_unkozai >= 225.0;
+
+    let isimp = 0;
+    if (rp < 220.0 / RE_WGS72 + 1.0 || isDeepSpace) {
+      isimp = 1;
+    }
+
+    let sfour = ss;
+    let qzms24 = qzms2t;
+    const perige = (rp - 1.0) * RE_WGS72;
+    if (perige < 156.0) {
+      sfour = perige - 78.0;
+      if (perige < 98.0) sfour = 20.0;
+      const qzms24temp = (120.0 - sfour) / RE_WGS72;
+      qzms24 = qzms24temp * qzms24temp * qzms24temp * qzms24temp;
+      sfour = sfour / RE_WGS72 + 1.0;
+    }
+
+    const pinvsq = 1.0 / posq;
+    const tsi = 1.0 / (ao - sfour);
+    const eta = ao * ecco * tsi;
+    const etasq = eta * eta;
+    const eeta = ecco * eta;
+    const psisq = Math.abs(1.0 - etasq);
+    const coef = qzms24 * Math.pow(tsi, 4.0);
+    const coef1 = coef / Math.pow(psisq, 3.5);
+    const cc2 =
+      coef1 *
+      no_unkozai *
+      (ao * (1.0 + 1.5 * etasq + eeta * (4.0 + etasq)) +
+        ((0.375 * J2_WGS72 * tsi) / psisq) * con41 * (8.0 + 3.0 * etasq * (8.0 + etasq)));
+    const cc1 = bstar * cc2;
+    let cc3 = 0.0;
+    if (ecco > 1.0e-4) {
+      cc3 = (-2.0 * coef * tsi * J3OJ2_WGS72 * no_unkozai * sinio) / ecco;
+    }
+    const x1mth2 = 1.0 - cosio2;
+    const cc4 =
+      2.0 *
+      no_unkozai *
+      coef1 *
+      ao *
+      omeosq *
+      (eta * (2.0 + 0.5 * etasq) +
+        ecco * (0.5 + 2.0 * etasq) -
+        ((J2_WGS72 * tsi) / (ao * psisq)) *
+          (-3.0 * con41 * (1.0 - 2.0 * eeta + etasq * (1.5 - 0.5 * eeta)) +
+            0.75 * x1mth2 * (2.0 * etasq - eeta * (1.0 + etasq)) * Math.cos(2.0 * argpo)));
+    const cc5 = 2.0 * coef1 * ao * omeosq * (1.0 + 2.75 * (etasq + eeta) + eeta * etasq);
+
+    const cosio4 = cosio2 * cosio2;
+    const temp1 = 1.5 * J2_WGS72 * pinvsq * no_unkozai;
+    const temp2 = 0.5 * temp1 * J2_WGS72 * pinvsq;
+    const temp3 = -0.46875 * J4_WGS72 * pinvsq * pinvsq * no_unkozai;
+
+    const mdot =
+      no_unkozai +
+      0.5 * temp1 * rteosq * con41 +
+      0.0625 * temp2 * rteosq * (13.0 - 78.0 * cosio2 + 137.0 * cosio4);
+    const argpdot =
+      -0.5 * temp1 * con42 +
+      0.0625 * temp2 * (7.0 - 114.0 * cosio2 + 395.0 * cosio4) +
+      temp3 * (3.0 - 36.0 * cosio2 + 49.0 * cosio4);
+    const xhdot1 = -temp1 * cosio;
+    const nodedot =
+      xhdot1 + (0.5 * temp2 * (4.0 - 19.0 * cosio2) + 2.0 * temp3 * (3.0 - 7.0 * cosio2)) * cosio;
+
+    const omgcof = bstar * cc3 * Math.cos(argpo);
+    let xmcof = 0.0;
+    if (ecco > 1.0e-4) {
+      xmcof = (-X2O3 * coef * bstar) / eeta;
+    }
+    const nodecf = 3.5 * omeosq * xhdot1 * cc1;
+    const t2cof = 1.5 * cc1;
+    const xlcof =
+      Math.abs(cosio + 1.0) > 1.5e-12
+        ? (-0.25 * J3OJ2_WGS72 * sinio * (3.0 + 5.0 * cosio)) / (1.0 + cosio)
+        : (-0.25 * J3OJ2_WGS72 * sinio * (3.0 + 5.0 * cosio)) / 1.5e-12;
+    const aycof = -0.5 * J3OJ2_WGS72 * sinio;
+    const delmotemp = 1.0 + eta * Math.cos(mo);
+    const delmo = delmotemp * delmotemp * delmotemp;
+    const sinmao = Math.sin(mo);
+    const x7thm1 = 7.0 * cosio2 - 1.0;
+
+    let d2 = 0.0,
+      d3 = 0.0,
+      d4 = 0.0,
+      t3cof = 0.0,
+      t4cof = 0.0,
+      t5cof = 0.0;
+    if (isimp !== 1) {
+      const cc1sq = cc1 * cc1;
+      d2 = 4.0 * ao * tsi * cc1sq;
+      const temp = (d2 * tsi * cc1) / 3.0;
+      d3 = (17.0 * ao + sfour) * temp;
+      d4 = 0.5 * temp * ao * tsi * (221.0 * ao + 31.0 * sfour) * cc1;
+      t3cof = d2 + 2.0 * cc1sq;
+      t4cof = 0.25 * (3.0 * d3 + cc1 * (12.0 * d2 + 10.0 * cc1sq));
+      t5cof =
+        0.2 * (3.0 * d4 + 12.0 * cc1 * d3 + 6.0 * d2 * d2 + 15.0 * cc1sq * (2.0 * d2 + cc1sq));
+    }
+
+    // Precompute constant inclination sin/cos for near-earth propagation
+    return {
+      noradId: String(noradId),
+      name: String(name || 'NORAD ' + noradId).trim(),
+      epochUtcSec,
+      periodMin,
+      inclDeg,
+      no_kozai,
+      no_unkozai,
+      ecco,
+      inclo,
+      sinio,
+      cosio,
+      nodeo,
+      argpo,
+      mo,
+      bstar,
+      isimp,
+      isDeepSpace,
+      eta,
+      cc1,
+      cc4,
+      cc5,
+      mdot,
+      argpdot,
+      nodedot,
+      omgcof,
+      xmcof,
+      nodecf,
+      t2cof,
+      t3cof,
+      t4cof,
+      t5cof,
+      d2,
+      d3,
+      d4,
+      xlcof,
+      aycof,
+      delmo,
+      sinmao,
+      con41,
+      x1mth2,
+      x7thm1,
+      amBase: Math.pow(XKE_WGS72 / no_unkozai, X2O3),
+    };
+  }
+
+  // Propagate near-earth SGP4 position (in meters, TEME) into out[0..2].
+  // Returns true on success, false if decayed/error.
+  function sgp4PositionMeters(sat, tsinceMin, out) {
+    const xmdf = sat.mo + sat.mdot * tsinceMin;
+    const argpdf = sat.argpo + sat.argpdot * tsinceMin;
+    const nodedf = sat.nodeo + sat.nodedot * tsinceMin;
+    let argpm = argpdf;
+    let mm = xmdf;
+    const t2 = tsinceMin * tsinceMin;
+    let nodem = nodedf + sat.nodecf * t2;
+    let tempa = 1.0 - sat.cc1 * tsinceMin;
+    let tempe = sat.bstar * sat.cc4 * tsinceMin;
+    let templ = sat.t2cof * t2;
+
+    if (sat.isimp !== 1) {
+      const delomg = sat.omgcof * tsinceMin;
+      const delmtemp = 1.0 + sat.eta * Math.cos(xmdf);
+      const delm = sat.xmcof * (delmtemp * delmtemp * delmtemp - sat.delmo);
+      const temp = delomg + delm;
+      mm = xmdf + temp;
+      argpm = argpdf - temp;
+      const t3 = t2 * tsinceMin;
+      const t4 = t3 * tsinceMin;
+      tempa = tempa - sat.d2 * t2 - sat.d3 * t3 - sat.d4 * t4;
+      tempe = tempe + sat.bstar * sat.cc5 * (Math.sin(mm) - sat.sinmao);
+      templ = templ + sat.t3cof * t3 + t4 * (sat.t4cof + tsinceMin * sat.t5cof);
+    }
+
+    const am = sat.amBase * tempa * tempa;
+    let em = sat.ecco - tempe;
+    if (em >= 1.0 || em < -0.001) return false;
+    if (em < 1.0e-6) em = 1.0e-6;
+
+    mm = mm + sat.no_unkozai * templ;
+    const xlm = (mm + argpm + nodem) % TWO_PI;
+    nodem = nodem % TWO_PI;
+    argpm = argpm % TWO_PI;
+    mm = (xlm - argpm - nodem) % TWO_PI;
+
+    const ep = em;
+    const xincp = sat.inclo;
+    const argpp = argpm;
+    const nodep = nodem;
+    const mp = mm;
+    const sinip = sat.sinio;
+    const cosip = sat.cosio;
+
+    const axnl = ep * Math.cos(argpp);
+    const invPl0 = 1.0 / (am * (1.0 - ep * ep));
+    const aynl = ep * Math.sin(argpp) + invPl0 * sat.aycof;
+    const xl = mp + argpp + nodep + invPl0 * sat.xlcof * axnl;
+
+    const u = (xl - nodep) % TWO_PI;
+    let eo1 = u;
+    let sineo1 = 0.0;
+    let coseo1 = 0.0;
+    for (let ktr = 0; ktr < 10; ktr++) {
+      sineo1 = Math.sin(eo1);
+      coseo1 = Math.cos(eo1);
+      let tem5 = 1.0 - coseo1 * axnl - sineo1 * aynl;
+      tem5 = (u - aynl * coseo1 + axnl * sineo1 - eo1) / tem5;
+      if (tem5 >= 0.95) tem5 = 0.95;
+      else if (tem5 <= -0.95) tem5 = -0.95;
+      eo1 += tem5;
+      if (Math.abs(tem5) < 1.0e-12) break;
+    }
+
+    const ecose = axnl * coseo1 + aynl * sineo1;
+    const esine = axnl * sineo1 - aynl * coseo1;
+    const el2 = axnl * axnl + aynl * aynl;
+    const pl = am * (1.0 - el2);
+    if (pl < 0.0) return false;
+
+    const rl = am * (1.0 - ecose);
+    const betal = Math.sqrt(1.0 - el2);
+    const temp = esine / (1.0 + betal);
+    const amOverRl = am / rl;
+    const sinu = amOverRl * (sineo1 - aynl - axnl * temp);
+    const cosu = amOverRl * (coseo1 - axnl + aynl * temp);
+    let su = Math.atan2(sinu, cosu);
+    const sin2u = (cosu + cosu) * sinu;
+    const cos2u = 1.0 - 2.0 * sinu * sinu;
+    const invPl = 1.0 / pl;
+    const temp1 = 0.5 * J2_WGS72 * invPl;
+    const temp2 = temp1 * invPl;
+
+    const mrt =
+      rl * (1.0 - 1.5 * temp2 * betal * sat.con41) + 0.5 * temp1 * sat.x1mth2 * cos2u;
+    if (mrt < 1.0) return false;
+
+    su = su - 0.25 * temp2 * sat.x7thm1 * sin2u;
+    const xnode = nodep + 1.5 * temp2 * cosip * sin2u;
+    const xinc = xincp + 1.5 * temp2 * cosip * sinip * cos2u;
+
+    const sinsu = Math.sin(su);
+    const cossu = Math.cos(su);
+    const snod = Math.sin(xnode);
+    const cnod = Math.cos(xnode);
+    const sini = Math.sin(xinc);
+    const cosi = Math.cos(xinc);
+    const xmx = -snod * cosi;
+    const xmy = cnod * cosi;
+    const ux = xmx * sinsu + cnod * cossu;
+    const uy = xmy * sinsu + snod * cossu;
+    const uz = sini * sinsu;
+
+    const scale = mrt * RE_WGS72 * 1000.0; // meters
+    out[0] = scale * ux;
+    out[1] = scale * uy;
+    out[2] = scale * uz;
+    return true;
+  }
+
+  // CSV row splitter supporting RFC-4180 quotes
+  function splitCsvLine(line) {
+    const out = [];
+    let cur = '';
+    let inQuotes = false;
+    for (let i = 0; i < line.length; i++) {
+      const ch = line[i];
+      if (inQuotes) {
+        if (ch === '"') {
+          if (i + 1 < line.length && line[i + 1] === '"') {
+            cur += '"';
+            i++;
+          } else {
+            inQuotes = false;
+          }
+        } else {
+          cur += ch;
+        }
+      } else if (ch === '"') {
+        inQuotes = true;
+      } else if (ch === ',') {
+        out.push(cur);
+        cur = '';
+      } else {
+        cur += ch;
+      }
+    }
+    out.push(cur);
+    return out;
+  }
+
+  function parseImpliedExponent(field) {
+    const s = String(field);
+    if (s.length !== 8) throw new Error('Malformed TLE exponent field: ' + s);
+    const sign = s[0] === '-' ? -1.0 : 1.0;
+    const mant = Number('0.' + s.slice(1, 6).trim());
+    const exp = Number(s.slice(6, 8));
+    if (!Number.isFinite(mant) || !Number.isFinite(exp)) {
+      throw new Error('Malformed TLE exponent numeric value: ' + s);
+    }
+    return sign * mant * Math.pow(10.0, exp);
+  }
+
+  function parseCatalogText(rawText, sourceName) {
+    if (!rawText || typeof rawText !== 'string') {
+      throw new Error('Empty orbital element payload');
+    }
+    let text = rawText.replace(/^\uFEFF/, '').trim();
+    if (!text) throw new Error('Empty orbital element payload');
+    const lowerHead = text.slice(0, 200).toLowerCase();
+    if (lowerHead.includes('<!doctype') || lowerHead.includes('<html')) {
+      throw new Error('Received HTML instead of TLE/GP data (server may be returning an error page)');
+    }
+
+    const satellites = [];
+    const seen = new Set();
+    const pushSat = (rec) => {
+      if (seen.has(rec.noradId)) return;
+      seen.add(rec.noradId);
+      rec.source = sourceName || 'uploaded';
+      satellites.push(rec);
+    };
+
+    // Format 1: GP JSON
+    if (text[0] === '[') {
+      const arr = JSON.parse(text);
+      if (!Array.isArray(arr) || arr.length === 0) {
+        throw new Error('Empty GP JSON catalog');
+      }
+      for (const obj of arr) {
+        const noradId = String(parseInt(obj.NORAD_CAT_ID, 10));
+        pushSat(
+          sgp4Init({
+            noradId,
+            name: obj.OBJECT_NAME || 'NORAD ' + noradId,
+            epochUtcSec: parseIsoUtcSeconds(obj.EPOCH),
+            meanMotionRevPerDay: Number(obj.MEAN_MOTION),
+            ecc: Number(obj.ECCENTRICITY),
+            inclDeg: Number(obj.INCLINATION),
+            raanDeg: Number(obj.RA_OF_ASC_NODE),
+            argpDeg: Number(obj.ARG_OF_PERICENTER),
+            meanAnomDeg: Number(obj.MEAN_ANOMALY),
+            bstar: Number(obj.BSTAR || 0),
+          })
+        );
+      }
+      return satellites;
+    }
+
+    const lines = text
+      .split(/\r?\n/)
+      .map((l) => l.replace(/\r$/, ''))
+      .filter((l) => l.trim().length > 0);
+
+    if (lines.length === 0) throw new Error('Orbital file has no data lines');
+
+    // Format 2: CelesTrak GP CSV
+    if (lines[0].includes('NORAD_CAT_ID')) {
+      const header = splitCsvLine(lines[0]).map((h) => h.trim());
+      const idx = {};
+      header.forEach((h, i) => {
+        idx[h] = i;
+      });
+      const required = [
+        'NORAD_CAT_ID',
+        'EPOCH',
+        'MEAN_MOTION',
+        'ECCENTRICITY',
+        'INCLINATION',
+        'RA_OF_ASC_NODE',
+        'ARG_OF_PERICENTER',
+        'MEAN_ANOMALY',
+      ];
+      for (const col of required) {
+        if (idx[col] === undefined) throw new Error('Missing GP CSV column: ' + col);
+      }
+      for (let r = 1; r < lines.length; r++) {
+        const fields = splitCsvLine(lines[r]);
+        if (fields.length < header.length) continue;
+        const val = (k) => (idx[k] !== undefined ? fields[idx[k]].trim() : '');
+        const noradId = String(parseInt(val('NORAD_CAT_ID'), 10));
+        pushSat(
+          sgp4Init({
+            noradId,
+            name: val('OBJECT_NAME') || 'NORAD ' + noradId,
+            epochUtcSec: parseIsoUtcSeconds(val('EPOCH')),
+            meanMotionRevPerDay: Number(val('MEAN_MOTION')),
+            ecc: Number(val('ECCENTRICITY')),
+            inclDeg: Number(val('INCLINATION')),
+            raanDeg: Number(val('RA_OF_ASC_NODE')),
+            argpDeg: Number(val('ARG_OF_PERICENTER')),
+            meanAnomDeg: Number(val('MEAN_ANOMALY')),
+            bstar: Number(val('BSTAR') || 0),
+          })
+        );
+      }
+      if (satellites.length === 0) throw new Error('GP CSV contained no valid satellites');
+      return satellites;
+    }
+
+    // Format 3: 3-line or 2-line TLE
+    let pendingName = '';
+    for (let i = 0; i < lines.length; i++) {
+      const line = lines[i];
+      if (line.startsWith('#')) continue;
+      if (!line.startsWith('1 ')) {
+        if (line.startsWith('2 ')) throw new Error('Unpaired TLE line 2 at line ' + (i + 1));
+        pendingName = (line.startsWith('0 ') ? line.slice(2) : line).trim();
+        continue;
+      }
+      if (i + 1 >= lines.length || !lines[i + 1].startsWith('2 ')) {
+        throw new Error('Unpaired TLE line 1 at line ' + (i + 1));
+      }
+      const l1 = line;
+      const l2 = lines[++i];
+      if (l1.length < 68 || l2.length < 68) {
+        throw new Error('Truncated TLE lines near line ' + i);
+      }
+      const noradId = String(parseInt(l1.slice(2, 7).trim(), 10));
+      const noradId2 = String(parseInt(l2.slice(2, 7).trim(), 10));
+      if (noradId !== noradId2) {
+        throw new Error(`TLE NORAD mismatch: ${noradId} vs ${noradId2}`);
+      }
+      const yy = parseInt(l1.slice(18, 20).trim(), 10);
+      const year = yy < 57 ? 2000 + yy : 1900 + yy;
+      const epochDay = Number(l1.slice(20, 32).trim());
+      const maxDay = 366 + (isLeapYear(year) ? 1 : 0);
+      if (!Number.isFinite(epochDay) || epochDay < 1 || epochDay >= maxDay) {
+        throw new Error('Invalid TLE epoch day for NORAD ' + noradId);
+      }
+      const jan1UtcSec = Date.UTC(year, 0, 1, 0, 0, 0) / 1000.0;
+      const epochUtcSec = jan1UtcSec + (epochDay - 1.0) * 86400.0;
+
+      const inclDeg = Number(l2.slice(8, 16).trim());
+      const raanDeg = Number(l2.slice(17, 25).trim());
+      const ecc = Number('0.' + l2.slice(26, 33).trim());
+      const argpDeg = Number(l2.slice(34, 42).trim());
+      const meanAnomDeg = Number(l2.slice(43, 51).trim());
+      const meanMotion = Number(l2.slice(52, 63).trim());
+      const bstar = parseImpliedExponent(l1.slice(53, 61));
+
+      pushSat(
+        sgp4Init({
+          noradId,
+          name: pendingName || 'NORAD ' + noradId,
+          epochUtcSec,
+          meanMotionRevPerDay: meanMotion,
+          ecc,
+          inclDeg,
+          raanDeg,
+          argpDeg,
+          meanAnomDeg,
+          bstar,
+        })
+      );
+      pendingName = '';
+    }
+
+    if (satellites.length === 0) {
+      throw new Error('No valid TLE or GP CSV records found');
+    }
+    return satellites;
+  }
+
+  function parseAzimuthMask(spec) {
+    const s = String(spec).trim();
+    const parts = s.split(/[:\-]/);
+    if (parts.length !== 2) {
+      throw new Error(`Invalid azimuth mask "${spec}" — use START:END (e.g. 45:135)`);
+    }
+    const a = Number(parts[0].trim());
+    const b = Number(parts[1].trim());
+    if (!Number.isFinite(a) || !Number.isFinite(b) || a < 0 || a > 360 || b < 0 || b > 360) {
+      throw new Error(`Azimuth mask bounds must be in [0, 360]: "${spec}"`);
+    }
+    if (Math.abs(b - a - 360.0) < 1e-9) {
+      return { startDeg: 0.0, endDeg: 360.0, fullCircle: true };
+    }
+    return {
+      startDeg: wrap360(a),
+      endDeg: Math.abs(b - 360.0) < 1e-9 ? 360.0 : wrap360(b),
+      fullCircle: false,
+    };
+  }
+
+  function isAzimuthExcluded(azDeg, masks) {
+    if (!masks || masks.length === 0) return false;
+    const az = wrap360(azDeg);
+    for (let i = 0; i < masks.length; i++) {
+      const m = masks[i];
+      if (m.fullCircle) return true;
+      if (m.startDeg <= m.endDeg) {
+        if (az >= m.startDeg && az <= m.endDeg) return true;
+      } else {
+        if (az >= m.startDeg || az <= m.endDeg) return true;
+      }
+    }
+    return false;
+  }
+
+  function makeAzElAcc() {
+    return {
+      active: false,
+      maxEl: -90.0,
+      prevAz: 0.0,
+      unwrappedAz: 0.0,
+      minUnwrappedAz: 0.0,
+      maxUnwrappedAz: 0.0,
+      visibleSeconds: 0,
+    };
+  }
+
+  function addAzEl(acc, elDeg, azDeg, stepS) {
+    if (!acc.active) {
+      acc.active = true;
+      acc.maxEl = elDeg;
+      acc.prevAz = azDeg;
+      acc.unwrappedAz = azDeg;
+      acc.minUnwrappedAz = azDeg;
+      acc.maxUnwrappedAz = azDeg;
+      acc.visibleSeconds = stepS;
+      return;
+    }
+    if (elDeg > acc.maxEl) acc.maxEl = elDeg;
+    const delta = remainder360(azDeg - acc.prevAz);
+    acc.unwrappedAz += delta;
+    if (acc.unwrappedAz < acc.minUnwrappedAz) acc.minUnwrappedAz = acc.unwrappedAz;
+    if (acc.unwrappedAz > acc.maxUnwrappedAz) acc.maxUnwrappedAz = acc.unwrappedAz;
+    acc.prevAz = azDeg;
+    acc.visibleSeconds += stepS;
+  }
+
+  function finalizeAzEl(acc) {
+    const span = acc.maxUnwrappedAz - acc.minUnwrappedAz;
+    return {
+      maxElevationDeg: acc.maxEl,
+      azStartDeg: span >= 360.0 ? 0.0 : wrap360(acc.minUnwrappedAz),
+      azEndDeg: span >= 360.0 ? 360.0 : wrap360(acc.maxUnwrappedAz),
+      azSpanDeg: Math.min(360.0, span),
+      visibleSeconds: acc.visibleSeconds,
+    };
+  }
+
+  function noradNum(id) {
+    const n = Number(id);
+    return Number.isFinite(n) ? n : Number.MAX_SAFE_INTEGER;
+  }
+
+  function formatSlotLabel(name, noradId, colocatedIds) {
+    let label = `${name} (${noradId})`;
+    if (colocatedIds && colocatedIds.length > 0) {
+      label += ` [+ co-located ${colocatedIds.join(', ')}]`;
+    }
+    return label;
+  }
+
+  function defaultConfig() {
+    return {
+      latitudeDeg: 44.9,
+      longitudeDeg: -93.21,
+      altitudeM: 300.0,
+      startUtcSec: Math.floor(Date.now() / 1000),
+      spanHours: 48.0,
+      stepS: 1,
+      minElevationDeg: 15.0,
+      periodCenterMin: 100.4,
+      periodToleranceMin: 0.1,
+      includeSpares: false,
+      staleWarningDays: 3.0,
+      colocatedThresholdKm: 100.0,
+      preferredNorads: ['43570'],
+      excludedNorads: [],
+      excludedAzimuths: [], // array of {startDeg, endDeg, fullCircle} or "45:135" strings
+      timeZone: 'America/Chicago',
+      useCoarseAcceleration: true,
+    };
+  }
+
+  function normalizeConfig(userCfg) {
+    const cfg = Object.assign(defaultConfig(), userCfg || {});
+    if (!Number.isFinite(cfg.latitudeDeg) || Math.abs(cfg.latitudeDeg) > 90) {
+      throw new Error('Latitude must be in [-90, 90]');
+    }
+    if (!Number.isFinite(cfg.longitudeDeg) || Math.abs(cfg.longitudeDeg) > 180) {
+      throw new Error('Longitude must be in [-180, 180]');
+    }
+    if (!Number.isFinite(cfg.altitudeM) || cfg.altitudeM < -1000 || cfg.altitudeM > 100000) {
+      throw new Error('Altitude must be in [-1000, 100000] m');
+    }
+    if (!Number.isFinite(cfg.spanHours) || cfg.spanHours <= 0 || cfg.spanHours > 336) {
+      throw new Error('Span must be in (0, 336] hours');
+    }
+    cfg.stepS = Math.max(1, Math.min(600, Math.round(cfg.stepS || 1)));
+    if (!Number.isFinite(cfg.minElevationDeg) || cfg.minElevationDeg < -10 || cfg.minElevationDeg >= 90) {
+      throw new Error('Min elevation must be in [-10, 90) deg');
+    }
+    if (!Number.isFinite(cfg.colocatedThresholdKm) || cfg.colocatedThresholdKm < 0) {
+      throw new Error('Co-located threshold must be >= 0 km');
+    }
+    cfg.excludedAzimuths = (cfg.excludedAzimuths || []).map((m) =>
+      typeof m === 'string' ? parseAzimuthMask(m) : m
+    );
+    cfg.preferredNorads = (cfg.preferredNorads || ['43570']).map((x) => String(x).trim()).filter(Boolean);
+    cfg.excludedNorads = (cfg.excludedNorads || []).map((x) => String(x).trim()).filter(Boolean);
+    return cfg;
+  }
+
+  // Compute satellite elevation (deg) and azimuth (deg) at utcSec for site
+  function satElAz(sat, utcSec, cs, sn, site, tmp) {
+    const tsinceMin = (utcSec - sat.epochUtcSec) / 60.0;
+    if (!sgp4PositionMeters(sat, tsinceMin, tmp)) return null;
+    const px = cs * tmp[0] + sn * tmp[1];
+    const py = -sn * tmp[0] + cs * tmp[1];
+    const pz = tmp[2];
+    const dx = px - site.rx;
+    const dy = py - site.ry;
+    const dz = pz - site.rz;
+    const range = Math.sqrt(dx * dx + dy * dy + dz * dz);
+    if (!Number.isFinite(range) || range <= 1.0) return null;
+    const invR = 1.0 / range;
+    const ux = dx * invR;
+    const uy = dy * invR;
+    const uz = dz * invR;
+    const upDot = Math.max(-1.0, Math.min(1.0, site.upX * ux + site.upY * uy + site.upZ * uz));
+    const elDeg = Math.asin(upDot) * RAD2DEG;
+    const eastDot = site.eastX * ux + site.eastY * uy + site.eastZ * uz;
+    const northDot = site.northX * ux + site.northY * uy + site.northZ * uz;
+    let azDeg = Math.atan2(eastDot, northDot) * RAD2DEG;
+    if (azDeg < 0.0) azDeg += 360.0;
+    return { elDeg, azDeg, rangeKm: range / 1000.0 };
+  }
+
+  function planPasses(catalog, userCfg, onProgress) {
+    const cfg = normalizeConfig(userCfg);
+    const totalSteps = Math.round((cfg.spanHours * 3600.0) / cfg.stepS);
+    const startUtc = cfg.startUtcSec;
+    const endUtc = startUtc + totalSteps * cfg.stepS;
+
+    const manualSet = new Set(cfg.excludedNorads);
+    const excludedSpares = [];
+    const excludedManual = [];
+    const candidates = [];
+
+    for (const sat of catalog) {
+      if (
+        !cfg.includeSpares &&
+        Math.abs(sat.periodMin - cfg.periodCenterMin) > cfg.periodToleranceMin
+      ) {
+        excludedSpares.push({
+          noradId: sat.noradId,
+          name: sat.name,
+          periodMin: sat.periodMin,
+          inclinationDeg: sat.inclDeg,
+          epochUtc: formatUtcIso(sat.epochUtcSec),
+          reason: `non_operational_or_parked_spare (period=${sat.periodMin.toFixed(4)} min outside ${cfg.periodCenterMin.toFixed(2)}+/-${cfg.periodToleranceMin.toFixed(2)} min)`,
+        });
+        continue;
+      }
+      if (manualSet.has(sat.noradId)) {
+        excludedManual.push({
+          noradId: sat.noradId,
+          name: sat.name,
+          periodMin: sat.periodMin,
+          inclinationDeg: sat.inclDeg,
+          epochUtc: formatUtcIso(sat.epochUtcSec),
+          reason: 'manual_exclude_norad',
+        });
+        continue;
+      }
+      candidates.push(sat);
+    }
+
+    // Co-located slot merge across full forecast span (sampled every <= 60s including endpoints)
+    const excludedColocated = [];
+    const working = [];
+    const nCand = candidates.length;
+    const tmp = new Float64Array(3);
+
+    if (nCand > 1 && cfg.colocatedThresholdKm > 0.0) {
+      const spanS = endUtc - startUtc;
+      const checkStep = Math.min(60.0, Math.max(1.0, spanS / 10.0));
+      const checkTimes = [];
+      for (let t = startUtc; t < endUtc - 1e-6; t += checkStep) {
+        checkTimes.push(t);
+      }
+      checkTimes.push(endUtc);
+
+      const minSep = new Float64Array(nCand * nCand);
+      minSep.fill(Infinity);
+      const maxSep = new Float64Array(nCand * nCand);
+      const posX = new Float64Array(nCand);
+      const posY = new Float64Array(nCand);
+      const posZ = new Float64Array(nCand);
+
+      for (let ti = 0; ti < checkTimes.length; ti++) {
+        const t = checkTimes[ti];
+        const theta = gmst82Rad(t);
+        const cs = Math.cos(theta);
+        const sn = Math.sin(theta);
+        for (let i = 0; i < nCand; i++) {
+          const sat = candidates[i];
+          if (sgp4PositionMeters(sat, (t - sat.epochUtcSec) / 60.0, tmp)) {
+            posX[i] = cs * tmp[0] + sn * tmp[1];
+            posY[i] = -sn * tmp[0] + cs * tmp[1];
+            posZ[i] = tmp[2];
+          } else {
+            posX[i] = NaN;
+            posY[i] = NaN;
+            posZ[i] = NaN;
+          }
+        }
+        for (let i = 0; i < nCand; i++) {
+          const xi = posX[i],
+            yi = posY[i],
+            zi = posZ[i];
+          for (let j = i + 1; j < nCand; j++) {
+            const dx = xi - posX[j];
+            const dy = yi - posY[j];
+            const dz = zi - posZ[j];
+            const sepKm = Math.sqrt(dx * dx + dy * dy + dz * dz) / 1000.0;
+            const idx = i * nCand + j;
+            if (sepKm < minSep[idx]) minSep[idx] = sepKm;
+            if (sepKm > maxSep[idx]) maxSep[idx] = sepKm;
+          }
+        }
+      }
+
+      const parent = new Int32Array(nCand);
+      for (let i = 0; i < nCand; i++) parent[i] = i;
+      const findRoot = (x) => {
+        while (parent[x] !== x) {
+          parent[x] = parent[parent[x]];
+          x = parent[x];
+        }
+        return x;
+      };
+      const unite = (a, b) => {
+        a = findRoot(a);
+        b = findRoot(b);
+        if (a !== b) parent[b] = a;
+      };
+
+      for (let i = 0; i < nCand; i++) {
+        for (let j = i + 1; j < nCand; j++) {
+          if (maxSep[i * nCand + j] < cfg.colocatedThresholdKm) {
+            unite(i, j);
+          }
+        }
+      }
+
+      const groups = new Map();
+      for (let i = 0; i < nCand; i++) {
+        const r = findRoot(i);
+        if (!groups.has(r)) groups.set(r, []);
+        groups.get(r).push(i);
+      }
+
+      const prefRank = new Map();
+      cfg.preferredNorads.forEach((id, rank) => {
+        if (!prefRank.has(id)) prefRank.set(id, rank);
+      });
+
+      const isBetter = (a, b) => {
+        const idA = candidates[a].noradId;
+        const idB = candidates[b].noradId;
+        const hasA = prefRank.has(idA);
+        const hasB = prefRank.has(idB);
+        if (hasA !== hasB) return hasA;
+        if (hasA && hasB && prefRank.get(idA) !== prefRank.get(idB)) {
+          return prefRank.get(idA) < prefRank.get(idB);
+        }
+        const nA = noradNum(idA);
+        const nB = noradNum(idB);
+        if (nA !== nB) return nA < nB;
+        return idA < idB;
+      };
+
+      for (const members of groups.values()) {
+        let best = members[0];
+        for (const m of members) {
+          if (isBetter(m, best)) best = m;
+        }
+        const colocatedIds = [];
+        for (const m of members) {
+          if (m === best) continue;
+          const lo = Math.min(m, best);
+          const hi = Math.max(m, best);
+          const pairMin = minSep[lo * nCand + hi];
+          const pairMax = maxSep[lo * nCand + hi];
+          colocatedIds.push(candidates[m].noradId);
+          excludedColocated.push({
+            noradId: candidates[m].noradId,
+            name: candidates[m].name,
+            keptNoradId: candidates[best].noradId,
+            keptName: candidates[best].name,
+            minSepKm: pairMin,
+            maxSepKm: pairMax,
+            reason: `colocated_slot (sep=${pairMin.toFixed(1)}-${pairMax.toFixed(1)} km < ${cfg.colocatedThresholdKm.toFixed(1)} km over full span; merged into ${candidates[best].noradId})`,
+          });
+        }
+        colocatedIds.sort((a, b) => noradNum(a) - noradNum(b));
+        working.push({
+          sat: candidates[best],
+          colocatedNoradIds: colocatedIds,
+          label: formatSlotLabel(candidates[best].name, candidates[best].noradId, colocatedIds),
+        });
+      }
+    } else {
+      for (const sat of candidates) {
+        working.push({
+          sat,
+          colocatedNoradIds: [],
+          label: formatSlotLabel(sat.name, sat.noradId, []),
+        });
+      }
+    }
+
+    let minAgeDays = Infinity;
+    let maxAgeDays = 0.0;
+    for (const w of working) {
+      const age = Math.abs(startUtc - w.sat.epochUtcSec) / 86400.0;
+      if (age < minAgeDays) minAgeDays = age;
+      if (age > maxAgeDays) maxAgeDays = age;
+    }
+    if (working.length === 0) minAgeDays = 0.0;
+
+    const elementsStale = working.length > 0 && maxAgeDays > cfg.staleWarningDays;
+
+    if (onProgress) onProgress(0.1, 'Propagating SGP4 orbits...');
+
+    const site = geodeticToEcef(cfg.latitudeDeg, cfg.longitudeDeg, cfg.altitudeM);
+    const nWork = working.length;
+
+    // Pre-allocate trackers
+    const makeWindowTracker = (minCount) => ({
+      minCount,
+      open: false,
+      startUtc: 0,
+      peakCount: 0,
+      seconds3Plus: 0,
+      satStats: Array.from({ length: nWork }, makeAzElAcc),
+    });
+
+    const closeWindow = (tr, closeUtc, outList) => {
+      if (!tr.open) return;
+      const sats = [];
+      for (let i = 0; i < nWork; i++) {
+        if (!tr.satStats[i].active) continue;
+        const st = finalizeAzEl(tr.satStats[i]);
+        sats.push({
+          noradId: working[i].sat.noradId,
+          name: working[i].sat.name,
+          label: working[i].label,
+          colocatedNoradIds: working[i].colocatedNoradIds.slice(),
+          maxElevationDeg: st.maxElevationDeg,
+          azStartDeg: st.azStartDeg,
+          azEndDeg: st.azEndDeg,
+          azSpanDeg: st.azSpanDeg,
+          visibleSeconds: st.visibleSeconds,
+        });
+      }
+      outList.push({
+        windowId: outList.length + 1,
+        startUtcSec: tr.startUtc,
+        endUtcSec: closeUtc,
+        durationS: Math.round(closeUtc - tr.startUtc),
+        peakSatellites: tr.peakCount,
+        seconds3Plus: tr.seconds3Plus,
+        satellites: sats,
+      });
+      tr.open = false;
+      tr.peakCount = 0;
+      tr.seconds3Plus = 0;
+      for (let i = 0; i < nWork; i++) {
+        tr.satStats[i] = makeAzElAcc();
+      }
+    };
+
+    const tracker3 = makeWindowTracker(3);
+    const tracker2 = makeWindowTracker(2);
+    const windows3Plus = [];
+    const windows2Sat = [];
+    const passes = [];
+
+    const passTrackers = Array.from({ length: nWork }, () => ({
+      open: false,
+      startUtc: 0,
+      stats: makeAzElAcc(),
+    }));
+
+    // Timeline bins (1 bin = 60 seconds) for ultra-fast interactive chart rendering
+    const timelineBinS = 60;
+    const numBins = Math.max(1, Math.ceil((totalSteps * cfg.stepS) / timelineBinS));
+    const timelineMaxCount = new Uint8Array(numBins);
+
+    const visFlag = new Uint8Array(nWork);
+    const curEl = new Float64Array(nWork);
+    const curAz = new Float64Array(nWork);
+
+    // Coarse-to-fine exact 1-second propagation:
+    // Every 20s block checks if any satellite is within 15 deg of min_el at either endpoint.
+    // Max possible Iridium LEO elevation shift in 10s (half a 20s block) is < 5.5 deg,
+    // so 15 deg margin guarantees 0 missed visibility seconds while skipping ~85% of below-horizon calls.
+    const coarseBlockSteps = cfg.useCoarseAcceleration && cfg.stepS === 1 ? 20 : 1;
+    const marginEl = cfg.minElevationDeg - 15.0;
+
+    // Precompute coarse endpoint elevations if accelerating
+    const activeInBlock = new Uint8Array(nWork);
+    const prevCoarseEl = new Float64Array(nWork);
+    const nextCoarseEl = new Float64Array(nWork);
+
+    const evalCoarseSlice = (tUtc, outEl) => {
+      const theta = gmst82Rad(tUtc);
+      const cs = Math.cos(theta);
+      const sn = Math.sin(theta);
+      for (let s = 0; s < nWork; s++) {
+        const sat = working[s].sat;
+        if (!sgp4PositionMeters(sat, (tUtc - sat.epochUtcSec) / 60.0, tmp)) {
+          outEl[s] = -90.0;
+          continue;
+        }
+        const px = cs * tmp[0] + sn * tmp[1];
+        const py = -sn * tmp[0] + cs * tmp[1];
+        const pz = tmp[2];
+        const dx = px - site.rx;
+        const dy = py - site.ry;
+        const dz = pz - site.rz;
+        const invR = 1.0 / Math.sqrt(dx * dx + dy * dy + dz * dz);
+        const upDot = Math.max(
+          -1.0,
+          Math.min(1.0, (site.upX * dx + site.upY * dy + site.upZ * dz) * invR)
+        );
+        outEl[s] = Math.asin(upDot) * RAD2DEG;
+      }
+    };
+
+    if (coarseBlockSteps > 1 && totalSteps > 0) {
+      evalCoarseSlice(startUtc, prevCoarseEl);
+    }
+
+    const activeIndices = [];
+    const progressChunk = Math.max(1, Math.floor(totalSteps / 20));
+    let nextProgressStep = progressChunk;
+
+    for (let blockStart = 0; blockStart < totalSteps; blockStart += coarseBlockSteps) {
+      const blockEnd = Math.min(totalSteps, blockStart + coarseBlockSteps);
+
+      activeIndices.length = 0;
+      if (coarseBlockSteps > 1) {
+        evalCoarseSlice(startUtc + blockEnd * cfg.stepS, nextCoarseEl);
+        for (let s = 0; s < nWork; s++) {
+          const near = prevCoarseEl[s] >= marginEl || nextCoarseEl[s] >= marginEl;
+          activeInBlock[s] = near ? 1 : 0;
+          if (near) activeIndices.push(s);
+          prevCoarseEl[s] = nextCoarseEl[s];
+        }
+      } else {
+        for (let s = 0; s < nWork; s++) {
+          activeInBlock[s] = 1;
+          activeIndices.push(s);
+        }
+      }
+
+      // Close any open pass trackers for satellites that are definitely below horizon in this block
+      if (coarseBlockSteps > 1) {
+        const tFirst = startUtc + blockStart * cfg.stepS;
+        for (let s = 0; s < nWork; s++) {
+          if (!activeInBlock[s] && passTrackers[s].open) {
+            const st = finalizeAzEl(passTrackers[s].stats);
+            passes.push({
+              noradId: working[s].sat.noradId,
+              name: working[s].sat.name,
+              label: working[s].label,
+              colocatedNoradIds: working[s].colocatedNoradIds.slice(),
+              startUtcSec: passTrackers[s].startUtc,
+              endUtcSec: tFirst,
+              durationS: Math.round(tFirst - passTrackers[s].startUtc),
+              maxElevationDeg: st.maxElevationDeg,
+              azStartDeg: st.azStartDeg,
+              azEndDeg: st.azEndDeg,
+              azSpanDeg: st.azSpanDeg,
+            });
+            passTrackers[s].open = false;
+          }
+        }
+      }
+
+      // Fast path: if 0 satellites can be visible during the entire block, close open windows at blockStart
+      if (activeIndices.length === 0) {
+        const tFirst = startUtc + blockStart * cfg.stepS;
+        if (tracker3.open) closeWindow(tracker3, tFirst, windows3Plus);
+        if (tracker2.open) closeWindow(tracker2, tFirst, windows2Sat);
+        continue;
+      }
+
+      const nActive = activeIndices.length;
+      for (let step = blockStart; step < blockEnd; step++) {
+        const t = startUtc + step * cfg.stepS;
+        const theta = gmst82Rad(t);
+        const cs = Math.cos(theta);
+        const sn = Math.sin(theta);
+
+        let visCount = 0;
+        for (let ai = 0; ai < nActive; ai++) {
+          const s = activeIndices[ai];
+          const sat = working[s].sat;
+          let vis = false;
+          let elDeg = -90.0;
+          let azDeg = 0.0;
+
+          if (sgp4PositionMeters(sat, (t - sat.epochUtcSec) / 60.0, tmp)) {
+            const px = cs * tmp[0] + sn * tmp[1];
+            const py = -sn * tmp[0] + cs * tmp[1];
+            const pz = tmp[2];
+            const dx = px - site.rx;
+            const dy = py - site.ry;
+            const dz = pz - site.rz;
+            const invR = 1.0 / Math.sqrt(dx * dx + dy * dy + dz * dz);
+            const ux = dx * invR;
+            const uy = dy * invR;
+            const uz = dz * invR;
+            const upDot = Math.max(
+              -1.0,
+              Math.min(1.0, site.upX * ux + site.upY * uy + site.upZ * uz)
+            );
+            elDeg = Math.asin(upDot) * RAD2DEG;
+            if (elDeg >= cfg.minElevationDeg) {
+              const eastDot = site.eastX * ux + site.eastY * uy + site.eastZ * uz;
+              const northDot = site.northX * ux + site.northY * uy + site.northZ * uz;
+              azDeg = Math.atan2(eastDot, northDot) * RAD2DEG;
+              if (azDeg < 0.0) azDeg += 360.0;
+              vis = !isAzimuthExcluded(azDeg, cfg.excludedAzimuths);
+            }
+          }
+
+          visFlag[s] = vis ? 1 : 0;
+          curEl[s] = elDeg;
+          curAz[s] = azDeg;
+
+          if (vis) {
+            visCount++;
+            if (!passTrackers[s].open) {
+              passTrackers[s].open = true;
+              passTrackers[s].startUtc = t;
+              passTrackers[s].stats = makeAzElAcc();
+            }
+            addAzEl(passTrackers[s].stats, elDeg, azDeg, cfg.stepS);
+          } else if (passTrackers[s].open) {
+            const st = finalizeAzEl(passTrackers[s].stats);
+            passes.push({
+              noradId: sat.noradId,
+              name: sat.name,
+              label: working[s].label,
+              colocatedNoradIds: working[s].colocatedNoradIds.slice(),
+              startUtcSec: passTrackers[s].startUtc,
+              endUtcSec: t,
+              durationS: Math.round(t - passTrackers[s].startUtc),
+              maxElevationDeg: st.maxElevationDeg,
+              azStartDeg: st.azStartDeg,
+              azEndDeg: st.azEndDeg,
+              azSpanDeg: st.azSpanDeg,
+            });
+            passTrackers[s].open = false;
+          }
+        }
+
+        const binIdx = Math.min(numBins - 1, Math.floor((step * cfg.stepS) / timelineBinS));
+        if (visCount > timelineMaxCount[binIdx]) timelineMaxCount[binIdx] = visCount;
+
+        // Update 3+ tracker
+        if (visCount >= 3) {
+          if (!tracker3.open) {
+            tracker3.open = true;
+            tracker3.startUtc = t;
+            tracker3.peakCount = visCount;
+            tracker3.seconds3Plus = 0;
+          }
+          if (visCount > tracker3.peakCount) tracker3.peakCount = visCount;
+          tracker3.seconds3Plus += cfg.stepS;
+          for (let ai = 0; ai < nActive; ai++) {
+            const s = activeIndices[ai];
+            if (visFlag[s]) addAzEl(tracker3.satStats[s], curEl[s], curAz[s], cfg.stepS);
+          }
+        } else if (tracker3.open) {
+          closeWindow(tracker3, t, windows3Plus);
+        }
+
+        // Update 2+ tracker
+        if (visCount >= 2) {
+          if (!tracker2.open) {
+            tracker2.open = true;
+            tracker2.startUtc = t;
+            tracker2.peakCount = visCount;
+            tracker2.seconds3Plus = 0;
+          }
+          if (visCount > tracker2.peakCount) tracker2.peakCount = visCount;
+          if (visCount >= 3) tracker2.seconds3Plus += cfg.stepS;
+          for (let ai = 0; ai < nActive; ai++) {
+            const s = activeIndices[ai];
+            if (visFlag[s]) addAzEl(tracker2.satStats[s], curEl[s], curAz[s], cfg.stepS);
+          }
+        } else if (tracker2.open) {
+          closeWindow(tracker2, t, windows2Sat);
+        }
+
+        // Clear visFlag for active indices
+        for (let ai = 0; ai < nActive; ai++) {
+          visFlag[activeIndices[ai]] = 0;
+        }
+      }
+
+      if (onProgress && blockEnd >= nextProgressStep) {
+        nextProgressStep += progressChunk;
+        onProgress(0.1 + 0.88 * (blockEnd / totalSteps), 'Propagating SGP4 orbits...');
+      }
+    }
+
+    closeWindow(tracker3, endUtc, windows3Plus);
+    closeWindow(tracker2, endUtc, windows2Sat);
+
+    for (let s = 0; s < nWork; s++) {
+      if (!passTrackers[s].open) continue;
+      const st = finalizeAzEl(passTrackers[s].stats);
+      passes.push({
+        noradId: working[s].sat.noradId,
+        name: working[s].sat.name,
+        label: working[s].label,
+        colocatedNoradIds: working[s].colocatedNoradIds.slice(),
+        startUtcSec: passTrackers[s].startUtc,
+        endUtcSec: endUtc,
+        durationS: Math.round(endUtc - passTrackers[s].startUtc),
+        maxElevationDeg: st.maxElevationDeg,
+        azStartDeg: st.azStartDeg,
+        azEndDeg: st.azEndDeg,
+        azSpanDeg: st.azSpanDeg,
+      });
+    }
+
+    passes.sort((a, b) => a.startUtcSec - b.startUtcSec || a.noradId.localeCompare(b.noradId));
+
+    if (onProgress) onProgress(1.0, 'Done');
+
+    return {
+      config: cfg,
+      startUtcSec: startUtc,
+      endUtcSec: endUtc,
+      totalCatalogObjects: catalog.length,
+      workingSatellitesCount: working.length,
+      workingSlots: working,
+      excludedSpares,
+      excludedManual,
+      excludedColocated,
+      minElementAgeDays: minAgeDays,
+      maxElementAgeDays: maxAgeDays,
+      elementsStale,
+      windows3Plus,
+      windows2Sat,
+      passes,
+      timelineBinS,
+      timelineMaxCount: Array.from(timelineMaxCount),
+    };
+  }
+
+  // Compute live sky snapshot at any UTC timestamp for the Polar Sky Plot
+  function computeSkySnapshot(workingSlots, cfg, utcSec) {
+    const site = geodeticToEcef(cfg.latitudeDeg, cfg.longitudeDeg, cfg.altitudeM);
+    const theta = gmst82Rad(utcSec);
+    const cs = Math.cos(theta);
+    const sn = Math.sin(theta);
+    const tmp = new Float64Array(3);
+    const visible = [];
+    const aboveHorizon = [];
+
+    for (let i = 0; i < workingSlots.length; i++) {
+      const slot = workingSlots[i];
+      const pt = satElAz(slot.sat, utcSec, cs, sn, site, tmp);
+      if (!pt || pt.elDeg < 0.0) continue;
+      const azBlocked = isAzimuthExcluded(pt.azDeg, cfg.excludedAzimuths);
+      const meetsMinEl = pt.elDeg >= cfg.minElevationDeg;
+      const isVisible = meetsMinEl && !azBlocked;
+      const item = {
+        noradId: slot.sat.noradId,
+        name: slot.sat.name,
+        label: slot.label,
+        colocatedNoradIds: slot.colocatedNoradIds,
+        elDeg: pt.elDeg,
+        azDeg: pt.azDeg,
+        rangeKm: pt.rangeKm,
+        isVisible,
+        azBlocked,
+        meetsMinEl,
+      };
+      aboveHorizon.push(item);
+      if (isVisible) visible.push(item);
+    }
+
+    aboveHorizon.sort((a, b) => b.elDeg - a.elDeg);
+    visible.sort((a, b) => b.elDeg - a.elDeg);
+    return { utcSec, visible, aboveHorizon };
+  }
+
+  // Compute sky tracks across a time interval [tStart, tEnd] for satellites active in a window or moment
+  function computeSkyTracks(workingSlots, cfg, tStartUtc, tEndUtc, noradFilterSet) {
+    const site = geodeticToEcef(cfg.latitudeDeg, cfg.longitudeDeg, cfg.altitudeM);
+    const tmp = new Float64Array(3);
+    const span = Math.max(1, tEndUtc - tStartUtc);
+    const trackStep = Math.max(2, Math.min(10, Math.round(span / 80)));
+
+    const selectedSlots = noradFilterSet
+      ? workingSlots.filter((w) => noradFilterSet.has(w.sat.noradId))
+      : workingSlots;
+
+    const tracks = selectedSlots.map((slot) => ({
+      noradId: slot.sat.noradId,
+      name: slot.sat.name,
+      label: slot.label,
+      points: [],
+    }));
+
+    for (let t = tStartUtc; t <= tEndUtc + 1e-6; t += trackStep) {
+      const clampedT = Math.min(t, tEndUtc);
+      const theta = gmst82Rad(clampedT);
+      const cs = Math.cos(theta);
+      const sn = Math.sin(theta);
+      for (let i = 0; i < selectedSlots.length; i++) {
+        const pt = satElAz(selectedSlots[i].sat, clampedT, cs, sn, site, tmp);
+        if (pt && pt.elDeg >= 0.0) {
+          tracks[i].points.push({
+            utcSec: clampedT,
+            elDeg: pt.elDeg,
+            azDeg: pt.azDeg,
+            isVisible:
+              pt.elDeg >= cfg.minElevationDeg &&
+              !isAzimuthExcluded(pt.azDeg, cfg.excludedAzimuths),
+          });
+        }
+      }
+      if (clampedT >= tEndUtc) break;
+    }
+
+    return tracks.filter((tr) => tr.points.length > 0);
+  }
+
+  function csvEscape(v) {
+    const s = String(v == null ? '' : v);
+    if (/[",\r\n]/.test(s)) {
+      return '"' + s.replace(/"/g, '""') + '"';
+    }
+    return s;
+  }
+
+  function toCsv(headers, rows) {
+    const lines = [headers.map(csvEscape).join(',')];
+    for (const row of rows) {
+      lines.push(row.map(csvEscape).join(','));
+    }
+    return lines.join('\r\n') + '\r\n';
+  }
+
+  function formatWindowCsv(windows, timeZone) {
+    const tz = timeZone || 'America/Chicago';
+    const headers = [
+      'window_id',
+      'start_local',
+      'end_local',
+      'start_utc',
+      'end_utc_exclusive',
+      'duration_s',
+      'duration_hms',
+      'peak_satellites',
+      'seconds_3plus',
+      'satellites',
+      'satellite_details',
+    ];
+    const rows = windows.map((w) => {
+      const satSummary = w.satellites.map((s) => s.label).join('; ');
+      const satDetails = w.satellites
+        .map(
+          (s) =>
+            `${s.label}: max_el=${s.maxElevationDeg.toFixed(1)}deg az=${s.azStartDeg.toFixed(1)}-${s.azEndDeg.toFixed(1)}deg`
+        )
+        .join('; ');
+      return [
+        w.windowId,
+        formatLocalTime(w.startUtcSec, tz),
+        formatLocalTime(w.endUtcSec, tz),
+        formatUtcIso(w.startUtcSec),
+        formatUtcIso(w.endUtcSec),
+        w.durationS,
+        formatDuration(w.durationS),
+        w.peakSatellites,
+        w.seconds3Plus,
+        satSummary,
+        satDetails,
+      ];
+    });
+    return toCsv(headers, rows);
+  }
+
+  function formatSparesCsv(excludedSpares) {
+    return toCsv(
+      ['norad_id', 'name', 'period_min', 'inclination_deg', 'epoch_utc', 'reason'],
+      excludedSpares.map((e) => [
+        e.noradId,
+        e.name,
+        e.periodMin.toFixed(6),
+        e.inclinationDeg.toFixed(4),
+        e.epochUtc,
+        e.reason,
+      ])
+    );
+  }
+
+  function formatColocatedCsv(excludedColocated) {
+    return toCsv(
+      ['norad_id', 'name', 'kept_norad_id', 'min_sep_km', 'max_sep_km', 'reason'],
+      excludedColocated.map((e) => [
+        e.noradId,
+        e.name,
+        e.keptNoradId,
+        e.minSepKm.toFixed(3),
+        e.maxSepKm.toFixed(3),
+        e.reason,
+      ])
+    );
+  }
+
+  return {
+    parseCatalogText,
+    parseAzimuthMask,
+    isAzimuthExcluded,
+    defaultConfig,
+    normalizeConfig,
+    planPasses,
+    computeSkySnapshot,
+    computeSkyTracks,
+    formatUtcIso,
+    formatLocalTime,
+    formatLocalShort,
+    formatDuration,
+    formatWindowCsv,
+    formatSparesCsv,
+    formatColocatedCsv,
+    gmst82Rad,
+    geodeticToEcef,
+    sgp4Init,
+    sgp4PositionMeters,
+  };
+});
+
+</script>
+  <script>
+(function () {
+  'use strict';
+
+  const P = window.IridiumPassPlanner;
+  const desktopApi = window.desktopApi || null;
+  const TZ = 'America/Chicago';
+
+  const SAT_COLORS = [
+    '#0b6e99',
+    '#0d8a5f',
+    '#d97706',
+    '#dc2626',
+    '#2563eb',
+    '#0891b2',
+    '#65a30d',
+    '#ea580c',
+  ];
+
+  const state = {
+    rawText: null,
+    sourceName: '',
+    plan: null,
+    activeTab: '3plus',
+    selectedWindow: null, // { tab, window }
+    cursorUtcSec: 0,
+    tracks: [],
+    masks: [], // [{ startDeg, endDeg, fullCircle, label }]
+    worker: null,
+    runSeq: 0,
+    playing: false,
+    playTimer: null,
+    playRange: null, // [start, end]
+  };
+
+  const el = (id) => document.getElementById(id);
+
+  function setStatus(text, level, sourceText) {
+    const bar = el('status-bar');
+    bar.className = 'status-bar' + (level ? ' ' + level : '');
+    el('status-text').textContent = text;
+    if (sourceText !== undefined) {
+      el('status-source').textContent = sourceText;
+    }
+  }
+
+  function setProgress(active, fraction) {
+    const track = el('progress-track');
+    const fill = el('progress-fill');
+    track.classList.toggle('active', !!active);
+    fill.style.width = `${Math.round(Math.max(0, Math.min(1, fraction || 0)) * 100)}%`;
+  }
+
+  function initWorker() {
+    if (typeof Worker === 'undefined') return null;
+    try {
+      const w = new Worker('./worker.js');
+      w.onmessage = (ev) => {
+        const msg = ev.data;
+        if (msg.id !== state.runSeq) return;
+        if (msg.type === 'progress') {
+          setProgress(true, msg.fraction);
+          setStatus(msg.message, '');
+        } else if (msg.type === 'result') {
+          setProgress(false, 1);
+          onPlanReady(msg.result);
+        } else if (msg.type === 'error') {
+          setProgress(false, 0);
+          setStatus('Propagation error: ' + msg.error, 'error');
+        }
+      };
+      w.onerror = () => {
+        state.worker = null;
+      };
+      return w;
+    } catch (_) {
+      return null;
+    }
+  }
+
+  function getConfigFromUi(catalogHint) {
+    const startMode = el('inp-start-mode').value;
+    let startUtcSec = Math.floor(Date.now() / 1000);
+    if (startMode === 'epoch' && catalogHint && catalogHint.length > 0) {
+      let maxEpoch = -Infinity;
+      for (const s of catalogHint) {
+        if (s.epochUtcSec > maxEpoch) maxEpoch = s.epochUtcSec;
+      }
+      startUtcSec = Math.ceil(maxEpoch / 3600) * 3600;
+    } else if (startMode === 'custom') {
+      const txt = el('inp-start-utc').value.trim();
+      if (txt) {
+        const ms = Date.parse(/[zZ]|[+-]\d{2}:?\d{2}$/.test(txt) ? txt : txt + 'Z');
+        if (!Number.isFinite(ms)) throw new Error('Invalid custom UTC timestamp: ' + txt);
+        startUtcSec = Math.floor(ms / 1000);
+      }
+    }
+
+    const preferRaw = el('inp-prefer').value.trim();
+    const preferredNorads = preferRaw
+      ? preferRaw.split(/[\s,;]+/).filter(Boolean)
+      : ['43570'];
+
+    const excludeRaw = el('inp-exclude-norad').value.trim();
+    const excludedNorads = excludeRaw
+      ? excludeRaw.split(/[\s,;]+/).filter(Boolean)
+      : [];
+
+    return {
+      latitudeDeg: Number(el('inp-lat').value),
+      longitudeDeg: Number(el('inp-lon').value),
+      altitudeM: Number(el('inp-alt').value),
+      startUtcSec,
+      spanHours: Number(el('inp-span').value),
+      stepS: Math.max(1, Math.round(Number(el('inp-step').value) || 1)),
+      minElevationDeg: Number(el('inp-min-el').value),
+      periodCenterMin: Number(el('inp-period-center').value),
+      periodToleranceMin: Number(el('inp-period-tol').value),
+      includeSpares: el('inp-include-spares').checked,
+      colocatedThresholdKm: Number(el('inp-coloc-km').value),
+      preferredNorads,
+      excludedNorads,
+      excludedAzimuths: state.masks.map((m) => ({
+        startDeg: m.startDeg,
+        endDeg: m.endDeg,
+        fullCircle: m.fullCircle,
+      })),
+      timeZone: TZ,
+    };
+  }
+
+  function runForecast() {
+    if (!state.rawText) {
+      setStatus('Load a TLE/CSV file or click Download CelesTrak first.', 'warn');
+      return;
+    }
+    stopPlayback();
+
+    let catalog;
+    let config;
+    try {
+      catalog = P.parseCatalogText(state.rawText, state.sourceName);
+      config = getConfigFromUi(catalog);
+    } catch (err) {
+      setStatus(err.message || String(err), 'error');
+      return;
+    }
+
+    state.runSeq += 1;
+    const seq = state.runSeq;
+    setProgress(true, 0.05);
+    setStatus(`Running SGP4 (${config.spanHours} h @ ${config.stepS} s step)…`, '');
+
+    if (state.worker) {
+      state.worker.postMessage({
+        id: seq,
+        rawText: state.rawText,
+        sourceName: state.sourceName,
+        config,
+      });
+    } else {
+      setTimeout(() => {
+        try {
+          const result = P.planPasses(catalog, config);
+          if (seq !== state.runSeq) return;
+          setProgress(false, 1);
+          onPlanReady(result);
+        } catch (err) {
+          setProgress(false, 0);
+          setStatus('Propagation error: ' + err.message, 'error');
+        }
+      }, 15);
+    }
+  }
+
+  function onPlanReady(result) {
+    state.plan = result;
+    state.selectedWindow = null;
+
+    // Auto-select longest 3+ window, else longest 2+ window, else start
+    if (result.windows3Plus.length > 0) {
+      const longest = result.windows3Plus.reduce((a, b) => (b.durationS > a.durationS ? b : a));
+      state.selectedWindow = { tab: '3plus', window: longest };
+      state.cursorUtcSec = Math.floor((longest.startUtcSec + longest.endUtcSec) / 2);
+      state.playRange = [longest.startUtcSec, longest.endUtcSec];
+    } else if (result.windows2Sat.length > 0) {
+      const longest2 = result.windows2Sat.reduce((a, b) => (b.durationS > a.durationS ? b : a));
+      state.selectedWindow = { tab: '2sat', window: longest2 };
+      state.cursorUtcSec = Math.floor((longest2.startUtcSec + longest2.endUtcSec) / 2);
+      state.playRange = [longest2.startUtcSec, longest2.endUtcSec];
+    } else {
+      state.cursorUtcSec = result.startUtcSec;
+      state.playRange = [result.startUtcSec, result.endUtcSec];
+    }
+
+    const staleMsg = result.elementsStale
+      ? ` WARNING: Elements are ${result.maxElementAgeDays.toFixed(1)} days old (>3 d) — download fresh TLEs.`
+      : '';
+    setStatus(
+      `Forecast ready: ${result.workingSatellitesCount}/${result.totalCatalogObjects} working slots, ${result.windows3Plus.length} 3+ windows, ${result.windows2Sat.length} 2+ windows.${staleMsg}`,
+      result.elementsStale ? 'warn' : '',
+      `${state.sourceName} · ${P.formatLocalShort(result.startUtcSec, TZ)} → ${P.formatLocalShort(result.endUtcSec, TZ)}`
+    );
+
+    renderKpis();
+    renderTables();
+    syncScrubberRange();
+    updateTracksForSelection();
+    drawTimeline();
+    drawSkyPlot();
+  }
+
+  function renderKpis() {
+    const r = state.plan;
+    if (!r) return;
+    el('kpi-working').textContent = `${r.workingSatellitesCount} / ${r.totalCatalogObjects}`;
+    el('kpi-working-sub').textContent = `${r.passes.length} individual passes`;
+
+    el('kpi-3plus').textContent = String(r.windows3Plus.length);
+    if (r.windows3Plus.length > 0) {
+      const maxDur = Math.max(...r.windows3Plus.map((w) => w.durationS));
+      const total3 = r.windows3Plus.reduce((s, w) => s + w.durationS, 0);
+      el('kpi-3plus-sub').textContent = `Longest ${P.formatDuration(maxDur)} · Total ${P.formatDuration(total3)}`;
+    } else {
+      el('kpi-3plus-sub').textContent = `None at ≥${r.config.minElevationDeg}° (try 10°)`;
+    }
+
+    el('kpi-2sat').textContent = String(r.windows2Sat.length);
+    const total2 = r.windows2Sat.reduce((s, w) => s + w.durationS, 0);
+    el('kpi-2sat-sub').textContent = `Total ${P.formatDuration(total2)}`;
+
+    const totalExcl =
+      r.excludedSpares.length + r.excludedColocated.length + r.excludedManual.length;
+    el('kpi-excluded').textContent = String(totalExcl);
+    el('kpi-excluded-sub').textContent = `${r.excludedSpares.length} spares · ${r.excludedColocated.length} co-located`;
+
+    const ageEl = el('kpi-age');
+    ageEl.textContent = `${r.maxElementAgeDays.toFixed(1)} d`;
+    ageEl.className = 'kpi-value' + (r.elementsStale ? ' danger' : '');
+    el('kpi-age-sub').textContent = r.elementsStale
+      ? 'Stale (>3 days)'
+      : `Min ${r.minElementAgeDays.toFixed(1)} d · Fresh`;
+
+    el('count-3plus').textContent = String(r.windows3Plus.length);
+    el('count-2sat').textContent = String(r.windows2Sat.length);
+    el('count-excluded').textContent = String(totalExcl);
+  }
+
+  function renderWindowRows(tbodyId, windows, tabKey) {
+    const tbody = el(tbodyId);
+    const query = el('table-search').value.trim().toLowerCase();
+    const filtered = query
+      ? windows.filter((w) => {
+          const text =
+            P.formatLocalTime(w.startUtcSec, TZ) +
+            ' ' +
+            w.satellites.map((s) => `${s.name} ${s.noradId} ${s.colocatedNoradIds.join(' ')}`).join(' ');
+          return text.toLowerCase().includes(query);
+        })
+      : windows;
+
+    if (filtered.length === 0) {
+      const hint =
+        tabKey === '3plus' && state.plan && state.plan.config.minElevationDeg >= 15
+          ? 'No 3+ working-satellite windows at this elevation. Lower Min El to 10° to inspect lower-horizon overlaps.'
+          : 'No matching windows found.';
+      tbody.innerHTML = `<tr><td colspan="6" class="empty-state">${hint}</td></tr>`;
+      return;
+    }
+
+    // Highlight top 3 longest windows in 3+ tab
+    const topIds = new Set();
+    if (tabKey === '3plus') {
+      windows
+        .slice()
+        .sort((a, b) => b.durationS - a.durationS)
+        .slice(0, 3)
+        .forEach((w) => topIds.add(w.windowId));
+    }
+
+    const frag = document.createDocumentFragment();
+    for (const w of filtered) {
+      const tr = document.createElement('tr');
+      tr.className = 'clickable';
+      if (
+        state.selectedWindow &&
+        state.selectedWindow.tab === tabKey &&
+        state.selectedWindow.window.windowId === w.windowId
+      ) {
+        tr.classList.add('selected');
+      }
+
+      const satHtml = w.satellites
+        .map(
+          (s) =>
+            `<div><strong>${escapeHtml(s.label)}</strong> <span style="color:var(--text-muted)">max ${s.maxElevationDeg.toFixed(1)}° · az ${s.azStartDeg.toFixed(0)}°–${s.azEndDeg.toFixed(0)}°</span></div>`
+        )
+        .join('');
+
+      const longestBadge = topIds.has(w.windowId)
+        ? ' <span class="badge badge-emerald">Longest</span>'
+        : '';
+
+      const peakClass = w.peakSatellites >= 3 ? 'badge-emerald' : 'badge-amber';
+
+      tr.innerHTML = `
+        <td class="td-mono">${w.windowId}</td>
+        <td class="td-mono">${escapeHtml(P.formatLocalTime(w.startUtcSec, TZ))}</td>
+        <td class="td-mono">${escapeHtml(P.formatLocalTime(w.endUtcSec, TZ))}</td>
+        <td class="td-mono">${P.formatDuration(w.durationS)}${longestBadge}</td>
+        <td><span class="badge ${peakClass}">${w.peakSatellites}</span></td>
+        <td>${satHtml}</td>
+      `;
+
+      tr.addEventListener('click', () => {
+        stopPlayback();
+        state.selectedWindow = { tab: tabKey, window: w };
+        state.cursorUtcSec = Math.floor((w.startUtcSec + w.endUtcSec) / 2);
+        state.playRange = [w.startUtcSec, w.endUtcSec];
+        renderTables();
+        syncScrubberRange();
+        updateTracksForSelection();
+        drawTimeline();
+        drawSkyPlot();
+      });
+
+      frag.appendChild(tr);
+    }
+    tbody.innerHTML = '';
+    tbody.appendChild(frag);
+  }
+
+  function renderTables() {
+    if (!state.plan) return;
+    renderWindowRows('tbody-3plus', state.plan.windows3Plus, '3plus');
+    renderWindowRows('tbody-2sat', state.plan.windows2Sat, '2sat');
+
+    const colocBody = el('tbody-coloc');
+    if (state.plan.excludedColocated.length === 0) {
+      colocBody.innerHTML = '<tr><td colspan="5" class="empty-state">No co-located satellite pairs merged.</td></tr>';
+    } else {
+      colocBody.innerHTML = state.plan.excludedColocated
+        .map(
+          (c) => `
+          <tr>
+            <td class="td-mono">${escapeHtml(c.noradId)}</td>
+            <td>${escapeHtml(c.name)}</td>
+            <td class="td-mono">${escapeHtml(c.keptName)} (${escapeHtml(c.keptNoradId)})</td>
+            <td class="td-mono">${c.minSepKm.toFixed(1)}–${c.maxSepKm.toFixed(1)} km</td>
+            <td>${escapeHtml(c.reason)}</td>
+          </tr>`
+        )
+        .join('');
+    }
+
+    const sparesAll = [...state.plan.excludedSpares, ...state.plan.excludedManual];
+    const sparesBody = el('tbody-spares');
+    if (sparesAll.length === 0) {
+      sparesBody.innerHTML = '<tr><td colspan="5" class="empty-state">No parked spares or manual exclusions.</td></tr>';
+    } else {
+      sparesBody.innerHTML = sparesAll
+        .map(
+          (s) => `
+          <tr>
+            <td class="td-mono">${escapeHtml(s.noradId)}</td>
+            <td>${escapeHtml(s.name)}</td>
+            <td class="td-mono">${s.periodMin.toFixed(4)}</td>
+            <td class="td-mono">${s.inclinationDeg.toFixed(2)}°</td>
+            <td>${escapeHtml(s.reason)}</td>
+          </tr>`
+        )
+        .join('');
+    }
+  }
+
+  function escapeHtml(s) {
+    return String(s)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  function syncScrubberRange() {
+    const r = state.plan;
+    if (!r) return;
+    const scrubber = el('time-scrubber');
+    scrubber.min = String(r.startUtcSec);
+    scrubber.max = String(r.endUtcSec);
+    scrubber.value = String(Math.max(r.startUtcSec, Math.min(r.endUtcSec, state.cursorUtcSec)));
+    el('scrubber-readout').textContent = P.formatLocalTime(state.cursorUtcSec, TZ);
+  }
+
+  function updateTracksForSelection() {
+    const r = state.plan;
+    if (!r) return;
+    if (state.selectedWindow) {
+      const w = state.selectedWindow.window;
+      const ids = new Set(w.satellites.map((s) => s.noradId));
+      // Pad +/- 3 minutes around window so user sees rise/set arcs cleanly
+      const t0 = Math.max(r.startUtcSec, w.startUtcSec - 180);
+      const t1 = Math.min(r.endUtcSec, w.endUtcSec + 180);
+      state.tracks = P.computeSkyTracks(r.workingSlots, r.config, t0, t1, ids);
+      el('sky-title-badge').textContent =
+        `${state.selectedWindow.tab === '3plus' ? '3+ Win' : '2+ Win'} #${w.windowId} (${P.formatDuration(w.durationS)})`;
+    } else {
+      const snap = P.computeSkySnapshot(r.workingSlots, r.config, state.cursorUtcSec);
+      const ids = new Set(snap.aboveHorizon.map((s) => s.noradId));
+      const t0 = Math.max(r.startUtcSec, state.cursorUtcSec - 240);
+      const t1 = Math.min(r.endUtcSec, state.cursorUtcSec + 240);
+      state.tracks = P.computeSkyTracks(r.workingSlots, r.config, t0, t1, ids);
+      el('sky-title-badge').textContent = `${snap.visible.length} visible now`;
+    }
+  }
+
+  function getThemeColors() {
+    const cs = getComputedStyle(document.documentElement);
+    const get = (v) => cs.getPropertyValue(v).trim();
+    return {
+      surface: get('--surface'),
+      subtle: get('--surface-subtle'),
+      border: get('--border'),
+      borderStrong: get('--border-strong'),
+      text: get('--text'),
+      muted: get('--text-muted'),
+      primary: get('--primary'),
+      primarySoft: get('--primary-soft'),
+      sat1: get('--sat-1'),
+      sat2: get('--sat-2'),
+      sat3: get('--sat-3'),
+      danger: get('--danger'),
+      dangerSoft: get('--danger-soft'),
+    };
+  }
+
+  function drawTimeline() {
+    const canvas = el('timeline-canvas');
+    const r = state.plan;
+    const dpr = window.devicePixelRatio || 1;
+    const width = canvas.parentElement.clientWidth || 600;
+    const height = 230;
+    canvas.width = Math.round(width * dpr);
+    canvas.height = Math.round(height * dpr);
+    canvas.style.width = width + 'px';
+    canvas.style.height = height + 'px';
+
+    const ctx = canvas.getContext('2d');
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+    const c = getThemeColors();
+    ctx.fillStyle = c.subtle;
+    ctx.fillRect(0, 0, width, height);
+
+    const padL = 34;
+    const padR = 14;
+    const padT = 18;
+    const padB = 34;
+    const plotW = Math.max(40, width - padL - padR);
+    const plotH = Math.max(40, height - padT - padB);
+
+    if (!r) {
+      ctx.fillStyle = c.muted;
+      ctx.font = '13px sans-serif';
+      ctx.textAlign = 'center';
+      ctx.fillText('Download or load TLEs to plot 48-hour satellite visibility', width / 2, height / 2);
+      return;
+    }
+
+    const maxY = Math.max(4, ...r.timelineMaxCount);
+
+    // Horizontal gridlines
+    ctx.strokeStyle = c.border;
+    ctx.lineWidth = 1;
+    ctx.font = '11px monospace';
+    ctx.fillStyle = c.muted;
+    ctx.textAlign = 'right';
+    ctx.textBaseline = 'middle';
+    for (let yv = 0; yv <= maxY; yv++) {
+      const y = padT + plotH - (yv / maxY) * plotH;
+      ctx.beginPath();
+      ctx.moveTo(padL, y);
+      ctx.lineTo(padL + plotW, y);
+      ctx.stroke();
+      ctx.fillText(String(yv), padL - 7, y);
+    }
+
+    // Highlight selected window band
+    const spanS = Math.max(1, r.endUtcSec - r.startUtcSec);
+    if (state.selectedWindow) {
+      const w = state.selectedWindow.window;
+      const x0 = padL + ((w.startUtcSec - r.startUtcSec) / spanS) * plotW;
+      const x1 = padL + ((w.endUtcSec - r.startUtcSec) / spanS) * plotW;
+      ctx.fillStyle = c.primarySoft;
+      ctx.fillRect(x0 - 2, padT, Math.max(5, x1 - x0 + 4), plotH);
+    }
+
+    // Bars per timeline bin
+    const bins = r.timelineMaxCount;
+    const nBins = bins.length;
+    const barW = Math.max(1, plotW / nBins);
+    for (let i = 0; i < nBins; i++) {
+      const cnt = bins[i];
+      if (cnt === 0) continue;
+      const x = padL + (i / nBins) * plotW;
+      const h = (cnt / maxY) * plotH;
+      ctx.fillStyle = cnt >= 3 ? c.sat3 : cnt === 2 ? c.sat2 : c.sat1;
+      ctx.fillRect(x, padT + plotH - h, Math.ceil(barW), h);
+    }
+
+    // Time axis ticks (every 6 hours or 12 hours depending on width)
+    const tickHours = plotW < 450 ? 12 : 6;
+    const tickS = tickHours * 3600;
+    const firstTick = Math.ceil(r.startUtcSec / tickS) * tickS;
+    ctx.fillStyle = c.muted;
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'top';
+    ctx.font = '11px monospace';
+    for (let t = firstTick; t <= r.endUtcSec; t += tickS) {
+      const x = padL + ((t - r.startUtcSec) / spanS) * plotW;
+      ctx.strokeStyle = c.border;
+      ctx.beginPath();
+      ctx.moveTo(x, padT + plotH);
+      ctx.lineTo(x, padT + plotH + 5);
+      ctx.stroke();
+      const lbl = P.formatLocalShort(t, TZ).replace(/:\d{2}$/, '');
+      ctx.fillText(lbl, x, padT + plotH + 8);
+    }
+
+    // Cursor line
+    const cx = padL + ((state.cursorUtcSec - r.startUtcSec) / spanS) * plotW;
+    ctx.strokeStyle = c.primary;
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.moveTo(cx, padT - 4);
+    ctx.lineTo(cx, padT + plotH);
+    ctx.stroke();
+
+    ctx.fillStyle = c.primary;
+    ctx.beginPath();
+    ctx.arc(cx, padT - 4, 4, 0, Math.PI * 2);
+    ctx.fill();
+  }
+
+  function drawSkyPlot() {
+    const canvas = el('sky-canvas');
+    const r = state.plan;
+    const dpr = window.devicePixelRatio || 1;
+    const size = Math.min(340, canvas.parentElement.clientWidth || 320);
+    canvas.width = Math.round(size * dpr);
+    canvas.height = Math.round(size * dpr);
+    canvas.style.width = size + 'px';
+    canvas.style.height = size + 'px';
+
+    const ctx = canvas.getContext('2d');
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+    const c = getThemeColors();
+    ctx.clearRect(0, 0, size, size);
+
+    const cx = size / 2;
+    const cy = size / 2;
+    const radius = size / 2 - 26;
+
+    const project = (elDeg, azDeg) => {
+      const frac = Math.max(0, Math.min(1, (90 - elDeg) / 90));
+      const rad = (azDeg - 90) * (Math.PI / 180);
+      return [cx + radius * frac * Math.cos(rad), cy + radius * frac * Math.sin(rad)];
+    };
+
+    // Sky circle fill
+    ctx.fillStyle = c.subtle;
+    ctx.beginPath();
+    ctx.arc(cx, cy, radius, 0, Math.PI * 2);
+    ctx.fill();
+
+    // Blocked azimuth wedges
+    const masks = r ? r.config.excludedAzimuths : state.masks;
+    if (masks && masks.length > 0) {
+      ctx.save();
+      ctx.fillStyle = c.dangerSoft;
+      for (const m of masks) {
+        const a0 = (m.startDeg - 90) * (Math.PI / 180);
+        const a1 = (m.endDeg - 90) * (Math.PI / 180);
+        ctx.beginPath();
+        ctx.moveTo(cx, cy);
+        if (m.fullCircle) {
+          ctx.arc(cx, cy, radius, 0, Math.PI * 2);
+        } else {
+          ctx.arc(cx, cy, radius, a0, a1, false);
+        }
+        ctx.closePath();
+        ctx.fill();
+      }
+      ctx.restore();
+    }
+
+    // Elevation rings: 0, 30, 60 deg
+    ctx.strokeStyle = c.border;
+    ctx.lineWidth = 1;
+    [0, 30, 60].forEach((elRing) => {
+      const rr = radius * ((90 - elRing) / 90);
+      ctx.beginPath();
+      ctx.arc(cx, cy, rr, 0, Math.PI * 2);
+      ctx.stroke();
+    });
+
+    // Crosshairs N-S, E-W
+    ctx.beginPath();
+    ctx.moveTo(cx, cy - radius);
+    ctx.lineTo(cx, cy + radius);
+    ctx.moveTo(cx - radius, cy);
+    ctx.lineTo(cx + radius, cy);
+    ctx.stroke();
+
+    // Min elevation dashed circle
+    const minEl = r ? r.config.minElevationDeg : Number(el('inp-min-el').value) || 15;
+    if (minEl > 0 && minEl < 90) {
+      const rr = radius * ((90 - minEl) / 90);
+      ctx.save();
+      ctx.setLineDash([5, 4]);
+      ctx.strokeStyle = c.primary;
+      ctx.lineWidth = 1.4;
+      ctx.beginPath();
+      ctx.arc(cx, cy, rr, 0, Math.PI * 2);
+      ctx.stroke();
+      ctx.restore();
+    }
+
+    // Cardinal labels
+    ctx.fillStyle = c.muted;
+    ctx.font = 'bold 12px sans-serif';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillText('N', cx, cy - radius - 13);
+    ctx.fillText('S', cx, cy + radius + 13);
+    ctx.fillText('E', cx + radius + 13, cy);
+    ctx.fillText('W', cx - radius - 13, cy);
+
+    // Ring degree labels
+    ctx.font = '10px monospace';
+    ctx.fillStyle = c.muted;
+    ctx.textAlign = 'left';
+    [30, 60].forEach((deg) => {
+      const y = cy - radius * ((90 - deg) / 90);
+      ctx.fillText(`${deg}°`, cx + 4, y + 8);
+    });
+
+    if (!r) {
+      el('sky-sat-list').innerHTML = '';
+      return;
+    }
+
+    // Color map per NORAD
+    const colorFor = (noradId, idx) => SAT_COLORS[idx % SAT_COLORS.length];
+    const noradColors = new Map();
+    state.tracks.forEach((tr, i) => noradColors.set(tr.noradId, colorFor(tr.noradId, i)));
+
+    // Draw tracks
+    for (let i = 0; i < state.tracks.length; i++) {
+      const tr = state.tracks[i];
+      const col = noradColors.get(tr.noradId);
+      ctx.strokeStyle = col;
+      ctx.lineWidth = 2;
+      ctx.globalAlpha = 0.65;
+      ctx.beginPath();
+      tr.points.forEach((pt, idx) => {
+        const [x, y] = project(pt.elDeg, pt.azDeg);
+        if (idx === 0) ctx.moveTo(x, y);
+        else ctx.lineTo(x, y);
+      });
+      ctx.stroke();
+      ctx.globalAlpha = 1;
+    }
+
+    // Draw live positions at cursorUtcSec
+    const snap = P.computeSkySnapshot(r.workingSlots, r.config, state.cursorUtcSec);
+    const listHtml = [];
+
+    snap.aboveHorizon.forEach((sat, idx) => {
+      const [x, y] = project(sat.elDeg, sat.azDeg);
+      const col = noradColors.get(sat.noradId) || SAT_COLORS[idx % SAT_COLORS.length];
+      ctx.beginPath();
+      ctx.arc(x, y, sat.isVisible ? 6 : 4, 0, Math.PI * 2);
+      ctx.fillStyle = sat.isVisible ? col : c.muted;
+      ctx.fill();
+      ctx.lineWidth = 1.5;
+      ctx.strokeStyle = c.surface;
+      ctx.stroke();
+
+      if (sat.isVisible || noradColors.has(sat.noradId)) {
+        ctx.font = 'bold 11px monospace';
+        ctx.fillStyle = c.text;
+        ctx.textAlign = 'left';
+        ctx.textBaseline = 'middle';
+        const shortName = sat.name.replace(/^IRIDIUM\s+/i, 'IR-');
+        ctx.fillText(shortName, x + 8, y - 6);
+      }
+
+      if (sat.isVisible) {
+        listHtml.push(
+          `<span class="sat-badge"><span class="legend-dot" style="background:${col}"></span>${escapeHtml(sat.name.replace(/^IRIDIUM\s+/i, 'IR-'))} (${sat.noradId}) · el ${sat.elDeg.toFixed(1)}° az ${sat.azDeg.toFixed(0)}°</span>`
+        );
+      }
+    });
+
+    el('sky-sat-list').innerHTML =
+      listHtml.length > 0
+        ? listHtml.join('')
+        : '<span style="font-size:12px;color:var(--text-muted)">No working satellites above min elevation at selected time.</span>';
+  }
+
+  function stopPlayback() {
+    state.playing = false;
+    if (state.playTimer) {
+      clearInterval(state.playTimer);
+      state.playTimer = null;
+    }
+    el('btn-play').textContent = 'Play';
+  }
+
+  function togglePlayback() {
+    if (!state.plan) return;
+    if (state.playing) {
+      stopPlayback();
+      return;
+    }
+    state.playing = true;
+    el('btn-play').textContent = 'Pause';
+    const [r0, r1] = state.playRange || [state.plan.startUtcSec, state.plan.endUtcSec];
+    const stepSec = r1 - r0 <= 1200 ? 2 : 30;
+    if (state.cursorUtcSec < r0 || state.cursorUtcSec >= r1) {
+      state.cursorUtcSec = r0;
+    }
+    state.playTimer = setInterval(() => {
+      state.cursorUtcSec += stepSec;
+      if (state.cursorUtcSec > r1) state.cursorUtcSec = r0;
+      syncScrubberRange();
+      drawTimeline();
+      drawSkyPlot();
+    }, 120);
+  }
+
+  function renderMaskChips() {
+    const wrap = el('mask-chips');
+    wrap.innerHTML = '';
+    state.masks.forEach((m, idx) => {
+      const chip = document.createElement('span');
+      chip.className = 'chip';
+      chip.innerHTML = `${m.label} <button type="button" aria-label="Remove mask">&times;</button>`;
+      chip.querySelector('button').addEventListener('click', () => {
+        state.masks.splice(idx, 1);
+        renderMaskChips();
+        if (state.rawText) runForecast();
+      });
+      wrap.appendChild(chip);
+    });
+  }
+
+  function addMask(startDeg, endDeg) {
+    try {
+      const parsed = P.parseAzimuthMask(`${startDeg}:${endDeg}`);
+      const label = `${parsed.startDeg}°–${parsed.endDeg}°`;
+      if (!state.masks.some((m) => m.label === label)) {
+        state.masks.push({ ...parsed, label });
+        renderMaskChips();
+        if (state.rawText) runForecast();
+      }
+    } catch (err) {
+      setStatus(err.message, 'error');
+    }
+  }
+
+  async function saveCsv(filename, content) {
+    if (desktopApi && desktopApi.saveCsvFile) {
+      const res = await desktopApi.saveCsvFile(filename, content);
+      if (!res.canceled) {
+        setStatus(`Exported CSV to ${res.filePath}`, '');
+      }
+      return;
+    }
+    const blob = new Blob([content], { type: 'text/csv;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = filename;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    setStatus(`Downloaded ${filename}`, '');
+  }
+
+  async function handleDownloadCelesTrak() {
+    el('btn-download').disabled = true;
+    setStatus('Downloading fresh Iridium NEXT TLEs from CelesTrak…', '');
+    try {
+      if (desktopApi && desktopApi.downloadCelesTrak) {
+        const res = await desktopApi.downloadCelesTrak();
+        if (!res.ok) throw new Error(res.error);
+        state.rawText = res.text;
+        state.sourceName = res.source;
+        el('inp-start-mode').value = 'now';
+        el('custom-utc-wrap').style.display = 'none';
+        runForecast();
+        return;
+      }
+
+      // Browser fallback fetch
+      const urls = [
+        'https://celestrak.org/NORAD/elements/gp.php?GROUP=iridium-NEXT&FORMAT=tle',
+        'https://celestrak.org/NORAD/elements/gp.php?GROUP=iridium-NEXT&FORMAT=csv',
+      ];
+      let lastErr = null;
+      for (const u of urls) {
+        try {
+          const resp = await fetch(u, { cache: 'no-store' });
+          if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+          const text = await resp.text();
+          P.parseCatalogText(text, 'CelesTrak');
+          state.rawText = text;
+          state.sourceName = 'CelesTrak iridium-NEXT';
+          el('inp-start-mode').value = 'now';
+          el('custom-utc-wrap').style.display = 'none';
+          runForecast();
+          return;
+        } catch (e) {
+          lastErr = e;
+        }
+      }
+      throw lastErr || new Error('Download failed');
+    } catch (err) {
+      setStatus(
+        `CelesTrak download failed (${err.message}). Use "Load TLE / CSV File" or "Bundled Snapshot".`,
+        'error'
+      );
+    } finally {
+      el('btn-download').disabled = false;
+    }
+  }
+
+  async function handleLoadFile() {
+    if (desktopApi && desktopApi.openTleFile) {
+      const res = await desktopApi.openTleFile();
+      if (res.canceled) return;
+      state.rawText = res.text;
+      state.sourceName = res.source;
+      runForecast();
+      return;
+    }
+    el('file-input-fallback').click();
+  }
+
+  async function handleLoadBundled() {
+    if (desktopApi && desktopApi.loadBundledTle) {
+      const res = await desktopApi.loadBundledTle();
+      if (!res.ok) {
+        setStatus(res.error || 'Bundled snapshot unavailable', 'error');
+        return;
+      }
+      state.rawText = res.text;
+      state.sourceName = res.source;
+      el('inp-start-mode').value = 'epoch';
+      el('custom-utc-wrap').style.display = 'none';
+      runForecast();
+    } else {
+      setStatus('Use "Load TLE / CSV File" to select a local TLE or GP CSV file.', 'warn');
+    }
+  }
+
+  function wireEvents() {
+    el('btn-download').addEventListener('click', handleDownloadCelesTrak);
+    el('btn-load-file').addEventListener('click', handleLoadFile);
+    el('btn-bundled').addEventListener('click', handleLoadBundled);
+    el('btn-run').addEventListener('click', runForecast);
+    el('btn-play').addEventListener('click', togglePlayback);
+
+    el('file-input-fallback').addEventListener('change', (ev) => {
+      const file = ev.target.files && ev.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        state.rawText = String(reader.result || '');
+        state.sourceName = file.name;
+        runForecast();
+      };
+      reader.readAsText(file);
+      ev.target.value = '';
+    });
+
+    el('btn-theme').addEventListener('click', () => {
+      const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      document.documentElement.setAttribute('data-theme', dark ? 'light' : 'dark');
+      el('btn-theme').textContent = dark ? 'Dark Mode' : 'Light Mode';
+      drawTimeline();
+      drawSkyPlot();
+    });
+
+    el('inp-start-mode').addEventListener('change', () => {
+      const isCustom = el('inp-start-mode').value === 'custom';
+      el('custom-utc-wrap').style.display = isCustom ? 'flex' : 'none';
+      if (isCustom && !el('inp-start-utc').value) {
+        el('inp-start-utc').value = P.formatUtcIso(Math.floor(Date.now() / 1000));
+      }
+    });
+
+    document.querySelectorAll('[data-el]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        el('inp-min-el').value = btn.getAttribute('data-el');
+        document.querySelectorAll('[data-el]').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        if (state.rawText) runForecast();
+      });
+    });
+
+    el('inp-min-el').addEventListener('input', () => {
+      const v = el('inp-min-el').value;
+      document.querySelectorAll('[data-el]').forEach((b) => {
+        b.classList.toggle('active', b.getAttribute('data-el') === v);
+      });
+    });
+
+    el('btn-add-mask').addEventListener('click', () => {
+      const a = el('inp-mask-start').value;
+      const b = el('inp-mask-end').value;
+      if (a === '' || b === '') {
+        setStatus('Enter both Start Az and End Az degrees (e.g. 45 and 135).', 'warn');
+        return;
+      }
+      addMask(a, b);
+      el('inp-mask-start').value = '';
+      el('inp-mask-end').value = '';
+    });
+
+    el('btn-east-mask').addEventListener('click', () => {
+      const idx = state.masks.findIndex((m) => m.startDeg === 45 && m.endDeg === 135);
+      if (idx >= 0) {
+        state.masks.splice(idx, 1);
+        renderMaskChips();
+        if (state.rawText) runForecast();
+      } else {
+        addMask(45, 135);
+      }
+    });
+
+    document.querySelectorAll('.tab-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.activeTab = btn.getAttribute('data-tab');
+        document.querySelectorAll('.tab-btn').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        el('pane-3plus').style.display = state.activeTab === '3plus' ? 'block' : 'none';
+        el('pane-2sat').style.display = state.activeTab === '2sat' ? 'block' : 'none';
+        el('pane-excluded').style.display = state.activeTab === 'excluded' ? 'block' : 'none';
+      });
+    });
+
+    el('table-search').addEventListener('input', renderTables);
+
+    el('btn-export-csv').addEventListener('click', () => {
+      if (!state.plan) return;
+      if (state.activeTab === '2sat') {
+        saveCsv('windows_2sat.csv', P.formatWindowCsv(state.plan.windows2Sat, TZ));
+      } else if (state.activeTab === 'excluded') {
+        saveCsv('excluded_spares.csv', P.formatSparesCsv(state.plan.excludedSpares));
+      } else {
+        saveCsv('windows_3plus.csv', P.formatWindowCsv(state.plan.windows3Plus, TZ));
+      }
+    });
+
+    el('btn-export-spares').addEventListener('click', () => {
+      if (!state.plan) return;
+      saveCsv('excluded_spares.csv', P.formatSparesCsv(state.plan.excludedSpares));
+    });
+
+    el('btn-export-coloc').addEventListener('click', () => {
+      if (!state.plan) return;
+      saveCsv('excluded_colocated.csv', P.formatColocatedCsv(state.plan.excludedColocated));
+    });
+
+    el('time-scrubber').addEventListener('input', (ev) => {
+      stopPlayback();
+      state.cursorUtcSec = Number(ev.target.value);
+      state.selectedWindow = null;
+      state.playRange = state.plan ? [state.plan.startUtcSec, state.plan.endUtcSec] : null;
+      el('scrubber-readout').textContent = P.formatLocalTime(state.cursorUtcSec, TZ);
+      updateTracksForSelection();
+      drawTimeline();
+      drawSkyPlot();
+    });
+
+    // Interactive timeline scrubbing & tooltip
+    const tl = el('timeline-canvas');
+    const tip = el('timeline-tooltip');
+    let dragging = false;
+
+    const scrubFromPointer = (ev, selectTime) => {
+      if (!state.plan) return;
+      const rect = tl.getBoundingClientRect();
+      const padL = 34;
+      const padR = 14;
+      const plotW = Math.max(40, rect.width - padL - padR);
+      const frac = Math.max(0, Math.min(1, (ev.clientX - rect.left - padL) / plotW));
+      const t = Math.round(state.plan.startUtcSec + frac * (state.plan.endUtcSec - state.plan.startUtcSec));
+      const binIdx = Math.min(
+        state.plan.timelineMaxCount.length - 1,
+        Math.floor((t - state.plan.startUtcSec) / state.plan.timelineBinS)
+      );
+      const cnt = state.plan.timelineMaxCount[binIdx];
+
+      tip.style.display = 'block';
+      tip.textContent = `${P.formatLocalTime(t, TZ)} · peak ${cnt} sat${cnt === 1 ? '' : 's'}`;
+      const tipX = Math.min(rect.width - 230, Math.max(8, ev.clientX - rect.left + 12));
+      tip.style.left = tipX + 'px';
+      tip.style.top = '10px';
+
+      if (selectTime) {
+        stopPlayback();
+        state.cursorUtcSec = t;
+        state.selectedWindow = null;
+        state.playRange = [state.plan.startUtcSec, state.plan.endUtcSec];
+        syncScrubberRange();
+        updateTracksForSelection();
+        drawTimeline();
+        drawSkyPlot();
+      }
+    };
+
+    tl.addEventListener('pointerdown', (ev) => {
+      dragging = true;
+      tl.setPointerCapture(ev.pointerId);
+      scrubFromPointer(ev, true);
+    });
+    tl.addEventListener('pointermove', (ev) => scrubFromPointer(ev, dragging));
+    tl.addEventListener('pointerup', () => { dragging = false; });
+    tl.addEventListener('pointerleave', () => {
+      dragging = false;
+      tip.style.display = 'none';
+    });
+
+    window.addEventListener('resize', () => {
+      drawTimeline();
+      drawSkyPlot();
+    });
+  }
+
+  state.worker = null;
+  wireEvents();
+  drawTimeline();
+  drawSkyPlot();
+
+  // Auto-load bundled snapshot on startup so user sees data immediately before pressing Download
+  if (desktopApi && desktopApi.loadBundledTle) {
+    handleLoadBundled();
+  }
+})();
+
+</script>
+</body>
+</html>
