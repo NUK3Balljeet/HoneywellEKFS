@@ -1,0 +1,7 @@
+seed,orbit_bound_m,carrier_model,offered_valid,offered_clutter,identified_correct,assigned_wrong_transmitter,accepted_clutter,channel3,integrity,ordered,output_max_ms,update_max_ms,window_n,final_m,max_m,median_m,ellipse_fraction,final_inside,under500_all,under200_all,stays500_capture_s,stays200_capture_s
+20261202,0,common_fractional,3598,359,3396,0,0,False,True,False,0.7063,13.5932,600,186.1139088350541,258.51336723853063,203.18500476319366,1.0,True,True,False,678.0,2380.0
+20261202,0,common_fractional,3598,359,3396,0,0,True,True,False,2.8334,16.1817,600,149.45332342718547,197.9932808399615,146.1778243103543,1.0,True,True,True,678.0,1256.0
+20261230,1000,common_fractional,3598,359,3389,0,0,False,True,False,2.0874,13.528,600,101.55419353497275,178.05546660987645,146.83526080795914,1.0,True,True,True,823.0,1750.0
+20261230,1000,common_fractional,3598,359,3389,0,0,True,True,False,1.7162,14.1632,600,108.50278463031998,548.3068263086299,317.68968290071825,1.0,True,False,False,1843.0,2356.0
+20261239,1000,common_fractional,3598,359,3384,0,0,False,True,False,1.705,13.3456,600,126.36567427430217,363.10695711835,283.83696919020036,1.0,True,True,False,1119.0,2367.0
+20261239,1000,common_fractional,3598,359,3384,0,0,True,True,False,0.6223,16.8139,600,326.00442190111687,624.1900473347647,472.58347992511887,1.0,True,False,False,2129.0,

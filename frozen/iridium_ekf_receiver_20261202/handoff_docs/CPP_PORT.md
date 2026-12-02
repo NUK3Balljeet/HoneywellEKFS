@@ -1,0 +1,42 @@
+# Porting the stationary receiver into the live C++ pipeline
+
+The delivered receiver runs in Python. The C++ checkout at `c277b260` provides IQ acquisition, a block-processing worker, packet decoding, frequency estimation, and orbit matching. The proposed port adds a selectable stationary navigation backend at those interfaces. The timing evidence below is from Python replay of decoded observations. Hardware acceptance still requires an instrumented build of the full receiver.
+
+## Define and measure the deadline
+
+Team requirement C3 starts when the filtration system **receives decoded data** and gives it 200 ms to finish processing each signal. C5 separately calls for a position every second. Timestamp (1) the RF sample marker, (2) decoded packet/candidate receipt before any deliberate filter hold, (3) release after association/pairing, and (4) completed state update or explicit rejection. Use elapsed monotonic time for 2–4. Compare 4 minus 2 to C3, report 4 minus 1 separately, and measure output scheduling jitter. Pairing or queuing inside the filter consumes its budget. [Team requirements](../docs/REQUIREMENTS.md)
+
+| Decoded replay | Delivered events | Filter callback median / p99 / max | Frontend yield max + filter max | Largest 1 Hz output callback |
+|---|---:|---:|---:|---:|
+| Nov 30 | 4,790 | 2.73 / 9.74 / 23.32 ms | 25.58 ms | 22.42 ms |
+| Nov 29 | 1,667 | 1.09 / 4.18 / 6.00 ms | 30.83 ms | 0.55 ms |
+| Nov 25 | 1,349 | 1.51 / 4.07 / 4.93 ms | 7.10 ms | 0.46 ms |
+
+These elapsed times include the satellite-deletion replicas. The frontend column adds the largest time to obtain a decoded event from the iterator to the largest receive callback time on that run. They may occur on different events. IRA pairing deliberately waits one 90 ms frame after availability and releases subsequent events in FIFO order. Channel 3 pairs use pilot and completed unique-word records and a one-frame observation window. For scale, one 90 ms hold plus 30.83 ms of measured processing leaves 79.17 ms for other work. That calculation does not characterize live backlog, decoder receipt times, simultaneous releases, output contention, or target hardware. [Replay timings](../analysis/convergence_results/waveform_integrity/assessment.json)
+
+| RF marker to post-pairing event release in archive | Median / p99 / max | Already over 200 ms before filter update |
+|---|---:|---:|
+| Nov 30 | 91.84 / 200.23 / 949.93 ms | 49 of 4,790 |
+| Nov 29 | 148.56 / 246.13 / 258.68 ms | 416 of 1,667 |
+| Nov 25 | 92.22 / 191.08 / 194.56 ms | 0 of 1,349 |
+
+Under an end-to-end interpretation beginning at the RF marker, both roof captures already have late events before EKF processing. Archive availability includes decoder timestamps, block-completion proxies and the deliberate pairing delay. Those timestamps do not establish live decoded-receipt-to-commit latency. A per-event C3 result on the target machine remains open. [Per-stream latency audit](packet_latency.csv)
+
+## Implementation sequence
+
+The C++ paths below are relative to the source mirror under `code/`. Build and integrate in the team's full checkout, which contains headers and build targets beyond this mirror.
+
+| Step | Integration point | Work and verification |
+|---|---|---|
+| 1. Select a backend | `LEO_INS_EKF/config/StationarySettings.h`, `include/LiveStationary.h` under `LEO_INS_EKF/`, and `LEO_INS_EKF/src/LiveStationary.cpp` | Add a validated stationary backend selector. Keep existing configurations on their current path. For the new backend, construct the regional prior and fixed-height joint state directly. Route decoded data before the existing `KnownPositionTransmitterCalibration` and legacy Channel 3 tracker. Port the published waveform + integrity configuration as one preset. |
+| 2. Deliver typed events | `LiveRadioPipeline::Implementation`, `LiveStationaryEstimator::ira`, scanner callback, `LiveRadioPipeline::push` in `LiveStationary.cpp` | Extend the existing IRA-only packet callback to expose decoded acquisition-group IMS headers and successful downlink unique words, including frames of unsupported message type. Expose carrier centroid, quality flag and original sample coordinate from the frequency scanner. Carry unique-word sample time, burst stop, completion time, carrier, decoded position cell, parity/full-slot evidence and candidate/frame identifiers. Retain same-packet orbit matches. Align streams and discard ambiguous Channel 3 owners according to the Python rules. Compare emitted events with Python before comparing positions. |
+| 3. Port the state and observation arithmetic | New Eigen-based stationary class behind the backend, using `StationaryFilter`, `PagingClock`, `SlotClock`, and `update_cells` as references | Use double precision and the same orbit propagation, coordinate frame, numerical derivatives and light-time convention. Keep the shared crystal phase/rate/drift, the common payload epoch and per-spacecraft parameters in one covariance. Preserve local orbit-basis derivatives, interval conditioning on 4 km cells, wrapped arrival residual and scalar Doppler update in Python's order. Apply the full-slot clock observation after processing its own packet. Compare per-event innovations, associations, acceptance, state and covariance. |
+| 4. Port integrity and scheduling | `SatelliteIntegrity.receive/output`, `LiveRadioPipeline::deliver`, and the capture worker in `LEO_INS_EKF/src/live_stationary_navigation.cpp` | Before a spacecraft's first event, clone the current receiver for its omission. Share immutable orbital elements and prepared events. Each replica retains its own navigation and clock state. Use the same covariance construction at output. Keep one writer for filter state. Serialize receipt and timer ticks by availability, processing an eligible event before an equal-time tick. Use a monotonic timer that wakes during RF gaps. Schedule a FIFO pairing deadline independently of future arrivals. Retain the frozen late-packet policy. Never revise an emitted row. |
+| 5. Instrument and integrate | `LiveBlockTiming`, `LiveRadioPipeline::lastBlockTiming`, capture queue and worker profile | Size allocations from the active orbit catalog. Bound candidate buffers by the supported per-frame capacity and lookback. Count queue high-water marks, incomplete pairs, dropped or late events, replica count, source-to-release latency, decoded-receipt-to-commit latency and 1 Hz jitter. Include coincident releases and output work in wall-time tests. Publish the six CSV-equivalent fields including EN cross-covariance. Expose prior-only, paging-acquired and measurement-updated status to the console. |
+
+## Gates before enabling it for navigation
+
+1. Replay the three archived decoded streams through the C++ event adapter. For every event compare RF epoch, availability, carrier identity, orbit cell, ownership and release order. Exercise sample gaps, late inputs, ambiguous pairs, a first satellite, clock acquisition, a long quiet period and an event exactly on the output tick.
+2. Replay the frozen Python and C++ backends on those events with the same OMM files. Compare each integer-second position and full EN covariance. Agree numerical tolerances before the run, record maximum discrepancies, then demand the same official scores and pass/fail outcomes. Repeat a physical prefix cut, the November 30 deletion cases, and the displaced starts. Check finite, positive-definite reported covariance. [Reference output and scores](../analysis/convergence_results/waveform_integrity/official_scores.txt)
+3. Run the live binary in parallel with the existing backend or with navigation output recorded for review. On the target CPU, measure all four timestamps during playback paced at acquisition rate, bursty pairing, acquisition outages and simultaneous 1 Hz output. Test one new capture at full logging load. Count all deadline misses, dropped records and queue overflows. Require each decoded-receipt-to-commit latency within 200 ms and delivery of every 1 Hz row. Report IQ-to-commit delays separately so the team can judge console freshness.
+4. Score the frozen configuration on a new recording with the site reference held by the evaluator. Use the regional cold start, fixed height and the existing last-ten-minute accuracy, ellipse and output-gap criteria. The November 29 accuracy miss remains a known capability limit of the reference implementation.

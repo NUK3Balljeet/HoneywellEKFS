@@ -1,0 +1,12 @@
+{
+  "source": "analysis\\convergence_results\\waveform\\waveform_draws.csv",
+  "source_sha256": "434e0fdf846c599788d341f5217e2c07b3cbcb6f77e99e7f1ec24383c3a7ddb5",
+  "directly_replayed_rows": 6,
+  "derived_rows": 198,
+  "direct_seeds": [
+    20261202,
+    20261230,
+    20261239
+  ],
+  "method": "Point estimates and association are unchanged. The whitened eigenvalue envelope dominates the baseline conditional covariance. The epoch state is static and its posterior variance never exceeds its prior. Restoring the prior contribution yields a marginal covariance that dominates the original, including after transformation to east/north. Every previously covered point remains covered. Both draws with any uncovered tick and a zero-orbit sanity draw were replayed with and without Channel 3."
+}

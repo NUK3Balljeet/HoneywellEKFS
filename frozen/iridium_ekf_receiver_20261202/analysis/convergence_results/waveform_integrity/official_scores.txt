@@ -1,0 +1,45 @@
+1130
+run                              1130
+outputs                          2401
+run_end_s                        2399.8
+final_error_m                    416
+final_east_north_m               (42, 414)
+window_max_error_m               491
+window_median_error_m            416
+window_inside_95pct_ellipse      1.0
+window_max_gap_s                 1.0
+converged_under_500m_at_s        1774.0
+converged_under_200m_at_s        None
+pass_500m                        True
+pass_200m_stretch                False
+
+1129
+run                              1129
+outputs                          2083
+run_end_s                        2342.8
+final_error_m                    671
+final_east_north_m               (-613, 273)
+window_max_error_m               830
+window_median_error_m            738
+window_inside_95pct_ellipse      1.0
+window_max_gap_s                 1.0
+converged_under_500m_at_s        None
+converged_under_200m_at_s        None
+pass_500m                        False
+pass_200m_stretch                False
+
+1125
+run                              1125
+outputs                          901
+run_end_s                        899.4
+final_error_m                    1966
+final_east_north_m               (1552, -1206)
+window_max_error_m               3061
+window_median_error_m            2602
+window_inside_95pct_ellipse      0.215
+window_max_gap_s                 1.0
+converged_under_500m_at_s        None
+converged_under_200m_at_s        None
+pass_500m                        False
+pass_200m_stretch                False
+note                             11-25 site is only known to +-1.5 km; report, don't pass/fail

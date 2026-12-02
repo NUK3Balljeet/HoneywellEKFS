@@ -1,0 +1,45 @@
+{
+ "1130": {
+  "run": "1130",
+  "outputs": 902,
+  "run_end_s": 2399.8,
+  "final_error_m": 6022,
+  "final_east_north_m": [
+   5554,
+   2328
+  ],
+  "window_max_error_m": 6022,
+  "window_median_error_m": 4879,
+  "window_inside_95pct_ellipse": 0.095,
+  "window_max_gap_s": 6.48,
+  "converged_under_500m_at_s": null,
+  "converged_under_200m_at_s": null,
+  "pass_500m": false,
+  "pass_200m_stretch": false
+ },
+ "1129": {
+  "run": "1129",
+  "outputs": 0,
+  "run_end_s": 2342.8,
+  "verdict": "NO OUTPUT"
+ },
+ "1125": {
+  "run": "1125",
+  "outputs": 618,
+  "run_end_s": 899.4,
+  "final_error_m": 1686,
+  "final_east_north_m": [
+   1583,
+   -582
+  ],
+  "window_max_error_m": 2820,
+  "window_median_error_m": 2127,
+  "window_inside_95pct_ellipse": 0.0,
+  "window_max_gap_s": 307.7,
+  "converged_under_500m_at_s": null,
+  "converged_under_200m_at_s": null,
+  "pass_500m": false,
+  "pass_200m_stretch": false,
+  "note": "11-25 site is only known to +-1.5 km; report, don't pass/fail"
+ }
+}
